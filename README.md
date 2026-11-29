@@ -7,7 +7,7 @@ Colony Flow（目標遊戲版本 `1.1.60`，無道具、不主動開 `2x`）第 
 | 關卡 | 狀態 | 影片來源 (最新) | 影片版本 | 牌面比對 | 點擊數 / 牌數 / 連動 | 檔案 |
 |---:|---|---|---|---|---|---|
 | 1000 | ✅ 已完成 | [BNVM7q9Oqys](https://www.youtube.com/watch?v=BNVM7q9Oqys) (`2026-11-26`) | `v1.1.59` | 尚待比對 | 32 步 / 39 張 / 7 連動 | [walkthrough.json](level-1000/walkthrough.json) · [color-sequence.csv](level-1000/color-sequence.csv) · [report.md](level-1000/report.md) · [palette.png](level-1000/palette.png) |
-| 1001 | ⏳ 待處理 | — | — | — | — | — |
+| 1001 | ✅ 已完成 | [ViekSrb-_rI](https://www.youtube.com/watch?v=ViekSrb-_rI) (`2026-11-17`) | 不可見 | 尚待比對 | 25 步 / 31 張 / 6 連動 | [walkthrough.json](level-1001/walkthrough.json) · [color-sequence.csv](level-1001/color-sequence.csv) · [report.md](level-1001/report.md) · [palette.png](level-1001/palette.png) |
 | 1002 | ⏳ 待處理 | — | — | — | — | — |
 | 1003 | ⏳ 待處理 | — | — | — | — | — |
 | 1004 | ⏳ 待處理 | — | — | — | — | — |
