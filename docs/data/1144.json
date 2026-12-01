@@ -1,0 +1,3489 @@
+{
+  "level": 1144,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=uY1WzS9SP5Y",
+  "channel": "Colony-Flow",
+  "published": "2026-12-01T17:35:56+08:00",
+  "version": "1.1.59 - 6337328710",
+  "board": "Hard。兩側鮮綠及深綠松樹、磚紅樹幹，中央淺色湖水、天藍天空白雲，前景金黃與鮮橘湖岸。初始五欄鮮綠25、天藍20、天藍20、天藍40、天藍35；原1鮮綠25／天藍25與原2天藍20／20開局同欄管線，無問號。",
+  "initialColumns": 5,
+  "clicks": 34,
+  "cards": 49,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "核對17支精確關卡候選的實際發布日期，所選為查核範圍內最新。",
+    "34次點擊、49張牌、15組雙卡連動，初始數字總和1369；原第1～5欄牌數10、10、10、10、9。",
+    "四組跨欄為原3磚紅26／原4磚紅20、原2白灰8／原3薄荷45、原1鮮綠35／原2深綠30、原4鮮綠30／原5薄荷40；其餘11組為同欄連動。",
+    "原第1欄深綠20／鮮綠30與原第5欄深綠20／35都能看見管線，不能拆成兩次快速點擊。原第3欄天藍20→深綠25才是獨立快速點擊。",
+    "原第3欄先用盡，再原第2欄、第4欄、第5欄，最後原第1欄。原第3欄用盡後畫面第三欄其實是原第4欄；原第2欄用盡後左側深綠20仍是原第1欄。",
+    "磚紅26／20連動可長留4／14，後段一邊無數字仍佔兩格；原第5欄天藍35可長留1，直到最後才真正退場。",
+    "冰藍35與23以相同取樣區核對為同色；冰藍、亮青、薄荷綠、白灰各自分色；亮黃與金黃、鮮綠與深綠與萊姆綠也分開。",
+    "來源多次切換2x，逐步核對：第1～6步原速，第7～10步2x，第11～14步原速，第15～18步2x，第19～26步原速，第27～34步2x。手機保持原速，不能直接套用影片時間。",
+    "來源8、100、200、252秒可見道具44／39／12／10不變；256.5秒五格全空，264秒明確Level1144 Victory與60獎勵。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "磚紅",
+      "rgb": [
+        185,
+        87,
+        68
+      ],
+      "hex": "#B95744",
+      "lab": [
+        48.8525390625,
+        38.15625,
+        29.765625
+      ],
+      "calibration": {
+        "video_time_s": 92,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C1",
+      "name_zh": "空格",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "hex": "#FCFCFC",
+      "lab": [
+        98.8037109375,
+        0.015625,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 8,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C2",
+      "name_zh": "天藍",
+      "rgb": [
+        104,
+        157,
+        233
+      ],
+      "hex": "#689DE9",
+      "lab": [
+        64.044189453125,
+        4.09375,
+        -43.515625
+      ],
+      "calibration": {
+        "video_time_s": 11,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "鮮綠",
+      "rgb": [
+        91,
+        201,
+        89
+      ],
+      "hex": "#5BC959",
+      "lab": [
+        72.601318359375,
+        -53.640625,
+        46.0
+      ],
+      "calibration": {
+        "video_time_s": 25,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "深綠",
+      "rgb": [
+        77,
+        132,
+        86
+      ],
+      "hex": "#4D8456",
+      "lab": [
+        50.372314453125,
+        -28.734375,
+        19.4375
+      ],
+      "calibration": {
+        "video_time_s": 16,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "冰藍",
+      "rgb": [
+        195,
+        233,
+        245
+      ],
+      "hex": "#C3E9F5",
+      "lab": [
+        89.947509765625,
+        -9.71875,
+        -9.875
+      ],
+      "calibration": {
+        "video_time_s": 51,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "亮青",
+      "rgb": [
+        104,
+        222,
+        254
+      ],
+      "hex": "#68DEFE",
+      "lab": [
+        82.977294921875,
+        -24.140625,
+        -25.765625
+      ],
+      "calibration": {
+        "video_time_s": 99,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "亮黃",
+      "rgb": [
+        254,
+        232,
+        91
+      ],
+      "hex": "#FEE85B",
+      "lab": [
+        91.375732421875,
+        -8.09375,
+        68.90625
+      ],
+      "calibration": {
+        "video_time_s": 11,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "薄荷綠",
+      "rgb": [
+        169,
+        233,
+        209
+      ],
+      "hex": "#A9E9D1",
+      "lab": [
+        87.51220703125,
+        -24.953125,
+        5.171875
+      ],
+      "calibration": {
+        "video_time_s": 11,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "金黃",
+      "rgb": [
+        254,
+        194,
+        56
+      ],
+      "hex": "#FEC238",
+      "lab": [
+        81.75048828125,
+        9.5625,
+        72.484375
+      ],
+      "calibration": {
+        "video_time_s": 239,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "name_zh": "萊姆綠",
+      "rgb": [
+        185,
+        229,
+        91
+      ],
+      "hex": "#B9E55B",
+      "lab": [
+        85.430908203125,
+        -34.265625,
+        60.984375
+      ],
+      "calibration": {
+        "video_time_s": 139.5,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "name_zh": "鮮橘",
+      "rgb": [
+        252,
+        153,
+        62
+      ],
+      "hex": "#FC993E",
+      "lab": [
+        72.039794921875,
+        30.046875,
+        60.90625
+      ],
+      "calibration": {
+        "video_time_s": 188,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C15",
+      "name_zh": "白灰",
+      "rgb": [
+        235,
+        236,
+        239
+      ],
+      "hex": "#EBECEF",
+      "lab": [
+        93.255615234375,
+        0.21875,
+        -1.5625
+      ],
+      "calibration": {
+        "video_time_s": 110.25,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#689DE9",
+          "name": "天藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 9.75,
+      "sourceStep": 1,
+      "wait": "開局先出原第4欄天藍40；其他欄先保留。",
+      "detail": "開局先出原第4欄天藍40；其他欄先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#A9E9D1",
+          "name": "薄荷綠",
+          "count": 30
+        },
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#FEE85B",
+          "name": "亮黃",
+          "count": 31
+        }
+      ],
+      "linked": true,
+      "videoTime": 10.38,
+      "sourceStep": 2,
+      "wait": "另留兩空格，點原第4欄薄荷綠30＋亮黃31同欄連動；只點一次。",
+      "detail": "另留兩空格，點原第4欄薄荷綠30＋亮黃31同欄連動；只點一次。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#689DE9",
+          "name": "天藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.5,
+      "sourceStep": 3,
+      "wait": "第四格可用，出原第3欄天藍20。",
+      "detail": "第四格可用，出原第3欄天藍20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.62,
+      "sourceStep": 4,
+      "wait": "第五格可用，接原第3欄深綠25；與天藍20是獨立點擊。",
+      "detail": "第五格可用，接原第3欄深綠25；與天藍20是獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 23.62,
+      "sourceStep": 5,
+      "wait": "原第3欄天藍20退場後，接同欄鮮綠20；舊薄荷綠／黃組可剩薄荷9、黃7。",
+      "detail": "原第3欄天藍20退場後，接同欄鮮綠20；舊薄荷綠／黃組可剩薄荷9、黃7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#689DE9",
+          "name": "天藍",
+          "count": 20
+        },
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#689DE9",
+          "name": "天藍",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 30.5,
+      "sourceStep": 6,
+      "wait": "天藍40、薄荷30／黃31整組及鮮綠20退場後，留兩空格，點原第2欄天藍20＋20同欄連動；兩張同色同數字，但只點一次。",
+      "detail": "天藍40、薄荷30／黃31整組及鮮綠20退場後，留兩空格，點原第2欄天藍20＋20同欄連動；兩張同色同數字，但只點一次。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FEE85B",
+          "name": "亮黃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 50.12,
+      "sourceStep": 7,
+      "wait": "另有空格，出原第2欄亮黃20；天藍連動可剩11與4，仍佔兩格。",
+      "detail": "另有空格，出原第2欄亮黃20；天藍連動可剩11與4，仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C3E9F5",
+          "name": "冰藍",
+          "count": 35
+        },
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C3E9F5",
+          "name": "冰藍",
+          "count": 23
+        }
+      ],
+      "linked": true,
+      "videoTime": 50.38,
+      "sourceStep": 8,
+      "wait": "再留兩空格，點原第2欄冰藍35＋23同欄連動；冰藍與亮青、白灰不同色。",
+      "detail": "再留兩空格，點原第2欄冰藍35＋23同欄連動；冰藍與亮青、白灰不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 25
+        },
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#689DE9",
+          "name": "天藍",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 65.62,
+      "sourceStep": 9,
+      "wait": "天藍20／20整組退場、留兩空格後，點原第1欄鮮綠25＋天藍25同欄連動；亮黃20可剩3，冰藍組可剩10與7。",
+      "detail": "天藍20／20整組退場、留兩空格後，點原第1欄鮮綠25＋天藍25同欄連動；亮黃20可剩3，冰藍組可剩10與7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 73.75,
+      "sourceStep": 10,
+      "wait": "鮮綠25／天藍25整組退場後，出原第2欄鮮綠22；冰藍組仍可剩3與6。",
+      "detail": "鮮綠25／天藍25整組退場後，出原第2欄鮮綠22；冰藍組仍可剩3與6。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#B95744",
+          "name": "磚紅",
+          "count": 26
+        },
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#B95744",
+          "name": "磚紅",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 90,
+      "sourceStep": 11,
+      "wait": "冰藍35／23整組及鮮綠22退場後，留兩空格，點原第3欄磚紅26＋原第4欄磚紅20跨欄連動；此組會長留至後段。",
+      "detail": "冰藍35／23整組及鮮綠22退場後，留兩空格，點原第3欄磚紅26＋原第4欄磚紅20跨欄連動；此組會長留至後段。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 30
+        },
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#68DEFE",
+          "name": "亮青",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 98.62,
+      "sourceStep": 12,
+      "wait": "另留兩空格，點原第3欄鮮綠30＋亮青35同欄連動；磚紅26／20可剩20與14。",
+      "detail": "另留兩空格，點原第3欄鮮綠30＋亮青35同欄連動；磚紅26／20可剩20與14。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C3E9F5",
+          "name": "冰藍",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 101,
+      "sourceStep": 13,
+      "wait": "第五格可用，出原第2欄冰藍25；不是白灰8。",
+      "detail": "第五格可用，出原第2欄冰藍25；不是白灰8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C15",
+          "hex": "#EBECEF",
+          "name": "白灰",
+          "count": 8
+        },
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#A9E9D1",
+          "name": "薄荷綠",
+          "count": 45
+        }
+      ],
+      "linked": true,
+      "videoTime": 109.88,
+      "sourceStep": 14,
+      "wait": "鮮綠30／亮青35整組退場、留兩空格後，點原第2欄白灰8＋原第3欄薄荷綠45跨欄連動；冰藍25可剩6，磚紅組仍佔兩格。",
+      "detail": "鮮綠30／亮青35整組退場、留兩空格後，點原第2欄白灰8＋原第3欄薄荷綠45跨欄連動；冰藍25可剩6，磚紅組仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 120.38,
+      "sourceStep": 15,
+      "wait": "冰藍25退場後，接原第2欄鮮綠30；白灰8半邊已無數字仍佔格，薄荷綠45可剩1。",
+      "detail": "冰藍25退場後，接原第2欄鮮綠30；白灰8半邊已無數字仍佔格，薄荷綠45可剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 30
+        },
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#A9E9D1",
+          "name": "薄荷綠",
+          "count": 50
+        }
+      ],
+      "linked": true,
+      "videoTime": 125.25,
+      "sourceStep": 16,
+      "wait": "白灰8／薄荷45整組及鮮綠30退場後，留兩空格，點原第3欄鮮綠30＋薄荷綠50同欄連動；磚紅組可長留11與14。",
+      "detail": "白灰8／薄荷45整組及鮮綠30退場後，留兩空格，點原第3欄鮮綠30＋薄荷綠50同欄連動；磚紅組可長留11與14。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 131.25,
+      "sourceStep": 17,
+      "wait": "第五格可用，出原第4欄深綠40；鮮綠30／薄荷50組一邊已空仍佔兩格。",
+      "detail": "第五格可用，出原第4欄深綠40；鮮綠30／薄荷50組一邊已空仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C13",
+          "hex": "#B9E55B",
+          "name": "萊姆綠",
+          "count": 14
+        },
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#A9E9D1",
+          "name": "薄荷綠",
+          "count": 29
+        }
+      ],
+      "linked": true,
+      "videoTime": 139.25,
+      "sourceStep": 18,
+      "wait": "深綠40及鮮綠30／薄荷50整組退場後，留兩空格，點原第4欄萊姆綠14＋薄荷綠29同欄連動；磚紅組可剩4與14。",
+      "detail": "深綠40及鮮綠30／薄荷50整組退場後，留兩空格，點原第4欄萊姆綠14＋薄荷綠29同欄連動；磚紅組可剩4與14。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 150.12,
+      "sourceStep": 19,
+      "wait": "萊姆綠14／薄荷29整組退場後，接原第4欄深綠20；磚紅組仍不清空。",
+      "detail": "萊姆綠14／薄荷29整組退場後，接原第4欄深綠20；磚紅組仍不清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 150.75,
+      "sourceStep": 20,
+      "wait": "另有空格，出原第3欄最後鮮綠40；此欄用盡，剩原1、2、4、5欄置中。",
+      "detail": "另有空格，出原第3欄最後鮮綠40；此欄用盡，剩原1、2、4、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 151.62,
+      "sourceStep": 21,
+      "wait": "第五格可用，出原第4欄深綠45；原第4欄下方仍有鮮綠30，尚未用盡。",
+      "detail": "第五格可用，出原第4欄深綠45；原第4欄下方仍有鮮綠30，尚未用盡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#689DE9",
+          "name": "天藍",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 159.62,
+      "sourceStep": 22,
+      "wait": "原第4欄深綠20退場後，出原第5欄天藍35；後續會很久停在1。",
+      "detail": "原第4欄深綠20退場後，出原第5欄天藍35；後續會很久停在1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 36
+        }
+      ],
+      "linked": false,
+      "videoTime": 164.12,
+      "sourceStep": 23,
+      "wait": "原第3欄鮮綠40退場後，接原第5欄深綠36；不能把原第4欄深綠45當36。",
+      "detail": "原第3欄鮮綠40退場後，接原第5欄深綠36；不能把原第4欄深綠45當36。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#68DEFE",
+          "name": "亮青",
+          "count": 15
+        },
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 175.62,
+      "sourceStep": 24,
+      "wait": "深綠36及深綠45退場、留兩空格後，點原第1欄亮青15＋深綠25同欄連動；天藍35可剩2，磚紅26半邊無數字仍佔格。",
+      "detail": "深綠36及深綠45退場、留兩空格後，點原第1欄亮青15＋深綠25同欄連動；天藍35可剩2，磚紅26半邊無數字仍佔格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C14",
+          "hex": "#FC993E",
+          "name": "鮮橘",
+          "count": 18
+        }
+      ],
+      "linked": false,
+      "videoTime": 187.25,
+      "sourceStep": 25,
+      "wait": "亮青15／深綠25整組退場後，出原第1欄鮮橘18；天藍35仍可長留1。",
+      "detail": "亮青15／深綠25整組退場後，出原第1欄鮮橘18；天藍35仍可長留1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 20
+        },
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 193.75,
+      "sourceStep": 26,
+      "wait": "鮮橘18退場、留兩空格後，點原第1欄深綠20＋鮮綠30同欄連動；與後方深綠30分開。",
+      "detail": "鮮橘18退場、留兩空格後，點原第1欄深綠20＋鮮綠30同欄連動；與後方深綠30分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 203.5,
+      "sourceStep": 27,
+      "wait": "深綠20／鮮綠30整組退場後，接原第1欄深綠30；磚紅組仍剩一邊6，天藍35仍剩1。",
+      "detail": "深綠20／鮮綠30整組退場後，接原第1欄深綠30；磚紅組仍剩一邊6，天藍35仍剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 35
+        },
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 213,
+      "sourceStep": 28,
+      "wait": "深綠30退場、留兩空格後，點原第1欄鮮綠35＋原第2欄深綠30跨欄連動；原第2欄用盡，剩原1、4、5欄置中，原第1欄還有最後深綠20。",
+      "detail": "深綠30退場、留兩空格後，點原第1欄鮮綠35＋原第2欄深綠30跨欄連動；原第2欄用盡，剩原1、4、5欄置中，原第1欄還有最後深綠20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C3E9F5",
+          "name": "冰藍",
+          "count": 35
+        },
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C3E9F5",
+          "name": "冰藍",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 221.5,
+      "sourceStep": 29,
+      "wait": "鮮綠35／深綠30整組退場、留兩空格後，點原第5欄冰藍35＋25同欄連動；磚紅組與天藍35仍可長留。",
+      "detail": "鮮綠35／深綠30整組退場、留兩空格後，點原第5欄冰藍35＋25同欄連動；磚紅組與天藍35仍可長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#FEC238",
+          "name": "金黃",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 238.88,
+      "sourceStep": 30,
+      "wait": "冰藍35／25整組退場後，接原第5欄金黃22；與前面亮黃20／31不同色號。",
+      "detail": "冰藍35／25整組退場後，接原第5欄金黃22；與前面亮黃20／31不同色號。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 20
+        },
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 241.25,
+      "sourceStep": 31,
+      "wait": "金黃22退場、留兩空格後，點原第5欄深綠20＋35同欄連動；有可見管線，兩張不是快速獨立點擊。",
+      "detail": "金黃22退場、留兩空格後，點原第5欄深綠20＋35同欄連動；有可見管線，兩張不是快速獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#5BC959",
+          "name": "鮮綠",
+          "count": 30
+        },
+        {
+          "column": 5,
+          "colorId": "C9",
+          "hex": "#A9E9D1",
+          "name": "薄荷綠",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 247.5,
+      "sourceStep": 32,
+      "wait": "深綠20／35整組退場、留兩空格後，點原第4欄最後鮮綠30＋原第5欄薄荷綠40跨欄連動；原第4欄用盡，剩原1、5欄置中。",
+      "detail": "深綠20／35整組退場、留兩空格後，點原第4欄最後鮮綠30＋原第5欄薄荷綠40跨欄連動；原第4欄用盡，剩原1、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 252.12,
+      "sourceStep": 33,
+      "wait": "最早磚紅26／20整組終於退場後，出原第5欄最後深綠25；此欄用盡，只剩原第1欄置中。天藍35仍可能剩1，薄荷40半邊剩10也不是空格。",
+      "detail": "最早磚紅26／20整組終於退場後，出原第5欄最後深綠25；此欄用盡，只剩原第1欄置中。天藍35仍可能剩1，薄荷40半邊剩10也不是空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 252.62,
+      "sourceStep": 34,
+      "wait": "第五格可用，出原第1欄最後深綠20；不用要求天藍35及鮮綠30／薄荷40組先退場。等五格、牌面全清並確認Victory，全部出完後自動加速可保留。",
+      "detail": "第五格可用，出原第1欄最後深綠20；不用要求天藍35及鮮綠30／薄荷40組先退場。等五格、牌面全清並確認Victory，全部出完後自動加速可保留。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1144,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "磚紅",
+        "rgb": [
+          185,
+          87,
+          68
+        ],
+        "hex": "#B95744",
+        "lab": [
+          48.8525390625,
+          38.15625,
+          29.765625
+        ],
+        "calibration": {
+          "video_time_s": 92,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C1",
+        "name_zh": "空格",
+        "rgb": [
+          252,
+          252,
+          252
+        ],
+        "hex": "#FCFCFC",
+        "lab": [
+          98.8037109375,
+          0.015625,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 8,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C2",
+        "name_zh": "天藍",
+        "rgb": [
+          104,
+          157,
+          233
+        ],
+        "hex": "#689DE9",
+        "lab": [
+          64.044189453125,
+          4.09375,
+          -43.515625
+        ],
+        "calibration": {
+          "video_time_s": 11,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "鮮綠",
+        "rgb": [
+          91,
+          201,
+          89
+        ],
+        "hex": "#5BC959",
+        "lab": [
+          72.601318359375,
+          -53.640625,
+          46.0
+        ],
+        "calibration": {
+          "video_time_s": 25,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "深綠",
+        "rgb": [
+          77,
+          132,
+          86
+        ],
+        "hex": "#4D8456",
+        "lab": [
+          50.372314453125,
+          -28.734375,
+          19.4375
+        ],
+        "calibration": {
+          "video_time_s": 16,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "冰藍",
+        "rgb": [
+          195,
+          233,
+          245
+        ],
+        "hex": "#C3E9F5",
+        "lab": [
+          89.947509765625,
+          -9.71875,
+          -9.875
+        ],
+        "calibration": {
+          "video_time_s": 51,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "亮青",
+        "rgb": [
+          104,
+          222,
+          254
+        ],
+        "hex": "#68DEFE",
+        "lab": [
+          82.977294921875,
+          -24.140625,
+          -25.765625
+        ],
+        "calibration": {
+          "video_time_s": 99,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "亮黃",
+        "rgb": [
+          254,
+          232,
+          91
+        ],
+        "hex": "#FEE85B",
+        "lab": [
+          91.375732421875,
+          -8.09375,
+          68.90625
+        ],
+        "calibration": {
+          "video_time_s": 11,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "薄荷綠",
+        "rgb": [
+          169,
+          233,
+          209
+        ],
+        "hex": "#A9E9D1",
+        "lab": [
+          87.51220703125,
+          -24.953125,
+          5.171875
+        ],
+        "calibration": {
+          "video_time_s": 11,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "金黃",
+        "rgb": [
+          254,
+          194,
+          56
+        ],
+        "hex": "#FEC238",
+        "lab": [
+          81.75048828125,
+          9.5625,
+          72.484375
+        ],
+        "calibration": {
+          "video_time_s": 239,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C13",
+        "name_zh": "萊姆綠",
+        "rgb": [
+          185,
+          229,
+          91
+        ],
+        "hex": "#B9E55B",
+        "lab": [
+          85.430908203125,
+          -34.265625,
+          60.984375
+        ],
+        "calibration": {
+          "video_time_s": 139.5,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C14",
+        "name_zh": "鮮橘",
+        "rgb": [
+          252,
+          153,
+          62
+        ],
+        "hex": "#FC993E",
+        "lab": [
+          72.039794921875,
+          30.046875,
+          60.90625
+        ],
+        "calibration": {
+          "video_time_s": 188,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C15",
+        "name_zh": "白灰",
+        "rgb": [
+          235,
+          236,
+          239
+        ],
+        "hex": "#EBECEF",
+        "lab": [
+          93.255615234375,
+          0.21875,
+          -1.5625
+        ],
+        "calibration": {
+          "video_time_s": 110.25,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 9.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 40,
+            "palette_hex": "#689DE9",
+            "hex": "#689DE9",
+            "color_name_zh": "天藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第4欄天藍40；其他欄先保留。",
+        "simple_wait": "開局先出原第4欄天藍40；其他欄先保留。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 9.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 10.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 30,
+            "palette_hex": "#A9E9D1",
+            "hex": "#A9E9D1",
+            "color_name_zh": "薄荷綠"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 31,
+            "palette_hex": "#FEE85B",
+            "hex": "#FEE85B",
+            "color_name_zh": "亮黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另留兩空格，點原第4欄薄荷綠30＋亮黃31同欄連動；只點一次。",
+        "simple_wait": "另留兩空格，點原第4欄薄荷綠30＋亮黃31同欄連動；只點一次。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 10.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 37
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 15.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#689DE9",
+            "hex": "#689DE9",
+            "color_name_zh": "天藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "第四格可用，出原第3欄天藍20。",
+        "simple_wait": "第四格可用，出原第3欄天藍20。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 15.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "第五格可用，接原第3欄深綠25；與天藍20是獨立點擊。",
+        "simple_wait": "第五格可用，接原第3欄深綠25；與天藍20是獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 23.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "原第3欄天藍20退場後，接同欄鮮綠20；舊薄荷綠／黃組可剩薄荷9、黃7。",
+        "simple_wait": "原第3欄天藍20退場後，接同欄鮮綠20；舊薄荷綠／黃組可剩薄荷9、黃7。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 23.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 30.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#689DE9",
+            "hex": "#689DE9",
+            "color_name_zh": "天藍"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#689DE9",
+            "hex": "#689DE9",
+            "color_name_zh": "天藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "天藍40、薄荷30／黃31整組及鮮綠20退場後，留兩空格，點原第2欄天藍20＋20同欄連動；兩張同色同數字，但只點一次。",
+        "simple_wait": "天藍40、薄荷30／黃31整組及鮮綠20退場後，留兩空格，點原第2欄天藍20＋20同欄連動；兩張同色同數字，但只點一次。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 50.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 20,
+            "palette_hex": "#FEE85B",
+            "hex": "#FEE85B",
+            "color_name_zh": "亮黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "另有空格，出原第2欄亮黃20；天藍連動可剩11與4，仍佔兩格。",
+        "simple_wait": "另有空格，出原第2欄亮黃20；天藍連動可剩11與4，仍佔兩格。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 50.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 50.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#C3E9F5",
+            "hex": "#C3E9F5",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 23,
+            "palette_hex": "#C3E9F5",
+            "hex": "#C3E9F5",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "再留兩空格，點原第2欄冰藍35＋23同欄連動；冰藍與亮青、白灰不同色。",
+        "simple_wait": "再留兩空格，點原第2欄冰藍35＋23同欄連動；冰藍與亮青、白灰不同色。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 50.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 34
+            },
+            {
+              "slot": 5,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 65.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#689DE9",
+            "hex": "#689DE9",
+            "color_name_zh": "天藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "天藍20／20整組退場、留兩空格後，點原第1欄鮮綠25＋天藍25同欄連動；亮黃20可剩3，冰藍組可剩10與7。",
+        "simple_wait": "天藍20／20整組退場、留兩空格後，點原第1欄鮮綠25＋天藍25同欄連動；亮黃20可剩3，冰藍組可剩10與7。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 65.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 3
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 73.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 22,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "鮮綠25／天藍25整組退場後，出原第2欄鮮綠22；冰藍組仍可剩3與6。",
+        "simple_wait": "鮮綠25／天藍25整組退場後，出原第2欄鮮綠22；冰藍組仍可剩3與6。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 73.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 90,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 26,
+            "palette_hex": "#B95744",
+            "hex": "#B95744",
+            "color_name_zh": "磚紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#B95744",
+            "hex": "#B95744",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "冰藍35／23整組及鮮綠22退場後，留兩空格，點原第3欄磚紅26＋原第4欄磚紅20跨欄連動；此組會長留至後段。",
+        "simple_wait": "冰藍35／23整組及鮮綠22退場後，留兩空格，點原第3欄磚紅26＋原第4欄磚紅20跨欄連動；此組會長留至後段。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 90.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 26
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 98.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 35,
+            "palette_hex": "#68DEFE",
+            "hex": "#68DEFE",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "另留兩空格，點原第3欄鮮綠30＋亮青35同欄連動；磚紅26／20可剩20與14。",
+        "simple_wait": "另留兩空格，點原第3欄鮮綠30＋亮青35同欄連動；磚紅26／20可剩20與14。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 98.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 101,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C3E9F5",
+            "hex": "#C3E9F5",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "第五格可用，出原第2欄冰藍25；不是白灰8。",
+        "simple_wait": "第五格可用，出原第2欄冰藍25；不是白灰8。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 101.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 27
+            },
+            {
+              "slot": 4,
+              "n": 22
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 109.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C15",
+            "initial_count": 8,
+            "palette_hex": "#EBECEF",
+            "hex": "#EBECEF",
+            "color_name_zh": "白灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 45,
+            "palette_hex": "#A9E9D1",
+            "hex": "#A9E9D1",
+            "color_name_zh": "薄荷綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "鮮綠30／亮青35整組退場、留兩空格後，點原第2欄白灰8＋原第3欄薄荷綠45跨欄連動；冰藍25可剩6，磚紅組仍佔兩格。",
+        "simple_wait": "鮮綠30／亮青35整組退場、留兩空格後，點原第2欄白灰8＋原第3欄薄荷綠45跨欄連動；冰藍25可剩6，磚紅組仍佔兩格。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 110.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 8
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 120.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "冰藍25退場後，接原第2欄鮮綠30；白灰8半邊已無數字仍佔格，薄荷綠45可剩1。",
+        "simple_wait": "冰藍25退場後，接原第2欄鮮綠30；白灰8半邊已無數字仍佔格，薄荷綠45可剩1。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 120.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 125.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 50,
+            "palette_hex": "#A9E9D1",
+            "hex": "#A9E9D1",
+            "color_name_zh": "薄荷綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "白灰8／薄荷45整組及鮮綠30退場後，留兩空格，點原第3欄鮮綠30＋薄荷綠50同欄連動；磚紅組可長留11與14。",
+        "simple_wait": "白灰8／薄荷45整組及鮮綠30退場後，留兩空格，點原第3欄鮮綠30＋薄荷綠50同欄連動；磚紅組可長留11與14。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 125.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 50
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 131.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "第五格可用，出原第4欄深綠40；鮮綠30／薄荷50組一邊已空仍佔兩格。",
+        "simple_wait": "第五格可用，出原第4欄深綠40；鮮綠30／薄荷50組一邊已空仍佔兩格。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 131.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 139.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C13",
+            "initial_count": 14,
+            "palette_hex": "#B9E55B",
+            "hex": "#B9E55B",
+            "color_name_zh": "萊姆綠"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 29,
+            "palette_hex": "#A9E9D1",
+            "hex": "#A9E9D1",
+            "color_name_zh": "薄荷綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "深綠40及鮮綠30／薄荷50整組退場後，留兩空格，點原第4欄萊姆綠14＋薄荷綠29同欄連動；磚紅組可剩4與14。",
+        "simple_wait": "深綠40及鮮綠30／薄荷50整組退場後，留兩空格，點原第4欄萊姆綠14＋薄荷綠29同欄連動；磚紅組可剩4與14。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 139.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 150.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "萊姆綠14／薄荷29整組退場後，接原第4欄深綠20；磚紅組仍不清空。",
+        "simple_wait": "萊姆綠14／薄荷29整組退場後，接原第4欄深綠20；磚紅組仍不清空。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 150.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 150.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "另有空格，出原第3欄最後鮮綠40；此欄用盡，剩原1、2、4、5欄置中。",
+        "simple_wait": "另有空格，出原第3欄最後鮮綠40；此欄用盡，剩原1、2、4、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 150.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 151.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 45,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "第五格可用，出原第4欄深綠45；原第4欄下方仍有鮮綠30，尚未用盡。",
+        "simple_wait": "第五格可用，出原第4欄深綠45；原第4欄下方仍有鮮綠30，尚未用盡。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 151.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 38
+            },
+            {
+              "slot": 5,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 159.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#689DE9",
+            "hex": "#689DE9",
+            "color_name_zh": "天藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "原第4欄深綠20退場後，出原第5欄天藍35；後續會很久停在1。",
+        "simple_wait": "原第4欄深綠20退場後，出原第5欄天藍35；後續會很久停在1。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 159.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 164.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 36,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "原第3欄鮮綠40退場後，接原第5欄深綠36；不能把原第4欄深綠45當36。",
+        "simple_wait": "原第3欄鮮綠40退場後，接原第5欄深綠36；不能把原第4欄深綠45當36。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 164.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 36
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 175.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 15,
+            "palette_hex": "#68DEFE",
+            "hex": "#68DEFE",
+            "color_name_zh": "亮青"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "深綠36及深綠45退場、留兩空格後，點原第1欄亮青15＋深綠25同欄連動；天藍35可剩2，磚紅26半邊無數字仍佔格。",
+        "simple_wait": "深綠36及深綠45退場、留兩空格後，點原第1欄亮青15＋深綠25同欄連動；天藍35可剩2，磚紅26半邊無數字仍佔格。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 175.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 187.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C14",
+            "initial_count": 18,
+            "palette_hex": "#FC993E",
+            "hex": "#FC993E",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "亮青15／深綠25整組退場後，出原第1欄鮮橘18；天藍35仍可長留1。",
+        "simple_wait": "亮青15／深綠25整組退場後，出原第1欄鮮橘18；天藍35仍可長留1。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 187.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 193.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "鮮橘18退場、留兩空格後，點原第1欄深綠20＋鮮綠30同欄連動；與後方深綠30分開。",
+        "simple_wait": "鮮橘18退場、留兩空格後，點原第1欄深綠20＋鮮綠30同欄連動；與後方深綠30分開。",
+        "source_speed": 1,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 193.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 203.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "深綠20／鮮綠30整組退場後，接原第1欄深綠30；磚紅組仍剩一邊6，天藍35仍剩1。",
+        "simple_wait": "深綠20／鮮綠30整組退場後，接原第1欄深綠30；磚紅組仍剩一邊6，天藍35仍剩1。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 203.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 213,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "深綠30退場、留兩空格後，點原第1欄鮮綠35＋原第2欄深綠30跨欄連動；原第2欄用盡，剩原1、4、5欄置中，原第1欄還有最後深綠20。",
+        "simple_wait": "深綠30退場、留兩空格後，點原第1欄鮮綠35＋原第2欄深綠30跨欄連動；原第2欄用盡，剩原1、4、5欄置中，原第1欄還有最後深綠20。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 213.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        },
+        "five_slots_checkpoint": {
+          "t": 213.5,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C0",
+              "count": null,
+              "occupied": true,
+              "linked_group": "C3brick26-C4brick20"
+            },
+            {
+              "slot": 2,
+              "color_id": "C0",
+              "count": 6,
+              "occupied": true,
+              "linked_group": "C3brick26-C4brick20"
+            },
+            {
+              "slot": 3,
+              "color_id": "C2",
+              "count": 1,
+              "occupied": true,
+              "origin": "C5blue35"
+            },
+            {
+              "slot": 4,
+              "color_id": "C4",
+              "count": 27,
+              "occupied": true,
+              "linked_group": "C1green35-C2deepgreen30"
+            },
+            {
+              "slot": 5,
+              "color_id": "C3",
+              "count": 32,
+              "occupied": true,
+              "linked_group": "C1green35-C2deepgreen30"
+            }
+          ],
+          "note": "Linked cards listed front-to-back in cards, not animation arrival slot order."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 221.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#C3E9F5",
+            "hex": "#C3E9F5",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C3E9F5",
+            "hex": "#C3E9F5",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "鮮綠35／深綠30整組退場、留兩空格後，點原第5欄冰藍35＋25同欄連動；磚紅組與天藍35仍可長留。",
+        "simple_wait": "鮮綠35／深綠30整組退場、留兩空格後，點原第5欄冰藍35＋25同欄連動；磚紅組與天藍35仍可長留。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 221.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 238.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 22,
+            "palette_hex": "#FEC238",
+            "hex": "#FEC238",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "冰藍35／25整組退場後，接原第5欄金黃22；與前面亮黃20／31不同色號。",
+        "simple_wait": "冰藍35／25整組退場後，接原第5欄金黃22；與前面亮黃20／31不同色號。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 239.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 241.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "金黃22退場、留兩空格後，點原第5欄深綠20＋35同欄連動；有可見管線，兩張不是快速獨立點擊。",
+        "simple_wait": "金黃22退場、留兩空格後，點原第5欄深綠20＋35同欄連動；有可見管線，兩張不是快速獨立點擊。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 241.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 247.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#5BC959",
+            "hex": "#5BC959",
+            "color_name_zh": "鮮綠"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C9",
+            "initial_count": 40,
+            "palette_hex": "#A9E9D1",
+            "hex": "#A9E9D1",
+            "color_name_zh": "薄荷綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "深綠20／35整組退場、留兩空格後，點原第4欄最後鮮綠30＋原第5欄薄荷綠40跨欄連動；原第4欄用盡，剩原1、5欄置中。",
+        "simple_wait": "深綠20／35整組退場、留兩空格後，點原第4欄最後鮮綠30＋原第5欄薄荷綠40跨欄連動；原第4欄用盡，剩原1、5欄置中。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 247.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 252.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "最早磚紅26／20整組終於退場後，出原第5欄最後深綠25；此欄用盡，只剩原第1欄置中。天藍35仍可能剩1，薄荷40半邊剩10也不是空格。",
+        "simple_wait": "最早磚紅26／20整組終於退場後，出原第5欄最後深綠25；此欄用盡，只剩原第1欄置中。天藍35仍可能剩1，薄荷40半邊剩10也不是空格。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 252.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 252.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "第五格可用，出原第1欄最後深綠20；不用要求天藍35及鮮綠30／薄荷40組先退場。等五格、牌面全清並確認Victory，全部出完後自動加速可保留。",
+        "simple_wait": "第五格可用，出原第1欄最後深綠20；不用要求天藍35及鮮綠30／薄荷40組先退場。等五格、牌面全清並確認Victory，全部出完後自動加速可保留。",
+        "source_speed": 2,
+        "verification": "Manually checked initial counts and fifteen visible two-card pipes, four cross-column groups, independent opening blue20-to-deepgreen25, same-column deepgreen20/freshgreen30 and deepgreen20/35 pipes, repeated blue/green cards, original-column identities after C3/C2/C4/C5 exhaustion, zero-sided red group occupancy, long-held blue35 residual1, independently calibrated close blue/green/yellow families, all-step source 2x audit, full clear and Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 252.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only. Provisional OCR palette may mix highlights, ice-blue/white and retirement gray; final palette independently calibrated. Empty linked halves still occupy slots."
+        }
+      }
+    ],
+    "click_count": 34,
+    "card_count": 49,
+    "linked_clicks": 15,
+    "initial_count_sum": 1369,
+    "source_url": "https://www.youtube.com/watch?v=uY1WzS9SP5Y",
+    "source_channel": "Colony-Flow",
+    "published_at_taipei": "2026-12-01T17:35:56+08:00",
+    "verified_candidates": 17,
+    "source_version": "1.1.59 - 6337328710",
+    "initial_columns": 5,
+    "board_description": "Hard。兩側鮮綠及深綠松樹、磚紅樹幹，中央淺色湖水、天藍天空白雲，前景金黃與鮮橘湖岸。初始五欄鮮綠25、天藍20、天藍20、天藍40、天藍35；原1鮮綠25／天藍25與原2天藍20／20開局同欄管線，無問號。",
+    "source_ending": "256.5秒五格全空，264秒明確Level1144 Victory與60獎勵。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "僅公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "核對17支精確關卡候選的實際發布日期，所選為查核範圍內最新。",
+      "34次點擊、49張牌、15組雙卡連動，初始數字總和1369；原第1～5欄牌數10、10、10、10、9。",
+      "四組跨欄為原3磚紅26／原4磚紅20、原2白灰8／原3薄荷45、原1鮮綠35／原2深綠30、原4鮮綠30／原5薄荷40；其餘11組為同欄連動。",
+      "原第1欄深綠20／鮮綠30與原第5欄深綠20／35都能看見管線，不能拆成兩次快速點擊。原第3欄天藍20→深綠25才是獨立快速點擊。",
+      "原第3欄先用盡，再原第2欄、第4欄、第5欄，最後原第1欄。原第3欄用盡後畫面第三欄其實是原第4欄；原第2欄用盡後左側深綠20仍是原第1欄。",
+      "磚紅26／20連動可長留4／14，後段一邊無數字仍佔兩格；原第5欄天藍35可長留1，直到最後才真正退場。",
+      "冰藍35與23以相同取樣區核對為同色；冰藍、亮青、薄荷綠、白灰各自分色；亮黃與金黃、鮮綠與深綠與萊姆綠也分開。",
+      "來源多次切換2x，逐步核對：第1～6步原速，第7～10步2x，第11～14步原速，第15～18步2x，第19～26步原速，第27～34步2x。手機保持原速，不能直接套用影片時間。",
+      "來源8、100、200、252秒可見道具44／39／12／10不變；256.5秒五格全空，264秒明確Level1144 Victory與60獎勵。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 9,
+          "color_id": "C3",
+          "initial_count": 25,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "initial_count": 25,
+          "hex": "#689DE9"
+        },
+        {
+          "step": 24,
+          "color_id": "C7",
+          "initial_count": 15,
+          "hex": "#68DEFE"
+        },
+        {
+          "step": 24,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 25,
+          "color_id": "C14",
+          "initial_count": 18,
+          "hex": "#FC993E"
+        },
+        {
+          "step": 26,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 26,
+          "color_id": "C3",
+          "initial_count": 30,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 27,
+          "color_id": "C4",
+          "initial_count": 30,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 28,
+          "color_id": "C3",
+          "initial_count": 35,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 34,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#4D8456"
+        }
+      ],
+      "C2": [
+        {
+          "step": 6,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#689DE9"
+        },
+        {
+          "step": 6,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#689DE9"
+        },
+        {
+          "step": 7,
+          "color_id": "C8",
+          "initial_count": 20,
+          "hex": "#FEE85B"
+        },
+        {
+          "step": 8,
+          "color_id": "C5",
+          "initial_count": 35,
+          "hex": "#C3E9F5"
+        },
+        {
+          "step": 8,
+          "color_id": "C5",
+          "initial_count": 23,
+          "hex": "#C3E9F5"
+        },
+        {
+          "step": 10,
+          "color_id": "C3",
+          "initial_count": 22,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 13,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#C3E9F5"
+        },
+        {
+          "step": 14,
+          "color_id": "C15",
+          "initial_count": 8,
+          "hex": "#EBECEF"
+        },
+        {
+          "step": 15,
+          "color_id": "C3",
+          "initial_count": 30,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 28,
+          "color_id": "C4",
+          "initial_count": 30,
+          "hex": "#4D8456"
+        }
+      ],
+      "C3": [
+        {
+          "step": 3,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#689DE9"
+        },
+        {
+          "step": 4,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 5,
+          "color_id": "C3",
+          "initial_count": 20,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 11,
+          "color_id": "C0",
+          "initial_count": 26,
+          "hex": "#B95744"
+        },
+        {
+          "step": 12,
+          "color_id": "C3",
+          "initial_count": 30,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 12,
+          "color_id": "C7",
+          "initial_count": 35,
+          "hex": "#68DEFE"
+        },
+        {
+          "step": 14,
+          "color_id": "C9",
+          "initial_count": 45,
+          "hex": "#A9E9D1"
+        },
+        {
+          "step": 16,
+          "color_id": "C3",
+          "initial_count": 30,
+          "hex": "#5BC959"
+        },
+        {
+          "step": 16,
+          "color_id": "C9",
+          "initial_count": 50,
+          "hex": "#A9E9D1"
+        },
+        {
+          "step": 20,
+          "color_id": "C3",
+          "initial_count": 40,
+          "hex": "#5BC959"
+        }
+      ],
+      "C4": [
+        {
+          "step": 1,
+          "color_id": "C2",
+          "initial_count": 40,
+          "hex": "#689DE9"
+        },
+        {
+          "step": 2,
+          "color_id": "C9",
+          "initial_count": 30,
+          "hex": "#A9E9D1"
+        },
+        {
+          "step": 2,
+          "color_id": "C8",
+          "initial_count": 31,
+          "hex": "#FEE85B"
+        },
+        {
+          "step": 11,
+          "color_id": "C0",
+          "initial_count": 20,
+          "hex": "#B95744"
+        },
+        {
+          "step": 17,
+          "color_id": "C4",
+          "initial_count": 40,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 18,
+          "color_id": "C13",
+          "initial_count": 14,
+          "hex": "#B9E55B"
+        },
+        {
+          "step": 18,
+          "color_id": "C9",
+          "initial_count": 29,
+          "hex": "#A9E9D1"
+        },
+        {
+          "step": 19,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 21,
+          "color_id": "C4",
+          "initial_count": 45,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 32,
+          "color_id": "C3",
+          "initial_count": 30,
+          "hex": "#5BC959"
+        }
+      ],
+      "C5": [
+        {
+          "step": 22,
+          "color_id": "C2",
+          "initial_count": 35,
+          "hex": "#689DE9"
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "initial_count": 36,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 29,
+          "color_id": "C5",
+          "initial_count": 35,
+          "hex": "#C3E9F5"
+        },
+        {
+          "step": 29,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#C3E9F5"
+        },
+        {
+          "step": 30,
+          "color_id": "C10",
+          "initial_count": 22,
+          "hex": "#FEC238"
+        },
+        {
+          "step": 31,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 31,
+          "color_id": "C4",
+          "initial_count": 35,
+          "hex": "#4D8456"
+        },
+        {
+          "step": 32,
+          "color_id": "C9",
+          "initial_count": 40,
+          "hex": "#A9E9D1"
+        },
+        {
+          "step": 33,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#4D8456"
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": true,
+      "transitions": [
+        {
+          "interval_s": [
+            46,
+            47
+          ],
+          "to_speed": 2
+        },
+        {
+          "interval_s": [
+            81,
+            82
+          ],
+          "to_speed": 1
+        },
+        {
+          "interval_s": [
+            118,
+            119
+          ],
+          "to_speed": 2
+        },
+        {
+          "interval_s": [
+            148,
+            149
+          ],
+          "to_speed": 1
+        },
+        {
+          "interval_s": [
+            200,
+            201
+          ],
+          "to_speed": 2
+        }
+      ],
+      "step_speed_ranges": [
+        {
+          "steps": [
+            1,
+            6
+          ],
+          "speed": 1
+        },
+        {
+          "steps": [
+            7,
+            10
+          ],
+          "speed": 2
+        },
+        {
+          "steps": [
+            11,
+            14
+          ],
+          "speed": 1
+        },
+        {
+          "steps": [
+            15,
+            18
+          ],
+          "speed": 2
+        },
+        {
+          "steps": [
+            19,
+            26
+          ],
+          "speed": 1
+        },
+        {
+          "steps": [
+            27,
+            34
+          ],
+          "speed": 2
+        }
+      ],
+      "post_selection_button_hidden_from_s": 253,
+      "instructions": "Source repeatedly toggles 2x; every step speed visually checked in speed-all-steps.jpg. Keep phone original speed and wait on actual slots/counters, never copy timestamp delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C3",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C2",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C2",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 40
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C2",
+        "initial_count": 35
+      }
+    ],
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/speed-all-steps.jpg",
+      "frames/audit-00.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1144.jpg"
+}
