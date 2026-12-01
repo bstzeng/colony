@@ -1,0 +1,4592 @@
+{
+  "level": 1184,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=OWKVx9IfdG8",
+  "channel": "ZBB gamers",
+  "published": "2026-12-01T01:57:04+08:00",
+  "version": "1.0.91",
+  "board": "黑灰星空中的靛藍、亮冰青、亮粉與亮紫銀河，兩側木箱各顯示594。前排原1黑40、原2黑35、原3黑40、原4黑35、原5靛藍40；原1與原3各有同欄黑40／40管線。",
+  "initialColumns": 5,
+  "clicks": 54,
+  "cards": 70,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對17支精確關卡候選實際發布日期，採核對範圍內最新完整影片；未手機實測，不使用金幣、道具或廣告。",
+    "54次點擊70張牌，16次雙牌管線，其中5次跨欄。原1～5各14張，初始數字總和2500。",
+    "開局先原3黑40／40、再原1黑40／40、原2獨立黑35；全清後原2獨立黑40、原1黑35、原4黑35是三次獨立點擊。原2約80秒獨立黑40與約92秒下一張黑40／黑35管線不能合併。",
+    "原1珊瑚20／原3黑40跨欄管線經過原2靛藍40背後，原2不是這組成員。此管線約141秒才出，半零長留至299秒附近仍佔兩格；不能把零數字先當空位。",
+    "原1兩張亮粉30，先獨立30、再原2靛藍40／原1亮粉30跨欄管線。原4三張亮紫35依序是獨立35、跨原5靛藍40的35、另一張獨立35。原3末段多張黑35逐張保留，同色接替不可漏記。",
+    "其他跨欄組為原4黑40／原5黑35，以及最後原2亮紫35／原3亮冰青40。原4、原5、原1依序用盡，最後只剩原2／3；每次重新辨識居中後欄位。",
+    "亮冰青40、冰白35、珊瑚21、淺冰青18及部分靛藍40可長留餘數，餘1仍佔格。原4最早白35約278秒出、到410秒才清；尾段仍有珊瑚21餘5與淺冰青18餘1，不需先全部清才出最後管線。",
+    "問號揭牌後讀初始數字；兩個594木箱依正常黑色消除變化，不需金幣或道具。亮粉30／35及亮紫37／35另做穩定面交叉校準，保持各自同色族；白卡與空格、亮冰青與淺冰青分開。",
+    "原片576×1280正規化884×1964，0～426秒2x灰，未見手動加速；時間只是進格附近或穩定檢查點，不是固定觸控延遲。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "黑灰",
+      "rgb": [
+        84,
+        73,
+        89
+      ],
+      "hex": "#544959",
+      "lab": [
+        32.525634765625,
+        8.015625,
+        -7.6875
+      ],
+      "calibration": {
+        "video_time_s": 5,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C1",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C3",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        255,
+        120,
+        124
+      ],
+      "hex": "#FF787C",
+      "lab": [
+        66.546630859375,
+        51.875,
+        22.953125
+      ],
+      "calibration": {
+        "video_time_s": 95,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "靛藍",
+      "rgb": [
+        104,
+        100,
+        209
+      ],
+      "hex": "#6864D1",
+      "lab": [
+        47.69287109375,
+        30.84375,
+        -56.09375
+      ],
+      "calibration": {
+        "video_time_s": 22,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "冰白",
+      "rgb": [
+        236,
+        240,
+        242
+      ],
+      "hex": "#ECF0F2",
+      "lab": [
+        94.403076171875,
+        -0.953125,
+        -1.421875
+      ],
+      "calibration": {
+        "video_time_s": 130,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "亮冰青",
+      "rgb": [
+        112,
+        229,
+        255
+      ],
+      "hex": "#70E5FF",
+      "lab": [
+        85.2294921875,
+        -25.859375,
+        -22.84375
+      ],
+      "calibration": {
+        "video_time_s": 40,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "亮粉",
+      "rgb": [
+        255,
+        132,
+        222
+      ],
+      "hex": "#FF84DE",
+      "lab": [
+        71.575927734375,
+        57.625,
+        -24.71875
+      ],
+      "calibration": {
+        "video_time_s": 114,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "淺冰青",
+      "rgb": [
+        200,
+        239,
+        249
+      ],
+      "hex": "#C8EFF9",
+      "lab": [
+        91.925048828125,
+        -10.421875,
+        -8.96875
+      ],
+      "calibration": {
+        "video_time_s": 85,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "亮紫",
+      "rgb": [
+        225,
+        81,
+        255
+      ],
+      "hex": "#E151FF",
+      "lab": [
+        60.791015625,
+        77.6875,
+        -60.34375
+      ],
+      "calibration": {
+        "video_time_s": 114,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        },
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 0.88,
+      "sourceStep": 1,
+      "wait": "開局先取原3黑灰40／40同欄管線，需兩個空格。",
+      "detail": "開局先取原3黑灰40／40同欄管線，需兩個空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        },
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 1.88,
+      "sourceStep": 2,
+      "wait": "確認另外兩格空，立即取原1黑灰40／40同欄管線；兩組同色40／40分欄記錄。",
+      "detail": "確認另外兩格空，立即取原1黑灰40／40同欄管線；兩組同色40／40分欄記錄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.12,
+      "sourceStep": 3,
+      "wait": "確認第五格空，取原2獨立黑灰35；它沒有與任一40／40管線相連。",
+      "detail": "確認第五格空，取原2獨立黑灰35；它沒有與任一40／40管線相連。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 16.38,
+      "sourceStep": 4,
+      "wait": "等兩組黑40／40與獨立黑35全部退場，先取原2獨立黑灰40到第一格。",
+      "detail": "等兩組黑40／40與獨立黑35全部退場，先取原2獨立黑灰40到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 16.62,
+      "sourceStep": 5,
+      "wait": "確認第二格空，立即取原1黑灰35；與原2前一步黑40分開。",
+      "detail": "確認第二格空，立即取原1黑灰35；與原2前一步黑40分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 16.88,
+      "sourceStep": 6,
+      "wait": "確認第三格空，立即取原4黑灰35；與原1黑35是兩次獨立點擊。",
+      "detail": "確認第三格空，立即取原4黑灰35；與原1黑35是兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 19.38,
+      "sourceStep": 7,
+      "wait": "確認第四格空，取原3靛藍40；原1珊瑚20／原3黑40跨欄管線先保留。",
+      "detail": "確認第四格空，取原3靛藍40；原1珊瑚20／原3黑40跨欄管線先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 26.5,
+      "sourceStep": 8,
+      "wait": "確認第五格空，取原5靛藍40；與第四格原3靛藍40分欄記錄。",
+      "detail": "確認第五格空，取原5靛藍40；與第四格原3靛藍40分欄記錄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#70E5FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.5,
+      "sourceStep": 9,
+      "wait": "等第一格原2黑灰40退場，取原5亮冰青40補第一格。",
+      "detail": "等第一格原2黑灰40退場，取原5亮冰青40補第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 36
+        }
+      ],
+      "linked": false,
+      "videoTime": 32,
+      "sourceStep": 10,
+      "wait": "等第二格原1黑灰35退場，取原5黑灰36；不是原5後面兩張同數字36。",
+      "detail": "等第二格原1黑灰35退場，取原5黑灰36；不是原5後面兩張同數字36。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 35.75,
+      "sourceStep": 11,
+      "wait": "等第三格原4黑灰35退場，取原2獨立靛藍40；管線經過它後方不代表它也連動。",
+      "detail": "等第三格原4黑灰35退場，取原2獨立靛藍40；管線經過它後方不代表它也連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#70E5FF",
+          "name": "亮冰青",
+          "count": 36
+        },
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 48.75,
+      "sourceStep": 12,
+      "wait": "等第二格黑灰36與第三格原2靛藍40都退場，取原2亮冰青36／靛藍40同欄管線，需兩個真空格；原5亮冰青40與靛藍40仍可保留。",
+      "detail": "等第二格黑灰36與第三格原2靛藍40都退場，取原2亮冰青36／靛藍40同欄管線，需兩個真空格；原5亮冰青40與靛藍40仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 37
+        }
+      ],
+      "linked": false,
+      "videoTime": 63,
+      "sourceStep": 13,
+      "wait": "確認第四格空，取原2獨立靛藍37；與管線內靛藍40分開。",
+      "detail": "確認第四格空，取原2獨立靛藍37；與管線內靛藍40分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        },
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 76.88,
+      "sourceStep": 14,
+      "wait": "確認第四／五格因靛藍37及舊原5靛藍40退場而空，取原2靛藍40／黑灰35同欄管線；舊青36／藍40半零仍佔兩格。",
+      "detail": "確認第四／五格因靛藍37及舊原5靛藍40退場而空，取原2靛藍40／黑灰35同欄管線；舊青36／藍40半零仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 80.25,
+      "sourceStep": 15,
+      "wait": "等舊亮冰青36／靛藍40管線整組退場，取原2獨立黑灰40到第二格。下張仍是黑40，不能因同色同數漏掉此獨立牌。",
+      "detail": "等舊亮冰青36／靛藍40管線整組退場，取原2獨立黑灰40到第二格。下張仍是黑40，不能因同色同數漏掉此獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#C8EFF9",
+          "name": "淺冰青",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 84.38,
+      "sourceStep": 16,
+      "wait": "確認第三格空，取原4淺冰青15；與第一格亮冰青40分色。",
+      "detail": "確認第三格空，取原4淺冰青15；與第一格亮冰青40分色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FF787C",
+          "name": "珊瑚紅",
+          "count": 20
+        },
+        {
+          "column": 4,
+          "colorId": "C12",
+          "hex": "#E151FF",
+          "name": "亮紫",
+          "count": 37
+        }
+      ],
+      "linked": true,
+      "videoTime": 89.88,
+      "sourceStep": 17,
+      "wait": "等淺冰青15與舊靛藍40／黑35管線退場，取原4珊瑚紅20／亮紫37同欄管線，需兩個真空格。",
+      "detail": "等淺冰青15與舊靛藍40／黑35管線退場，取原4珊瑚紅20／亮紫37同欄管線，需兩個真空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        },
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 92.62,
+      "sourceStep": 18,
+      "wait": "等第二格獨立黑灰40退場，確認另有兩格可用，取原2下一張黑灰40／黑灰35同欄管線；與第15步獨立黑40分開。",
+      "detail": "等第二格獨立黑灰40退場，確認另有兩格可用，取原2下一張黑灰40／黑灰35同欄管線；與第15步獨立黑40分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#FF84DE",
+          "name": "亮粉",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 109.62,
+      "sourceStep": 19,
+      "wait": "等原5亮冰青40、珊瑚20／紫37及黑40／35管線都完全退場，取原4亮粉30到第一格。",
+      "detail": "等原5亮冰青40、珊瑚20／紫37及黑40／35管線都完全退場，取原4亮粉30到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 36
+        },
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 110.12,
+      "sourceStep": 20,
+      "wait": "確認第二／三格空，取原4黑灰36／黑灰40同欄管線。",
+      "detail": "確認第二／三格空，取原4黑灰36／黑灰40同欄管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 111.25,
+      "sourceStep": 21,
+      "wait": "確認第四格空，立即取原4獨立靛藍40；與黑36／40管線分開點擊。",
+      "detail": "確認第四格空，立即取原4獨立靛藍40；與黑36／40管線分開點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C12",
+          "hex": "#E151FF",
+          "name": "亮紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 112,
+      "sourceStep": 22,
+      "wait": "確認第五格空，立即取原4第一張獨立亮紫35；原4之後還有兩張亮紫35，不能合併。",
+      "detail": "確認第五格空，立即取原4第一張獨立亮紫35；原4之後還有兩張亮紫35，不能合併。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        },
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#ECF0F2",
+          "name": "冰白",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 125.25,
+      "sourceStep": 23,
+      "wait": "等黑36／40管線整組退場，取原5黑灰40／冰白35同欄管線到第二／三格；半零仍佔兩格。",
+      "detail": "等黑36／40管線整組退場，取原5黑灰40／冰白35同欄管線到第二／三格；半零仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 126.38,
+      "sourceStep": 24,
+      "wait": "等第四格原4獨立靛藍40退場，取原5黑灰35補第四格；與管線內黑40分開。",
+      "detail": "等第四格原4獨立靛藍40退場，取原5黑灰35補第四格；與管線內黑40分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 127.75,
+      "sourceStep": 25,
+      "wait": "等第五格原4第一張亮紫35退場，取原5獨立靛藍40補第五格。",
+      "detail": "等第五格原4第一張亮紫35退場，取原5獨立靛藍40補第五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 36
+        }
+      ],
+      "linked": false,
+      "videoTime": 129.62,
+      "sourceStep": 26,
+      "wait": "等第一格原4亮粉30退場，取原5獨立黑灰36；它後面還有另一組黑36／淺冰青20管線。",
+      "detail": "等第一格原4亮粉30退場，取原5獨立黑灰36；它後面還有另一組黑36／淺冰青20管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FF787C",
+          "name": "珊瑚紅",
+          "count": 20
+        },
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 141.75,
+      "sourceStep": 27,
+      "wait": "等原5獨立黑36、黑35及靛藍40退場，保留黑40／白35半零管線，取原1珊瑚紅20／原3黑灰40跨欄管線，需兩個空格。管線經過原2靛藍40後方，原2不是此組成員。",
+      "detail": "等原5獨立黑36、黑35及靛藍40退場，保留黑40／白35半零管線，取原1珊瑚紅20／原3黑灰40跨欄管線，需兩個空格。管線經過原2靛藍40後方，原2不是此組成員。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#70E5FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 143.88,
+      "sourceStep": 28,
+      "wait": "確認第五格空，取原1亮冰青40；珊瑚20／黑40與舊黑40／白35管線仍可保留。",
+      "detail": "確認第五格空，取原1亮冰青40；珊瑚20／黑40與舊黑40／白35管線仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        },
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 148.62,
+      "sourceStep": 29,
+      "wait": "等舊原5黑40／白35管線整組退場，取原1黑灰40／靛藍40同欄管線；原1珊瑚20／原3黑40和亮冰青40仍可保留。",
+      "detail": "等舊原5黑40／白35管線整組退場，取原1黑灰40／靛藍40同欄管線；原1珊瑚20／原3黑40和亮冰青40仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 169.12,
+      "sourceStep": 30,
+      "wait": "等原1黑40／靛藍40管線整組退場，取原1獨立黑灰35到第四格。",
+      "detail": "等原1黑40／靛藍40管線整組退場，取原1獨立黑灰35到第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#ECF0F2",
+          "name": "冰白",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 172.62,
+      "sourceStep": 31,
+      "wait": "確認第五格空，取原1冰白32；初始是32，不改成35。",
+      "detail": "確認第五格空，取原1冰白32；初始是32，不改成35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#FF84DE",
+          "name": "亮粉",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 181,
+      "sourceStep": 32,
+      "wait": "等第四格原1黑灰35退場，取原1第一張獨立亮粉30；下一張粉30還連著原2靛藍40，先保留。",
+      "detail": "等第四格原1黑灰35退場，取原1第一張獨立亮粉30；下一張粉30還連著原2靛藍40，先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        },
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#FF84DE",
+          "name": "亮粉",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 202,
+      "sourceStep": 33,
+      "wait": "等第一張亮粉30及冰白32退場，保留長留珊瑚20／黑40半零管線和亮冰青40，取原2靛藍40／原1第二張亮粉30跨欄管線，需兩個真空格。",
+      "detail": "等第一張亮粉30及冰白32退場，保留長留珊瑚20／黑40半零管線和亮冰青40，取原2靛藍40／原1第二張亮粉30跨欄管線，需兩個真空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 36
+        },
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#C8EFF9",
+          "name": "淺冰青",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 239.75,
+      "sourceStep": 34,
+      "wait": "等原2靛藍40／原1亮粉30整組退場，取原5黑灰36／淺冰青20同欄管線；原1亮冰青40與珊瑚20／黑40仍可長留。",
+      "detail": "等原2靛藍40／原1亮粉30整組退場，取原5黑灰36／淺冰青20同欄管線；原1亮冰青40與珊瑚20／黑40仍可長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 258.88,
+      "sourceStep": 35,
+      "wait": "等第三格原1亮冰青40及原5黑36／淺青20管線退場，取原5獨立黑灰35到第三格。",
+      "detail": "等第三格原1亮冰青40及原5黑36／淺青20管線退場，取原5獨立黑灰35到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 259.5,
+      "sourceStep": 36,
+      "wait": "確認第四格空，立即取原2獨立黑灰35；與原5前一步黑35分欄記錄。",
+      "detail": "確認第四格空，立即取原2獨立黑灰35；與原5前一步黑35分欄記錄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 259.88,
+      "sourceStep": 37,
+      "wait": "確認第五格空，立即取原3獨立黑灰35；三張黑35都是獨立點擊，沒有三牌管線。",
+      "detail": "確認第五格空，立即取原3獨立黑灰35；三張黑35都是獨立點擊，沒有三牌管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#ECF0F2",
+          "name": "冰白",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 278.75,
+      "sourceStep": 38,
+      "wait": "等這三張黑35都退場，保留珊瑚20／黑40半零管線，取原4冰白35到第三格。",
+      "detail": "等這三張黑35都退場，保留珊瑚20／黑40半零管線，取原4冰白35到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C12",
+          "hex": "#E151FF",
+          "name": "亮紫",
+          "count": 35
+        },
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 279,
+      "sourceStep": 39,
+      "wait": "確認第四／五格空，取原4亮紫35／原5靛藍40跨欄管線；與原4第一張獨立紫35分開。",
+      "detail": "確認第四／五格空，取原4亮紫35／原5靛藍40跨欄管線；與原4第一張獨立紫35分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C12",
+          "hex": "#E151FF",
+          "name": "亮紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 291.38,
+      "sourceStep": 40,
+      "wait": "等亮紫35／靛藍40跨欄管線整組退場，取原4下一張獨立亮紫35到第四格；與管線中的紫35是兩張。",
+      "detail": "等亮紫35／靛藍40跨欄管線整組退場，取原4下一張獨立亮紫35到第四格；與管線中的紫35是兩張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 292.12,
+      "sourceStep": 41,
+      "wait": "確認第五格空，立即取原4獨立靛藍40；與前一步亮紫35沒有管線。",
+      "detail": "確認第五格空，立即取原4獨立靛藍40；與前一步亮紫35沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#FF84DE",
+          "name": "亮粉",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 309.12,
+      "sourceStep": 42,
+      "wait": "等最早原1珊瑚20／原3黑40跨欄管線終於完全退場，取原3亮粉35到第一格；這組管線半零仍佔兩格，不能提早算空位。",
+      "detail": "等最早原1珊瑚20／原3黑40跨欄管線終於完全退場，取原3亮粉35到第一格；這組管線半零仍佔兩格，不能提早算空位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#70E5FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 309.25,
+      "sourceStep": 43,
+      "wait": "等原4獨立靛藍40退場，確認兩個真空格，取原3亮冰青40／靛藍40同欄管線；原4冰白35與獨立亮紫35餘1仍可保留，不能先把餘1當空位。",
+      "detail": "等原4獨立靛藍40退場，確認兩個真空格，取原3亮冰青40／靛藍40同欄管線；原4冰白35與獨立亮紫35餘1仍可保留，不能先把餘1當空位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        },
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 336.5,
+      "sourceStep": 44,
+      "wait": "等原3亮冰青40／靛藍40管線及原3亮粉35退場，保留原4冰白35餘6，取原4黑灰40／原5黑灰35跨欄管線。原4用盡，原1／2／3／5重新置中。",
+      "detail": "等原3亮冰青40／靛藍40管線及原3亮粉35退場，保留原4冰白35餘6，取原4黑灰40／原5黑灰35跨欄管線。原4用盡，原1／2／3／5重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 344.75,
+      "sourceStep": 45,
+      "wait": "確認第四格空，取原5最後獨立靛藍40；原5用盡，原1／2／3重新置中。",
+      "detail": "確認第四格空，取原5最後獨立靛藍40；原5用盡，原1／2／3重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#6864D1",
+          "name": "靛藍",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 372.38,
+      "sourceStep": 46,
+      "wait": "等黑40／黑35跨欄管線和原5最後靛藍40都退場，保留長留原4冰白35餘6，取原1獨立靛藍40到第二格。",
+      "detail": "等黑40／黑35跨欄管線和原5最後靛藍40都退場，保留長留原4冰白35餘6，取原1獨立靛藍40到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 372.62,
+      "sourceStep": 47,
+      "wait": "確認第三格空，立即取原1黑灰35；與靛藍40分開點擊。",
+      "detail": "確認第三格空，立即取原1黑灰35；與靛藍40分開點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 373,
+      "sourceStep": 48,
+      "wait": "確認第四格空，立即取原1最後黑灰40；這兩張黑35／40沒有管線。原1用盡，只剩原2／3置中。",
+      "detail": "確認第四格空，立即取原1最後黑灰40；這兩張黑35／40沒有管線。原1用盡，只剩原2／3置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FF787C",
+          "name": "珊瑚紅",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 375.12,
+      "sourceStep": 49,
+      "wait": "確認第五格空，取原3珊瑚紅21；初始21不是20。",
+      "detail": "確認第五格空，取原3珊瑚紅21；初始21不是20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 384.75,
+      "sourceStep": 50,
+      "wait": "等第三格原1黑灰35退場，取原3下一張黑灰35補第三格；同色接替仍是新卡。",
+      "detail": "等第三格原1黑灰35退場，取原3下一張黑灰35補第三格；同色接替仍是新卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#C8EFF9",
+          "name": "淺冰青",
+          "count": 18
+        }
+      ],
+      "linked": false,
+      "videoTime": 388.38,
+      "sourceStep": 51,
+      "wait": "等第四格原1黑灰40退場，取原3淺冰青18補第四格；與亮冰青40分色。",
+      "detail": "等第四格原1黑灰40退場，取原3淺冰青18補第四格；與亮冰青40分色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 399.5,
+      "sourceStep": 52,
+      "wait": "等第三格原3上一張黑灰35退場，取原3下一張黑灰35補第三格；問號揭牌後仍是獨立35。",
+      "detail": "等第三格原3上一張黑灰35退場，取原3下一張黑灰35補第三格；問號揭牌後仍是獨立35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 414.12,
+      "sourceStep": 53,
+      "wait": "等第一格最早原4冰白35及第三格原3黑35都退場，取原3最後一張獨立黑灰35到第一格；後面亮冰青40仍連原2亮紫35。",
+      "detail": "等第一格最早原4冰白35及第三格原3黑35都退場，取原3最後一張獨立黑灰35到第一格；後面亮冰青40仍連原2亮紫35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C12",
+          "hex": "#E151FF",
+          "name": "亮紫",
+          "count": 35
+        },
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#70E5FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 426.12,
+      "sourceStep": 54,
+      "wait": "等第一格原3黑灰35退場，確認兩個空格，取原2亮紫35／原3亮冰青40最後跨欄管線。下方無牌後保留靛藍40餘2、淺冰青18餘1、珊瑚21餘5等餘數，等全部清空，不主動切2x。",
+      "detail": "等第一格原3黑灰35退場，確認兩個空格，取原2亮紫35／原3亮冰青40最後跨欄管線。下方無牌後保留靛藍40餘2、淺冰青18餘1、珊瑚21餘5等餘數，等全部清空，不主動切2x。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1184,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "黑灰",
+        "rgb": [
+          84,
+          73,
+          89
+        ],
+        "hex": "#544959",
+        "lab": [
+          32.525634765625,
+          8.015625,
+          -7.6875
+        ],
+        "calibration": {
+          "video_time_s": 5,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C1",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C3",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          255,
+          120,
+          124
+        ],
+        "hex": "#FF787C",
+        "lab": [
+          66.546630859375,
+          51.875,
+          22.953125
+        ],
+        "calibration": {
+          "video_time_s": 95,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "靛藍",
+        "rgb": [
+          104,
+          100,
+          209
+        ],
+        "hex": "#6864D1",
+        "lab": [
+          47.69287109375,
+          30.84375,
+          -56.09375
+        ],
+        "calibration": {
+          "video_time_s": 22,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "冰白",
+        "rgb": [
+          236,
+          240,
+          242
+        ],
+        "hex": "#ECF0F2",
+        "lab": [
+          94.403076171875,
+          -0.953125,
+          -1.421875
+        ],
+        "calibration": {
+          "video_time_s": 130,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "亮冰青",
+        "rgb": [
+          112,
+          229,
+          255
+        ],
+        "hex": "#70E5FF",
+        "lab": [
+          85.2294921875,
+          -25.859375,
+          -22.84375
+        ],
+        "calibration": {
+          "video_time_s": 40,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "亮粉",
+        "rgb": [
+          255,
+          132,
+          222
+        ],
+        "hex": "#FF84DE",
+        "lab": [
+          71.575927734375,
+          57.625,
+          -24.71875
+        ],
+        "calibration": {
+          "video_time_s": 114,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "淺冰青",
+        "rgb": [
+          200,
+          239,
+          249
+        ],
+        "hex": "#C8EFF9",
+        "lab": [
+          91.925048828125,
+          -10.421875,
+          -8.96875
+        ],
+        "calibration": {
+          "video_time_s": 85,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "亮紫",
+        "rgb": [
+          225,
+          81,
+          255
+        ],
+        "hex": "#E151FF",
+        "lab": [
+          60.791015625,
+          77.6875,
+          -60.34375
+        ],
+        "calibration": {
+          "video_time_s": 114,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 0.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先取原3黑灰40／40同欄管線，需兩個空格。",
+        "simple_wait": "開局先取原3黑灰40／40同欄管線，需兩個空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 2,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "確認另外兩格空，立即取原1黑灰40／40同欄管線；兩組同色40／40分欄記錄。",
+        "simple_wait": "確認另外兩格空，立即取原1黑灰40／40同欄管線；兩組同色40／40分欄記錄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 36
+            },
+            {
+              "slot": 2,
+              "n": 36
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 3.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "確認第五格空，取原2獨立黑灰35；它沒有與任一40／40管線相連。",
+        "simple_wait": "確認第五格空，取原2獨立黑灰35；它沒有與任一40／40管線相連。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 33
+            },
+            {
+              "slot": 3,
+              "n": 36
+            },
+            {
+              "slot": 4,
+              "n": 36
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 16.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "等兩組黑40／40與獨立黑35全部退場，先取原2獨立黑灰40到第一格。",
+        "simple_wait": "等兩組黑40／40與獨立黑35全部退場，先取原2獨立黑灰40到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 16.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 16.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "確認第二格空，立即取原1黑灰35；與原2前一步黑40分開。",
+        "simple_wait": "確認第二格空，立即取原1黑灰35；與原2前一步黑40分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 16.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 16.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "確認第三格空，立即取原4黑灰35；與原1黑35是兩次獨立點擊。",
+        "simple_wait": "確認第三格空，立即取原4黑灰35；與原1黑35是兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 17.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 38
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 19.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "確認第四格空，取原3靛藍40；原1珊瑚20／原3黑40跨欄管線先保留。",
+        "simple_wait": "確認第四格空，取原3靛藍40；原1珊瑚20／原3黑40跨欄管線先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 19.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 26
+            },
+            {
+              "slot": 3,
+              "n": 27
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 26.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "確認第五格空，取原5靛藍40；與第四格原3靛藍40分欄記錄。",
+        "simple_wait": "確認第五格空，取原5靛藍40；與第四格原3靛藍40分欄記錄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 26.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 39
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 31.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 40,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "等第一格原2黑灰40退場，取原5亮冰青40補第一格。",
+        "simple_wait": "等第一格原2黑灰40退場，取原5亮冰青40補第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 32,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 36,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "等第二格原1黑灰35退場，取原5黑灰36；不是原5後面兩張同數字36。",
+        "simple_wait": "等第二格原1黑灰35退場，取原5黑灰36；不是原5後面兩張同數字36。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 32.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 2,
+              "n": 36
+            },
+            {
+              "slot": 5,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 35.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "等第三格原4黑灰35退場，取原2獨立靛藍40；管線經過它後方不代表它也連動。",
+        "simple_wait": "等第三格原4黑灰35退場，取原2獨立靛藍40；管線經過它後方不代表它也連動。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 35.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 48.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 36,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "等第二格黑灰36與第三格原2靛藍40都退場，取原2亮冰青36／靛藍40同欄管線，需兩個真空格；原5亮冰青40與靛藍40仍可保留。",
+        "simple_wait": "等第二格黑灰36與第三格原2靛藍40都退場，取原2亮冰青36／靛藍40同欄管線，需兩個真空格；原5亮冰青40與靛藍40仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 140
+            },
+            {
+              "slot": 3,
+              "n": 36
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 63,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 37,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "確認第四格空，取原2獨立靛藍37；與管線內靛藍40分開。",
+        "simple_wait": "確認第四格空，取原2獨立靛藍37；與管線內靛藍40分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 63.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 37
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 76.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "確認第四／五格因靛藍37及舊原5靛藍40退場而空，取原2靛藍40／黑灰35同欄管線；舊青36／藍40半零仍佔兩格。",
+        "simple_wait": "確認第四／五格因靛藍37及舊原5靛藍40退場而空，取原2靛藍40／黑灰35同欄管線；舊青36／藍40半零仍佔兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 77.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 39
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 80.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "等舊亮冰青36／靛藍40管線整組退場，取原2獨立黑灰40到第二格。下張仍是黑40，不能因同色同數漏掉此獨立牌。",
+        "simple_wait": "等舊亮冰青36／靛藍40管線整組退場，取原2獨立黑灰40到第二格。下張仍是黑40，不能因同色同數漏掉此獨立牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 80.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 84.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 15,
+            "palette_hex": "#C8EFF9",
+            "hex": "#C8EFF9",
+            "color_name_zh": "淺冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "確認第三格空，取原4淺冰青15；與第一格亮冰青40分色。",
+        "simple_wait": "確認第三格空，取原4淺冰青15；與第一格亮冰青40分色。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 84.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 89.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FF787C",
+            "hex": "#FF787C",
+            "color_name_zh": "珊瑚紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C12",
+            "initial_count": 37,
+            "palette_hex": "#E151FF",
+            "hex": "#E151FF",
+            "color_name_zh": "亮紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "等淺冰青15與舊靛藍40／黑35管線退場，取原4珊瑚紅20／亮紫37同欄管線，需兩個真空格。",
+        "simple_wait": "等淺冰青15與舊靛藍40／黑35管線退場，取原4珊瑚紅20／亮紫37同欄管線，需兩個真空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 90.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 37
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 92.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "等第二格獨立黑灰40退場，確認另有兩格可用，取原2下一張黑灰40／黑灰35同欄管線；與第15步獨立黑40分開。",
+        "simple_wait": "等第二格獨立黑灰40退場，確認另有兩格可用，取原2下一張黑灰40／黑灰35同欄管線；與第15步獨立黑40分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 92.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 109.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#FF84DE",
+            "hex": "#FF84DE",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "等原5亮冰青40、珊瑚20／紫37及黑40／35管線都完全退場，取原4亮粉30到第一格。",
+        "simple_wait": "等原5亮冰青40、珊瑚20／紫37及黑40／35管線都完全退場，取原4亮粉30到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 109.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 110.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 36,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "確認第二／三格空，取原4黑灰36／黑灰40同欄管線。",
+        "simple_wait": "確認第二／三格空，取原4黑灰36／黑灰40同欄管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 110.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 2,
+              "n": 36
+            },
+            {
+              "slot": 3,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 111.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "確認第四格空，立即取原4獨立靛藍40；與黑36／40管線分開點擊。",
+        "simple_wait": "確認第四格空，立即取原4獨立靛藍40；與黑36／40管線分開點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 111.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 26
+            },
+            {
+              "slot": 2,
+              "n": 33
+            },
+            {
+              "slot": 3,
+              "n": 37
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 112,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C12",
+            "initial_count": 35,
+            "palette_hex": "#E151FF",
+            "hex": "#E151FF",
+            "color_name_zh": "亮紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "確認第五格空，立即取原4第一張獨立亮紫35；原4之後還有兩張亮紫35，不能合併。",
+        "simple_wait": "確認第五格空，立即取原4第一張獨立亮紫35；原4之後還有兩張亮紫35，不能合併。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 112.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 26
+            },
+            {
+              "slot": 2,
+              "n": 29
+            },
+            {
+              "slot": 3,
+              "n": 33
+            },
+            {
+              "slot": 4,
+              "n": 37
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 125.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#ECF0F2",
+            "hex": "#ECF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "等黑36／40管線整組退場，取原5黑灰40／冰白35同欄管線到第二／三格；半零仍佔兩格。",
+        "simple_wait": "等黑36／40管線整組退場，取原5黑灰40／冰白35同欄管線到第二／三格；半零仍佔兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 125.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 126.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "等第四格原4獨立靛藍40退場，取原5黑灰35補第四格；與管線內黑40分開。",
+        "simple_wait": "等第四格原4獨立靛藍40退場，取原5黑灰35補第四格；與管線內黑40分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 126.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 36
+            },
+            {
+              "slot": 4,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 127.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "等第五格原4第一張亮紫35退場，取原5獨立靛藍40補第五格。",
+        "simple_wait": "等第五格原4第一張亮紫35退場，取原5獨立靛藍40補第五格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 127.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 32
+            },
+            {
+              "slot": 4,
+              "n": 31
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 129.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 36,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "等第一格原4亮粉30退場，取原5獨立黑灰36；它後面還有另一組黑36／淺冰青20管線。",
+        "simple_wait": "等第一格原4亮粉30退場，取原5獨立黑灰36；它後面還有另一組黑36／淺冰青20管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 129.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 36
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 26
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 141.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FF787C",
+            "hex": "#FF787C",
+            "color_name_zh": "珊瑚紅"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "等原5獨立黑36、黑35及靛藍40退場，保留黑40／白35半零管線，取原1珊瑚紅20／原3黑灰40跨欄管線，需兩個空格。管線經過原2靛藍40後方，原2不是此組成員。",
+        "simple_wait": "等原5獨立黑36、黑35及靛藍40退場，保留黑40／白35半零管線，取原1珊瑚紅20／原3黑灰40跨欄管線，需兩個空格。管線經過原2靛藍40後方，原2不是此組成員。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 141.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 143.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 40,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "確認第五格空，取原1亮冰青40；珊瑚20／黑40與舊黑40／白35管線仍可保留。",
+        "simple_wait": "確認第五格空，取原1亮冰青40；珊瑚20／黑40與舊黑40／白35管線仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 144.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 33
+            },
+            {
+              "slot": 5,
+              "n": 39
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 148.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "等舊原5黑40／白35管線整組退場，取原1黑灰40／靛藍40同欄管線；原1珊瑚20／原3黑40和亮冰青40仍可保留。",
+        "simple_wait": "等舊原5黑40／白35管線整組退場，取原1黑灰40／靛藍40同欄管線；原1珊瑚20／原3黑40和亮冰青40仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 148.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 169.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "等原1黑40／靛藍40管線整組退場，取原1獨立黑灰35到第四格。",
+        "simple_wait": "等原1黑40／靛藍40管線整組退場，取原1獨立黑灰35到第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 169.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 172.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 32,
+            "palette_hex": "#ECF0F2",
+            "hex": "#ECF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "確認第五格空，取原1冰白32；初始是32，不改成35。",
+        "simple_wait": "確認第五格空，取原1冰白32；初始是32，不改成35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 172.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 181,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#FF84DE",
+            "hex": "#FF84DE",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "等第四格原1黑灰35退場，取原1第一張獨立亮粉30；下一張粉30還連著原2靛藍40，先保留。",
+        "simple_wait": "等第四格原1黑灰35退場，取原1第一張獨立亮粉30；下一張粉30還連著原2靛藍40，先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 181.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 202,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#FF84DE",
+            "hex": "#FF84DE",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "等第一張亮粉30及冰白32退場，保留長留珊瑚20／黑40半零管線和亮冰青40，取原2靛藍40／原1第二張亮粉30跨欄管線，需兩個真空格。",
+        "simple_wait": "等第一張亮粉30及冰白32退場，保留長留珊瑚20／黑40半零管線和亮冰青40，取原2靛藍40／原1第二張亮粉30跨欄管線，需兩個真空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 202.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 239.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 36,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#C8EFF9",
+            "hex": "#C8EFF9",
+            "color_name_zh": "淺冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "等原2靛藍40／原1亮粉30整組退場，取原5黑灰36／淺冰青20同欄管線；原1亮冰青40與珊瑚20／黑40仍可長留。",
+        "simple_wait": "等原2靛藍40／原1亮粉30整組退場，取原5黑灰36／淺冰青20同欄管線；原1亮冰青40與珊瑚20／黑40仍可長留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 239.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 36
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 258.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "等第三格原1亮冰青40及原5黑36／淺青20管線退場，取原5獨立黑灰35到第三格。",
+        "simple_wait": "等第三格原1亮冰青40及原5黑36／淺青20管線退場，取原5獨立黑灰35到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 259.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 259.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "確認第四格空，立即取原2獨立黑灰35；與原5前一步黑35分欄記錄。",
+        "simple_wait": "確認第四格空，立即取原2獨立黑灰35；與原5前一步黑35分欄記錄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 259.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 259.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "確認第五格空，立即取原3獨立黑灰35；三張黑35都是獨立點擊，沒有三牌管線。",
+        "simple_wait": "確認第五格空，立即取原3獨立黑灰35；三張黑35都是獨立點擊，沒有三牌管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 260.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 31
+            },
+            {
+              "slot": 4,
+              "n": 33
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 278.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#ECF0F2",
+            "hex": "#ECF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "等這三張黑35都退場，保留珊瑚20／黑40半零管線，取原4冰白35到第三格。",
+        "simple_wait": "等這三張黑35都退場，保留珊瑚20／黑40半零管線，取原4冰白35到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 278.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 279,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C12",
+            "initial_count": 35,
+            "palette_hex": "#E151FF",
+            "hex": "#E151FF",
+            "color_name_zh": "亮紫"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "確認第四／五格空，取原4亮紫35／原5靛藍40跨欄管線；與原4第一張獨立紫35分開。",
+        "simple_wait": "確認第四／五格空，取原4亮紫35／原5靛藍40跨欄管線；與原4第一張獨立紫35分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 279.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 34
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 291.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C12",
+            "initial_count": 35,
+            "palette_hex": "#E151FF",
+            "hex": "#E151FF",
+            "color_name_zh": "亮紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "等亮紫35／靛藍40跨欄管線整組退場，取原4下一張獨立亮紫35到第四格；與管線中的紫35是兩張。",
+        "simple_wait": "等亮紫35／靛藍40跨欄管線整組退場，取原4下一張獨立亮紫35到第四格；與管線中的紫35是兩張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 291.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 292.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "確認第五格空，立即取原4獨立靛藍40；與前一步亮紫35沒有管線。",
+        "simple_wait": "確認第五格空，立即取原4獨立靛藍40；與前一步亮紫35沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 292.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 4,
+              "n": 33
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 309.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 35,
+            "palette_hex": "#FF84DE",
+            "hex": "#FF84DE",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "等最早原1珊瑚20／原3黑40跨欄管線終於完全退場，取原3亮粉35到第一格；這組管線半零仍佔兩格，不能提早算空位。",
+        "simple_wait": "等最早原1珊瑚20／原3黑40跨欄管線終於完全退場，取原3亮粉35到第一格；這組管線半零仍佔兩格，不能提早算空位。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 309.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 309.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 40,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "等原4獨立靛藍40退場，確認兩個真空格，取原3亮冰青40／靛藍40同欄管線；原4冰白35與獨立亮紫35餘1仍可保留，不能先把餘1當空位。",
+        "simple_wait": "等原4獨立靛藍40退場，確認兩個真空格，取原3亮冰青40／靛藍40同欄管線；原4冰白35與獨立亮紫35餘1仍可保留，不能先把餘1當空位。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 309.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 336.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "等原3亮冰青40／靛藍40管線及原3亮粉35退場，保留原4冰白35餘6，取原4黑灰40／原5黑灰35跨欄管線。原4用盡，原1／2／3／5重新置中。",
+        "simple_wait": "等原3亮冰青40／靛藍40管線及原3亮粉35退場，保留原4冰白35餘6，取原4黑灰40／原5黑灰35跨欄管線。原4用盡，原1／2／3／5重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 336.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 40
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 344.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "確認第四格空，取原5最後獨立靛藍40；原5用盡，原1／2／3重新置中。",
+        "simple_wait": "確認第四格空，取原5最後獨立靛藍40；原5用盡，原1／2／3重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 344.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 372.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#6864D1",
+            "hex": "#6864D1",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "等黑40／黑35跨欄管線和原5最後靛藍40都退場，保留長留原4冰白35餘6，取原1獨立靛藍40到第二格。",
+        "simple_wait": "等黑40／黑35跨欄管線和原5最後靛藍40都退場，保留長留原4冰白35餘6，取原1獨立靛藍40到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 372.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 39
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 372.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "確認第三格空，立即取原1黑灰35；與靛藍40分開點擊。",
+        "simple_wait": "確認第三格空，立即取原1黑灰35；與靛藍40分開點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 372.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 39
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 373,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "確認第四格空，立即取原1最後黑灰40；這兩張黑35／40沒有管線。原1用盡，只剩原2／3置中。",
+        "simple_wait": "確認第四格空，立即取原1最後黑灰40；這兩張黑35／40沒有管線。原1用盡，只剩原2／3置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 373.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 38
+            },
+            {
+              "slot": 3,
+              "n": 34
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 375.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 21,
+            "palette_hex": "#FF787C",
+            "hex": "#FF787C",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "確認第五格空，取原3珊瑚紅21；初始21不是20。",
+        "simple_wait": "確認第五格空，取原3珊瑚紅21；初始21不是20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 375.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 27
+            },
+            {
+              "slot": 4,
+              "n": 33
+            },
+            {
+              "slot": 5,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 384.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "等第三格原1黑灰35退場，取原3下一張黑灰35補第三格；同色接替仍是新卡。",
+        "simple_wait": "等第三格原1黑灰35退場，取原3下一張黑灰35補第三格；同色接替仍是新卡。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 384.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 388.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 18,
+            "palette_hex": "#C8EFF9",
+            "hex": "#C8EFF9",
+            "color_name_zh": "淺冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "等第四格原1黑灰40退場，取原3淺冰青18補第四格；與亮冰青40分色。",
+        "simple_wait": "等第四格原1黑灰40退場，取原3淺冰青18補第四格；與亮冰青40分色。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 388.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 6
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 399.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "等第三格原3上一張黑灰35退場，取原3下一張黑灰35補第三格；問號揭牌後仍是獨立35。",
+        "simple_wait": "等第三格原3上一張黑灰35退場，取原3下一張黑灰35補第三格；問號揭牌後仍是獨立35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 399.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 414.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "等第一格最早原4冰白35及第三格原3黑35都退場，取原3最後一張獨立黑灰35到第一格；後面亮冰青40仍連原2亮紫35。",
+        "simple_wait": "等第一格最早原4冰白35及第三格原3黑35都退場，取原3最後一張獨立黑灰35到第一格；後面亮冰青40仍連原2亮紫35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 414.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 426.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C12",
+            "initial_count": 35,
+            "palette_hex": "#E151FF",
+            "hex": "#E151FF",
+            "color_name_zh": "亮紫"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 40,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "等第一格原3黑灰35退場，確認兩個空格，取原2亮紫35／原3亮冰青40最後跨欄管線。下方無牌後保留靛藍40餘2、淺冰青18餘1、珊瑚21餘5等餘數，等全部清空，不主動切2x。",
+        "simple_wait": "等第一格原3黑灰35退場，確認兩個空格，取原2亮紫35／原3亮冰青40最後跨欄管線。下方無牌後保留靛藍40餘2、淺冰青18餘1、珊瑚21餘5等餘數，等全部清空，不主動切2x。",
+        "source_speed": 1,
+        "verification": "Manually reviewed18 event sheets, focused opening two black40/40 pairs, independent C2black40 versus later black40/35 pair, three independent blacks, C1coral20/C3black40 pipe passing behind C2, C1two pink30 and C4three purple35, C3late same-color black35 replacements, palette cross-calibration and full clear/logo437.54 clicks70 cards16 pairs,5 cross-column. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 426.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 5
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      }
+    ],
+    "click_count": 54,
+    "card_count": 70,
+    "linked_clicks": 16,
+    "initial_count_sum": 2500,
+    "source_url": "https://www.youtube.com/watch?v=OWKVx9IfdG8",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-12-01T01:57:04+08:00",
+    "verified_candidates": 17,
+    "source_version": "1.0.91",
+    "initial_columns": 5,
+    "board_description": "黑灰星空中的靛藍、亮冰青、亮粉與亮紫銀河，兩側木箱各顯示594。前排原1黑40、原2黑35、原3黑40、原4黑35、原5靛藍40；原1與原3各有同欄黑40／40管線。",
+    "source_ending": "435秒方塊、五格與牌列全清，仍有少量螞蟻退場；437秒顯示Colony Flow標誌，未見Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對17支精確關卡候選實際發布日期，採核對範圍內最新完整影片；未手機實測，不使用金幣、道具或廣告。",
+      "54次點擊70張牌，16次雙牌管線，其中5次跨欄。原1～5各14張，初始數字總和2500。",
+      "開局先原3黑40／40、再原1黑40／40、原2獨立黑35；全清後原2獨立黑40、原1黑35、原4黑35是三次獨立點擊。原2約80秒獨立黑40與約92秒下一張黑40／黑35管線不能合併。",
+      "原1珊瑚20／原3黑40跨欄管線經過原2靛藍40背後，原2不是這組成員。此管線約141秒才出，半零長留至299秒附近仍佔兩格；不能把零數字先當空位。",
+      "原1兩張亮粉30，先獨立30、再原2靛藍40／原1亮粉30跨欄管線。原4三張亮紫35依序是獨立35、跨原5靛藍40的35、另一張獨立35。原3末段多張黑35逐張保留，同色接替不可漏記。",
+      "其他跨欄組為原4黑40／原5黑35，以及最後原2亮紫35／原3亮冰青40。原4、原5、原1依序用盡，最後只剩原2／3；每次重新辨識居中後欄位。",
+      "亮冰青40、冰白35、珊瑚21、淺冰青18及部分靛藍40可長留餘數，餘1仍佔格。原4最早白35約278秒出、到410秒才清；尾段仍有珊瑚21餘5與淺冰青18餘1，不需先全部清才出最後管線。",
+      "問號揭牌後讀初始數字；兩個594木箱依正常黑色消除變化，不需金幣或道具。亮粉30／35及亮紫37／35另做穩定面交叉校準，保持各自同色族；白卡與空格、亮冰青與淺冰青分開。",
+      "原片576×1280正規化884×1964，0～426秒2x灰，未見手動加速；時間只是進格附近或穩定檢查點，不是固定觸控延遲。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 2,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 2,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 5,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 27,
+          "color_id": "C3",
+          "hex": "#FF787C",
+          "initial_count": 20
+        },
+        {
+          "step": 28,
+          "color_id": "C6",
+          "hex": "#70E5FF",
+          "initial_count": 40
+        },
+        {
+          "step": 29,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 29,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 30,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 31,
+          "color_id": "C5",
+          "hex": "#ECF0F2",
+          "initial_count": 32
+        },
+        {
+          "step": 32,
+          "color_id": "C7",
+          "hex": "#FF84DE",
+          "initial_count": 30
+        },
+        {
+          "step": 33,
+          "color_id": "C7",
+          "hex": "#FF84DE",
+          "initial_count": 30
+        },
+        {
+          "step": 46,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 47,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 48,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        }
+      ],
+      "C2": [
+        {
+          "step": 3,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 4,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 11,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 12,
+          "color_id": "C6",
+          "hex": "#70E5FF",
+          "initial_count": 36
+        },
+        {
+          "step": 12,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 13,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 37
+        },
+        {
+          "step": 14,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 14,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 15,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 18,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 18,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 33,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 36,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 54,
+          "color_id": "C12",
+          "hex": "#E151FF",
+          "initial_count": 35
+        }
+      ],
+      "C3": [
+        {
+          "step": 1,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 1,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 7,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 27,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 37,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 42,
+          "color_id": "C7",
+          "hex": "#FF84DE",
+          "initial_count": 35
+        },
+        {
+          "step": 43,
+          "color_id": "C6",
+          "hex": "#70E5FF",
+          "initial_count": 40
+        },
+        {
+          "step": 43,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 49,
+          "color_id": "C3",
+          "hex": "#FF787C",
+          "initial_count": 21
+        },
+        {
+          "step": 50,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 51,
+          "color_id": "C10",
+          "hex": "#C8EFF9",
+          "initial_count": 18
+        },
+        {
+          "step": 52,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 53,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 54,
+          "color_id": "C6",
+          "hex": "#70E5FF",
+          "initial_count": 40
+        }
+      ],
+      "C4": [
+        {
+          "step": 6,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 16,
+          "color_id": "C10",
+          "hex": "#C8EFF9",
+          "initial_count": 15
+        },
+        {
+          "step": 17,
+          "color_id": "C3",
+          "hex": "#FF787C",
+          "initial_count": 20
+        },
+        {
+          "step": 17,
+          "color_id": "C12",
+          "hex": "#E151FF",
+          "initial_count": 37
+        },
+        {
+          "step": 19,
+          "color_id": "C7",
+          "hex": "#FF84DE",
+          "initial_count": 30
+        },
+        {
+          "step": 20,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 36
+        },
+        {
+          "step": 20,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 21,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 22,
+          "color_id": "C12",
+          "hex": "#E151FF",
+          "initial_count": 35
+        },
+        {
+          "step": 38,
+          "color_id": "C5",
+          "hex": "#ECF0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 39,
+          "color_id": "C12",
+          "hex": "#E151FF",
+          "initial_count": 35
+        },
+        {
+          "step": 40,
+          "color_id": "C12",
+          "hex": "#E151FF",
+          "initial_count": 35
+        },
+        {
+          "step": 41,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 44,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        }
+      ],
+      "C5": [
+        {
+          "step": 8,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 9,
+          "color_id": "C6",
+          "hex": "#70E5FF",
+          "initial_count": 40
+        },
+        {
+          "step": 10,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 36
+        },
+        {
+          "step": 23,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 40
+        },
+        {
+          "step": 23,
+          "color_id": "C5",
+          "hex": "#ECF0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 24,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 25,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 26,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 36
+        },
+        {
+          "step": 34,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 36
+        },
+        {
+          "step": 34,
+          "color_id": "C10",
+          "hex": "#C8EFF9",
+          "initial_count": 20
+        },
+        {
+          "step": 35,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 39,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        },
+        {
+          "step": 44,
+          "color_id": "C0",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 45,
+          "color_id": "C4",
+          "hex": "#6864D1",
+          "initial_count": 40
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        426
+      ],
+      "instructions": "保持原速；按空位和餘數等待，不照固定秒差。全牌出完自動加速可保留。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C0",
+        "initial_count": 40
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C0",
+        "initial_count": 35
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 40
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C0",
+        "initial_count": 35
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C4",
+        "initial_count": 40
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": true,
+      "linked_clicks": 16,
+      "three_card_linked_clicks": 0,
+      "cross_column_linked_clicks": 5,
+      "board_count_blocks_observed": [
+        594,
+        594
+      ],
+      "instructions": "原1珊瑚20／原3黑40管線經過原2靛藍40後方，原2不是成員。半零管線仍佔兩格；原4冰白35及尾段珊瑚21／淺冰青18長留餘數。兩個594木箱正常消除即可。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-three-independent-blacks-and-C2-black40.jpg",
+      "frames/audit-pink-and-purple-families.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/events-12.jpg",
+      "frames/events-13.jpg",
+      "frames/events-14.jpg",
+      "frames/events-15.jpg",
+      "frames/events-16.jpg",
+      "frames/events-17.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1184.jpg"
+}
