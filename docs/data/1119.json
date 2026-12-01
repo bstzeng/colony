@@ -1,0 +1,3099 @@
+{
+  "level": 1119,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=VnRvmSyoWeo",
+  "channel": "ZBB gamers",
+  "published": "2026-11-24T13:13:30+08:00",
+  "version": "1.0.91 - 7015539401",
+  "board": "粉紅底的大眼睛，白色眼球、藍綠虹膜、黑紫瞳孔與外框，下方梅紅陰影。初始五欄：黑紫14、黑紫20、白45、梅紅35、梅紅22；下層有問號牌及藍色數字標記5。",
+  "initialColumns": 5,
+  "clicks": 42,
+  "cards": 42,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅研究公開影片，未進遊戲、未花金幣、未用道具或廣告。核對13支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機牌面比對。",
+    "完整42次點擊、42張牌，沒有雙卡連動；初始數字總和1152。71個色彩事件包含退場與移位，亦會漏掉同色快速接替，不能直接當攻略。",
+    "開局先原第4欄梅紅35、粉紅20、黑紫30，再原第3欄白45、粉紅20，最後回第4欄白45及粉紅40。兩張白45是獨立牌，不能合成連動。",
+    "兩張白45與原第4欄黑紫30會長留。先依序處理第4欄梅紅30、粉紅35、粉紅50，第5欄梅紅22，第1欄黑紫14及梅紅25；不要等所有白牌先清空。",
+    "第5欄中段為黑紫30、白2、膚桃20、粉紅25、藍綠36、粉紅35、粉紅10。最後粉紅35與10需分兩次點，第5欄才用完。",
+    "第1欄後段為黑紫25、白20、粉紅20、粉紅30，之後粉紅25、粉紅20、另一張粉紅20。兩張末尾粉紅20是獨立快速接替，不能少記一張。",
+    "第3欄後段為白25、膚桃18、梅紅20、膚桃25、粉紅30、粉紅25。第3欄用完後，最後原第2欄移到正中央。",
+    "原第2欄最後依序白35、粉紅30、黑紫45、白20、另一張白20、粉紅45、粉紅40、粉紅25。兩張白20約256.62及257.25秒分別進場，沒有色變仍須記兩次。",
+    "約243.75秒的白影是粉紅30退場，不是新白20。約257秒的黑紫15是先前黑紫45的餘數，不是新黑牌。此段已另核對密集影格與下方數字標記遞減。",
+    "藍色5／4／3／2／1標記與問號牌要依出牌後的實際揭露核對；標記數字不是卡片初始數量。只點當前可見前牌，不點道具或支付解鎖。",
+    "梅紅與粉紅不同，膚桃亦不同於背景淺橙。白卡C2與空格C8分開校準；HEX為來源穩定卡面取樣，實機需重新量測。",
+    "來源0～280秒的2x檢查點均為灰色，未見出牌中手動啟用。每步時間僅為進格或穩定檢查點，不按秒差盲點。",
+    "已核對6頁色彩事件、開局快速點擊、多段密集影格、4頁逐步關鍵影格、加速狀態與完整清空結尾；OCR僅作輔助。",
+    "本攻略為影片核對、尚未實測。未消耗生命，禁止道具、金幣及手動加速。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        85,
+        72,
+        90
+      ],
+      "hex": "#55485A",
+      "lab": [
+        32.373046875,
+        9.265625,
+        -8.53125
+      ],
+      "n": 2712,
+      "name_zh": "黑紫",
+      "calibration": {
+        "video_time_s": 3,
+        "slot": 3,
+        "normalized_region": [
+          398,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        252,
+        204,
+        154
+      ],
+      "hex": "#FCCC9A",
+      "lab": [
+        84.991455078125,
+        10.40625,
+        31.21875
+      ],
+      "n": 2493,
+      "name_zh": "背景淺橙",
+      "used_in_solution": false
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        240,
+        240,
+        242
+      ],
+      "hex": "#F0F0F2",
+      "lab": [
+        94.696044921875,
+        0.359375,
+        -0.953125
+      ],
+      "n": 2468,
+      "name_zh": "白色",
+      "calibration": {
+        "video_time_s": 20,
+        "slot": 2,
+        "normalized_region": [
+          262,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        193,
+        104,
+        106
+      ],
+      "hex": "#C1686A",
+      "lab": [
+        54.19921875,
+        35.65625,
+        14.953125
+      ],
+      "n": 1202,
+      "name_zh": "梅紅",
+      "calibration": {
+        "video_time_s": 5,
+        "slot": 1,
+        "normalized_region": [
+          126,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        253,
+        189,
+        124
+      ],
+      "hex": "#FDBD7C",
+      "lab": [
+        81.04248046875,
+        15.59375,
+        41.75
+      ],
+      "n": 1025,
+      "name_zh": "背景橙黃",
+      "used_in_solution": false
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        255,
+        147,
+        152
+      ],
+      "hex": "#FF9398",
+      "lab": [
+        72.4853515625,
+        41.078125,
+        15.28125
+      ],
+      "n": 1023,
+      "name_zh": "粉紅",
+      "calibration": {
+        "video_time_s": 5,
+        "slot": 2,
+        "normalized_region": [
+          262,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        255,
+        222,
+        189
+      ],
+      "hex": "#FFDEBD",
+      "lab": [
+        90.313720703125,
+        6.71875,
+        20.390625
+      ],
+      "n": 666,
+      "name_zh": "膚桃",
+      "calibration": {
+        "video_time_s": 140,
+        "slot": 5,
+        "normalized_region": [
+          670,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        58,
+        180,
+        183
+      ],
+      "hex": "#3AB4B7",
+      "lab": [
+        67.17529296875,
+        -31.6875,
+        -11.296875
+      ],
+      "n": 311,
+      "name_zh": "藍綠",
+      "calibration": {
+        "video_time_s": 155,
+        "slot": 3,
+        "normalized_region": [
+          398,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "n": 0,
+      "name_zh": "空格",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "normalized_region": [
+          126,
+          1230,
+          8,
+          8
+        ],
+        "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#C1686A",
+          "name": "梅紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.12,
+      "sourceStep": 1,
+      "wait": "開局先出原第4欄梅紅35。",
+      "detail": "開局先出原第4欄梅紅35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.38,
+      "sourceStep": 2,
+      "wait": "另有空格，同欄出粉紅20，獨立點擊。",
+      "detail": "另有空格，同欄出粉紅20，獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#55485A",
+          "name": "黑紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.12,
+      "sourceStep": 3,
+      "wait": "再出同欄黑紫30；第1、2欄的黑紫先保留。",
+      "detail": "再出同欄黑紫30；第1、2欄的黑紫先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 4.25,
+      "sourceStep": 4,
+      "wait": "改出原第3欄白45，需另一空格；原第4欄白45先保留。",
+      "detail": "改出原第3欄白45，需另一空格；原第4欄白45先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 4.5,
+      "sourceStep": 5,
+      "wait": "另有空格，同欄出粉紅20；與第4欄粉紅20是兩張不同牌。",
+      "detail": "另有空格，同欄出粉紅20；與第4欄粉紅20是兩張不同牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.25,
+      "sourceStep": 6,
+      "wait": "兩張開局粉紅20退場後，出原第4欄白45；白雙卡各自獨立，沒有連動。",
+      "detail": "兩張開局粉紅20退場後，出原第4欄白45；白雙卡各自獨立，沒有連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.62,
+      "sourceStep": 7,
+      "wait": "另有空格，同欄出粉紅40。",
+      "detail": "另有空格，同欄出粉紅40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#C1686A",
+          "name": "梅紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 30.5,
+      "sourceStep": 8,
+      "wait": "開局梅紅35退場後，出原第4欄梅紅30；兩張白45可繼續長留。",
+      "detail": "開局梅紅35退場後，出原第4欄梅紅30；兩張白45可繼續長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 31,
+      "sourceStep": 9,
+      "wait": "粉紅40退場後，同欄出粉紅35，獨立點擊。",
+      "detail": "粉紅40退場後，同欄出粉紅35，獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 41.75,
+      "sourceStep": 10,
+      "wait": "梅紅30與粉紅35退場後，同欄出最後粉紅50；第4欄用完，剩原1、2、3、5欄。",
+      "detail": "梅紅30與粉紅35退場後，同欄出最後粉紅50；第4欄用完，剩原1、2、3、5欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#C1686A",
+          "name": "梅紅",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 53.25,
+      "sourceStep": 11,
+      "wait": "另有空格，出原第5欄梅紅22；粉紅50還可保留。",
+      "detail": "另有空格，出原第5欄梅紅22；粉紅50還可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#55485A",
+          "name": "黑紫",
+          "count": 14
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.25,
+      "sourceStep": 12,
+      "wait": "粉紅50退場後，出原第1欄黑紫14。",
+      "detail": "粉紅50退場後，出原第1欄黑紫14。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#C1686A",
+          "name": "梅紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.5,
+      "sourceStep": 13,
+      "wait": "梅紅22退場後，同欄出梅紅25，需另一空格。",
+      "detail": "梅紅22退場後，同欄出梅紅25，需另一空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#55485A",
+          "name": "黑紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 130.38,
+      "sourceStep": 14,
+      "wait": "黑紫14與開局原第4欄黑紫30退場後，出原第5欄黑紫30。",
+      "detail": "黑紫14與開局原第4欄黑紫30退場後，出原第5欄黑紫30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 2
+        }
+      ],
+      "linked": false,
+      "videoTime": 132,
+      "sourceStep": 15,
+      "wait": "另有空格，同欄出小張白2；不是白25或白45。",
+      "detail": "另有空格，同欄出小張白2；不是白25或白45。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#FFDEBD",
+          "name": "膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 135.88,
+      "sourceStep": 16,
+      "wait": "再有空格，同欄出膚桃20；白2剩1可保留。",
+      "detail": "再有空格，同欄出膚桃20；白2剩1可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.38,
+      "sourceStep": 17,
+      "wait": "膚桃20退場後，同欄出粉紅25。",
+      "detail": "膚桃20退場後，同欄出粉紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#3AB4B7",
+          "name": "藍綠",
+          "count": 36
+        }
+      ],
+      "linked": false,
+      "videoTime": 153.62,
+      "sourceStep": 18,
+      "wait": "另有空格，同欄出藍綠36。",
+      "detail": "另有空格，同欄出藍綠36。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 154.5,
+      "sourceStep": 19,
+      "wait": "再有空格，同欄出粉紅35。",
+      "detail": "再有空格，同欄出粉紅35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 154.75,
+      "sourceStep": 20,
+      "wait": "另有空格，同欄再出粉紅10；兩張粉紅是兩次點擊。第5欄用完，剩原1、2、3欄。",
+      "detail": "另有空格，同欄再出粉紅10；兩張粉紅是兩次點擊。第5欄用完，剩原1、2、3欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#55485A",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 166.75,
+      "sourceStep": 21,
+      "wait": "黑紫30及兩張粉紅退場後，出原第1欄黑紫25；藍綠36剩15可保留。",
+      "detail": "黑紫30及兩張粉紅退場後，出原第1欄黑紫25；藍綠36剩15可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 167.5,
+      "sourceStep": 22,
+      "wait": "另有空格，同欄出白20。",
+      "detail": "另有空格，同欄出白20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 168.25,
+      "sourceStep": 23,
+      "wait": "再有空格，同欄出第一張粉紅20。",
+      "detail": "再有空格，同欄出第一張粉紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 168.88,
+      "sourceStep": 24,
+      "wait": "另有空格，同欄出粉紅30；與上一張獨立。",
+      "detail": "另有空格，同欄出粉紅30；與上一張獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 183.38,
+      "sourceStep": 25,
+      "wait": "黑紫25、白20及前兩張粉紅退場後，同欄出粉紅25；藍綠餘數可保留。",
+      "detail": "黑紫25、白20及前兩張粉紅退場後，同欄出粉紅25；藍綠餘數可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 183.88,
+      "sourceStep": 26,
+      "wait": "另有空格，同欄出下一張粉紅20。",
+      "detail": "另有空格，同欄出下一張粉紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 184.25,
+      "sourceStep": 27,
+      "wait": "再有空格，同欄出最後另一張粉紅20，獨立再點。第1欄用完，剩原2、3欄。",
+      "detail": "再有空格，同欄出最後另一張粉紅20，獨立再點。第1欄用完，剩原2、3欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#55485A",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 185.25,
+      "sourceStep": 28,
+      "wait": "另有空格，出原第2欄黑紫20，填入最後空格。",
+      "detail": "另有空格，出原第2欄黑紫20，填入最後空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 203.25,
+      "sourceStep": 29,
+      "wait": "黑紫20與這批粉紅退場後，出原第3欄白25；藍綠36仍可剩6。",
+      "detail": "黑紫20與這批粉紅退場後，出原第3欄白25；藍綠36仍可剩6。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#FFDEBD",
+          "name": "膚桃",
+          "count": 18
+        }
+      ],
+      "linked": false,
+      "videoTime": 204.38,
+      "sourceStep": 30,
+      "wait": "另有空格，同欄出膚桃18。",
+      "detail": "另有空格，同欄出膚桃18。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#C1686A",
+          "name": "梅紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 205.62,
+      "sourceStep": 31,
+      "wait": "再有空格，同欄出梅紅20。",
+      "detail": "再有空格，同欄出梅紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#FFDEBD",
+          "name": "膚桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 210.88,
+      "sourceStep": 32,
+      "wait": "膚桃18退場後，同欄出膚桃25。",
+      "detail": "膚桃18退場後，同欄出膚桃25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 211.38,
+      "sourceStep": 33,
+      "wait": "另有空格，同欄出粉紅30。",
+      "detail": "另有空格，同欄出粉紅30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 217.38,
+      "sourceStep": 34,
+      "wait": "白25退場後，同欄出最後粉紅25；第3欄用完，只剩原第2欄置中。",
+      "detail": "白25退場後，同欄出最後粉紅25；第3欄用完，只剩原第2欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 234,
+      "sourceStep": 35,
+      "wait": "這張粉紅25退場後，出原第2欄白35；膚桃25與梅紅20可保留。",
+      "detail": "這張粉紅25退場後，出原第2欄白35；膚桃25與梅紅20可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 234.5,
+      "sourceStep": 36,
+      "wait": "另有空格，同欄出粉紅30。",
+      "detail": "另有空格，同欄出粉紅30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#55485A",
+          "name": "黑紫",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 235.25,
+      "sourceStep": 37,
+      "wait": "再有空格，同欄出黑紫45；不是餘數15的新黑牌。",
+      "detail": "再有空格，同欄出黑紫45；不是餘數15的新黑牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 256.62,
+      "sourceStep": 38,
+      "wait": "白35退場後，同欄出第一張白20；粉紅30也已退場。",
+      "detail": "白35退場後，同欄出第一張白20；粉紅30也已退場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#F0F0F2",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 257.25,
+      "sourceStep": 39,
+      "wait": "另有空格，同欄再出第二張白20，獨立點擊；黑紫45剩15仍是舊牌。",
+      "detail": "另有空格，同欄再出第二張白20，獨立點擊；黑紫45剩15仍是舊牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 275.5,
+      "sourceStep": 40,
+      "wait": "第一張白20退場後，同欄出粉紅45；第二張白20剩1可保留。",
+      "detail": "第一張白20退場後，同欄出粉紅45；第二張白20剩1可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 279.5,
+      "sourceStep": 41,
+      "wait": "第二張白20退場後，同欄出粉紅40，需另一空格。",
+      "detail": "第二張白20退場後，同欄出粉紅40，需另一空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#FF9398",
+          "name": "粉紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 282.62,
+      "sourceStep": 42,
+      "wait": "膚桃25退場後，同欄出最後粉紅25；牌全部出完，等梅紅、黑紫和粉紅餘數及牌面清空。",
+      "detail": "膚桃25退場後，同欄出最後粉紅25；牌全部出完，等梅紅、黑紫和粉紅餘數及牌面清空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1119,
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          85,
+          72,
+          90
+        ],
+        "hex": "#55485A",
+        "lab": [
+          32.373046875,
+          9.265625,
+          -8.53125
+        ],
+        "n": 2712,
+        "name_zh": "黑紫",
+        "calibration": {
+          "video_time_s": 3,
+          "slot": 3,
+          "normalized_region": [
+            398,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          252,
+          204,
+          154
+        ],
+        "hex": "#FCCC9A",
+        "lab": [
+          84.991455078125,
+          10.40625,
+          31.21875
+        ],
+        "n": 2493,
+        "name_zh": "背景淺橙",
+        "used_in_solution": false
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          240,
+          240,
+          242
+        ],
+        "hex": "#F0F0F2",
+        "lab": [
+          94.696044921875,
+          0.359375,
+          -0.953125
+        ],
+        "n": 2468,
+        "name_zh": "白色",
+        "calibration": {
+          "video_time_s": 20,
+          "slot": 2,
+          "normalized_region": [
+            262,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          193,
+          104,
+          106
+        ],
+        "hex": "#C1686A",
+        "lab": [
+          54.19921875,
+          35.65625,
+          14.953125
+        ],
+        "n": 1202,
+        "name_zh": "梅紅",
+        "calibration": {
+          "video_time_s": 5,
+          "slot": 1,
+          "normalized_region": [
+            126,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          253,
+          189,
+          124
+        ],
+        "hex": "#FDBD7C",
+        "lab": [
+          81.04248046875,
+          15.59375,
+          41.75
+        ],
+        "n": 1025,
+        "name_zh": "背景橙黃",
+        "used_in_solution": false
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          255,
+          147,
+          152
+        ],
+        "hex": "#FF9398",
+        "lab": [
+          72.4853515625,
+          41.078125,
+          15.28125
+        ],
+        "n": 1023,
+        "name_zh": "粉紅",
+        "calibration": {
+          "video_time_s": 5,
+          "slot": 2,
+          "normalized_region": [
+            262,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          255,
+          222,
+          189
+        ],
+        "hex": "#FFDEBD",
+        "lab": [
+          90.313720703125,
+          6.71875,
+          20.390625
+        ],
+        "n": 666,
+        "name_zh": "膚桃",
+        "calibration": {
+          "video_time_s": 140,
+          "slot": 5,
+          "normalized_region": [
+            670,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          58,
+          180,
+          183
+        ],
+        "hex": "#3AB4B7",
+        "lab": [
+          67.17529296875,
+          -31.6875,
+          -11.296875
+        ],
+        "n": 311,
+        "name_zh": "藍綠",
+        "calibration": {
+          "video_time_s": 155,
+          "slot": 3,
+          "normalized_region": [
+            398,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "n": 0,
+        "name_zh": "空格",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "normalized_region": [
+            126,
+            1230,
+            8,
+            8
+          ],
+          "purpose": "stable card face away from numeral, highlight, edge and lower shadow"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#C1686A",
+            "hex": "#C1686A",
+            "color_name_zh": "梅紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第4欄梅紅35。",
+        "simple_wait": "開局先出原第4欄梅紅35。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另有空格，同欄出粉紅20，獨立點擊。",
+        "simple_wait": "另有空格，同欄出粉紅20，獨立點擊。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 19
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 2.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 30,
+            "palette_hex": "#55485A",
+            "hex": "#55485A",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "再出同欄黑紫30；第1、2欄的黑紫先保留。",
+        "simple_wait": "再出同欄黑紫30；第1、2欄的黑紫先保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 4.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 45,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "改出原第3欄白45，需另一空格；原第4欄白45先保留。",
+        "simple_wait": "改出原第3欄白45，需另一空格；原第4欄白45先保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 4.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "另有空格，同欄出粉紅20；與第4欄粉紅20是兩張不同牌。",
+        "simple_wait": "另有空格，同欄出粉紅20；與第4欄粉紅20是兩張不同牌。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 13.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 45,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "兩張開局粉紅20退場後，出原第4欄白45；白雙卡各自獨立，沒有連動。",
+        "simple_wait": "兩張開局粉紅20退場後，出原第4欄白45；白雙卡各自獨立，沒有連動。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 45
+            },
+            {
+              "slot": 4,
+              "n": 45
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 13.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 40,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "另有空格，同欄出粉紅40。",
+        "simple_wait": "另有空格，同欄出粉紅40。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 30.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#C1686A",
+            "hex": "#C1686A",
+            "color_name_zh": "梅紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "開局梅紅35退場後，出原第4欄梅紅30；兩張白45可繼續長留。",
+        "simple_wait": "開局梅紅35退場後，出原第4欄梅紅30；兩張白45可繼續長留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 45
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 31,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "粉紅40退場後，同欄出粉紅35，獨立點擊。",
+        "simple_wait": "粉紅40退場後，同欄出粉紅35，獨立點擊。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 27
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 41.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 50,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "梅紅30與粉紅35退場後，同欄出最後粉紅50；第4欄用完，剩原1、2、3、5欄。",
+        "simple_wait": "梅紅30與粉紅35退場後，同欄出最後粉紅50；第4欄用完，剩原1、2、3、5欄。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 41.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 45
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 53.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 22,
+            "palette_hex": "#C1686A",
+            "hex": "#C1686A",
+            "color_name_zh": "梅紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "另有空格，出原第5欄梅紅22；粉紅50還可保留。",
+        "simple_wait": "另有空格，出原第5欄梅紅22；粉紅50還可保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 53.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 22
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 74.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 14,
+            "palette_hex": "#55485A",
+            "hex": "#55485A",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "粉紅50退場後，出原第1欄黑紫14。",
+        "simple_wait": "粉紅50退場後，出原第1欄黑紫14。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 74.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 45
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 74.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#C1686A",
+            "hex": "#C1686A",
+            "color_name_zh": "梅紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "梅紅22退場後，同欄出梅紅25，需另一空格。",
+        "simple_wait": "梅紅22退場後，同欄出梅紅25，需另一空格。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 74.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 45
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 24
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 130.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 30,
+            "palette_hex": "#55485A",
+            "hex": "#55485A",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "黑紫14與開局原第4欄黑紫30退場後，出原第5欄黑紫30。",
+        "simple_wait": "黑紫14與開局原第4欄黑紫30退場後，出原第5欄黑紫30。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 130.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 2,
+              "n": 27
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 132,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 2,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "另有空格，同欄出小張白2；不是白25或白45。",
+        "simple_wait": "另有空格，同欄出小張白2；不是白25或白45。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 26
+            },
+            {
+              "slot": 4,
+              "n": 7
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 135.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 20,
+            "palette_hex": "#FFDEBD",
+            "hex": "#FFDEBD",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "再有空格，同欄出膚桃20；白2剩1可保留。",
+        "simple_wait": "再有空格，同欄出膚桃20；白2剩1可保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 136.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 26
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 152.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "膚桃20退場後，同欄出粉紅25。",
+        "simple_wait": "膚桃20退場後，同欄出粉紅25。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 152.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 2,
+              "n": 24
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 153.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 36,
+            "palette_hex": "#3AB4B7",
+            "hex": "#3AB4B7",
+            "color_name_zh": "藍綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "另有空格，同欄出藍綠36。",
+        "simple_wait": "另有空格，同欄出藍綠36。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 153.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 36
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 154.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "再有空格，同欄出粉紅35。",
+        "simple_wait": "再有空格，同欄出粉紅35。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 154.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 33
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 154.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "另有空格，同欄再出粉紅10；兩張粉紅是兩次點擊。第5欄用完，剩原1、2、3欄。",
+        "simple_wait": "另有空格，同欄再出粉紅10；兩張粉紅是兩次點擊。第5欄用完，剩原1、2、3欄。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 154.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 33
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 166.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#55485A",
+            "hex": "#55485A",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "黑紫30及兩張粉紅退場後，出原第1欄黑紫25；藍綠36剩15可保留。",
+        "simple_wait": "黑紫30及兩張粉紅退場後，出原第1欄黑紫25；藍綠36剩15可保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 166.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 167.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "另有空格，同欄出白20。",
+        "simple_wait": "另有空格，同欄出白20。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 167.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 168.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "再有空格，同欄出第一張粉紅20。",
+        "simple_wait": "再有空格，同欄出第一張粉紅20。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 168.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 18
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 168.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "另有空格，同欄出粉紅30；與上一張獨立。",
+        "simple_wait": "另有空格，同欄出粉紅30；與上一張獨立。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 169.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 17
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 183.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "黑紫25、白20及前兩張粉紅退場後，同欄出粉紅25；藍綠餘數可保留。",
+        "simple_wait": "黑紫25、白20及前兩張粉紅退場後，同欄出粉紅25；藍綠餘數可保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 183.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 183.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "另有空格，同欄出下一張粉紅20。",
+        "simple_wait": "另有空格，同欄出下一張粉紅20。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 184.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 184.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "再有空格，同欄出最後另一張粉紅20，獨立再點。第1欄用完，剩原2、3欄。",
+        "simple_wait": "再有空格，同欄出最後另一張粉紅20，獨立再點。第1欄用完，剩原2、3欄。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 184.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 185.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#55485A",
+            "hex": "#55485A",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "另有空格，出原第2欄黑紫20，填入最後空格。",
+        "simple_wait": "另有空格，出原第2欄黑紫20，填入最後空格。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 185.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 203.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "黑紫20與這批粉紅退場後，出原第3欄白25；藍綠36仍可剩6。",
+        "simple_wait": "黑紫20與這批粉紅退場後，出原第3欄白25；藍綠36仍可剩6。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 203.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 204.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 18,
+            "palette_hex": "#FFDEBD",
+            "hex": "#FFDEBD",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "另有空格，同欄出膚桃18。",
+        "simple_wait": "另有空格，同欄出膚桃18。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 204.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 17
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 205.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#C1686A",
+            "hex": "#C1686A",
+            "color_name_zh": "梅紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "再有空格，同欄出梅紅20。",
+        "simple_wait": "再有空格，同欄出梅紅20。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 205.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 210.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#FFDEBD",
+            "hex": "#FFDEBD",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "膚桃18退場後，同欄出膚桃25。",
+        "simple_wait": "膚桃18退場後，同欄出膚桃25。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 211.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 5
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 211.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "另有空格，同欄出粉紅30。",
+        "simple_wait": "另有空格，同欄出粉紅30。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 211.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 9
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 217.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "白25退場後，同欄出最後粉紅25；第3欄用完，只剩原第2欄置中。",
+        "simple_wait": "白25退場後，同欄出最後粉紅25；第3欄用完，只剩原第2欄置中。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 217.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 9
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 234,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "這張粉紅25退場後，出原第2欄白35；膚桃25與梅紅20可保留。",
+        "simple_wait": "這張粉紅25退場後，出原第2欄白35；膚桃25與梅紅20可保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 234.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 234.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "另有空格，同欄出粉紅30。",
+        "simple_wait": "另有空格，同欄出粉紅30。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 234.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 235.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#55485A",
+            "hex": "#55485A",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "再有空格，同欄出黑紫45；不是餘數15的新黑牌。",
+        "simple_wait": "再有空格，同欄出黑紫45；不是餘數15的新黑牌。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 235.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 31
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 45
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 256.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "白35退場後，同欄出第一張白20；粉紅30也已退場。",
+        "simple_wait": "白35退場後，同欄出第一張白20；粉紅30也已退場。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 256.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 257.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#F0F0F2",
+            "hex": "#F0F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "另有空格，同欄再出第二張白20，獨立點擊；黑紫45剩15仍是舊牌。",
+        "simple_wait": "另有空格，同欄再出第二張白20，獨立點擊；黑紫45剩15仍是舊牌。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 257.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 275.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 45,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "第一張白20退場後，同欄出粉紅45；第二張白20剩1可保留。",
+        "simple_wait": "第一張白20退場後，同欄出粉紅45；第二張白20剩1可保留。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 275.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 45
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 279.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 40,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "第二張白20退場後，同欄出粉紅40，需另一空格。",
+        "simple_wait": "第二張白20退場後，同欄出粉紅40，需另一空格。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 279.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 282.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#FF9398",
+            "hex": "#FF9398",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "膚桃25退場後，同欄出最後粉紅25；牌全部出完，等梅紅、黑紫和粉紅餘數及牌面清空。",
+        "simple_wait": "膚桃25退場後，同欄出最後粉紅25；牌全部出完，等梅紅、黑紫和粉紅餘數及牌面清空。",
+        "source_speed": "No manual 2x observed during card selection; gray button at checkpoints 0 to 280s. Follow actual free slots and remaining counts, not fixed video delays.",
+        "verification": "Manually reviewed source initial count, original-column departure, arrival, absence of pipes, same-color replacements, recentering, numbered markers, and full-clear ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 282.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral and position support only. OCR can miss or duplicate digits. A missing numeral is not an empty slot. Face HEX calibrated separately from lower-shadow sampling."
+        }
+      }
+    ],
+    "click_count": 42,
+    "card_count": 42,
+    "linked_clicks": 0,
+    "initial_count_sum": 1152,
+    "source_url": "https://www.youtube.com/watch?v=VnRvmSyoWeo",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-24T13:13:30+08:00",
+    "verified_candidates": 13,
+    "source_version": "1.0.91 - 7015539401",
+    "initial_columns": 5,
+    "board_description": "粉紅底的大眼睛，白色眼球、藍綠虹膜、黑紫瞳孔與外框，下方梅紅陰影。初始五欄：黑紫14、黑紫20、白45、梅紅35、梅紅22；下層有問號牌及藍色數字標記5。",
+    "source_ending": "最後原第2欄粉紅25約282.62秒進格，288.62秒最後粉紅退場；289.5秒五格與牌面已清空，螞蟻仍在回洞。片長294秒。",
+    "live_board_match": "not_observed_research_only",
+    "research_status": "video_reviewed_not_live_tested",
+    "notes": [
+      "僅研究公開影片，未進遊戲、未花金幣、未用道具或廣告。核對13支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機牌面比對。",
+      "完整42次點擊、42張牌，沒有雙卡連動；初始數字總和1152。71個色彩事件包含退場與移位，亦會漏掉同色快速接替，不能直接當攻略。",
+      "開局先原第4欄梅紅35、粉紅20、黑紫30，再原第3欄白45、粉紅20，最後回第4欄白45及粉紅40。兩張白45是獨立牌，不能合成連動。",
+      "兩張白45與原第4欄黑紫30會長留。先依序處理第4欄梅紅30、粉紅35、粉紅50，第5欄梅紅22，第1欄黑紫14及梅紅25；不要等所有白牌先清空。",
+      "第5欄中段為黑紫30、白2、膚桃20、粉紅25、藍綠36、粉紅35、粉紅10。最後粉紅35與10需分兩次點，第5欄才用完。",
+      "第1欄後段為黑紫25、白20、粉紅20、粉紅30，之後粉紅25、粉紅20、另一張粉紅20。兩張末尾粉紅20是獨立快速接替，不能少記一張。",
+      "第3欄後段為白25、膚桃18、梅紅20、膚桃25、粉紅30、粉紅25。第3欄用完後，最後原第2欄移到正中央。",
+      "原第2欄最後依序白35、粉紅30、黑紫45、白20、另一張白20、粉紅45、粉紅40、粉紅25。兩張白20約256.62及257.25秒分別進場，沒有色變仍須記兩次。",
+      "約243.75秒的白影是粉紅30退場，不是新白20。約257秒的黑紫15是先前黑紫45的餘數，不是新黑牌。此段已另核對密集影格與下方數字標記遞減。",
+      "藍色5／4／3／2／1標記與問號牌要依出牌後的實際揭露核對；標記數字不是卡片初始數量。只點當前可見前牌，不點道具或支付解鎖。",
+      "梅紅與粉紅不同，膚桃亦不同於背景淺橙。白卡C2與空格C8分開校準；HEX為來源穩定卡面取樣，實機需重新量測。",
+      "來源0～280秒的2x檢查點均為灰色，未見出牌中手動啟用。每步時間僅為進格或穩定檢查點，不按秒差盲點。",
+      "已核對6頁色彩事件、開局快速點擊、多段密集影格、4頁逐步關鍵影格、加速狀態與完整清空結尾；OCR僅作輔助。",
+      "本攻略為影片核對、尚未實測。未消耗生命，禁止道具、金幣及手動加速。"
+    ],
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true
+    }
+  },
+  "liveActions": [],
+  "image": "images/1119.jpg"
+}
