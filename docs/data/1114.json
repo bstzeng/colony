@@ -1,0 +1,3126 @@
+{
+  "level": 1114,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=MOvDKwZ_Tw4",
+  "channel": "Colony-Flow",
+  "published": "2026-11-28T09:01:56+08:00",
+  "version": "1.1.59 - 6337328710",
+  "board": "Hard關卡，森林中躺著的橙黃狐狸，青綠與藍紫樹林，木箱80在下方。初始五欄：深綠24、白14、深紫26、萊姆綠32、金黃17。",
+  "initialColumns": 5,
+  "clicks": 30,
+  "cards": 39,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "只研究公開影片，未進遊戲、未使用金幣、任何道具或廣告。核對21支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機現況比對。",
+    "完整30次點擊、39張牌、9組雙卡連動；初始數字總和1053。100個色彩候選包含退場與移位，不是點擊數。",
+    "開局先原第3欄深紫26，再原第5欄金黃17、藍23、亮綠45；不是先點原第1欄深綠24或原第2欄白14。",
+    "九組連動都在各自同一原始欄內：第1欄深綠24＋青綠35；第5欄藍25＋青綠34；第4欄亮綠44＋深綠30；第4欄靛藍30＋藍24；第5欄金黃15＋淡桃12；第2欄橘10＋薄荷36；第3欄亮黃25＋萊姆綠32；第1欄深綠30＋深綠30；第2欄奶黃23＋淺紫25。",
+    "管線半邊歸零仍佔格。開局深綠24先歸零、藍25＋青綠34中的青綠先歸零，後段金黃15＋淡桃12及亮黃25＋萊姆綠32亦會只剩單側數字，都要等整組退場。",
+    "第8步之後有很長等待：來源約160秒才在舊藍25剩1、青綠34已歸零但仍佔格時，補原第4欄青綠35。不要要求所有牌清空；保留金黃17約11、亮黃25約6。",
+    "原第2欄白14與薄荷38是快速兩次獨立點擊，不是連動；金黃17與藍23亦各點一次。原第3欄最後橘10、亮黃25、亮綠45也是三次快速獨立點擊。",
+    "原第4欄深紫25與深紫27是分開兩張，後面才是靛藍30＋藍24連動。深紫、靛藍、淺紫都需依色號區分。",
+    "原第4欄第18步用盡後剩原1、2、3、5四欄；原第5欄第19步用盡後剩原1、2、3；原第2欄第28步用盡後剩原1、3；原第3欄第29步用盡後只剩原第1欄洋紅34置中。",
+    "原第1欄奶黃24與原第2欄奶黃23不同；亮黃25、奶黃、金黃也不同。原第3欄末尾深綠30是單張，不是原第1欄深綠30＋30連動中的一張。",
+    "來源約198～198.5秒開啟手動2x，之後按鈕綠色且顯示計時；本研究未操作遊戲，將來照攻略玩仍不可手動開2x、使用道具或花金幣。後段影片秒差不可當原速固定等待。",
+    "白14已另建色票C19 #EDEDEF，與空格C0 #FCFCFC、退場灰影C17分開。色碼來自本關穩定卡面，影片壓縮差異需用色族、數字、原欄位交叉判斷。",
+    "已人工核對9頁色彩事件、3頁密集影格、3頁逐步關鍵影格、加速切換與完整清空／Victory結尾。OCR僅輔助，不把灰影、既有牌移位當新牌。",
+    "本攻略為影片核對、尚未實測；後續遊玩以實際空位、管線及餘數判斷，不盲照秒數。全部牌出完後自動加速可保留。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "hex": "#FCFCFC",
+      "lab": [
+        98.8037109375,
+        0.015625,
+        0.0
+      ],
+      "n": 3738,
+      "name_zh": "空格",
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        182,
+        229,
+        90
+      ],
+      "hex": "#B6E55A",
+      "lab": [
+        85.24169921875,
+        -35.46875,
+        61.140625
+      ],
+      "n": 3115,
+      "name_zh": "萊姆綠"
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        254,
+        194,
+        59
+      ],
+      "hex": "#FEC23B",
+      "lab": [
+        81.768798828125,
+        9.671875,
+        71.4375
+      ],
+      "n": 2883,
+      "name_zh": "金黃"
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        254,
+        237,
+        150
+      ],
+      "hex": "#FEED96",
+      "lab": [
+        93.280029296875,
+        -5.828125,
+        44.078125
+      ],
+      "n": 2619,
+      "name_zh": "奶黃"
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        254,
+        232,
+        90
+      ],
+      "hex": "#FEE85A",
+      "lab": [
+        91.36962890625,
+        -8.140625,
+        69.296875
+      ],
+      "n": 2169,
+      "name_zh": "亮黃"
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        103,
+        157,
+        234
+      ],
+      "hex": "#679DEA",
+      "lab": [
+        64.044189453125,
+        4.203125,
+        -44.0625
+      ],
+      "n": 1235,
+      "name_zh": "藍色"
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        77,
+        132,
+        86
+      ],
+      "hex": "#4D8456",
+      "lab": [
+        50.372314453125,
+        -28.734375,
+        19.4375
+      ],
+      "n": 941,
+      "name_zh": "深綠"
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        253,
+        154,
+        63
+      ],
+      "hex": "#FD9A3F",
+      "lab": [
+        72.3876953125,
+        29.96875,
+        60.875
+      ],
+      "n": 935,
+      "name_zh": "橘色"
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        95,
+        208,
+        192
+      ],
+      "hex": "#5FD0C0",
+      "lab": [
+        76.776123046875,
+        -35.984375,
+        -1.84375
+      ],
+      "n": 730,
+      "name_zh": "青綠"
+    },
+    {
+      "id": "C9",
+      "rgb": [
+        89,
+        200,
+        88
+      ],
+      "hex": "#59C858",
+      "lab": [
+        72.216796875,
+        -53.90625,
+        46.0
+      ],
+      "n": 721,
+      "name_zh": "亮綠"
+    },
+    {
+      "id": "C10",
+      "rgb": [
+        250,
+        196,
+        139
+      ],
+      "hex": "#FAC48B",
+      "lab": [
+        82.62939453125,
+        12.203125,
+        35.8125
+      ],
+      "n": 691
+    },
+    {
+      "id": "C11",
+      "rgb": [
+        107,
+        54,
+        139
+      ],
+      "hex": "#6B368B",
+      "lab": [
+        33.11767578125,
+        39.046875,
+        -38.15625
+      ],
+      "n": 589,
+      "name_zh": "深紫"
+    },
+    {
+      "id": "C12",
+      "rgb": [
+        253,
+        216,
+        178
+      ],
+      "hex": "#FDD8B2",
+      "lab": [
+        88.421630859375,
+        7.4375,
+        23.453125
+      ],
+      "n": 206,
+      "name_zh": "淡桃"
+    },
+    {
+      "id": "C13",
+      "rgb": [
+        93,
+        84,
+        194
+      ],
+      "hex": "#5D54C2",
+      "lab": [
+        41.986083984375,
+        33.640625,
+        -56.71875
+      ],
+      "n": 183,
+      "name_zh": "靛藍"
+    },
+    {
+      "id": "C14",
+      "rgb": [
+        217,
+        127,
+        254
+      ],
+      "hex": "#D97FFE",
+      "lab": [
+        67.3095703125,
+        55.015625,
+        -49.5
+      ],
+      "n": 142,
+      "name_zh": "淺紫"
+    },
+    {
+      "id": "C15",
+      "rgb": [
+        167,
+        233,
+        209
+      ],
+      "hex": "#A7E9D1",
+      "lab": [
+        87.40234375,
+        -25.546875,
+        5.0
+      ],
+      "n": 108,
+      "name_zh": "薄荷"
+    },
+    {
+      "id": "C16",
+      "rgb": [
+        251,
+        183,
+        113
+      ],
+      "hex": "#FBB771",
+      "lab": [
+        79.266357421875,
+        17.015625,
+        45.046875
+      ],
+      "n": 108
+    },
+    {
+      "id": "C17",
+      "rgb": [
+        201,
+        201,
+        201
+      ],
+      "hex": "#C9C9C9",
+      "lab": [
+        80.865478515625,
+        0.015625,
+        0.0
+      ],
+      "n": 84
+    },
+    {
+      "id": "C18",
+      "rgb": [
+        253,
+        121,
+        218
+      ],
+      "hex": "#FD79DA",
+      "lab": [
+        69.04296875,
+        61.6875,
+        -26.421875
+      ],
+      "n": 72,
+      "name_zh": "洋紅"
+    },
+    {
+      "id": "C19",
+      "rgb": [
+        237,
+        237,
+        239
+      ],
+      "hex": "#EDEDEF",
+      "lab": [
+        93.65234375,
+        0.359375,
+        -0.953125
+      ],
+      "role": "card",
+      "sample_note": "Public video t173, waiting white14 at slot4; x538..548 y1255..1265; no numeral or shadow",
+      "name_zh": "白色"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C11",
+          "hex": "#6B368B",
+          "name": "深紫",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 12.62,
+      "sourceStep": 1,
+      "wait": "開局先出原第3欄深紫26，需一空格。",
+      "detail": "開局先出原第3欄深紫26，需一空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#FEC23B",
+          "name": "金黃",
+          "count": 17
+        }
+      ],
+      "linked": false,
+      "videoTime": 23.62,
+      "sourceStep": 2,
+      "wait": "有兩空格時，先出原第5欄金黃17。",
+      "detail": "有兩空格時，先出原第5欄金黃17。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#679DEA",
+          "name": "藍色",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 23.88,
+      "sourceStep": 3,
+      "wait": "同欄接藍23，獨立點擊，需另一空格。",
+      "detail": "同欄接藍23，獨立點擊，需另一空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C9",
+          "hex": "#59C858",
+          "name": "亮綠",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 28.75,
+      "sourceStep": 4,
+      "wait": "深紫26退場後，同欄出亮綠45；不是萊姆綠32。",
+      "detail": "深紫26退場後，同欄出亮綠45；不是萊姆綠32。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 24
+        },
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#5FD0C0",
+          "name": "青綠",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 48,
+      "sourceStep": 5,
+      "wait": "亮綠45退場且有兩空格時，點原第1欄深綠24＋青綠35。",
+      "detail": "亮綠45退場且有兩空格時，點原第1欄深綠24＋青綠35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#FEE85A",
+          "name": "亮黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 60,
+      "sourceStep": 6,
+      "wait": "藍23退場後，出原第1欄亮黃25；深綠半邊歸零仍佔位。",
+      "detail": "藍23退場後，出原第1欄亮黃25；深綠半邊歸零仍佔位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#B6E55A",
+          "name": "萊姆綠",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 78.88,
+      "sourceStep": 7,
+      "wait": "深綠24＋青綠35整組退場後，出原第4欄萊姆綠32。",
+      "detail": "深綠24＋青綠35整組退場後，出原第4欄萊姆綠32。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#679DEA",
+          "name": "藍色",
+          "count": 25
+        },
+        {
+          "column": 5,
+          "colorId": "C8",
+          "hex": "#5FD0C0",
+          "name": "青綠",
+          "count": 34
+        }
+      ],
+      "linked": true,
+      "videoTime": 85,
+      "sourceStep": 8,
+      "wait": "有兩個真正空格時，點原第5欄藍25＋青綠34。",
+      "detail": "有兩個真正空格時，點原第5欄藍25＋青綠34。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#5FD0C0",
+          "name": "青綠",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 160,
+      "sourceStep": 9,
+      "wait": "保留舊金黃17、亮黃25；等藍25約剩1且青綠34半邊歸零，再用空格出原第4欄青綠35。",
+      "detail": "保留舊金黃17、亮黃25；等藍25約剩1且青綠34半邊歸零，再用空格出原第4欄青綠35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C19",
+          "hex": "#EDEDEF",
+          "name": "白色",
+          "count": 14
+        }
+      ],
+      "linked": false,
+      "videoTime": 171.5,
+      "sourceStep": 10,
+      "wait": "舊藍25＋青綠34整組退場、有兩空格後，先出原第2欄白14。",
+      "detail": "舊藍25＋青綠34整組退場、有兩空格後，先出原第2欄白14。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C15",
+          "hex": "#A7E9D1",
+          "name": "薄荷",
+          "count": 38
+        }
+      ],
+      "linked": false,
+      "videoTime": 171.75,
+      "sourceStep": 11,
+      "wait": "同欄接薄荷38，獨立點擊，需另一空格。",
+      "detail": "同欄接薄荷38，獨立點擊，需另一空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C14",
+          "hex": "#D97FFE",
+          "name": "淺紫",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 179.62,
+      "sourceStep": 12,
+      "wait": "舊亮黃25退場後，接原第2欄淺紫23；金黃17與青綠35可保留。",
+      "detail": "舊亮黃25退場後，接原第2欄淺紫23；金黃17與青綠35可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#59C858",
+          "name": "亮綠",
+          "count": 44
+        },
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 197.38,
+      "sourceStep": 13,
+      "wait": "淺紫23與薄荷38退場後，留兩空格，點原第4欄亮綠44＋深綠30。",
+      "detail": "淺紫23與薄荷38退場後，留兩空格，點原第4欄亮綠44＋深綠30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C11",
+          "hex": "#6B368B",
+          "name": "深紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 210.75,
+      "sourceStep": 14,
+      "wait": "上一組兩側都退場後，出原第4欄深紫25。",
+      "detail": "上一組兩側都退場後，出原第4欄深紫25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#FEE85A",
+          "name": "亮黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 215.12,
+      "sourceStep": 15,
+      "wait": "另有一空格出原第2欄亮黃25；深紫25仍可留場。",
+      "detail": "另有一空格出原第2欄亮黃25；深紫25仍可留場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C11",
+          "hex": "#6B368B",
+          "name": "深紫",
+          "count": 27
+        }
+      ],
+      "linked": false,
+      "videoTime": 244.75,
+      "sourceStep": 16,
+      "wait": "深紫25清完退場後，再出原第4欄深紫27；不是重點同張牌。",
+      "detail": "深紫25清完退場後，再出原第4欄深紫27；不是重點同張牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C13",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 30
+        },
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#679DEA",
+          "name": "藍色",
+          "count": 24
+        }
+      ],
+      "linked": true,
+      "videoTime": 255.88,
+      "sourceStep": 17,
+      "wait": "深紫27退場並確認兩空格，點同欄靛藍30＋藍24。",
+      "detail": "深紫27退場並確認兩空格，點同欄靛藍30＋藍24。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#FD9A3F",
+          "name": "橘色",
+          "count": 16
+        }
+      ],
+      "linked": false,
+      "videoTime": 269.62,
+      "sourceStep": 18,
+      "wait": "靛藍30＋藍24整組退場後，出原第4欄最後橘16；此欄用完，剩原1、2、3、5欄。",
+      "detail": "靛藍30＋藍24整組退場後，出原第4欄最後橘16；此欄用完，剩原1、2、3、5欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#FEC23B",
+          "name": "金黃",
+          "count": 15
+        },
+        {
+          "column": 5,
+          "colorId": "C12",
+          "hex": "#FDD8B2",
+          "name": "淡桃",
+          "count": 12
+        }
+      ],
+      "linked": true,
+      "videoTime": 274.5,
+      "sourceStep": 19,
+      "wait": "橘16與早期金黃17等舊牌全退場後，點原第5欄金黃15＋淡桃12；此欄用完，剩原1、2、3欄。",
+      "detail": "橘16與早期金黃17等舊牌全退場後，點原第5欄金黃15＋淡桃12；此欄用完，剩原1、2、3欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#B6E55A",
+          "name": "萊姆綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 275.5,
+      "sourceStep": 20,
+      "wait": "有空格出原第3欄萊姆綠30；金黃15＋淡桃12連動可保留。",
+      "detail": "有空格出原第3欄萊姆綠30；金黃15＋淡桃12連動可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#FD9A3F",
+          "name": "橘色",
+          "count": 10
+        },
+        {
+          "column": 2,
+          "colorId": "C15",
+          "hex": "#A7E9D1",
+          "name": "薄荷",
+          "count": 36
+        }
+      ],
+      "linked": true,
+      "videoTime": 280.62,
+      "sourceStep": 21,
+      "wait": "萊姆綠30退場並確認兩空格，點原第2欄橘10＋薄荷36。",
+      "detail": "萊姆綠30退場並確認兩空格，點原第2欄橘10＋薄荷36。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#FEE85A",
+          "name": "亮黃",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#B6E55A",
+          "name": "萊姆綠",
+          "count": 32
+        }
+      ],
+      "linked": true,
+      "videoTime": 299.12,
+      "sourceStep": 22,
+      "wait": "橘10＋薄荷36整組退場、有兩空格後，點原第3欄亮黃25＋萊姆綠32；舊金黃15半邊仍可能佔位。",
+      "detail": "橘10＋薄荷36整組退場、有兩空格後，點原第3欄亮黃25＋萊姆綠32；舊金黃15半邊仍可能佔位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FEED96",
+          "name": "奶黃",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 316.5,
+      "sourceStep": 23,
+      "wait": "另有一空格出原第1欄奶黃24；不是原第2欄奶黃23。",
+      "detail": "另有一空格出原第1欄奶黃24；不是原第2欄奶黃23。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#FD9A3F",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 325.25,
+      "sourceStep": 24,
+      "wait": "等金黃15＋淡桃12整組及奶黃24退場，留三空格；先出原第3欄橘10。",
+      "detail": "等金黃15＋淡桃12整組及奶黃24退場，留三空格；先出原第3欄橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#FEE85A",
+          "name": "亮黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 325.62,
+      "sourceStep": 25,
+      "wait": "同欄接亮黃25，需另一空格，獨立點擊。",
+      "detail": "同欄接亮黃25，需另一空格，獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#59C858",
+          "name": "亮綠",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 325.88,
+      "sourceStep": 26,
+      "wait": "同欄接亮綠45，再需一空格；與橘10、亮黃25都沒有管線。",
+      "detail": "同欄接亮綠45，再需一空格；與橘10、亮黃25都沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 30
+        },
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 338.88,
+      "sourceStep": 27,
+      "wait": "橘10與亮黃25退場後，留兩空格，點原第1欄深綠30＋深綠30。",
+      "detail": "橘10與亮黃25退場後，留兩空格，點原第1欄深綠30＋深綠30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FEED96",
+          "name": "奶黃",
+          "count": 23
+        },
+        {
+          "column": 2,
+          "colorId": "C14",
+          "hex": "#D97FFE",
+          "name": "淺紫",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 345,
+      "sourceStep": 28,
+      "wait": "兩組舊連動都完全退場後，點原第2欄奶黃23＋淺紫25，需兩空格；第2欄用完。",
+      "detail": "兩組舊連動都完全退場後，點原第2欄奶黃23＋淺紫25，需兩空格；第2欄用完。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#4D8456",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 345.38,
+      "sourceStep": 29,
+      "wait": "另有一空格，出原第3欄最後單張深綠30；不是前一步深綠雙卡之一，此欄用完。",
+      "detail": "另有一空格，出原第3欄最後單張深綠30；不是前一步深綠雙卡之一，此欄用完。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C18",
+          "hex": "#FD79DA",
+          "name": "洋紅",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 345.88,
+      "sourceStep": 30,
+      "wait": "再有一空格，出置中原第1欄最後洋紅34；等五格與牌面清空並確認勝利。",
+      "detail": "再有一空格，出置中原第1欄最後洋紅34；等五格與牌面清空並確認勝利。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1114,
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          252,
+          252,
+          252
+        ],
+        "hex": "#FCFCFC",
+        "lab": [
+          98.8037109375,
+          0.015625,
+          0.0
+        ],
+        "n": 3738,
+        "name_zh": "空格",
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          182,
+          229,
+          90
+        ],
+        "hex": "#B6E55A",
+        "lab": [
+          85.24169921875,
+          -35.46875,
+          61.140625
+        ],
+        "n": 3115,
+        "name_zh": "萊姆綠"
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          254,
+          194,
+          59
+        ],
+        "hex": "#FEC23B",
+        "lab": [
+          81.768798828125,
+          9.671875,
+          71.4375
+        ],
+        "n": 2883,
+        "name_zh": "金黃"
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          254,
+          237,
+          150
+        ],
+        "hex": "#FEED96",
+        "lab": [
+          93.280029296875,
+          -5.828125,
+          44.078125
+        ],
+        "n": 2619,
+        "name_zh": "奶黃"
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          254,
+          232,
+          90
+        ],
+        "hex": "#FEE85A",
+        "lab": [
+          91.36962890625,
+          -8.140625,
+          69.296875
+        ],
+        "n": 2169,
+        "name_zh": "亮黃"
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          103,
+          157,
+          234
+        ],
+        "hex": "#679DEA",
+        "lab": [
+          64.044189453125,
+          4.203125,
+          -44.0625
+        ],
+        "n": 1235,
+        "name_zh": "藍色"
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          77,
+          132,
+          86
+        ],
+        "hex": "#4D8456",
+        "lab": [
+          50.372314453125,
+          -28.734375,
+          19.4375
+        ],
+        "n": 941,
+        "name_zh": "深綠"
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          253,
+          154,
+          63
+        ],
+        "hex": "#FD9A3F",
+        "lab": [
+          72.3876953125,
+          29.96875,
+          60.875
+        ],
+        "n": 935,
+        "name_zh": "橘色"
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          95,
+          208,
+          192
+        ],
+        "hex": "#5FD0C0",
+        "lab": [
+          76.776123046875,
+          -35.984375,
+          -1.84375
+        ],
+        "n": 730,
+        "name_zh": "青綠"
+      },
+      {
+        "id": "C9",
+        "rgb": [
+          89,
+          200,
+          88
+        ],
+        "hex": "#59C858",
+        "lab": [
+          72.216796875,
+          -53.90625,
+          46.0
+        ],
+        "n": 721,
+        "name_zh": "亮綠"
+      },
+      {
+        "id": "C10",
+        "rgb": [
+          250,
+          196,
+          139
+        ],
+        "hex": "#FAC48B",
+        "lab": [
+          82.62939453125,
+          12.203125,
+          35.8125
+        ],
+        "n": 691
+      },
+      {
+        "id": "C11",
+        "rgb": [
+          107,
+          54,
+          139
+        ],
+        "hex": "#6B368B",
+        "lab": [
+          33.11767578125,
+          39.046875,
+          -38.15625
+        ],
+        "n": 589,
+        "name_zh": "深紫"
+      },
+      {
+        "id": "C12",
+        "rgb": [
+          253,
+          216,
+          178
+        ],
+        "hex": "#FDD8B2",
+        "lab": [
+          88.421630859375,
+          7.4375,
+          23.453125
+        ],
+        "n": 206,
+        "name_zh": "淡桃"
+      },
+      {
+        "id": "C13",
+        "rgb": [
+          93,
+          84,
+          194
+        ],
+        "hex": "#5D54C2",
+        "lab": [
+          41.986083984375,
+          33.640625,
+          -56.71875
+        ],
+        "n": 183,
+        "name_zh": "靛藍"
+      },
+      {
+        "id": "C14",
+        "rgb": [
+          217,
+          127,
+          254
+        ],
+        "hex": "#D97FFE",
+        "lab": [
+          67.3095703125,
+          55.015625,
+          -49.5
+        ],
+        "n": 142,
+        "name_zh": "淺紫"
+      },
+      {
+        "id": "C15",
+        "rgb": [
+          167,
+          233,
+          209
+        ],
+        "hex": "#A7E9D1",
+        "lab": [
+          87.40234375,
+          -25.546875,
+          5.0
+        ],
+        "n": 108,
+        "name_zh": "薄荷"
+      },
+      {
+        "id": "C16",
+        "rgb": [
+          251,
+          183,
+          113
+        ],
+        "hex": "#FBB771",
+        "lab": [
+          79.266357421875,
+          17.015625,
+          45.046875
+        ],
+        "n": 108
+      },
+      {
+        "id": "C17",
+        "rgb": [
+          201,
+          201,
+          201
+        ],
+        "hex": "#C9C9C9",
+        "lab": [
+          80.865478515625,
+          0.015625,
+          0.0
+        ],
+        "n": 84
+      },
+      {
+        "id": "C18",
+        "rgb": [
+          253,
+          121,
+          218
+        ],
+        "hex": "#FD79DA",
+        "lab": [
+          69.04296875,
+          61.6875,
+          -26.421875
+        ],
+        "n": 72,
+        "name_zh": "洋紅"
+      },
+      {
+        "id": "C19",
+        "rgb": [
+          237,
+          237,
+          239
+        ],
+        "hex": "#EDEDEF",
+        "lab": [
+          93.65234375,
+          0.359375,
+          -0.953125
+        ],
+        "role": "card",
+        "sample_note": "Public video t173, waiting white14 at slot4; x538..548 y1255..1265; no numeral or shadow",
+        "name_zh": "白色"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 12.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C11",
+            "initial_count": 26,
+            "palette_hex": "#6B368B",
+            "hex": "#6B368B",
+            "name": "深紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第3欄深紫26，需一空格。",
+        "simple_wait": "開局先出原第3欄深紫26，需一空格。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 12.5,
+          "slots": [
+            {
+              "n": 26,
+              "slot": 1,
+              "id": "C11",
+              "rgb": [
+                104,
+                46,
+                139
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 23.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 17,
+            "palette_hex": "#FEC23B",
+            "hex": "#FEC23B",
+            "name": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "有兩空格時，先出原第5欄金黃17。",
+        "simple_wait": "有兩空格時，先出原第5欄金黃17。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 23.5,
+          "slots": [
+            {
+              "n": 17,
+              "slot": 2,
+              "id": "C2",
+              "rgb": [
+                248,
+                198,
+                65
+              ]
+            },
+            {
+              "n": 23,
+              "slot": 4,
+              "id": "C5",
+              "rgb": [
+                110,
+                161,
+                232
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 23.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 23,
+            "palette_hex": "#679DEA",
+            "hex": "#679DEA",
+            "name": "藍色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "同欄接藍23，獨立點擊，需另一空格。",
+        "simple_wait": "同欄接藍23，獨立點擊，需另一空格。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 24.0,
+          "slots": [
+            {
+              "n": 7,
+              "slot": 1,
+              "id": "C11",
+              "rgb": [
+                104,
+                45,
+                139
+              ]
+            },
+            {
+              "n": 17,
+              "slot": 2,
+              "id": "C2",
+              "rgb": [
+                249,
+                198,
+                65
+              ]
+            },
+            {
+              "n": 22,
+              "slot": 3,
+              "id": "C5",
+              "rgb": [
+                110,
+                159,
+                232
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 28.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C9",
+            "initial_count": 45,
+            "palette_hex": "#59C858",
+            "hex": "#59C858",
+            "name": "亮綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "深紫26退場後，同欄出亮綠45；不是萊姆綠32。",
+        "simple_wait": "深紫26退場後，同欄出亮綠45；不是萊姆綠32。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 28.5,
+          "slots": [
+            {
+              "n": 45,
+              "slot": 2,
+              "id": "C9",
+              "rgb": [
+                92,
+                221,
+                88
+              ]
+            },
+            {
+              "n": 7,
+              "slot": 2,
+              "id": "C9",
+              "rgb": [
+                92,
+                221,
+                88
+              ]
+            },
+            {
+              "n": 18,
+              "slot": 3,
+              "id": "C5",
+              "rgb": [
+                109,
+                159,
+                233
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 48,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 24,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "name": "深綠"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 35,
+            "palette_hex": "#5FD0C0",
+            "hex": "#5FD0C0",
+            "name": "青綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "亮綠45退場且有兩空格時，點原第1欄深綠24＋青綠35。",
+        "simple_wait": "亮綠45退場且有兩空格時，點原第1欄深綠24＋青綠35。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 48.0,
+          "slots": [
+            {
+              "n": 13,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                248,
+                200,
+                65
+              ]
+            },
+            {
+              "n": 24,
+              "slot": 3,
+              "id": "C6",
+              "rgb": [
+                81,
+                144,
+                87
+              ]
+            },
+            {
+              "n": 35,
+              "slot": 4,
+              "id": "C8",
+              "rgb": [
+                108,
+                223,
+                192
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 60,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#FEE85A",
+            "hex": "#FEE85A",
+            "name": "亮黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "藍23退場後，出原第1欄亮黃25；深綠半邊歸零仍佔位。",
+        "simple_wait": "藍23退場後，出原第1欄亮黃25；深綠半邊歸零仍佔位。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 60.0,
+          "slots": [
+            {
+              "n": 13,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                249,
+                199,
+                66
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 2,
+              "id": "C4",
+              "rgb": [
+                252,
+                242,
+                99
+              ]
+            },
+            {
+              "n": 18,
+              "slot": 4,
+              "id": "C8",
+              "rgb": [
+                108,
+                222,
+                190
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 78.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 32,
+            "palette_hex": "#B6E55A",
+            "hex": "#B6E55A",
+            "name": "萊姆綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "深綠24＋青綠35整組退場後，出原第4欄萊姆綠32。",
+        "simple_wait": "深綠24＋青綠35整組退場後，出原第4欄萊姆綠32。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 79.0,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                250,
+                200,
+                64
+              ]
+            },
+            {
+              "n": 31,
+              "slot": 3,
+              "id": "C1",
+              "rgb": [
+                186,
+                246,
+                98
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 85,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#679DEA",
+            "hex": "#679DEA",
+            "name": "藍色"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C8",
+            "initial_count": 34,
+            "palette_hex": "#5FD0C0",
+            "hex": "#5FD0C0",
+            "name": "青綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "有兩個真正空格時，點原第5欄藍25＋青綠34。",
+        "simple_wait": "有兩個真正空格時，點原第5欄藍25＋青綠34。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 85.0,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                249,
+                200,
+                68
+              ]
+            },
+            {
+              "n": 11,
+              "slot": 3,
+              "id": "C1",
+              "rgb": [
+                187,
+                246,
+                96
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 4,
+              "id": "C5",
+              "rgb": [
+                110,
+                160,
+                233
+              ]
+            },
+            {
+              "n": 34,
+              "slot": 5,
+              "id": "C8",
+              "rgb": [
+                106,
+                224,
+                192
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 160,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 35,
+            "palette_hex": "#5FD0C0",
+            "hex": "#5FD0C0",
+            "name": "青綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "保留舊金黃17、亮黃25；等藍25約剩1且青綠34半邊歸零，再用空格出原第4欄青綠35。",
+        "simple_wait": "保留舊金黃17、亮黃25；等藍25約剩1且青綠34半邊歸零，再用空格出原第4欄青綠35。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 160.0,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                250,
+                199,
+                63
+              ]
+            },
+            {
+              "n": 35,
+              "slot": 3,
+              "id": "C8",
+              "rgb": [
+                108,
+                223,
+                190
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 171.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C19",
+            "initial_count": 14,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "name": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "舊藍25＋青綠34整組退場、有兩空格後，先出原第2欄白14。",
+        "simple_wait": "舊藍25＋青綠34整組退場、有兩空格後，先出原第2欄白14。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 171.5,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                248,
+                200,
+                67
+              ]
+            },
+            {
+              "n": 23,
+              "slot": 3,
+              "id": "C8",
+              "rgb": [
+                108,
+                223,
+                190
+              ]
+            },
+            {
+              "n": 38,
+              "slot": 4,
+              "id": "C15",
+              "rgb": [
+                176,
+                244,
+                210
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 171.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C15",
+            "initial_count": 38,
+            "palette_hex": "#A7E9D1",
+            "hex": "#A7E9D1",
+            "name": "薄荷"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "同欄接薄荷38，獨立點擊，需另一空格。",
+        "simple_wait": "同欄接薄荷38，獨立點擊，需另一空格。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 171.5,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                248,
+                200,
+                67
+              ]
+            },
+            {
+              "n": 23,
+              "slot": 3,
+              "id": "C8",
+              "rgb": [
+                108,
+                223,
+                190
+              ]
+            },
+            {
+              "n": 38,
+              "slot": 4,
+              "id": "C15",
+              "rgb": [
+                176,
+                244,
+                210
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 179.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C14",
+            "initial_count": 23,
+            "palette_hex": "#D97FFE",
+            "hex": "#D97FFE",
+            "name": "淺紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "舊亮黃25退場後，接原第2欄淺紫23；金黃17與青綠35可保留。",
+        "simple_wait": "舊亮黃25退場後，接原第2欄淺紫23；金黃17與青綠35可保留。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 179.5,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                247,
+                199,
+                64
+              ]
+            },
+            {
+              "n": 23,
+              "slot": 2,
+              "id": "C14",
+              "rgb": [
+                213,
+                112,
+                252
+              ]
+            },
+            {
+              "n": 21,
+              "slot": 3,
+              "id": "C8",
+              "rgb": [
+                106,
+                224,
+                192
+              ]
+            },
+            {
+              "n": 12,
+              "slot": 4,
+              "id": "C19",
+              "rgb": [
+                235,
+                239,
+                240
+              ]
+            },
+            {
+              "n": 12,
+              "slot": 5,
+              "id": "C15",
+              "rgb": [
+                174,
+                244,
+                210
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 197.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 44,
+            "palette_hex": "#59C858",
+            "hex": "#59C858",
+            "name": "亮綠"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "name": "深綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "淺紫23與薄荷38退場後，留兩空格，點原第4欄亮綠44＋深綠30。",
+        "simple_wait": "淺紫23與薄荷38退場後，留兩空格，點原第4欄亮綠44＋深綠30。",
+        "source_speed": 1,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 197.5,
+          "slots": [
+            {
+              "n": 11,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                250,
+                199,
+                65
+              ]
+            },
+            {
+              "n": 44,
+              "slot": 4,
+              "id": "C9",
+              "rgb": [
+                101,
+                220,
+                92
+              ]
+            },
+            {
+              "n": 30,
+              "slot": 5,
+              "id": "C6",
+              "rgb": [
+                83,
+                144,
+                86
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 210.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C11",
+            "initial_count": 25,
+            "palette_hex": "#6B368B",
+            "hex": "#6B368B",
+            "name": "深紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "上一組兩側都退場後，出原第4欄深紫25。",
+        "simple_wait": "上一組兩側都退場後，出原第4欄深紫25。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 210.5,
+          "slots": [
+            {
+              "n": 10,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                249,
+                200,
+                67
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 4,
+              "id": "C11",
+              "rgb": [
+                106,
+                45,
+                139
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 215.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#FEE85A",
+            "hex": "#FEE85A",
+            "name": "亮黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "另有一空格出原第2欄亮黃25；深紫25仍可留場。",
+        "simple_wait": "另有一空格出原第2欄亮黃25；深紫25仍可留場。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 215.0,
+          "slots": [
+            {
+              "n": 10,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                248,
+                201,
+                65
+              ]
+            },
+            {
+              "n": 11,
+              "slot": 4,
+              "id": "C11",
+              "rgb": [
+                105,
+                46,
+                137
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 5,
+              "id": "C4",
+              "rgb": [
+                253,
+                242,
+                99
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 244.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C11",
+            "initial_count": 27,
+            "palette_hex": "#6B368B",
+            "hex": "#6B368B",
+            "name": "深紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "深紫25清完退場後，再出原第4欄深紫27；不是重點同張牌。",
+        "simple_wait": "深紫25清完退場後，再出原第4欄深紫27；不是重點同張牌。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 244.5,
+          "slots": [
+            {
+              "n": 7,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                250,
+                199,
+                66
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 255.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C13",
+            "initial_count": 30,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "name": "靛藍"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 24,
+            "palette_hex": "#679DEA",
+            "hex": "#679DEA",
+            "name": "藍色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "深紫27退場並確認兩空格，點同欄靛藍30＋藍24。",
+        "simple_wait": "深紫27退場並確認兩空格，點同欄靛藍30＋藍24。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 256.0,
+          "slots": [
+            {
+              "n": 2,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                247,
+                200,
+                65
+              ]
+            },
+            {
+              "n": 1,
+              "slot": 2,
+              "id": "C8",
+              "rgb": [
+                106,
+                223,
+                191
+              ]
+            },
+            {
+              "n": 29,
+              "slot": 4,
+              "id": "C13",
+              "rgb": [
+                94,
+                81,
+                193
+              ]
+            },
+            {
+              "n": 23,
+              "slot": 5,
+              "id": "C5",
+              "rgb": [
+                110,
+                159,
+                231
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 269.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 16,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "name": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "靛藍30＋藍24整組退場後，出原第4欄最後橘16；此欄用完，剩原1、2、3、5欄。",
+        "simple_wait": "靛藍30＋藍24整組退場後，出原第4欄最後橘16；此欄用完，剩原1、2、3、5欄。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 269.5,
+          "slots": [
+            {
+              "n": 16,
+              "slot": 2,
+              "id": "C7",
+              "rgb": [
+                247,
+                153,
+                70
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 274.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#FEC23B",
+            "hex": "#FEC23B",
+            "name": "金黃"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C12",
+            "initial_count": 12,
+            "palette_hex": "#FDD8B2",
+            "hex": "#FDD8B2",
+            "name": "淡桃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "橘16與早期金黃17等舊牌全退場後，點原第5欄金黃15＋淡桃12；此欄用完，剩原1、2、3欄。",
+        "simple_wait": "橘16與早期金黃17等舊牌全退場後，點原第5欄金黃15＋淡桃12；此欄用完，剩原1、2、3欄。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 274.5,
+          "slots": [
+            {
+              "n": 14,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                249,
+                200,
+                65
+              ]
+            },
+            {
+              "n": 12,
+              "slot": 2,
+              "id": "C12",
+              "rgb": [
+                255,
+                224,
+                189
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 275.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#B6E55A",
+            "hex": "#B6E55A",
+            "name": "萊姆綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "有空格出原第3欄萊姆綠30；金黃15＋淡桃12連動可保留。",
+        "simple_wait": "有空格出原第3欄萊姆綠30；金黃15＋淡桃12連動可保留。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 275.5,
+          "slots": [
+            {
+              "n": 14,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                249,
+                200,
+                65
+              ]
+            },
+            {
+              "n": 12,
+              "slot": 2,
+              "id": "C12",
+              "rgb": [
+                251,
+                215,
+                181
+              ]
+            },
+            {
+              "n": 29,
+              "slot": 3,
+              "id": "C1",
+              "rgb": [
+                186,
+                246,
+                98
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 280.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "name": "橘色"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C15",
+            "initial_count": 36,
+            "palette_hex": "#A7E9D1",
+            "hex": "#A7E9D1",
+            "name": "薄荷"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "萊姆綠30退場並確認兩空格，點原第2欄橘10＋薄荷36。",
+        "simple_wait": "萊姆綠30退場並確認兩空格，點原第2欄橘10＋薄荷36。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 280.5,
+          "slots": [
+            {
+              "n": 10,
+              "slot": 1,
+              "id": "C2",
+              "rgb": [
+                251,
+                198,
+                66
+              ]
+            },
+            {
+              "n": 12,
+              "slot": 2,
+              "id": "C12",
+              "rgb": [
+                251,
+                216,
+                182
+              ]
+            },
+            {
+              "n": 8,
+              "slot": 3,
+              "id": "C7",
+              "rgb": [
+                245,
+                153,
+                70
+              ]
+            },
+            {
+              "n": 34,
+              "slot": 4,
+              "id": "C15",
+              "rgb": [
+                182,
+                247,
+                214
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 299.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#FEE85A",
+            "hex": "#FEE85A",
+            "name": "亮黃"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 32,
+            "palette_hex": "#B6E55A",
+            "hex": "#B6E55A",
+            "name": "萊姆綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "橘10＋薄荷36整組退場、有兩空格後，點原第3欄亮黃25＋萊姆綠32；舊金黃15半邊仍可能佔位。",
+        "simple_wait": "橘10＋薄荷36整組退場、有兩空格後，點原第3欄亮黃25＋萊姆綠32；舊金黃15半邊仍可能佔位。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 299.0,
+          "slots": [
+            {
+              "n": 1,
+              "slot": 2,
+              "id": "C12",
+              "rgb": [
+                252,
+                217,
+                183
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 3,
+              "id": "C4",
+              "rgb": [
+                253,
+                242,
+                100
+              ]
+            },
+            {
+              "n": 32,
+              "slot": 4,
+              "id": "C1",
+              "rgb": [
+                188,
+                245,
+                99
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 316.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 24,
+            "palette_hex": "#FEED96",
+            "hex": "#FEED96",
+            "name": "奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "另有一空格出原第1欄奶黃24；不是原第2欄奶黃23。",
+        "simple_wait": "另有一空格出原第1欄奶黃24；不是原第2欄奶黃23。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 316.5,
+          "slots": [
+            {
+              "n": 5,
+              "slot": 4,
+              "id": "C1",
+              "rgb": [
+                190,
+                245,
+                99
+              ]
+            },
+            {
+              "n": 23,
+              "slot": 5,
+              "id": "C3",
+              "rgb": [
+                254,
+                244,
+                155
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 325.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "name": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "等金黃15＋淡桃12整組及奶黃24退場，留三空格；先出原第3欄橘10。",
+        "simple_wait": "等金黃15＋淡桃12整組及奶黃24退場，留三空格；先出原第3欄橘10。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 325.0,
+          "slots": [
+            {
+              "n": 10,
+              "slot": 1,
+              "id": "C7",
+              "rgb": [
+                245,
+                154,
+                71
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 325.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#FEE85A",
+            "hex": "#FEE85A",
+            "name": "亮黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "同欄接亮黃25，需另一空格，獨立點擊。",
+        "simple_wait": "同欄接亮黃25，需另一空格，獨立點擊。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 325.5,
+          "slots": [
+            {
+              "n": 7,
+              "slot": 1,
+              "id": "C7",
+              "rgb": [
+                246,
+                153,
+                71
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 2,
+              "id": "C4",
+              "rgb": [
+                253,
+                242,
+                99
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 325.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 45,
+            "palette_hex": "#59C858",
+            "hex": "#59C858",
+            "name": "亮綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "同欄接亮綠45，再需一空格；與橘10、亮黃25都沒有管線。",
+        "simple_wait": "同欄接亮綠45，再需一空格；與橘10、亮黃25都沒有管線。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 326.0,
+          "slots": [
+            {
+              "n": 3,
+              "slot": 1,
+              "id": "C7",
+              "rgb": [
+                246,
+                153,
+                72
+              ]
+            },
+            {
+              "n": 22,
+              "slot": 2,
+              "id": "C4",
+              "rgb": [
+                252,
+                241,
+                99
+              ]
+            },
+            {
+              "n": 5,
+              "slot": 4,
+              "id": "C1",
+              "rgb": [
+                187,
+                246,
+                98
+              ]
+            },
+            {
+              "n": 44,
+              "slot": 5,
+              "id": "C9",
+              "rgb": [
+                101,
+                220,
+                92
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 338.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "name": "深綠"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "name": "深綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "橘10與亮黃25退場後，留兩空格，點原第1欄深綠30＋深綠30。",
+        "simple_wait": "橘10與亮黃25退場後，留兩空格，點原第1欄深綠30＋深綠30。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 339.0,
+          "slots": [
+            {
+              "n": 1,
+              "slot": 2,
+              "id": "C1",
+              "rgb": [
+                187,
+                246,
+                98
+              ]
+            },
+            {
+              "n": 4,
+              "slot": 3,
+              "id": "C9",
+              "rgb": [
+                98,
+                222,
+                92
+              ]
+            },
+            {
+              "n": 29,
+              "slot": 4,
+              "id": "C6",
+              "rgb": [
+                83,
+                143,
+                87
+              ]
+            },
+            {
+              "n": 29,
+              "slot": 5,
+              "id": "C6",
+              "rgb": [
+                83,
+                144,
+                87
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 345,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 23,
+            "palette_hex": "#FEED96",
+            "hex": "#FEED96",
+            "name": "奶黃"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C14",
+            "initial_count": 25,
+            "palette_hex": "#D97FFE",
+            "hex": "#D97FFE",
+            "name": "淺紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "兩組舊連動都完全退場後，點原第2欄奶黃23＋淺紫25，需兩空格；第2欄用完。",
+        "simple_wait": "兩組舊連動都完全退場後，點原第2欄奶黃23＋淺紫25，需兩空格；第2欄用完。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 345.0,
+          "slots": [
+            {
+              "n": 1,
+              "slot": 1,
+              "id": "C9",
+              "rgb": [
+                98,
+                222,
+                92
+              ]
+            },
+            {
+              "n": 22,
+              "slot": 2,
+              "id": "C3",
+              "rgb": [
+                255,
+                245,
+                157
+              ]
+            },
+            {
+              "n": 24,
+              "slot": 3,
+              "id": "C14",
+              "rgb": [
+                211,
+                113,
+                250
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 345.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#4D8456",
+            "hex": "#4D8456",
+            "name": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "另有一空格，出原第3欄最後單張深綠30；不是前一步深綠雙卡之一，此欄用完。",
+        "simple_wait": "另有一空格，出原第3欄最後單張深綠30；不是前一步深綠雙卡之一，此欄用完。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 345.5,
+          "slots": [
+            {
+              "n": 1,
+              "slot": 1,
+              "id": "C9",
+              "rgb": [
+                98,
+                222,
+                92
+              ]
+            },
+            {
+              "n": 19,
+              "slot": 2,
+              "id": "C3",
+              "rgb": [
+                254,
+                245,
+                158
+              ]
+            },
+            {
+              "n": 21,
+              "slot": 3,
+              "id": "C14",
+              "rgb": [
+                213,
+                112,
+                250
+              ]
+            },
+            {
+              "n": 29,
+              "slot": 4,
+              "id": "C18",
+              "rgb": [
+                193,
+                106,
+                183
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 345.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C18",
+            "initial_count": 34,
+            "palette_hex": "#FD79DA",
+            "hex": "#FD79DA",
+            "name": "洋紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "再有一空格，出置中原第1欄最後洋紅34；等五格與牌面清空並確認勝利。",
+        "simple_wait": "再有一空格，出置中原第1欄最後洋紅34；等五格與牌面清空並確認勝利。",
+        "source_speed": 2,
+        "verification": "Source tray, counts, arrivals, pipes, recentering and ending manually reviewed; no live test",
+        "five_slots_ocr_support": {
+          "t": 346.0,
+          "slots": [
+            {
+              "n": 14,
+              "slot": 2,
+              "id": "C3",
+              "rgb": [
+                254,
+                244,
+                155
+              ]
+            },
+            {
+              "n": 16,
+              "slot": 3,
+              "id": "C14",
+              "rgb": [
+                211,
+                113,
+                251
+              ]
+            },
+            {
+              "n": 25,
+              "slot": 4,
+              "id": "C6",
+              "rgb": [
+                83,
+                144,
+                85
+              ]
+            },
+            {
+              "n": 31,
+              "slot": 5,
+              "id": "C18",
+              "rgb": [
+                244,
+                101,
+                215
+              ]
+            }
+          ],
+          "note": "OCR support only; missing count does not mean empty; linked zero side stays occupied until whole group retires"
+        }
+      }
+    ],
+    "click_count": 30,
+    "card_count": 39,
+    "linked_clicks": 9,
+    "initial_count_sum": 1053,
+    "source_url": "https://www.youtube.com/watch?v=MOvDKwZ_Tw4",
+    "source_channel": "Colony-Flow",
+    "published_at_taipei": "2026-11-28T09:01:56+08:00",
+    "verified_candidates": 21,
+    "source_version": "1.1.59 - 6337328710",
+    "initial_columns": 5,
+    "board_description": "Hard關卡，森林中躺著的橙黃狐狸，青綠與藍紫樹林，木箱80在下方。初始五欄：深綠24、白14、深紫26、萊姆綠32、金黃17。",
+    "source_ending": "最後洋紅34約345.88秒進場，349.75秒五格全空；359秒顯示Level1114 Victory。片長362秒。",
+    "live_board_match": "not_observed_research_only",
+    "research_status": "video_reviewed_not_live_tested",
+    "notes": [
+      "只研究公開影片，未進遊戲、未使用金幣、任何道具或廣告。核對21支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機現況比對。",
+      "完整30次點擊、39張牌、9組雙卡連動；初始數字總和1053。100個色彩候選包含退場與移位，不是點擊數。",
+      "開局先原第3欄深紫26，再原第5欄金黃17、藍23、亮綠45；不是先點原第1欄深綠24或原第2欄白14。",
+      "九組連動都在各自同一原始欄內：第1欄深綠24＋青綠35；第5欄藍25＋青綠34；第4欄亮綠44＋深綠30；第4欄靛藍30＋藍24；第5欄金黃15＋淡桃12；第2欄橘10＋薄荷36；第3欄亮黃25＋萊姆綠32；第1欄深綠30＋深綠30；第2欄奶黃23＋淺紫25。",
+      "管線半邊歸零仍佔格。開局深綠24先歸零、藍25＋青綠34中的青綠先歸零，後段金黃15＋淡桃12及亮黃25＋萊姆綠32亦會只剩單側數字，都要等整組退場。",
+      "第8步之後有很長等待：來源約160秒才在舊藍25剩1、青綠34已歸零但仍佔格時，補原第4欄青綠35。不要要求所有牌清空；保留金黃17約11、亮黃25約6。",
+      "原第2欄白14與薄荷38是快速兩次獨立點擊，不是連動；金黃17與藍23亦各點一次。原第3欄最後橘10、亮黃25、亮綠45也是三次快速獨立點擊。",
+      "原第4欄深紫25與深紫27是分開兩張，後面才是靛藍30＋藍24連動。深紫、靛藍、淺紫都需依色號區分。",
+      "原第4欄第18步用盡後剩原1、2、3、5四欄；原第5欄第19步用盡後剩原1、2、3；原第2欄第28步用盡後剩原1、3；原第3欄第29步用盡後只剩原第1欄洋紅34置中。",
+      "原第1欄奶黃24與原第2欄奶黃23不同；亮黃25、奶黃、金黃也不同。原第3欄末尾深綠30是單張，不是原第1欄深綠30＋30連動中的一張。",
+      "來源約198～198.5秒開啟手動2x，之後按鈕綠色且顯示計時；本研究未操作遊戲，將來照攻略玩仍不可手動開2x、使用道具或花金幣。後段影片秒差不可當原速固定等待。",
+      "白14已另建色票C19 #EDEDEF，與空格C0 #FCFCFC、退場灰影C17分開。色碼來自本關穩定卡面，影片壓縮差異需用色族、數字、原欄位交叉判斷。",
+      "已人工核對9頁色彩事件、3頁密集影格、3頁逐步關鍵影格、加速切換與完整清空／Victory結尾。OCR僅輔助，不把灰影、既有牌移位當新牌。",
+      "本攻略為影片核對、尚未實測；後續遊玩以實際空位、管線及餘數判斷，不盲照秒數。全部牌出完後自動加速可保留。"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1114.jpg"
+}
