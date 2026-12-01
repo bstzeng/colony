@@ -1,0 +1,4337 @@
+{
+  "level": 1159,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=QyexMWAhYd0",
+  "channel": "ZBB gamers",
+  "published": "2026-11-28T11:26:04+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "淡紫背景的橘色寄居蟹，大黑眼睛、橘色腳爪與右後方棕桃色螺殼。初始淡紫20、鮮橘20、淡紫15、黑25、黑25；有同欄／跨欄管線和藍色牌堆計數，無問號。",
+  "initialColumns": 5,
+  "clicks": 54,
+  "cards": 61,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對9支精確關卡候選實際發布日期，選核對範圍內最新影片。",
+    "54次點擊、61張牌、7組雙牌連動；原第1～5欄13、12、12、12、12張，初始數字總和1254。",
+    "原第1欄淡紫15／30之後，還有淡紫10／25連動；兩組進相同中間格、色彩不變，必須以數字重新跳到10／25及前排移動確認新點擊。",
+    "七組管線為原3淡紫15／15、原5淡紫20／25、原2淡紫10／原1淡紫20、原1淡紫15／30、原1淡紫10／25、原4淡紫10／原5淡紫20、原2黑35／原3黑32。只有實體管線才合併。",
+    "原第5欄淡紫20／25連動後還有一張獨立淡紫20，選出後才露出膚桃20；不能把第三張淡紫20當成膚桃牌或舊連動餘數。",
+    "原第1欄有三張獨立膚桃15；原第5欄有兩張不同時段的淡紫35。快速黑25、黑10與其他獨立牌均分開記錄。",
+    "紅棕5長留5再1、琥珀棕20長留7再1、白4長留4再1；保留餘數利用其他空格繼續，不能要求三張都先清空。連動半邊歸零仍佔格。",
+    "藍色圓形5、4、3等為牌堆標記；實際原第3欄白4、琥珀棕31及黑32以正面數字和新進中間格核對，不把牌堆計數當卡。",
+    "原第1欄先用盡，再原第5欄、第4欄、第2欄，最後原第3欄；保留原欄身分並隨重新置中更新操作位置。",
+    "鮮橘與琥珀棕、膚桃與淺奶桃、紅棕與暗酒紅分開校準；原片576×1280正規化884×1964。時間為進格附近或檢查點估計，不可按固定秒差盲點。",
+    "逐秒核對0～205秒倍速按鈕為灰色；最後黑10離開牌列後206秒轉綠，符合所有牌出完自動2x，保留即可，不主動點擊倍速。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "name_zh": "琥珀棕",
+      "rgb": [
+        214,
+        124,
+        41
+      ],
+      "hex": "#D67C29",
+      "lab": [
+        60.528564453125,
+        29.171875,
+        56.796875
+      ],
+      "calibration": {
+        "video_time_s": 100,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "鮮橘",
+      "rgb": [
+        255,
+        169,
+        74
+      ],
+      "hex": "#FFA94A",
+      "lab": [
+        76.116943359375,
+        23.6875,
+        60.046875
+      ],
+      "calibration": {
+        "video_time_s": 40,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "膚桃",
+      "rgb": [
+        238,
+        153,
+        114
+      ],
+      "hex": "#EE9972",
+      "lab": [
+        70.9228515625,
+        27.671875,
+        33.765625
+      ],
+      "calibration": {
+        "video_time_s": 95,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "淡紫",
+      "rgb": [
+        199,
+        193,
+        254
+      ],
+      "hex": "#C7C1FE",
+      "lab": [
+        80.3466796875,
+        14.5625,
+        -29.34375
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "黑灰",
+      "rgb": [
+        83,
+        73,
+        86
+      ],
+      "hex": "#534956",
+      "lab": [
+        32.31201171875,
+        6.953125,
+        -6.109375
+      ],
+      "calibration": {
+        "video_time_s": 25,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "暗酒紅",
+      "rgb": [
+        191,
+        108,
+        115
+      ],
+      "hex": "#BF6C73",
+      "lab": [
+        54.99267578125,
+        33.765625,
+        10.765625
+      ],
+      "calibration": {
+        "video_time_s": 145,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "紅棕",
+      "rgb": [
+        193,
+        102,
+        80
+      ],
+      "hex": "#C16650",
+      "lab": [
+        53.289794921875,
+        34.34375,
+        28.75
+      ],
+      "calibration": {
+        "video_time_s": 50,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "白灰",
+      "rgb": [
+        238,
+        240,
+        244
+      ],
+      "hex": "#EEF0F4",
+      "lab": [
+        94.598388671875,
+        0.0625,
+        -2.140625
+      ],
+      "calibration": {
+        "video_time_s": 190,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "name_zh": "淺奶桃",
+      "rgb": [
+        255,
+        220,
+        190
+      ],
+      "hex": "#FFDCBE",
+      "lab": [
+        89.84375,
+        7.875,
+        19.234375
+      ],
+      "calibration": {
+        "video_time_s": 145,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 15
+        },
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 3.5,
+      "sourceStep": 1,
+      "wait": "先點原第3欄淡紫15，連同欄另一張淡紫15；兩張同數字是一組直向管線。",
+      "detail": "先點原第3欄淡紫15，連同欄另一張淡紫15；兩張同數字是一組直向管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 8.25,
+      "sourceStep": 2,
+      "wait": "淡紫15／15整組退場，出原第5欄黑25。",
+      "detail": "淡紫15／15整組退場，出原第5欄黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 20
+        },
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 8.38,
+      "sourceStep": 3,
+      "wait": "另有兩格，迅速點原第5欄淡紫20，連同欄淡紫25；和黑25分開點。",
+      "detail": "另有兩格，迅速點原第5欄淡紫20，連同欄淡紫25；和黑25分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 11.88,
+      "sourceStep": 4,
+      "wait": "第四格可用，接原第5欄另一張獨立淡紫20；不是前一步連動裡的20，翻出膚桃20後先保留。",
+      "detail": "第四格可用，接原第5欄另一張獨立淡紫20；不是前一步連動裡的20，翻出膚桃20後先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.88,
+      "sourceStep": 5,
+      "wait": "第五格可用，出原第2欄鮮橘20。",
+      "detail": "第五格可用，出原第2欄鮮橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 17.5,
+      "sourceStep": 6,
+      "wait": "黑25退場，有空格出原第1欄第一張淡紫20；後方另一張20連原第2欄深處淡紫10，暫留。",
+      "detail": "黑25退場，有空格出原第1欄第一張淡紫20；後方另一張20連原第2欄深處淡紫10，暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.5,
+      "sourceStep": 7,
+      "wait": "原第5欄淡紫20／25整組和獨立淡紫20退場，有空格出原第4欄黑25。",
+      "detail": "原第5欄淡紫20／25整組和獨立淡紫20退場，有空格出原第4欄黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 25.5,
+      "sourceStep": 8,
+      "wait": "原第1欄第一張淡紫20退場，有空格出原第2欄鮮橘30。",
+      "detail": "原第1欄第一張淡紫20退場，有空格出原第2欄鮮橘30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 10
+        },
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 25.75,
+      "sourceStep": 9,
+      "wait": "另有兩格，點原第2欄淡紫10，連原第1欄第二張淡紫20跨欄進場；不是原第1欄前一張20。",
+      "detail": "另有兩格，點原第2欄淡紫10，連原第1欄第二張淡紫20跨欄進場；不是原第1欄前一張20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#C16650",
+          "name": "紅棕",
+          "count": 5
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.12,
+      "sourceStep": 10,
+      "wait": "第五格可用，出原第1欄紅棕5；它會長留5，之後可剩1，不能要求立即清空。",
+      "detail": "第五格可用，出原第1欄紅棕5；它會長留5，之後可剩1，不能要求立即清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 33.25,
+      "sourceStep": 11,
+      "wait": "淡紫10／20連動整組退場，有空格接原第1欄黑10。",
+      "detail": "淡紫10／20連動整組退場，有空格接原第1欄黑10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 38.5,
+      "sourceStep": 12,
+      "wait": "黑10退場，有空格出原第2欄鮮橘35；後方琥珀棕30與鮮橘不同色，先保留。",
+      "detail": "黑10退場，有空格出原第2欄鮮橘35；後方琥珀棕30與鮮橘不同色，先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 45.88,
+      "sourceStep": 13,
+      "wait": "原第4欄黑25退場，有空格接該欄黑10。",
+      "detail": "原第4欄黑25退場，有空格接該欄黑10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 64.62,
+      "sourceStep": 14,
+      "wait": "黑10及較早鮮橘30退場，有空格出原第1欄第一張膚桃15；紅棕5可仍不動。",
+      "detail": "黑10及較早鮮橘30退場，有空格出原第1欄第一張膚桃15；紅棕5可仍不動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 15
+        },
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 65.25,
+      "sourceStep": 15,
+      "wait": "鮮橘35退場且有兩格後，點原第1欄淡紫15，連同欄淡紫30；零數半邊仍佔格。",
+      "detail": "鮮橘35退場且有兩格後，點原第1欄淡紫15，連同欄淡紫30；零數半邊仍佔格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 10
+        },
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 74.75,
+      "sourceStep": 16,
+      "wait": "淡紫15／30整組退場，立即接原第1欄下一組淡紫10／25；兩組顏色和格位相同，數字重回10與25代表新牌，不能漏記。",
+      "detail": "淡紫15／30整組退場，立即接原第1欄下一組淡紫10／25；兩組顏色和格位相同，數字重回10與25代表新牌，不能漏記。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 79.25,
+      "sourceStep": 17,
+      "wait": "原第1欄第一張膚桃15退場，有空格出同欄第二張膚桃15。",
+      "detail": "原第1欄第一張膚桃15退場，有空格出同欄第二張膚桃15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 79.62,
+      "sourceStep": 18,
+      "wait": "第五格可用，迅速接原第1欄黑25；兩張沒有管線。",
+      "detail": "第五格可用，迅速接原第1欄黑25；兩張沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#D67C29",
+          "name": "琥珀棕",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 84,
+      "sourceStep": 19,
+      "wait": "淡紫10／25整組退場，有空格出原第2欄琥珀棕30；與鮮橘35不同色。",
+      "detail": "淡紫10／25整組退場，有空格出原第2欄琥珀棕30；與鮮橘35不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 85.5,
+      "sourceStep": 20,
+      "wait": "另有空格出原第1欄第三張膚桃15；同欄三張15都要分別點出。",
+      "detail": "另有空格出原第1欄第三張膚桃15；同欄三張15都要分別點出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 88.38,
+      "sourceStep": 21,
+      "wait": "第二張膚桃15退場，有空格接原第1欄最後黑10；此欄用盡，剩原2、3、4、5欄置中。",
+      "detail": "第二張膚桃15退場，有空格接原第1欄最後黑10；此欄用盡，剩原2、3、4、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 90.38,
+      "sourceStep": 22,
+      "wait": "原第1欄黑25退場，有空格出原第4欄鮮橘20。",
+      "detail": "原第1欄黑25退場，有空格出原第4欄鮮橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 94.5,
+      "sourceStep": 23,
+      "wait": "黑10退場，有空格接原第4欄膚桃25；原第1欄最後膚桃15可剩1。",
+      "detail": "黑10退場，有空格接原第4欄膚桃25；原第1欄最後膚桃15可剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 95.12,
+      "sourceStep": 24,
+      "wait": "另有空格接原第4欄黑35；與膚桃25分兩次點。",
+      "detail": "另有空格接原第4欄黑35；與膚桃25分兩次點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#D67C29",
+          "name": "琥珀棕",
+          "count": 31
+        }
+      ],
+      "linked": false,
+      "videoTime": 99.75,
+      "sourceStep": 25,
+      "wait": "原第2欄琥珀棕30退場，有空格出原第3欄琥珀棕31；初始31，不是30。",
+      "detail": "原第2欄琥珀棕30退場，有空格出原第3欄琥珀棕31；初始31，不是30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#BF6C73",
+          "name": "暗酒紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 109.12,
+      "sourceStep": 26,
+      "wait": "長留紅棕5終於退場，有空格出原第2欄暗酒紅35；與黑35不同色。",
+      "detail": "長留紅棕5終於退場，有空格出原第2欄暗酒紅35；與黑35不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 110.62,
+      "sourceStep": 27,
+      "wait": "第五格可用，接原第2欄黑15。",
+      "detail": "第五格可用，接原第2欄黑15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 112.25,
+      "sourceStep": 28,
+      "wait": "原第1欄第三張膚桃15退場，有空格接原第2欄膚桃25；不是原第4欄膚桃25餘數。",
+      "detail": "原第1欄第三張膚桃15退場，有空格接原第2欄膚桃25；不是原第4欄膚桃25餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 114,
+      "sourceStep": 29,
+      "wait": "原第4欄鮮橘20退場，有空格接同欄鮮橘10。",
+      "detail": "原第4欄鮮橘20退場，有空格接同欄鮮橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 122.62,
+      "sourceStep": 30,
+      "wait": "暗酒紅35退場，有空格出原第5欄膚桃20；這張在前段淡紫20單牌後一直保留。",
+      "detail": "暗酒紅35退場，有空格出原第5欄膚桃20；這張在前段淡紫20單牌後一直保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 123.38,
+      "sourceStep": 31,
+      "wait": "原第4欄黑35退場，有空格接原第5欄第一張淡紫35。",
+      "detail": "原第4欄黑35退場，有空格接原第5欄第一張淡紫35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 132.12,
+      "sourceStep": 32,
+      "wait": "原第2欄膚桃25退場，有空格出原第3欄膚桃40；翻出白4後先保留，藍色圓形3是牌堆標記。",
+      "detail": "原第2欄膚桃25退場，有空格出原第3欄膚桃40；翻出白4後先保留，藍色圓形3是牌堆標記。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#D67C29",
+          "name": "琥珀棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 138.25,
+      "sourceStep": 33,
+      "wait": "原第5欄膚桃20退場，有空格接同欄琥珀棕20；它之後會長留7。",
+      "detail": "原第5欄膚桃20退場，有空格接同欄琥珀棕20；它之後會長留7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#BF6C73",
+          "name": "暗酒紅",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 140.38,
+      "sourceStep": 34,
+      "wait": "原第5欄第一張淡紫35退場，有空格出原第4欄暗酒紅21；與先前原第2欄酒紅35不同張。",
+      "detail": "原第5欄第一張淡紫35退場，有空格出原第4欄暗酒紅21；與先前原第2欄酒紅35不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C14",
+          "hex": "#FFDCBE",
+          "name": "淺奶桃",
+          "count": 14
+        }
+      ],
+      "linked": false,
+      "videoTime": 142.75,
+      "sourceStep": 35,
+      "wait": "第四格可用，接原第4欄淺奶桃14；比膚桃更淺，不能合成同色。",
+      "detail": "第四格可用，接原第4欄淺奶桃14；比膚桃更淺，不能合成同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.25,
+      "sourceStep": 36,
+      "wait": "膚桃40退場，有空格出原第5欄膚桃15；琥珀棕20可仍剩7。",
+      "detail": "膚桃40退場，有空格出原第5欄膚桃15；琥珀棕20可仍剩7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.62,
+      "sourceStep": 37,
+      "wait": "暗酒紅21退場，有空格接原第5欄黑10。",
+      "detail": "暗酒紅21退場，有空格接原第5欄黑10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 10
+        },
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 153,
+      "sourceStep": 38,
+      "wait": "淺奶桃14退場且有兩格後，點原第4欄淡紫10，連原第5欄淡紫20跨欄進場；不能拆成兩次獨立牌。",
+      "detail": "淺奶桃14退場且有兩格後，點原第4欄淡紫10，連原第5欄淡紫20跨欄進場；不能拆成兩次獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 158.25,
+      "sourceStep": 39,
+      "wait": "原第5欄膚桃15退場，有空格出原第4欄膚桃15；不是前一張15的餘數。",
+      "detail": "原第5欄膚桃15退場，有空格出原第4欄膚桃15；不是前一張15的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 159,
+      "sourceStep": 40,
+      "wait": "原第5欄黑10退場，有空格接該欄鮮橘30。",
+      "detail": "原第5欄黑10退場，有空格接該欄鮮橘30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 159.12,
+      "sourceStep": 41,
+      "wait": "淡紫10／20連動整組退場，有空格接原第5欄最後淡紫35；此欄用盡，剩原2、3、4欄置中。",
+      "detail": "淡紫10／20連動整組退場，有空格接原第5欄最後淡紫35；此欄用盡，剩原2、3、4欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 161.5,
+      "sourceStep": 42,
+      "wait": "第五格可用，出原第4欄黑10；鮮橘30、淡紫35及膚桃15仍可有餘數。",
+      "detail": "第五格可用，出原第4欄黑10；鮮橘30、淡紫35及膚桃15仍可有餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 164.62,
+      "sourceStep": 43,
+      "wait": "膚桃15退場，有空格接原第4欄最後淡紫10；此欄用盡，剩原2、3欄置中。",
+      "detail": "膚桃15退場，有空格接原第4欄最後淡紫10；此欄用盡，剩原2、3欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C11",
+          "hex": "#EEF0F4",
+          "name": "白灰",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 168,
+      "sourceStep": 44,
+      "wait": "淡紫10退場，有空格出原第3欄白4；它會長留4，不能誤讀成新的白牌。",
+      "detail": "淡紫10退場，有空格出原第3欄白4；它會長留4，不能誤讀成新的白牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#BF6C73",
+          "name": "暗酒紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 170.25,
+      "sourceStep": 45,
+      "wait": "第五格可用，接原第3欄暗酒紅15；後方鮮橘10先保留。",
+      "detail": "第五格可用，接原第3欄暗酒紅15；後方鮮橘10先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFA94A",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 182.12,
+      "sourceStep": 46,
+      "wait": "原第5欄鮮橘30退場，有空格出原第3欄鮮橘10；琥珀棕20可仍剩1。",
+      "detail": "原第5欄鮮橘30退場，有空格出原第3欄鮮橘10；琥珀棕20可仍剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#BF6C73",
+          "name": "暗酒紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 182.75,
+      "sourceStep": 47,
+      "wait": "長留琥珀棕20退場，有空格接原第3欄暗酒紅25；與前張酒紅15不同張。",
+      "detail": "長留琥珀棕20退場，有空格接原第3欄暗酒紅25；與前張酒紅15不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 35
+        },
+        {
+          "column": 3,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 32
+        }
+      ],
+      "linked": true,
+      "videoTime": 183.25,
+      "sourceStep": 48,
+      "wait": "淡紫35與酒紅15均退場，空出兩格後，點原第2欄黑35，連原第3欄黑32跨欄；數字不同不能合併成兩張35。",
+      "detail": "淡紫35與酒紅15均退場，空出兩格後，點原第2欄黑35，連原第3欄黑32跨欄；數字不同不能合併成兩張35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 194.5,
+      "sourceStep": 49,
+      "wait": "黑35／32整組退場，有空格出原第3欄黑30；白4和酒紅25仍可長留。",
+      "detail": "黑35／32整組退場，有空格出原第3欄黑30；白4和酒紅25仍可長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 195.5,
+      "sourceStep": 50,
+      "wait": "第五格可用，出原第2欄膚桃25。",
+      "detail": "第五格可用，出原第2欄膚桃25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 201.88,
+      "sourceStep": 51,
+      "wait": "原第3欄鮮橘10退場，有空格接原第2欄膚桃20；和前一步膚桃25分開點。",
+      "detail": "原第3欄鮮橘10退場，有空格接原第2欄膚桃20；和前一步膚桃25分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C7C1FE",
+          "name": "淡紫",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 204.25,
+      "sourceStep": 52,
+      "wait": "長留白4退場，有空格接原第2欄最後淡紫32；此欄用盡，只剩原第3欄居中。",
+      "detail": "長留白4退場，有空格接原第2欄最後淡紫32；此欄用盡，只剩原第3欄居中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#EE9972",
+          "name": "膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 204.62,
+      "sourceStep": 53,
+      "wait": "原第2欄膚桃25退場，有空格接原第3欄膚桃20；不是原第2欄同數字20。",
+      "detail": "原第2欄膚桃25退場，有空格接原第3欄膚桃20；不是原第2欄同數字20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C8",
+          "hex": "#534956",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 206,
+      "sourceStep": 54,
+      "wait": "黑30退場，有空格接原第3欄最後黑10；等暗酒紅25、兩張膚桃20、淡紫32與黑10全部退場，確認方格全清。",
+      "detail": "黑30退場，有空格接原第3欄最後黑10；等暗酒紅25、兩張膚桃20、淡紫32與黑10全部退場，確認方格全清。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1159,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "name_zh": "琥珀棕",
+        "rgb": [
+          214,
+          124,
+          41
+        ],
+        "hex": "#D67C29",
+        "lab": [
+          60.528564453125,
+          29.171875,
+          56.796875
+        ],
+        "calibration": {
+          "video_time_s": 100,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "鮮橘",
+        "rgb": [
+          255,
+          169,
+          74
+        ],
+        "hex": "#FFA94A",
+        "lab": [
+          76.116943359375,
+          23.6875,
+          60.046875
+        ],
+        "calibration": {
+          "video_time_s": 40,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "膚桃",
+        "rgb": [
+          238,
+          153,
+          114
+        ],
+        "hex": "#EE9972",
+        "lab": [
+          70.9228515625,
+          27.671875,
+          33.765625
+        ],
+        "calibration": {
+          "video_time_s": 95,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "淡紫",
+        "rgb": [
+          199,
+          193,
+          254
+        ],
+        "hex": "#C7C1FE",
+        "lab": [
+          80.3466796875,
+          14.5625,
+          -29.34375
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "黑灰",
+        "rgb": [
+          83,
+          73,
+          86
+        ],
+        "hex": "#534956",
+        "lab": [
+          32.31201171875,
+          6.953125,
+          -6.109375
+        ],
+        "calibration": {
+          "video_time_s": 25,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "暗酒紅",
+        "rgb": [
+          191,
+          108,
+          115
+        ],
+        "hex": "#BF6C73",
+        "lab": [
+          54.99267578125,
+          33.765625,
+          10.765625
+        ],
+        "calibration": {
+          "video_time_s": 145,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "紅棕",
+        "rgb": [
+          193,
+          102,
+          80
+        ],
+        "hex": "#C16650",
+        "lab": [
+          53.289794921875,
+          34.34375,
+          28.75
+        ],
+        "calibration": {
+          "video_time_s": 50,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "白灰",
+        "rgb": [
+          238,
+          240,
+          244
+        ],
+        "hex": "#EEF0F4",
+        "lab": [
+          94.598388671875,
+          0.0625,
+          -2.140625
+        ],
+        "calibration": {
+          "video_time_s": 190,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C14",
+        "name_zh": "淺奶桃",
+        "rgb": [
+          255,
+          220,
+          190
+        ],
+        "hex": "#FFDCBE",
+        "lab": [
+          89.84375,
+          7.875,
+          19.234375
+        ],
+        "calibration": {
+          "video_time_s": 145,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 3.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 15,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 15,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "先點原第3欄淡紫15，連同欄另一張淡紫15；兩張同數字是一組直向管線。",
+        "simple_wait": "先點原第3欄淡紫15，連同欄另一張淡紫15；兩張同數字是一組直向管線。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 8.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C8",
+            "initial_count": 25,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "淡紫15／15整組退場，出原第5欄黑25。",
+        "simple_wait": "淡紫15／15整組退場，出原第5欄黑25。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 8.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 8.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "另有兩格，迅速點原第5欄淡紫20，連同欄淡紫25；和黑25分開點。",
+        "simple_wait": "另有兩格，迅速點原第5欄淡紫20，連同欄淡紫25；和黑25分開點。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 8.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 11.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "第四格可用，接原第5欄另一張獨立淡紫20；不是前一步連動裡的20，翻出膚桃20後先保留。",
+        "simple_wait": "第四格可用，接原第5欄另一張獨立淡紫20；不是前一步連動裡的20，翻出膚桃20後先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 14.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "第五格可用，出原第2欄鮮橘20。",
+        "simple_wait": "第五格可用，出原第2欄鮮橘20。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 17.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "黑25退場，有空格出原第1欄第一張淡紫20；後方另一張20連原第2欄深處淡紫10，暫留。",
+        "simple_wait": "黑25退場，有空格出原第1欄第一張淡紫20；後方另一張20連原第2欄深處淡紫10，暫留。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 17.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 22.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 25,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "原第5欄淡紫20／25整組和獨立淡紫20退場，有空格出原第4欄黑25。",
+        "simple_wait": "原第5欄淡紫20／25整組和獨立淡紫20退場，有空格出原第4欄黑25。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 25.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "原第1欄第一張淡紫20退場，有空格出原第2欄鮮橘30。",
+        "simple_wait": "原第1欄第一張淡紫20退場，有空格出原第2欄鮮橘30。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 25.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 25.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "另有兩格，點原第2欄淡紫10，連原第1欄第二張淡紫20跨欄進場；不是原第1欄前一張20。",
+        "simple_wait": "另有兩格，點原第2欄淡紫10，連原第1欄第二張淡紫20跨欄進場；不是原第1欄前一張20。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 25.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 31.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 5,
+            "palette_hex": "#C16650",
+            "hex": "#C16650",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "第五格可用，出原第1欄紅棕5；它會長留5，之後可剩1，不能要求立即清空。",
+        "simple_wait": "第五格可用，出原第1欄紅棕5；它會長留5，之後可剩1，不能要求立即清空。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 33.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "淡紫10／20連動整組退場，有空格接原第1欄黑10。",
+        "simple_wait": "淡紫10／20連動整組退場，有空格接原第1欄黑10。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 33.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 38.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "黑10退場，有空格出原第2欄鮮橘35；後方琥珀棕30與鮮橘不同色，先保留。",
+        "simple_wait": "黑10退場，有空格出原第2欄鮮橘35；後方琥珀棕30與鮮橘不同色，先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 38.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 45.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "原第4欄黑25退場，有空格接該欄黑10。",
+        "simple_wait": "原第4欄黑25退場，有空格接該欄黑10。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 46.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 31
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 64.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "黑10及較早鮮橘30退場，有空格出原第1欄第一張膚桃15；紅棕5可仍不動。",
+        "simple_wait": "黑10及較早鮮橘30退場，有空格出原第1欄第一張膚桃15；紅棕5可仍不動。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 64.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 65.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 15,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "鮮橘35退場且有兩格後，點原第1欄淡紫15，連同欄淡紫30；零數半邊仍佔格。",
+        "simple_wait": "鮮橘35退場且有兩格後，點原第1欄淡紫15，連同欄淡紫30；零數半邊仍佔格。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 65.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 74.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "淡紫15／30整組退場，立即接原第1欄下一組淡紫10／25；兩組顏色和格位相同，數字重回10與25代表新牌，不能漏記。",
+        "simple_wait": "淡紫15／30整組退場，立即接原第1欄下一組淡紫10／25；兩組顏色和格位相同，數字重回10與25代表新牌，不能漏記。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 74.5,
+          "slots": [],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        },
+        "five_slots_checkpoint": {
+          "t": 75,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C4",
+              "count": 5,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C10",
+              "count": 5,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C5",
+              "count": 9,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C5",
+              "count": 24,
+              "occupied": true
+            }
+          ],
+          "linked_slots": [
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 79.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "原第1欄第一張膚桃15退場，有空格出同欄第二張膚桃15。",
+        "simple_wait": "原第1欄第一張膚桃15退場，有空格出同欄第二張膚桃15。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 79.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 79.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 25,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "第五格可用，迅速接原第1欄黑25；兩張沒有管線。",
+        "simple_wait": "第五格可用，迅速接原第1欄黑25；兩張沒有管線。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 79.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 84,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#D67C29",
+            "hex": "#D67C29",
+            "color_name_zh": "琥珀棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "淡紫10／25整組退場，有空格出原第2欄琥珀棕30；與鮮橘35不同色。",
+        "simple_wait": "淡紫10／25整組退場，有空格出原第2欄琥珀棕30；與鮮橘35不同色。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 84.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 85.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "另有空格出原第1欄第三張膚桃15；同欄三張15都要分別點出。",
+        "simple_wait": "另有空格出原第1欄第三張膚桃15；同欄三張15都要分別點出。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 85.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 88.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "第二張膚桃15退場，有空格接原第1欄最後黑10；此欄用盡，剩原2、3、4、5欄置中。",
+        "simple_wait": "第二張膚桃15退場，有空格接原第1欄最後黑10；此欄用盡，剩原2、3、4、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 88.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 90.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "原第1欄黑25退場，有空格出原第4欄鮮橘20。",
+        "simple_wait": "原第1欄黑25退場，有空格出原第4欄鮮橘20。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 90.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 94.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "黑10退場，有空格接原第4欄膚桃25；原第1欄最後膚桃15可剩1。",
+        "simple_wait": "黑10退場，有空格接原第4欄膚桃25；原第1欄最後膚桃15可剩1。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 95.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 35,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "另有空格接原第4欄黑35；與膚桃25分兩次點。",
+        "simple_wait": "另有空格接原第4欄黑35；與膚桃25分兩次點。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 95.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 99.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 31,
+            "palette_hex": "#D67C29",
+            "hex": "#D67C29",
+            "color_name_zh": "琥珀棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "原第2欄琥珀棕30退場，有空格出原第3欄琥珀棕31；初始31，不是30。",
+        "simple_wait": "原第2欄琥珀棕30退場，有空格出原第3欄琥珀棕31；初始31，不是30。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 99.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 31
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 109.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 35,
+            "palette_hex": "#BF6C73",
+            "hex": "#BF6C73",
+            "color_name_zh": "暗酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "長留紅棕5終於退場，有空格出原第2欄暗酒紅35；與黑35不同色。",
+        "simple_wait": "長留紅棕5終於退場，有空格出原第2欄暗酒紅35；與黑35不同色。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 109.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 110.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 15,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "第五格可用，接原第2欄黑15。",
+        "simple_wait": "第五格可用，接原第2欄黑15。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 110.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 112.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "原第1欄第三張膚桃15退場，有空格接原第2欄膚桃25；不是原第4欄膚桃25餘數。",
+        "simple_wait": "原第1欄第三張膚桃15退場，有空格接原第2欄膚桃25；不是原第4欄膚桃25餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 112.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 114,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "原第4欄鮮橘20退場，有空格接同欄鮮橘10。",
+        "simple_wait": "原第4欄鮮橘20退場，有空格接同欄鮮橘10。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 114.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 122.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "暗酒紅35退場，有空格出原第5欄膚桃20；這張在前段淡紫20單牌後一直保留。",
+        "simple_wait": "暗酒紅35退場，有空格出原第5欄膚桃20；這張在前段淡紫20單牌後一直保留。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 122.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 123.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "原第4欄黑35退場，有空格接原第5欄第一張淡紫35。",
+        "simple_wait": "原第4欄黑35退場，有空格接原第5欄第一張淡紫35。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 123.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 132.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "原第2欄膚桃25退場，有空格出原第3欄膚桃40；翻出白4後先保留，藍色圓形3是牌堆標記。",
+        "simple_wait": "原第2欄膚桃25退場，有空格出原第3欄膚桃40；翻出白4後先保留，藍色圓形3是牌堆標記。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 138.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#D67C29",
+            "hex": "#D67C29",
+            "color_name_zh": "琥珀棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原第5欄膚桃20退場，有空格接同欄琥珀棕20；它之後會長留7。",
+        "simple_wait": "原第5欄膚桃20退場，有空格接同欄琥珀棕20；它之後會長留7。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 138.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 140.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 21,
+            "palette_hex": "#BF6C73",
+            "hex": "#BF6C73",
+            "color_name_zh": "暗酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "原第5欄第一張淡紫35退場，有空格出原第4欄暗酒紅21；與先前原第2欄酒紅35不同張。",
+        "simple_wait": "原第5欄第一張淡紫35退場，有空格出原第4欄暗酒紅21；與先前原第2欄酒紅35不同張。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 140.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 142.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C14",
+            "initial_count": 14,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淺奶桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "第四格可用，接原第4欄淺奶桃14；比膚桃更淺，不能合成同色。",
+        "simple_wait": "第四格可用，接原第4欄淺奶桃14；比膚桃更淺，不能合成同色。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 142.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 152.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "膚桃40退場，有空格出原第5欄膚桃15；琥珀棕20可仍剩7。",
+        "simple_wait": "膚桃40退場，有空格出原第5欄膚桃15；琥珀棕20可仍剩7。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 152.0,
+          "slots": [],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 152.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "暗酒紅21退場，有空格接原第5欄黑10。",
+        "simple_wait": "暗酒紅21退場，有空格接原第5欄黑10。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 152.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 153,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "淺奶桃14退場且有兩格後，點原第4欄淡紫10，連原第5欄淡紫20跨欄進場；不能拆成兩次獨立牌。",
+        "simple_wait": "淺奶桃14退場且有兩格後，點原第4欄淡紫10，連原第5欄淡紫20跨欄進場；不能拆成兩次獨立牌。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 153.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 158.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "原第5欄膚桃15退場，有空格出原第4欄膚桃15；不是前一張15的餘數。",
+        "simple_wait": "原第5欄膚桃15退場，有空格出原第4欄膚桃15；不是前一張15的餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 158.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 159,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "原第5欄黑10退場，有空格接該欄鮮橘30。",
+        "simple_wait": "原第5欄黑10退場，有空格接該欄鮮橘30。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 159.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 159.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "淡紫10／20連動整組退場，有空格接原第5欄最後淡紫35；此欄用盡，剩原2、3、4欄置中。",
+        "simple_wait": "淡紫10／20連動整組退場，有空格接原第5欄最後淡紫35；此欄用盡，剩原2、3、4欄置中。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 159.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 161.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "第五格可用，出原第4欄黑10；鮮橘30、淡紫35及膚桃15仍可有餘數。",
+        "simple_wait": "第五格可用，出原第4欄黑10；鮮橘30、淡紫35及膚桃15仍可有餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 161.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 21
+            },
+            {
+              "slot": 4,
+              "n": 31
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 164.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "膚桃15退場，有空格接原第4欄最後淡紫10；此欄用盡，剩原2、3欄置中。",
+        "simple_wait": "膚桃15退場，有空格接原第4欄最後淡紫10；此欄用盡，剩原2、3欄置中。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 164.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 168,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C11",
+            "initial_count": 4,
+            "palette_hex": "#EEF0F4",
+            "hex": "#EEF0F4",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "淡紫10退場，有空格出原第3欄白4；它會長留4，不能誤讀成新的白牌。",
+        "simple_wait": "淡紫10退場，有空格出原第3欄白4；它會長留4，不能誤讀成新的白牌。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 168.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 170.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 15,
+            "palette_hex": "#BF6C73",
+            "hex": "#BF6C73",
+            "color_name_zh": "暗酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "第五格可用，接原第3欄暗酒紅15；後方鮮橘10先保留。",
+        "simple_wait": "第五格可用，接原第3欄暗酒紅15；後方鮮橘10先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 170.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 182.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FFA94A",
+            "hex": "#FFA94A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "原第5欄鮮橘30退場，有空格出原第3欄鮮橘10；琥珀棕20可仍剩1。",
+        "simple_wait": "原第5欄鮮橘30退場，有空格出原第3欄鮮橘10；琥珀棕20可仍剩1。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 182.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 182.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#BF6C73",
+            "hex": "#BF6C73",
+            "color_name_zh": "暗酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "長留琥珀棕20退場，有空格接原第3欄暗酒紅25；與前張酒紅15不同張。",
+        "simple_wait": "長留琥珀棕20退場，有空格接原第3欄暗酒紅25；與前張酒紅15不同張。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 182.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 8
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 183.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 35,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C8",
+            "initial_count": 32,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "淡紫35與酒紅15均退場，空出兩格後，點原第2欄黑35，連原第3欄黑32跨欄；數字不同不能合併成兩張35。",
+        "simple_wait": "淡紫35與酒紅15均退場，空出兩格後，點原第2欄黑35，連原第3欄黑32跨欄；數字不同不能合併成兩張35。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 183.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 32
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 194.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C8",
+            "initial_count": 30,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "黑35／32整組退場，有空格出原第3欄黑30；白4和酒紅25仍可長留。",
+        "simple_wait": "黑35／32整組退場，有空格出原第3欄黑30；白4和酒紅25仍可長留。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 194.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 195.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "第五格可用，出原第2欄膚桃25。",
+        "simple_wait": "第五格可用，出原第2欄膚桃25。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 195.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 26
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 201.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "原第3欄鮮橘10退場，有空格接原第2欄膚桃20；和前一步膚桃25分開點。",
+        "simple_wait": "原第3欄鮮橘10退場，有空格接原第2欄膚桃20；和前一步膚桃25分開點。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 202.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 204.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 32,
+            "palette_hex": "#C7C1FE",
+            "hex": "#C7C1FE",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "長留白4退場，有空格接原第2欄最後淡紫32；此欄用盡，只剩原第3欄居中。",
+        "simple_wait": "長留白4退場，有空格接原第2欄最後淡紫32；此欄用盡，只剩原第3欄居中。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 204.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 204.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "原第2欄膚桃25退場，有空格接原第3欄膚桃20；不是原第2欄同數字20。",
+        "simple_wait": "原第2欄膚桃25退場，有空格接原第3欄膚桃20；不是原第2欄同數字20。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 204.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 206,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#534956",
+            "hex": "#534956",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "黑30退場，有空格接原第3欄最後黑10；等暗酒紅25、兩張膚桃20、淡紫32與黑10全部退場，確認方格全清。",
+        "simple_wait": "黑30退場，有空格接原第3欄最後黑10；等暗酒紅25、兩張膚桃20、淡紫32與黑10全部退場，確認方格全清。",
+        "source_speed": 1,
+        "verification": "Manual review of14 event sheets and focused same-color replacement/early singles/white4 frames.61 cards across54 clicks with seven visible pipes. C1 lavender15/30 followed by NEW10/25 in same slots verified at65–78; C5 linked20/25 followed by single lavender20, not peach20, confirmed. Three C1peach15 singles, amber/orange, palepeach/peach, brown5/wine colors and original-column recentering distinguished. Long brown5, amber20 and white4 holds retained. Gray2x0–205, green only after last card leaves front206, final board residual213 and clear/logo217 confirmed. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 206.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      }
+    ],
+    "click_count": 54,
+    "card_count": 61,
+    "linked_clicks": 7,
+    "initial_count_sum": 1254,
+    "source_url": "https://www.youtube.com/watch?v=QyexMWAhYd0",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-28T11:26:04+08:00",
+    "verified_candidates": 9,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 5,
+    "board_description": "淡紫背景的橘色寄居蟹，大黑眼睛、橘色腳爪與右後方棕桃色螺殼。初始淡紫20、鮮橘20、淡紫15、黑25、黑25；有同欄／跨欄管線和藍色牌堆計數，無問號。",
+    "source_ending": "212.88秒五格全空；213秒方格中央仍有膚桃殘留，217秒方格全清並出現COLONY FLOW完成字樣，未見完整Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對9支精確關卡候選實際發布日期，選核對範圍內最新影片。",
+      "54次點擊、61張牌、7組雙牌連動；原第1～5欄13、12、12、12、12張，初始數字總和1254。",
+      "原第1欄淡紫15／30之後，還有淡紫10／25連動；兩組進相同中間格、色彩不變，必須以數字重新跳到10／25及前排移動確認新點擊。",
+      "七組管線為原3淡紫15／15、原5淡紫20／25、原2淡紫10／原1淡紫20、原1淡紫15／30、原1淡紫10／25、原4淡紫10／原5淡紫20、原2黑35／原3黑32。只有實體管線才合併。",
+      "原第5欄淡紫20／25連動後還有一張獨立淡紫20，選出後才露出膚桃20；不能把第三張淡紫20當成膚桃牌或舊連動餘數。",
+      "原第1欄有三張獨立膚桃15；原第5欄有兩張不同時段的淡紫35。快速黑25、黑10與其他獨立牌均分開記錄。",
+      "紅棕5長留5再1、琥珀棕20長留7再1、白4長留4再1；保留餘數利用其他空格繼續，不能要求三張都先清空。連動半邊歸零仍佔格。",
+      "藍色圓形5、4、3等為牌堆標記；實際原第3欄白4、琥珀棕31及黑32以正面數字和新進中間格核對，不把牌堆計數當卡。",
+      "原第1欄先用盡，再原第5欄、第4欄、第2欄，最後原第3欄；保留原欄身分並隨重新置中更新操作位置。",
+      "鮮橘與琥珀棕、膚桃與淺奶桃、紅棕與暗酒紅分開校準；原片576×1280正規化884×1964。時間為進格附近或檢查點估計，不可按固定秒差盲點。",
+      "逐秒核對0～205秒倍速按鈕為灰色；最後黑10離開牌列後206秒轉綠，符合所有牌出完自動2x，保留即可，不主動點擊倍速。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 6,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 20
+        },
+        {
+          "step": 9,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 20
+        },
+        {
+          "step": 10,
+          "color_id": "C10",
+          "hex": "#C16650",
+          "initial_count": 5
+        },
+        {
+          "step": 11,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 10
+        },
+        {
+          "step": 14,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 15
+        },
+        {
+          "step": 15,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 15
+        },
+        {
+          "step": 15,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 30
+        },
+        {
+          "step": 16,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 10
+        },
+        {
+          "step": 16,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 25
+        },
+        {
+          "step": 17,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 15
+        },
+        {
+          "step": 18,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 25
+        },
+        {
+          "step": 20,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 15
+        },
+        {
+          "step": 21,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 10
+        }
+      ],
+      "C2": [
+        {
+          "step": 5,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 20
+        },
+        {
+          "step": 8,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 30
+        },
+        {
+          "step": 9,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 10
+        },
+        {
+          "step": 12,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 35
+        },
+        {
+          "step": 19,
+          "color_id": "C1",
+          "hex": "#D67C29",
+          "initial_count": 30
+        },
+        {
+          "step": 26,
+          "color_id": "C9",
+          "hex": "#BF6C73",
+          "initial_count": 35
+        },
+        {
+          "step": 27,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 15
+        },
+        {
+          "step": 28,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 48,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 35
+        },
+        {
+          "step": 50,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 51,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 20
+        },
+        {
+          "step": 52,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 32
+        }
+      ],
+      "C3": [
+        {
+          "step": 1,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 15
+        },
+        {
+          "step": 1,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 15
+        },
+        {
+          "step": 25,
+          "color_id": "C1",
+          "hex": "#D67C29",
+          "initial_count": 31
+        },
+        {
+          "step": 32,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 40
+        },
+        {
+          "step": 44,
+          "color_id": "C11",
+          "hex": "#EEF0F4",
+          "initial_count": 4
+        },
+        {
+          "step": 45,
+          "color_id": "C9",
+          "hex": "#BF6C73",
+          "initial_count": 15
+        },
+        {
+          "step": 46,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 10
+        },
+        {
+          "step": 47,
+          "color_id": "C9",
+          "hex": "#BF6C73",
+          "initial_count": 25
+        },
+        {
+          "step": 48,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 32
+        },
+        {
+          "step": 49,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 30
+        },
+        {
+          "step": 53,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 20
+        },
+        {
+          "step": 54,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 10
+        }
+      ],
+      "C4": [
+        {
+          "step": 7,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 25
+        },
+        {
+          "step": 13,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 10
+        },
+        {
+          "step": 22,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 20
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 24,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 35
+        },
+        {
+          "step": 29,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 10
+        },
+        {
+          "step": 34,
+          "color_id": "C9",
+          "hex": "#BF6C73",
+          "initial_count": 21
+        },
+        {
+          "step": 35,
+          "color_id": "C14",
+          "hex": "#FFDCBE",
+          "initial_count": 14
+        },
+        {
+          "step": 38,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 10
+        },
+        {
+          "step": 39,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 15
+        },
+        {
+          "step": 42,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 10
+        },
+        {
+          "step": 43,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 10
+        }
+      ],
+      "C5": [
+        {
+          "step": 2,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 25
+        },
+        {
+          "step": 3,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 20
+        },
+        {
+          "step": 3,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 25
+        },
+        {
+          "step": 4,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 20
+        },
+        {
+          "step": 30,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 20
+        },
+        {
+          "step": 31,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 35
+        },
+        {
+          "step": 33,
+          "color_id": "C1",
+          "hex": "#D67C29",
+          "initial_count": 20
+        },
+        {
+          "step": 36,
+          "color_id": "C4",
+          "hex": "#EE9972",
+          "initial_count": 15
+        },
+        {
+          "step": 37,
+          "color_id": "C8",
+          "hex": "#534956",
+          "initial_count": 10
+        },
+        {
+          "step": 38,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 20
+        },
+        {
+          "step": 40,
+          "color_id": "C3",
+          "hex": "#FFA94A",
+          "initial_count": 30
+        },
+        {
+          "step": 41,
+          "color_id": "C5",
+          "hex": "#C7C1FE",
+          "initial_count": 35
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        205
+      ],
+      "instructions": "Select cards at original speed. Gray through205; green206 appears only after last card leaves front, consistent with automatic2x. Do not toggle it.",
+      "automatic_2x_after_all_cards_observed": true,
+      "green_after_last_card_s": 206
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "front_face_roi_y": 1400,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C5",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C3",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C5",
+        "initial_count": 15
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C8",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C8",
+        "initial_count": 25
+      }
+    ],
+    "same_color_replacement_audit": {
+      "column": "C1",
+      "previous_pair_initial_counts": [
+        15,
+        30
+      ],
+      "next_pair_initial_counts": [
+        10,
+        25
+      ],
+      "next_pair_arrival_checkpoint_s": 74.75,
+      "evidence": "frames/audit-lavender-replacement.jpg",
+      "note": "Both pairs use the same lavender color and same middle slots; next pair is a new click."
+    },
+    "pile_markers": {
+      "present": true,
+      "instructions": "Blue round numerals count piles, not selectable cards. White4 in original C3 is a real white card verified after peach40 and on middle entry."
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-early.jpg",
+      "frames/audit-lavender-replacement.jpg",
+      "frames/audit-00.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/events-12.jpg",
+      "frames/events-13.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1159.jpg"
+}
