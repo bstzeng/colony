@@ -1,0 +1,3695 @@
+{
+  "level": 1132,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=rrADAkDIPlY",
+  "channel": "ZBB gamers",
+  "published": "2026-11-26T02:58:13+08:00",
+  "version": "1.0.91 - 7015539401",
+  "board": "磚紅背景上的黑袍骷髏角色，白色臉與紫色裝飾。前排原1黑19、原2玫瑰紅39、原3黑20、原4玫瑰紅20、原5黑25；原4紅20＋紅15垂直連動。",
+  "initialColumns": 5,
+  "clicks": 43,
+  "cards": 51,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅研究公開影片，未實測、未進遊戲、未用金幣、道具或廣告。核對11支精確候選的實際日期，所選是範圍內最新；尚未與手機牌面比對。",
+    "43次點擊、51張牌、8組雙牌連動，初始數字合計1140。原1有11張，其餘各10張；時間是約略入格或穩定檢查點，不能當成固定觸控延遲。",
+    "原1兩張相鄰玫瑰紅15在56.38及57.5秒分兩次出，之後64.38秒才是黑15；黑牌飛走動畫不代表又出了一張。",
+    "原1白15＋白36同欄連動，46.5秒出後先清掉大部分白色，剩餘數字長留到約105.75秒。白色C2與空格C0分開，連動零側仍佔格。",
+    "原5白20在79.62秒先出，直到約102.5秒退出；原4白20在103.12秒才出。兩張同色同數字卻不同欄，不可漏掉後張或合併。",
+    "原4亮紫19＋原5玫瑰紅15跨欄連動，103.38秒出；紅側先歸零、亮紫剩8長留到約163.5秒，整組退出前始終佔兩格。",
+    "原4玫瑰紅25＋原5玫瑰紅25跨欄連動；原5上面的黑35先獨立出，後面紅25才參與連動，不要把穿過牌列的管線接到前排黑35。",
+    "原5黑25、黑15、黑20在124.25～124.75秒連續三次出，沒有管線；同色沒改變仍是三張牌。",
+    "淡紫12 C6、亮紫19 C5、深紫39 C8、粉紫31 C9各有不同色票。原3粉紫31與原2淡紫12不同色，不能只按相近顏色合併。",
+    "原3白30在132.25秒出，約146.75秒退場；原2淡紫12在138.38秒出，最後剩1直到約180秒。可以保留淡紫1，依其他空位繼續。",
+    "原2深紫39＋原3紅35、原2紅15＋原3粉紫31都是跨欄連動。後期深紫與粉紫各剩1，而各自紅側歸零，仍各佔兩格；等粉紫組退場才安排下一段。",
+    "原1黑15出完後剩原2、3、4、5；原4最後紅20出完、原5紅25與紅15出完後，只剩原2和原3。原2黑20＋原3黑15為跨欄連動，出完後不要立即點下一張，先等五格清空。",
+    "最後原3紅25＋紅15是同欄連動；其後原2黑25、原3黑35、原2紅35分開點。等這五張退場，先原3紅20，再原2紅20、黑15、紅25；原3用盡後原2置中。",
+    "來源抽查0.1、20、50、80、100、130、160、180、200、206、207秒2x均灰色，未觀察手動開啟；208秒全牌出完後按鈕消失。原速選牌，最後自動加速可保留。",
+    "已核對13頁色彩事件、開局、六頁密集影格、一頁白20與紫色色差影格、四頁逐步關鍵影格及完整清空結尾；OCR只作數字／位置輔助，色號需於實機重新校準。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "n": 2288,
+      "calibration": {
+        "video_time_s": 0.1,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "空格"
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        193,
+        107,
+        108
+      ],
+      "hex": "#C16B6C",
+      "lab": [
+        54.888916015625,
+        34.28125,
+        14.734375
+      ],
+      "n": 1559,
+      "calibration": {
+        "video_time_s": 3,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "玫瑰紅"
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        237,
+        242,
+        243
+      ],
+      "hex": "#EDF2F3",
+      "lab": [
+        95.001220703125,
+        -1.453125,
+        -1.046875
+      ],
+      "n": 1412,
+      "calibration": {
+        "video_time_s": 80,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "白色"
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        254,
+        204,
+        154
+      ],
+      "hex": "#FECC9A",
+      "lab": [
+        85.2294921875,
+        11.375,
+        31.578125
+      ],
+      "n": 1134,
+      "name_zh": "背景"
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        83,
+        74,
+        91
+      ],
+      "hex": "#534A5B",
+      "lab": [
+        32.7880859375,
+        7.46875,
+        -8.5625
+      ],
+      "n": 998,
+      "calibration": {
+        "video_time_s": 22,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "黑色"
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        248,
+        136,
+        255
+      ],
+      "hex": "#F888FF",
+      "lab": [
+        72.686767578125,
+        59.109375,
+        -41.34375
+      ],
+      "n": 444,
+      "calibration": {
+        "video_time_s": 104,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "亮紫"
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        197,
+        193,
+        255
+      ],
+      "hex": "#C5C1FF",
+      "lab": [
+        80.230712890625,
+        14.203125,
+        -30.0625
+      ],
+      "n": 350,
+      "calibration": {
+        "video_time_s": 139,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "淡紫"
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        253,
+        189,
+        124
+      ],
+      "hex": "#FDBD7C",
+      "lab": [
+        81.04248046875,
+        15.59375,
+        41.75
+      ],
+      "n": 331,
+      "name_zh": "背景"
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        173,
+        59,
+        178
+      ],
+      "hex": "#AD3BB2",
+      "lab": [
+        45.892333984375,
+        60.984375,
+        -40.609375
+      ],
+      "n": 128,
+      "calibration": {
+        "video_time_s": 162,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "深紫"
+    },
+    {
+      "id": "C9",
+      "rgb": [
+        225,
+        142,
+        254
+      ],
+      "hex": "#E18EFE",
+      "lab": [
+        71.173095703125,
+        49.546875,
+        -43.359375
+      ],
+      "n": 112,
+      "calibration": {
+        "video_time_s": 166,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      },
+      "name_zh": "粉紫"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 20
+        },
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 1.25,
+      "sourceStep": 1,
+      "wait": "核對開局原4紅20＋紅15垂直管線，預留兩格後出。",
+      "detail": "核對開局原4紅20＋紅15垂直管線，預留兩格後出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 39
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.12,
+      "sourceStep": 2,
+      "wait": "原4紅色連動可繼續消耗，另出原2玫瑰紅39。",
+      "detail": "原4紅色連動可繼續消耗，另出原2玫瑰紅39。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 6.25,
+      "sourceStep": 3,
+      "wait": "確認最後兩格可用，先原5黑25；紅連動零側尚未退場仍佔兩格。",
+      "detail": "確認最後兩格可用，先原5黑25；紅連動零側尚未退場仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 6.38,
+      "sourceStep": 4,
+      "wait": "緊接另點原3黑20，與原5黑25沒有管線。",
+      "detail": "緊接另點原3黑20，與原5黑25沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 20.88,
+      "sourceStep": 5,
+      "wait": "等前三張紅牌與兩張黑牌全部退場，再出原3黑25。",
+      "detail": "等前三張紅牌與兩張黑牌全部退場，再出原3黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 19
+        }
+      ],
+      "linked": false,
+      "videoTime": 21.12,
+      "sourceStep": 6,
+      "wait": "另點原1黑19，兩張黑牌分兩次出。",
+      "detail": "另點原1黑19，兩張黑牌分兩次出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.75,
+      "sourceStep": 7,
+      "wait": "兩張黑牌仍在消耗，另出原1紅25。",
+      "detail": "兩張黑牌仍在消耗，另出原1紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 25.25,
+      "sourceStep": 8,
+      "wait": "另點原1黑25，同色快速接替仍是新牌。",
+      "detail": "另點原1黑25，同色快速接替仍是新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#EDF2F3",
+          "name": "白色",
+          "count": 15
+        },
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#EDF2F3",
+          "name": "白色",
+          "count": 36
+        }
+      ],
+      "linked": true,
+      "videoTime": 46.5,
+      "sourceStep": 9,
+      "wait": "等前段黑牌與紅25都退場，出原1白15＋白36連動；兩張白卡不是空格。",
+      "detail": "等前段黑牌與紅25都退場，出原1白15＋白36連動；兩張白卡不是空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 49.12,
+      "sourceStep": 10,
+      "wait": "白色連動可長留，另出原1紅20。",
+      "detail": "白色連動可長留，另出原1紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 50.25,
+      "sourceStep": 11,
+      "wait": "另點原1黑20；勿將白連動餘數當新牌。",
+      "detail": "另點原1黑20；勿將白連動餘數當新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 50.88,
+      "sourceStep": 12,
+      "wait": "確認剩一格後另點原1黑35，與黑20無管線。",
+      "detail": "確認剩一格後另點原1黑35，與黑20無管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 56.38,
+      "sourceStep": 13,
+      "wait": "等前張紅20退場，出原1第一張紅15；白色連動保留。",
+      "detail": "等前張紅20退場，出原1第一張紅15；白色連動保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 57.5,
+      "sourceStep": 14,
+      "wait": "等另一格真正釋出，出原1第二張紅15；不是同一張移位，也不是黑15。",
+      "detail": "等另一格真正釋出，出原1第二張紅15；不是同一張移位，也不是黑15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 64.38,
+      "sourceStep": 15,
+      "wait": "等兩張紅15退場，出原1最後黑15；原1用盡，剩四欄置中。",
+      "detail": "等兩張紅15退場，出原1最後黑15；原1用盡，剩四欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#EDF2F3",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 79.62,
+      "sourceStep": 16,
+      "wait": "等原1黑15退場，保留白15＋白36連動，出原5白20；原4白20暫不點。",
+      "detail": "等原1黑15退場，保留白15＋白36連動，出原5白20；原4白20暫不點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#EDF2F3",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 103.12,
+      "sourceStep": 17,
+      "wait": "等原5白20退場後，另出原4白20；兩張同色同數字不可合併。",
+      "detail": "等原5白20退場後，另出原4白20；兩張同色同數字不可合併。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#F888FF",
+          "name": "亮紫",
+          "count": 19
+        },
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 103.38,
+      "sourceStep": 18,
+      "wait": "確認原1白色連動佔兩格、原4白20佔一格，剩兩格後出原4亮紫19＋原5紅15。",
+      "detail": "確認原1白色連動佔兩格、原4白20佔一格，剩兩格後出原4亮紫19＋原5紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 105.88,
+      "sourceStep": 19,
+      "wait": "等原1白色連動整組退場，再出原5黑35；跨欄亮紫組可保留。",
+      "detail": "等原1白色連動整組退場，再出原5黑35；跨欄亮紫組可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 25
+        },
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 115.88,
+      "sourceStep": 20,
+      "wait": "等黑35退場，原4白20也已消失，預留兩格出原4紅25＋原5紅25。",
+      "detail": "等黑35退場，原4白20也已消失，預留兩格出原4紅25＋原5紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 118.62,
+      "sourceStep": 21,
+      "wait": "另有一格時出原4黑15；亮紫19連動仍佔兩格。",
+      "detail": "另有一格時出原4黑15；亮紫19連動仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 124.25,
+      "sourceStep": 22,
+      "wait": "等紅25＋紅25及原4黑15退場，先出原5黑25。",
+      "detail": "等紅25＋紅25及原4黑15退場，先出原5黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 124.5,
+      "sourceStep": 23,
+      "wait": "緊接另點原5黑15；與前張黑25沒有管線。",
+      "detail": "緊接另點原5黑15；與前張黑25沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 124.75,
+      "sourceStep": 24,
+      "wait": "再另點原5黑20；三張黑牌各需一格，不可合併為連動。",
+      "detail": "再另點原5黑20；三張黑牌各需一格，不可合併為連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#EDF2F3",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 132.25,
+      "sourceStep": 25,
+      "wait": "等原5黑15退場釋出一格，出原3白30；其餘黑牌與亮紫組可暫留。",
+      "detail": "等原5黑15退場釋出一格，出原3白30；其餘黑牌與亮紫組可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#C5C1FF",
+          "name": "淡紫",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 138.38,
+      "sourceStep": 26,
+      "wait": "等原5黑20退場，出原2淡紫12；這張最後剩1會長留。",
+      "detail": "等原5黑20退場，出原2淡紫12；這張最後剩1會長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 140.62,
+      "sourceStep": 27,
+      "wait": "等原5黑25退場，出原4紅20；白30及淡紫12可繼續消耗。",
+      "detail": "等原5黑25退場，出原4紅20；白30及淡紫12可繼續消耗。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 146.62,
+      "sourceStep": 28,
+      "wait": "等原4紅20退場，再出同欄紅15；亮紫連動仍佔兩格。",
+      "detail": "等原4紅20退場，再出同欄紅15；亮紫連動仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 148.38,
+      "sourceStep": 29,
+      "wait": "等白30退場釋出一格，另點原4黑15，與紅15分開。",
+      "detail": "等白30退場釋出一格，另點原4黑15，與紅15分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#AD3BB2",
+          "name": "深紫",
+          "count": 39
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 161.5,
+      "sourceStep": 30,
+      "wait": "等原4紅15和黑15退場，保留亮紫連動與淡紫1，預留兩格出原2深紫39＋原3紅35。",
+      "detail": "等原4紅15和黑15退場，保留亮紫連動與淡紫1，預留兩格出原2深紫39＋原3紅35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        },
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#E18EFE",
+          "name": "粉紫",
+          "count": 31
+        }
+      ],
+      "linked": true,
+      "videoTime": 165.62,
+      "sourceStep": 31,
+      "wait": "等較早亮紫19＋紅15整組退場，預留兩格出原2紅15＋原3粉紫31；不是淡紫12。",
+      "detail": "等較早亮紫19＋紅15整組退場，預留兩格出原2紅15＋原3粉紫31；不是淡紫12。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 181.38,
+      "sourceStep": 32,
+      "wait": "等淡紫12及粉紫31＋紅15整組退場，深紫39＋紅35仍可留，出原4最後紅20。",
+      "detail": "等淡紫12及粉紫31＋紅15整組退場，深紫39＋紅35仍可留，出原4最後紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 182.12,
+      "sourceStep": 33,
+      "wait": "原4用盡後重新辨認原5，出原5紅25。",
+      "detail": "原4用盡後重新辨認原5，出原5紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 182.5,
+      "sourceStep": 34,
+      "wait": "緊接另點原5紅15，兩張沒有管線；原5用盡，只剩原2、3。",
+      "detail": "緊接另點原5紅15，兩張沒有管線；原5用盡，只剩原2、3。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 20
+        },
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 183.5,
+      "sourceStep": 35,
+      "wait": "等深紫39＋紅35整組退場，剩兩格時出原2黑20＋原3黑15跨欄連動。",
+      "detail": "等深紫39＋紅35整組退場，剩兩格時出原2黑20＋原3黑15跨欄連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 194.62,
+      "sourceStep": 36,
+      "wait": "等三張紅牌與黑20＋黑15整組全部退場，才出原3紅25＋紅15同欄連動。",
+      "detail": "等三張紅牌與黑20＋黑15整組全部退場，才出原3紅25＋紅15同欄連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 194.75,
+      "sourceStep": 37,
+      "wait": "另點原2黑25，與原3紅色連動分開。",
+      "detail": "另點原2黑25，與原3紅色連動分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 195.5,
+      "sourceStep": 38,
+      "wait": "另點原3黑35，與原2黑25沒有管線。",
+      "detail": "另點原3黑35，與原2黑25沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 195.75,
+      "sourceStep": 39,
+      "wait": "確認最後一格後出原2紅35；五格滿時停止點擊。",
+      "detail": "確認最後一格後出原2紅35；五格滿時停止點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 206.88,
+      "sourceStep": 40,
+      "wait": "等紅25＋紅15、黑25、黑35、紅35全部退場，先出原3最後紅20；原3用盡。",
+      "detail": "等紅25＋紅15、黑25、黑35、紅35全部退場，先出原3最後紅20；原3用盡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 207.12,
+      "sourceStep": 41,
+      "wait": "剩原2置中後，另點原2紅20；兩張紅20原欄不同。",
+      "detail": "剩原2置中後，另點原2紅20；兩張紅20原欄不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#534A5B",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 207.38,
+      "sourceStep": 42,
+      "wait": "緊接另點原2黑15，問號翻開後核對黑色與15。",
+      "detail": "緊接另點原2黑15，問號翻開後核對黑色與15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#C16B6C",
+          "name": "玫瑰紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 207.5,
+      "sourceStep": 43,
+      "wait": "最後另點原2紅25；等五格清空後仍需等圖案最後一格消失，約215.5秒全清，沒有獨立Victory畫面。",
+      "detail": "最後另點原2紅25；等五格清空後仍需等圖案最後一格消失，約215.5秒全清，沒有獨立Victory畫面。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1132,
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "n": 2288,
+        "calibration": {
+          "video_time_s": 0.1,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "空格"
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          193,
+          107,
+          108
+        ],
+        "hex": "#C16B6C",
+        "lab": [
+          54.888916015625,
+          34.28125,
+          14.734375
+        ],
+        "n": 1559,
+        "calibration": {
+          "video_time_s": 3,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "玫瑰紅"
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          237,
+          242,
+          243
+        ],
+        "hex": "#EDF2F3",
+        "lab": [
+          95.001220703125,
+          -1.453125,
+          -1.046875
+        ],
+        "n": 1412,
+        "calibration": {
+          "video_time_s": 80,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "白色"
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          254,
+          204,
+          154
+        ],
+        "hex": "#FECC9A",
+        "lab": [
+          85.2294921875,
+          11.375,
+          31.578125
+        ],
+        "n": 1134,
+        "name_zh": "背景"
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          83,
+          74,
+          91
+        ],
+        "hex": "#534A5B",
+        "lab": [
+          32.7880859375,
+          7.46875,
+          -8.5625
+        ],
+        "n": 998,
+        "calibration": {
+          "video_time_s": 22,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "黑色"
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          248,
+          136,
+          255
+        ],
+        "hex": "#F888FF",
+        "lab": [
+          72.686767578125,
+          59.109375,
+          -41.34375
+        ],
+        "n": 444,
+        "calibration": {
+          "video_time_s": 104,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "亮紫"
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          197,
+          193,
+          255
+        ],
+        "hex": "#C5C1FF",
+        "lab": [
+          80.230712890625,
+          14.203125,
+          -30.0625
+        ],
+        "n": 350,
+        "calibration": {
+          "video_time_s": 139,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "淡紫"
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          253,
+          189,
+          124
+        ],
+        "hex": "#FDBD7C",
+        "lab": [
+          81.04248046875,
+          15.59375,
+          41.75
+        ],
+        "n": 331,
+        "name_zh": "背景"
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          173,
+          59,
+          178
+        ],
+        "hex": "#AD3BB2",
+        "lab": [
+          45.892333984375,
+          60.984375,
+          -40.609375
+        ],
+        "n": 128,
+        "calibration": {
+          "video_time_s": 162,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "深紫"
+      },
+      {
+        "id": "C9",
+        "rgb": [
+          225,
+          142,
+          254
+        ],
+        "hex": "#E18EFE",
+        "lab": [
+          71.173095703125,
+          49.546875,
+          -43.359375
+        ],
+        "n": 112,
+        "calibration": {
+          "video_time_s": 166,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        },
+        "name_zh": "粉紫"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "核對開局原4紅20＋紅15垂直管線，預留兩格後出。",
+        "simple_wait": "核對開局原4紅20＋紅15垂直管線，預留兩格後出。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 2.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 39,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "原4紅色連動可繼續消耗，另出原2玫瑰紅39。",
+        "simple_wait": "原4紅色連動可繼續消耗，另出原2玫瑰紅39。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 39
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 6.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "確認最後兩格可用，先原5黑25；紅連動零側尚未退場仍佔兩格。",
+        "simple_wait": "確認最後兩格可用，先原5黑25；紅連動零側尚未退場仍佔兩格。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 6.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 26
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 6.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "緊接另點原3黑20，與原5黑25沒有管線。",
+        "simple_wait": "緊接另點原3黑20，與原5黑25沒有管線。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 6.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 20.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "等前三張紅牌與兩張黑牌全部退場，再出原3黑25。",
+        "simple_wait": "等前三張紅牌與兩張黑牌全部退場，再出原3黑25。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 19
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 21.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 19,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "另點原1黑19，兩張黑牌分兩次出。",
+        "simple_wait": "另點原1黑19，兩張黑牌分兩次出。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 19
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 24.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "兩張黑牌仍在消耗，另出原1紅25。",
+        "simple_wait": "兩張黑牌仍在消耗，另出原1紅25。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 25.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "另點原1黑25，同色快速接替仍是新牌。",
+        "simple_wait": "另點原1黑25，同色快速接替仍是新牌。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 25.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 46.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#EDF2F3",
+            "hex": "#EDF2F3",
+            "color_name_zh": "白色"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 36,
+            "palette_hex": "#EDF2F3",
+            "hex": "#EDF2F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "等前段黑牌與紅25都退場，出原1白15＋白36連動；兩張白卡不是空格。",
+        "simple_wait": "等前段黑牌與紅25都退場，出原1白15＋白36連動；兩張白卡不是空格。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 46.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 36
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 49.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "白色連動可長留，另出原1紅20。",
+        "simple_wait": "白色連動可長留，另出原1紅20。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 49.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 50.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "另點原1黑20；勿將白連動餘數當新牌。",
+        "simple_wait": "另點原1黑20；勿將白連動餘數當新牌。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 50.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 50.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "確認剩一格後另點原1黑35，與黑20無管線。",
+        "simple_wait": "確認剩一格後另點原1黑35，與黑20無管線。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 51.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 17
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 56.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "等前張紅20退場，出原1第一張紅15；白色連動保留。",
+        "simple_wait": "等前張紅20退場，出原1第一張紅15；白色連動保留。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 56.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 57.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "等另一格真正釋出，出原1第二張紅15；不是同一張移位，也不是黑15。",
+        "simple_wait": "等另一格真正釋出，出原1第二張紅15；不是同一張移位，也不是黑15。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 57.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 64.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "等兩張紅15退場，出原1最後黑15；原1用盡，剩四欄置中。",
+        "simple_wait": "等兩張紅15退場，出原1最後黑15；原1用盡，剩四欄置中。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 64.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 79.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#EDF2F3",
+            "hex": "#EDF2F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "等原1黑15退場，保留白15＋白36連動，出原5白20；原4白20暫不點。",
+        "simple_wait": "等原1黑15退場，保留白15＋白36連動，出原5白20；原4白20暫不點。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 79.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 103.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#EDF2F3",
+            "hex": "#EDF2F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "等原5白20退場後，另出原4白20；兩張同色同數字不可合併。",
+        "simple_wait": "等原5白20退場後，另出原4白20；兩張同色同數字不可合併。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 103.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 103.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 19,
+            "palette_hex": "#F888FF",
+            "hex": "#F888FF",
+            "color_name_zh": "亮紫"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "確認原1白色連動佔兩格、原4白20佔一格，剩兩格後出原4亮紫19＋原5紅15。",
+        "simple_wait": "確認原1白色連動佔兩格、原4白20佔一格，剩兩格後出原4亮紫19＋原5紅15。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 103.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 105.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "等原1白色連動整組退場，再出原5黑35；跨欄亮紫組可保留。",
+        "simple_wait": "等原1白色連動整組退場，再出原5黑35；跨欄亮紫組可保留。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 106.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 17
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 115.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "等黑35退場，原4白20也已消失，預留兩格出原4紅25＋原5紅25。",
+        "simple_wait": "等黑35退場，原4白20也已消失，預留兩格出原4紅25＋原5紅25。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 116.0,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 118.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "另有一格時出原4黑15；亮紫19連動仍佔兩格。",
+        "simple_wait": "另有一格時出原4黑15；亮紫19連動仍佔兩格。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 118.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 16
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 124.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "等紅25＋紅25及原4黑15退場，先出原5黑25。",
+        "simple_wait": "等紅25＋紅25及原4黑15退場，先出原5黑25。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 124.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 8
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 124.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "緊接另點原5黑15；與前張黑25沒有管線。",
+        "simple_wait": "緊接另點原5黑15；與前張黑25沒有管線。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 124.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 124.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "再另點原5黑20；三張黑牌各需一格，不可合併為連動。",
+        "simple_wait": "再另點原5黑20；三張黑牌各需一格，不可合併為連動。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 124.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 132.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#EDF2F3",
+            "hex": "#EDF2F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "等原5黑15退場釋出一格，出原3白30；其餘黑牌與亮紫組可暫留。",
+        "simple_wait": "等原5黑15退場釋出一格，出原3白30；其餘黑牌與亮紫組可暫留。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 138.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 12,
+            "palette_hex": "#C5C1FF",
+            "hex": "#C5C1FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "等原5黑20退場，出原2淡紫12；這張最後剩1會長留。",
+        "simple_wait": "等原5黑20退場，出原2淡紫12；這張最後剩1會長留。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 138.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 140.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "等原5黑25退場，出原4紅20；白30及淡紫12可繼續消耗。",
+        "simple_wait": "等原5黑25退場，出原4紅20；白30及淡紫12可繼續消耗。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 140.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 146.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "等原4紅20退場，再出同欄紅15；亮紫連動仍佔兩格。",
+        "simple_wait": "等原4紅20退場，再出同欄紅15；亮紫連動仍佔兩格。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 146.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 148.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "等白30退場釋出一格，另點原4黑15，與紅15分開。",
+        "simple_wait": "等白30退場釋出一格，另點原4黑15，與紅15分開。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 148.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 6
+            },
+            {
+              "slot": 4,
+              "n": 9
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 161.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 39,
+            "palette_hex": "#AD3BB2",
+            "hex": "#AD3BB2",
+            "color_name_zh": "深紫"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "等原4紅15和黑15退場，保留亮紫連動與淡紫1，預留兩格出原2深紫39＋原3紅35。",
+        "simple_wait": "等原4紅15和黑15退場，保留亮紫連動與淡紫1，預留兩格出原2深紫39＋原3紅35。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 161.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 39
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 165.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 31,
+            "palette_hex": "#E18EFE",
+            "hex": "#E18EFE",
+            "color_name_zh": "粉紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "等較早亮紫19＋紅15整組退場，預留兩格出原2紅15＋原3粉紫31；不是淡紫12。",
+        "simple_wait": "等較早亮紫19＋紅15整組退場，預留兩格出原2紅15＋原3粉紫31；不是淡紫12。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 165.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 31
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 181.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "等淡紫12及粉紫31＋紅15整組退場，深紫39＋紅35仍可留，出原4最後紅20。",
+        "simple_wait": "等淡紫12及粉紫31＋紅15整組退場，深紫39＋紅35仍可留，出原4最後紅20。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 181.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 182.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原4用盡後重新辨認原5，出原5紅25。",
+        "simple_wait": "原4用盡後重新辨認原5，出原5紅25。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 182.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 182.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "緊接另點原5紅15，兩張沒有管線；原5用盡，只剩原2、3。",
+        "simple_wait": "緊接另點原5紅15，兩張沒有管線；原5用盡，只剩原2、3。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 182.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 183.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "等深紫39＋紅35整組退場，剩兩格時出原2黑20＋原3黑15跨欄連動。",
+        "simple_wait": "等深紫39＋紅35整組退場，剩兩格時出原2黑20＋原3黑15跨欄連動。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 183.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 194.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "等三張紅牌與黑20＋黑15整組全部退場，才出原3紅25＋紅15同欄連動。",
+        "simple_wait": "等三張紅牌與黑20＋黑15整組全部退場，才出原3紅25＋紅15同欄連動。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 194.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 194.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "另點原2黑25，與原3紅色連動分開。",
+        "simple_wait": "另點原2黑25，與原3紅色連動分開。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 194.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 195.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "另點原3黑35，與原2黑25沒有管線。",
+        "simple_wait": "另點原3黑35，與原2黑25沒有管線。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 195.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 195.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "確認最後一格後出原2紅35；五格滿時停止點擊。",
+        "simple_wait": "確認最後一格後出原2紅35；五格滿時停止點擊。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 195.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 206.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "等紅25＋紅15、黑25、黑35、紅35全部退場，先出原3最後紅20；原3用盡。",
+        "simple_wait": "等紅25＋紅15、黑25、黑35、紅35全部退場，先出原3最後紅20；原3用盡。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 207.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 207.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "剩原2置中後，另點原2紅20；兩張紅20原欄不同。",
+        "simple_wait": "剩原2置中後，另點原2紅20；兩張紅20原欄不同。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 207.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 207.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#534A5B",
+            "hex": "#534A5B",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "緊接另點原2黑15，問號翻開後核對黑色與15。",
+        "simple_wait": "緊接另點原2黑15，問號翻開後核對黑色與15。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 207.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 207.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#C16B6C",
+            "hex": "#C16B6C",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "最後另點原2紅25；等五格清空後仍需等圖案最後一格消失，約215.5秒全清，沒有獨立Victory畫面。",
+        "simple_wait": "最後另點原2紅25；等五格清空後仍需等圖案最後一格消失，約215.5秒全清，沒有獨立Victory畫面。",
+        "source_speed": 1,
+        "source_speed_note": "2x button gray at all sampled selection checkpoints; no manual activation observed. Keep original speed and use actual slots and counts, not fixed source delays.",
+        "verification": "Manually reviewed original columns, eight visible pairs including cross-column pipes, independent consecutive black cards, two red15 singles, separate C5/C4 white20, four distinct purple shades, zero-sided pair occupancy, recentering and complete-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 207.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only; OCR may omit or duplicate digits and does not determine color identity. Independently calibrated white versus empty and four purple shades. Zero linked halves remain occupied."
+        }
+      }
+    ],
+    "click_count": 43,
+    "card_count": 51,
+    "linked_clicks": 8,
+    "initial_count_sum": 1140,
+    "source_url": "https://www.youtube.com/watch?v=rrADAkDIPlY",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-26T02:58:13+08:00",
+    "verified_candidates": 11,
+    "source_version": "1.0.91 - 7015539401",
+    "initial_columns": 5,
+    "board_description": "磚紅背景上的黑袍骷髏角色，白色臉與紫色裝飾。前排原1黑19、原2玫瑰紅39、原3黑20、原4玫瑰紅20、原5黑25；原4紅20＋紅15垂直連動。",
+    "initial_front": [
+      {
+        "original_column": "C1",
+        "color_id": "C4",
+        "initial_count": 19
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C1",
+        "initial_count": 39
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C4",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C1",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C4",
+        "initial_count": 25
+      }
+    ],
+    "initial_locks": [],
+    "source_ending": "約207.5秒原2最後玫瑰紅25出完，213.5秒五格清空但圖案仍有一格；215.5秒圖案完全清空，216.5秒起出現Colony Flow結尾標誌。沒有獨立Victory結算。",
+    "live_board_match": "not_observed_research_only",
+    "research_status": "video_reviewed_not_live_tested",
+    "notes": [
+      "僅研究公開影片，未實測、未進遊戲、未用金幣、道具或廣告。核對11支精確候選的實際日期，所選是範圍內最新；尚未與手機牌面比對。",
+      "43次點擊、51張牌、8組雙牌連動，初始數字合計1140。原1有11張，其餘各10張；時間是約略入格或穩定檢查點，不能當成固定觸控延遲。",
+      "原1兩張相鄰玫瑰紅15在56.38及57.5秒分兩次出，之後64.38秒才是黑15；黑牌飛走動畫不代表又出了一張。",
+      "原1白15＋白36同欄連動，46.5秒出後先清掉大部分白色，剩餘數字長留到約105.75秒。白色C2與空格C0分開，連動零側仍佔格。",
+      "原5白20在79.62秒先出，直到約102.5秒退出；原4白20在103.12秒才出。兩張同色同數字卻不同欄，不可漏掉後張或合併。",
+      "原4亮紫19＋原5玫瑰紅15跨欄連動，103.38秒出；紅側先歸零、亮紫剩8長留到約163.5秒，整組退出前始終佔兩格。",
+      "原4玫瑰紅25＋原5玫瑰紅25跨欄連動；原5上面的黑35先獨立出，後面紅25才參與連動，不要把穿過牌列的管線接到前排黑35。",
+      "原5黑25、黑15、黑20在124.25～124.75秒連續三次出，沒有管線；同色沒改變仍是三張牌。",
+      "淡紫12 C6、亮紫19 C5、深紫39 C8、粉紫31 C9各有不同色票。原3粉紫31與原2淡紫12不同色，不能只按相近顏色合併。",
+      "原3白30在132.25秒出，約146.75秒退場；原2淡紫12在138.38秒出，最後剩1直到約180秒。可以保留淡紫1，依其他空位繼續。",
+      "原2深紫39＋原3紅35、原2紅15＋原3粉紫31都是跨欄連動。後期深紫與粉紫各剩1，而各自紅側歸零，仍各佔兩格；等粉紫組退場才安排下一段。",
+      "原1黑15出完後剩原2、3、4、5；原4最後紅20出完、原5紅25與紅15出完後，只剩原2和原3。原2黑20＋原3黑15為跨欄連動，出完後不要立即點下一張，先等五格清空。",
+      "最後原3紅25＋紅15是同欄連動；其後原2黑25、原3黑35、原2紅35分開點。等這五張退場，先原3紅20，再原2紅20、黑15、紅25；原3用盡後原2置中。",
+      "來源抽查0.1、20、50、80、100、130、160、180、200、206、207秒2x均灰色，未觀察手動開啟；208秒全牌出完後按鈕消失。原速選牌，最後自動加速可保留。",
+      "已核對13頁色彩事件、開局、六頁密集影格、一頁白20與紫色色差影格、四頁逐步關鍵影格及完整清空結尾；OCR只作數字／位置輔助，色號需於實機重新校準。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 6,
+          "color_id": "C4",
+          "initial_count": 19,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 7,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 8,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "initial_count": 15,
+          "hex": "#EDF2F3"
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "initial_count": 36,
+          "hex": "#EDF2F3"
+        },
+        {
+          "step": 10,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 11,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 12,
+          "color_id": "C4",
+          "initial_count": 35,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 13,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 14,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 15,
+          "color_id": "C4",
+          "initial_count": 15,
+          "hex": "#534A5B"
+        }
+      ],
+      "C2": [
+        {
+          "step": 2,
+          "color_id": "C1",
+          "initial_count": 39,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 26,
+          "color_id": "C6",
+          "initial_count": 12,
+          "hex": "#C5C1FF"
+        },
+        {
+          "step": 30,
+          "color_id": "C8",
+          "initial_count": 39,
+          "hex": "#AD3BB2"
+        },
+        {
+          "step": 31,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 35,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 37,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 39,
+          "color_id": "C1",
+          "initial_count": 35,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 41,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 42,
+          "color_id": "C4",
+          "initial_count": 15,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 43,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#C16B6C"
+        }
+      ],
+      "C3": [
+        {
+          "step": 4,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 5,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 25,
+          "color_id": "C2",
+          "initial_count": 30,
+          "hex": "#EDF2F3"
+        },
+        {
+          "step": 30,
+          "color_id": "C1",
+          "initial_count": 35,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 31,
+          "color_id": "C9",
+          "initial_count": 31,
+          "hex": "#E18EFE"
+        },
+        {
+          "step": 35,
+          "color_id": "C4",
+          "initial_count": 15,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 36,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 36,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 38,
+          "color_id": "C4",
+          "initial_count": 35,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 40,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#C16B6C"
+        }
+      ],
+      "C4": [
+        {
+          "step": 1,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 1,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 17,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#EDF2F3"
+        },
+        {
+          "step": 18,
+          "color_id": "C5",
+          "initial_count": 19,
+          "hex": "#F888FF"
+        },
+        {
+          "step": 20,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 21,
+          "color_id": "C4",
+          "initial_count": 15,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 27,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 28,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 29,
+          "color_id": "C4",
+          "initial_count": 15,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 32,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#C16B6C"
+        }
+      ],
+      "C5": [
+        {
+          "step": 3,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#EDF2F3"
+        },
+        {
+          "step": 18,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 19,
+          "color_id": "C4",
+          "initial_count": 35,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 20,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 22,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "initial_count": 15,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 24,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#534A5B"
+        },
+        {
+          "step": 33,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#C16B6C"
+        },
+        {
+          "step": 34,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#C16B6C"
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_button_sampled_times_s": [
+        0.1,
+        20,
+        50,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        206,
+        207
+      ],
+      "button_absent_at_s": 208,
+      "selection_ended_approximately_s": 207.5,
+      "instructions": "Keep original speed during selection. Automatic 2x after all cards is allowed."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true
+    }
+  },
+  "liveActions": [],
+  "image": "images/1132.jpg"
+}
