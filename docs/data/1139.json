@@ -1,0 +1,4281 @@
+{
+  "level": 1139,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=ZvFmM7-rH2Q",
+  "channel": "ZBB gamers",
+  "published": "2026-11-26T02:59:46+08:00",
+  "version": "1.0.91 - 7015539401",
+  "board": "黑紫外框的維京頭盔人像，白灰背景、淡紫盔頂、淡膚桃臉、兩側珊瑚紅與深玫紅辮子，底部薄荷綠及淺青藍小帶。初始五欄白灰10、黑紫21、白灰20、白灰25、淡紫30。有問號、藍紫計數鎖及兩組跨欄白灰連動。",
+  "initialColumns": 5,
+  "clicks": 56,
+  "cards": 58,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對10支精確關卡候選實際發布日期，所選為查核範圍內最新。",
+    "56次點擊、58張牌、2組跨欄連動；原第4／5欄白灰35＋30、白灰25＋10。",
+    "開局依序原3欄白20→原4欄白25→同欄白35→原1欄白10→原3欄白25。五張都獨立。",
+    "原第3欄白灰15連續兩張是獨立快速點擊，沒有管線；原第5欄跨欄連動白10之後還有一張獨立白10。",
+    "原第3欄薄荷綠4與原第5欄淺青藍4分開校準，並非同色。深玫紅與珊瑚紅、白灰與空格分開。",
+    "藍紫鎖上5／4／3／2／1是鎖計數，不能當成新卡；同色快速接牌仍需看下方換牌與初始數字。",
+    "原第4欄先用盡，其次原第3欄、第2欄、第5欄，最後原第1欄。後期同欄多張黑10、黑20、白25、白30均保留原欄身分。",
+    "珊瑚紅20可長留2；深玫紅29可長留7；原第2欄黑紫25、淡紫30與原第4欄黑紫20也會停滯。淡紫30最後剩1仍佔格，不能誤認空格。",
+    "來源0、30、60、90、120、150、180、193秒2x均灰。影片時間是約略進格檢查點，不能當固定延遲。",
+    "來源約198.5秒五格清空，202秒牌面空白並開始完成字樣動畫，未顯示完整Victory視窗；僅標完整清空。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0.1,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "name_zh": "黑紫",
+      "rgb": [
+        88,
+        69,
+        87
+      ],
+      "hex": "#584557",
+      "lab": [
+        31.73828125,
+        11.671875,
+        -7.5625
+      ],
+      "calibration": {
+        "video_time_s": 28,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "深玫紅",
+      "rgb": [
+        242,
+        61,
+        94
+      ],
+      "hex": "#F23D5E",
+      "lab": [
+        55.0048828125,
+        69.09375,
+        24.40625
+      ],
+      "calibration": {
+        "video_time_s": 71,
+        "slot": 2,
+        "roi": [
+          286,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        255,
+        110,
+        116
+      ],
+      "hex": "#FF6E74",
+      "lab": [
+        64.63623046875,
+        55.828125,
+        24.890625
+      ],
+      "calibration": {
+        "video_time_s": 32,
+        "slot": 2,
+        "roi": [
+          286,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "淡紫",
+      "rgb": [
+        201,
+        192,
+        255
+      ],
+      "hex": "#C9C0FF",
+      "lab": [
+        80.28564453125,
+        15.921875,
+        -29.953125
+      ],
+      "calibration": {
+        "video_time_s": 55,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "白灰",
+      "rgb": [
+        240,
+        239,
+        242
+      ],
+      "hex": "#F0EFF2",
+      "lab": [
+        94.44580078125,
+        0.875,
+        -1.3125
+      ],
+      "calibration": {
+        "video_time_s": 4,
+        "slot": 2,
+        "roi": [
+          286,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "淡膚桃",
+      "rgb": [
+        255,
+        223,
+        186
+      ],
+      "hex": "#FFDFBA",
+      "lab": [
+        90.496826171875,
+        5.8125,
+        22.203125
+      ],
+      "calibration": {
+        "video_time_s": 108,
+        "slot": 3,
+        "roi": [
+          422,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "薄荷綠",
+      "rgb": [
+        177,
+        236,
+        216
+      ],
+      "hex": "#B1ECD8",
+      "lab": [
+        88.92822265625,
+        -22.609375,
+        3.640625
+      ],
+      "calibration": {
+        "video_time_s": 39,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "name_zh": "淺青藍",
+      "rgb": [
+        203,
+        236,
+        247
+      ],
+      "hex": "#CBECF7",
+      "lab": [
+        91.278076171875,
+        -8.40625,
+        -8.875
+      ],
+      "calibration": {
+        "video_time_s": 58,
+        "slot": 5,
+        "roi": [
+          694,
+          1244,
+          6,
+          6
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.5,
+      "sourceStep": 1,
+      "wait": "開局先出原第3欄白灰20；不是原第1欄10。",
+      "detail": "開局先出原第3欄白灰20；不是原第1欄10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.7,
+      "sourceStep": 2,
+      "wait": "另一空格接原第4欄白灰25。",
+      "detail": "另一空格接原第4欄白灰25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.05,
+      "sourceStep": 3,
+      "wait": "再接同欄白灰35；與25是兩次獨立點擊。",
+      "detail": "再接同欄白灰35；與25是兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.2,
+      "sourceStep": 4,
+      "wait": "第四格接原第1欄白灰10。",
+      "detail": "第四格接原第1欄白灰10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 3,
+      "sourceStep": 5,
+      "wait": "第五格接原第3欄白灰25；開局五張白灰都獨立，沒有管線。",
+      "detail": "第五格接原第3欄白灰25；開局五張白灰都獨立，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 10.9,
+      "sourceStep": 6,
+      "wait": "前五張白灰陸續退場、保留兩空格後，出原第3欄第一張白灰15。",
+      "detail": "前五張白灰陸續退場、保留兩空格後，出原第3欄第一張白灰15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 11.2,
+      "sourceStep": 7,
+      "wait": "再點同欄第二張白灰15；兩張同色同數字快速接替，沒有管線，必須分成兩步。",
+      "detail": "再點同欄第二張白灰15；兩張同色同數字快速接替，沒有管線，必須分成兩步。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.25,
+      "sourceStep": 8,
+      "wait": "另有空格，出原第4欄黑紫20；原第3欄白灰15仍可留。",
+      "detail": "另有空格，出原第4欄黑紫20；原第3欄白灰15仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 27.62,
+      "sourceStep": 9,
+      "wait": "前面白灰與黑紫20退場後，出原第2欄黑紫21；其他欄先保留。",
+      "detail": "前面白灰與黑紫20退場後，出原第2欄黑紫21；其他欄先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FF6E74",
+          "name": "珊瑚紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.38,
+      "sourceStep": 10,
+      "wait": "另有空格，出原第3欄珊瑚紅20；後續可長留剩2。",
+      "detail": "另有空格，出原第3欄珊瑚紅20；後續可長留剩2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C12",
+          "hex": "#B1ECD8",
+          "name": "薄荷綠",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 37.88,
+      "sourceStep": 11,
+      "wait": "黑紫21退場後，出原第3欄薄荷綠4；不是原第5欄淺青藍4。",
+      "detail": "黑紫21退場後，出原第3欄薄荷綠4；不是原第5欄淺青藍4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 38.88,
+      "sourceStep": 12,
+      "wait": "另有空格，接原第3欄黑紫10；珊瑚紅20與薄荷綠4仍可留。",
+      "detail": "另有空格，接原第3欄黑紫10；珊瑚紅20與薄荷綠4仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#C9C0FF",
+          "name": "淡紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.62,
+      "sourceStep": 13,
+      "wait": "薄荷綠4與黑紫10退場後，出原第5欄淡紫30；珊瑚紅20可剩2。",
+      "detail": "薄荷綠4與黑紫10退場後，出原第5欄淡紫30；珊瑚紅20可剩2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 55.12,
+      "sourceStep": 14,
+      "wait": "另有空格，接原第5欄黑紫25。",
+      "detail": "另有空格，接原第5欄黑紫25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 56.12,
+      "sourceStep": 15,
+      "wait": "再留一格，接同欄白灰15；與黑紫25獨立。",
+      "detail": "再留一格，接同欄白灰15；與黑紫25獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C13",
+          "hex": "#CBECF7",
+          "name": "淺青藍",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 57.75,
+      "sourceStep": 16,
+      "wait": "第五格可用，接原第5欄淺青藍4；與前面原第3欄薄荷綠4不同色號。",
+      "detail": "第五格可用，接原第5欄淺青藍4；與前面原第3欄薄荷綠4不同色號。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#F23D5E",
+          "name": "深玫紅",
+          "count": 29
+        }
+      ],
+      "linked": false,
+      "videoTime": 70.5,
+      "sourceStep": 17,
+      "wait": "黑紫25、白灰15與淺青藍4退場後，出原第4欄深玫紅29；淡紫30仍可剩24、珊瑚紅20剩2。",
+      "detail": "黑紫25、白灰15與淺青藍4退場後，出原第4欄深玫紅29；淡紫30仍可剩24、珊瑚紅20剩2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 35
+        },
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 70.75,
+      "sourceStep": 18,
+      "wait": "另留兩空格，點原第4欄白灰35＋原第5欄白灰30跨欄連動；深玫紅29仍在，不必等清空。",
+      "detail": "另留兩空格，點原第4欄白灰35＋原第5欄白灰30跨欄連動；深玫紅29仍在，不必等清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        },
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 86.38,
+      "sourceStep": 19,
+      "wait": "第一組白灰連動整組退場後，再留兩空格，點原第4欄白灰25＋原第5欄白灰10跨欄連動。",
+      "detail": "第一組白灰連動整組退場後，再留兩空格，點原第4欄白灰25＋原第5欄白灰10跨欄連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 87.25,
+      "sourceStep": 20,
+      "wait": "第五格可用，另點原第5欄第二張白灰10；這張沒有管線，不是上一組10的餘數。",
+      "detail": "第五格可用，另點原第5欄第二張白灰10；這張沒有管線，不是上一組10的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 96,
+      "sourceStep": 21,
+      "wait": "淡紫30及兩組白灰牌退場後，出原第5欄黑紫35；深玫紅29可很久停在7。",
+      "detail": "淡紫30及兩組白灰牌退場後，出原第5欄黑紫35；深玫紅29可很久停在7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 96.62,
+      "sourceStep": 22,
+      "wait": "另有空格，接原第5欄白灰20。",
+      "detail": "另有空格，接原第5欄白灰20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 97.12,
+      "sourceStep": 23,
+      "wait": "再留一格，接同欄白灰10；與20分開點。",
+      "detail": "再留一格，接同欄白灰10；與20分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 101.88,
+      "sourceStep": 24,
+      "wait": "第五格可用，出原第4欄黑紫30；兩張黑牌都保留初始數字。",
+      "detail": "第五格可用，出原第4欄黑紫30；兩張黑牌都保留初始數字。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 105.88,
+      "sourceStep": 25,
+      "wait": "白灰20退場後，出原第2欄淡膚桃30；原第4欄黑30可剩16，原第5欄黑35可剩1。",
+      "detail": "白灰20退場後，出原第2欄淡膚桃30；原第4欄黑30可剩16，原第5欄黑35可剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FF6E74",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 114.75,
+      "sourceStep": 26,
+      "wait": "原第5欄黑紫35及原第4欄黑紫30退場後，出原第1欄珊瑚紅25；不是原第3欄最早紅20。",
+      "detail": "原第5欄黑紫35及原第4欄黑紫30退場後，出原第1欄珊瑚紅25；不是原第3欄最早紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 115.5,
+      "sourceStep": 27,
+      "wait": "另有空格，接原第1欄淡膚桃15；原第2欄淡膚桃30仍可留。",
+      "detail": "另有空格，接原第1欄淡膚桃15；原第2欄淡膚桃30仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 123.62,
+      "sourceStep": 28,
+      "wait": "前面珊瑚紅與淡膚桃退場後，出原第4欄黑紫20。",
+      "detail": "前面珊瑚紅與淡膚桃退場後，出原第4欄黑紫20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 126.38,
+      "sourceStep": 29,
+      "wait": "另有空格，接原第4欄白灰10。",
+      "detail": "另有空格，接原第4欄白灰10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 127.12,
+      "sourceStep": 30,
+      "wait": "再留一格，接同欄淡膚桃10；不要把白灰10誤當膚桃。",
+      "detail": "再留一格，接同欄淡膚桃10；不要把白灰10誤當膚桃。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 127.38,
+      "sourceStep": 31,
+      "wait": "第五格可用，接原第4欄最後黑紫20；是另一張黑20。此欄用盡，剩原1、2、3、5欄置中。",
+      "detail": "第五格可用，接原第4欄最後黑紫20；是另一張黑20。此欄用盡，剩原1、2、3、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 136.5,
+      "sourceStep": 32,
+      "wait": "白灰10退場、有空格後，出原第2欄黑紫25；原第4欄兩張黑20仍可留。",
+      "detail": "白灰10退場、有空格後，出原第2欄黑紫25；原第4欄兩張黑20仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 137.12,
+      "sourceStep": 33,
+      "wait": "淡膚桃10退場後，接原第2欄淡膚桃25；與黑紫25為兩次獨立點擊。",
+      "detail": "淡膚桃10退場後，接原第2欄淡膚桃25；與黑紫25為兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#C9C0FF",
+          "name": "淡紫",
+          "count": 16
+        }
+      ],
+      "linked": false,
+      "videoTime": 137.88,
+      "sourceStep": 34,
+      "wait": "另有空格，接原第2欄淡紫16；藍色5／4／3是鎖的計數，不列入出牌。",
+      "detail": "另有空格，接原第2欄淡紫16；藍色5／4／3是鎖的計數，不列入出牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 144.88,
+      "sourceStep": 35,
+      "wait": "淡膚桃25及淡紫16退場後，出原第2欄白灰30；原第4欄兩張黑20與原第2欄黑25仍可長留。",
+      "detail": "淡膚桃25及淡紫16退場後，出原第2欄白灰30；原第4欄兩張黑20與原第2欄黑25仍可長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 146.12,
+      "sourceStep": 36,
+      "wait": "另有空格，接原第2欄白灰25；與30是兩次獨立點擊，沒有管線。",
+      "detail": "另有空格，接原第2欄白灰25；與30是兩次獨立點擊，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#F23D5E",
+          "name": "深玫紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.5,
+      "sourceStep": 37,
+      "wait": "原第4欄第一張黑紫20退場後，出原第3欄深玫紅15；不是後方珊瑚紅25。",
+      "detail": "原第4欄第一張黑紫20退場後，出原第3欄深玫紅15；不是後方珊瑚紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 157.12,
+      "sourceStep": 38,
+      "wait": "兩張白灰退場、有空格後，出原第2欄黑紫10；舊黑25仍可剩11。",
+      "detail": "兩張白灰退場、有空格後，出原第2欄黑紫10；舊黑25仍可剩11。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#C9C0FF",
+          "name": "淡紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 158.12,
+      "sourceStep": 39,
+      "wait": "另留一格，接原第2欄淡紫30；鎖2降為1，不代表中間有新數字牌1。",
+      "detail": "另留一格，接原第2欄淡紫30；鎖2降為1，不代表中間有新數字牌1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 159.62,
+      "sourceStep": 40,
+      "wait": "第五格可用，出原第3欄白灰25；原第3欄深玫紅15仍可剩3。",
+      "detail": "第五格可用，出原第3欄白灰25；原第3欄深玫紅15仍可剩3。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 165.62,
+      "sourceStep": 41,
+      "wait": "最早原第2欄黑紫25退場後，接原第3欄白灰20；與白灰25獨立。",
+      "detail": "最早原第2欄黑紫25退場後，接原第3欄白灰20；與白灰25獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FF6E74",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 167.75,
+      "sourceStep": 42,
+      "wait": "白灰25退場後，出原第3欄珊瑚紅25；與深玫紅15及開局珊瑚紅20分開。",
+      "detail": "白灰25退場後，出原第3欄珊瑚紅25；與深玫紅15及開局珊瑚紅20分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FF6E74",
+          "name": "珊瑚紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 169.75,
+      "sourceStep": 43,
+      "wait": "原第4欄最後黑紫20及原第3欄白灰20退場後，出原第3欄最後珊瑚紅10；此欄用盡，剩原1、2、5欄置中。",
+      "detail": "原第4欄最後黑紫20及原第3欄白灰20退場後，出原第3欄最後珊瑚紅10；此欄用盡，剩原1、2、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 170.88,
+      "sourceStep": 44,
+      "wait": "第五格可用，出原第1欄黑紫35；原第2欄淡紫30與原第3欄兩張紅牌可留。",
+      "detail": "第五格可用，出原第1欄黑紫35；原第2欄淡紫30與原第3欄兩張紅牌可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 174.12,
+      "sourceStep": 45,
+      "wait": "原第3欄珊瑚紅25退場後，出原第1欄淡膚桃35；原第1欄黑35仍可剩28。",
+      "detail": "原第3欄珊瑚紅25退場後，出原第1欄淡膚桃35；原第1欄黑35仍可剩28。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 175,
+      "sourceStep": 46,
+      "wait": "另有空格，接原第1欄白灰25；不是先前原第2欄白灰25。",
+      "detail": "另有空格，接原第1欄白灰25；不是先前原第2欄白灰25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 181.12,
+      "sourceStep": 47,
+      "wait": "原第3欄珊瑚紅10退場後，出原第1欄淡膚桃12；淡紫30仍可剩2。",
+      "detail": "原第3欄珊瑚紅10退場後，出原第1欄淡膚桃12；淡紫30仍可剩2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 183.25,
+      "sourceStep": 48,
+      "wait": "白灰25退場後，接原第1欄白灰20；與奶膚桃12分開。",
+      "detail": "白灰25退場後，接原第1欄白灰20；與奶膚桃12分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 184.38,
+      "sourceStep": 49,
+      "wait": "再有一格，接原第1欄白灰10；淡膚桃12可剩2、淡紫30剩1仍佔格。",
+      "detail": "再有一格，接原第1欄白灰10；淡膚桃12可剩2、淡紫30剩1仍佔格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 186.12,
+      "sourceStep": 50,
+      "wait": "淡紫30真正退場後，接原第1欄白灰25；不是白灰20的餘數。",
+      "detail": "淡紫30真正退場後，接原第1欄白灰25；不是白灰20的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 187.62,
+      "sourceStep": 51,
+      "wait": "白灰10退場後，出原第2欄黑紫10；與同欄早先黑10是不同張。",
+      "detail": "白灰10退場後，出原第2欄黑紫10；與同欄早先黑10是不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 188,
+      "sourceStep": 52,
+      "wait": "另有空格，接原第2欄白灰15；與黑紫10是兩次獨立點擊。",
+      "detail": "另有空格，接原第2欄白灰15；與黑紫10是兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FFDFBA",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 189,
+      "sourceStep": 53,
+      "wait": "第五格可用，接原第2欄最後淡膚桃20；此欄用盡，剩原1、5欄置中。",
+      "detail": "第五格可用，接原第2欄最後淡膚桃20；此欄用盡，剩原1、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#584557",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 190,
+      "sourceStep": 54,
+      "wait": "原第1欄淡膚桃12與白灰20退場後，出原第5欄最後黑紫20；此欄用盡，只剩原第1欄置中。",
+      "detail": "原第1欄淡膚桃12與白灰20退場後，出原第5欄最後黑紫20；此欄用盡，只剩原第1欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 190.75,
+      "sourceStep": 55,
+      "wait": "原第2欄黑紫10退場後，接原第1欄白灰30；其他白灰及淡膚桃20仍可留。",
+      "detail": "原第2欄黑紫10退場後，接原第1欄白灰30；其他白灰及淡膚桃20仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#F0EFF2",
+          "name": "白灰",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 193.25,
+      "sourceStep": 56,
+      "wait": "其餘白灰牌及原第5欄黑紫20退場後，出原第1欄最後白灰40；與白灰30分開。等五格與牌面全清，影片沒有完整Victory視窗。",
+      "detail": "其餘白灰牌及原第5欄黑紫20退場後，出原第1欄最後白灰40；與白灰30分開。等五格與牌面全清，影片沒有完整Victory視窗。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1139,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0.1,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "name_zh": "黑紫",
+        "rgb": [
+          88,
+          69,
+          87
+        ],
+        "hex": "#584557",
+        "lab": [
+          31.73828125,
+          11.671875,
+          -7.5625
+        ],
+        "calibration": {
+          "video_time_s": 28,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "深玫紅",
+        "rgb": [
+          242,
+          61,
+          94
+        ],
+        "hex": "#F23D5E",
+        "lab": [
+          55.0048828125,
+          69.09375,
+          24.40625
+        ],
+        "calibration": {
+          "video_time_s": 71,
+          "slot": 2,
+          "roi": [
+            286,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          255,
+          110,
+          116
+        ],
+        "hex": "#FF6E74",
+        "lab": [
+          64.63623046875,
+          55.828125,
+          24.890625
+        ],
+        "calibration": {
+          "video_time_s": 32,
+          "slot": 2,
+          "roi": [
+            286,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "淡紫",
+        "rgb": [
+          201,
+          192,
+          255
+        ],
+        "hex": "#C9C0FF",
+        "lab": [
+          80.28564453125,
+          15.921875,
+          -29.953125
+        ],
+        "calibration": {
+          "video_time_s": 55,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "白灰",
+        "rgb": [
+          240,
+          239,
+          242
+        ],
+        "hex": "#F0EFF2",
+        "lab": [
+          94.44580078125,
+          0.875,
+          -1.3125
+        ],
+        "calibration": {
+          "video_time_s": 4,
+          "slot": 2,
+          "roi": [
+            286,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "淡膚桃",
+        "rgb": [
+          255,
+          223,
+          186
+        ],
+        "hex": "#FFDFBA",
+        "lab": [
+          90.496826171875,
+          5.8125,
+          22.203125
+        ],
+        "calibration": {
+          "video_time_s": 108,
+          "slot": 3,
+          "roi": [
+            422,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "薄荷綠",
+        "rgb": [
+          177,
+          236,
+          216
+        ],
+        "hex": "#B1ECD8",
+        "lab": [
+          88.92822265625,
+          -22.609375,
+          3.640625
+        ],
+        "calibration": {
+          "video_time_s": 39,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C13",
+        "name_zh": "淺青藍",
+        "rgb": [
+          203,
+          236,
+          247
+        ],
+        "hex": "#CBECF7",
+        "lab": [
+          91.278076171875,
+          -8.40625,
+          -8.875
+        ],
+        "calibration": {
+          "video_time_s": 58,
+          "slot": 5,
+          "roi": [
+            694,
+            1244,
+            6,
+            6
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 20,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第3欄白灰20；不是原第1欄10。",
+        "simple_wait": "開局先出原第3欄白灰20；不是原第1欄10。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.7,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另一空格接原第4欄白灰25。",
+        "simple_wait": "另一空格接原第4欄白灰25。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 2.05,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 35,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "再接同欄白灰35；與25是兩次獨立點擊。",
+        "simple_wait": "再接同欄白灰35；與25是兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 2.2,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "第四格接原第1欄白灰10。",
+        "simple_wait": "第四格接原第1欄白灰10。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 3,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "第五格接原第3欄白灰25；開局五張白灰都獨立，沒有管線。",
+        "simple_wait": "第五格接原第3欄白灰25；開局五張白灰都獨立，沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 32
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 10.9,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 15,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "前五張白灰陸續退場、保留兩空格後，出原第3欄第一張白灰15。",
+        "simple_wait": "前五張白灰陸續退場、保留兩空格後，出原第3欄第一張白灰15。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 11.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 11.2,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 15,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "再點同欄第二張白灰15；兩張同色同數字快速接替，沒有管線，必須分成兩步。",
+        "simple_wait": "再點同欄第二張白灰15；兩張同色同數字快速接替，沒有管線，必須分成兩步。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 11.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 13.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "另有空格，出原第4欄黑紫20；原第3欄白灰15仍可留。",
+        "simple_wait": "另有空格，出原第4欄黑紫20；原第3欄白灰15仍可留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 13.0,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 27.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 21,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "前面白灰與黑紫20退場後，出原第2欄黑紫21；其他欄先保留。",
+        "simple_wait": "前面白灰與黑紫20退場後，出原第2欄黑紫21；其他欄先保留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 27.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 31.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FF6E74",
+            "hex": "#FF6E74",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "另有空格，出原第3欄珊瑚紅20；後續可長留剩2。",
+        "simple_wait": "另有空格，出原第3欄珊瑚紅20；後續可長留剩2。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 31.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 37.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C12",
+            "initial_count": 4,
+            "palette_hex": "#B1ECD8",
+            "hex": "#B1ECD8",
+            "color_name_zh": "薄荷綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "黑紫21退場後，出原第3欄薄荷綠4；不是原第5欄淺青藍4。",
+        "simple_wait": "黑紫21退場後，出原第3欄薄荷綠4；不是原第5欄淺青藍4。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 38.0,
+          "slots": [],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 38.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "另有空格，接原第3欄黑紫10；珊瑚紅20與薄荷綠4仍可留。",
+        "simple_wait": "另有空格，接原第3欄黑紫10；珊瑚紅20與薄荷綠4仍可留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 39.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 54.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#C9C0FF",
+            "hex": "#C9C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "薄荷綠4與黑紫10退場後，出原第5欄淡紫30；珊瑚紅20可剩2。",
+        "simple_wait": "薄荷綠4與黑紫10退場後，出原第5欄淡紫30；珊瑚紅20可剩2。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 54.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 55.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "另有空格，接原第5欄黑紫25。",
+        "simple_wait": "另有空格，接原第5欄黑紫25。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 55.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 56.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 15,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "再留一格，接同欄白灰15；與黑紫25獨立。",
+        "simple_wait": "再留一格，接同欄白灰15；與黑紫25獨立。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 56.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 57.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C13",
+            "initial_count": 4,
+            "palette_hex": "#CBECF7",
+            "hex": "#CBECF7",
+            "color_name_zh": "淺青藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "第五格可用，接原第5欄淺青藍4；與前面原第3欄薄荷綠4不同色號。",
+        "simple_wait": "第五格可用，接原第5欄淺青藍4；與前面原第3欄薄荷綠4不同色號。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 57.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 70.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 29,
+            "palette_hex": "#F23D5E",
+            "hex": "#F23D5E",
+            "color_name_zh": "深玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "黑紫25、白灰15與淺青藍4退場後，出原第4欄深玫紅29；淡紫30仍可剩24、珊瑚紅20剩2。",
+        "simple_wait": "黑紫25、白灰15與淺青藍4退場後，出原第4欄深玫紅29；淡紫30仍可剩24、珊瑚紅20剩2。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 70.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 29
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 70.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 35,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "另留兩空格，點原第4欄白灰35＋原第5欄白灰30跨欄連動；深玫紅29仍在，不必等清空。",
+        "simple_wait": "另留兩空格，點原第4欄白灰35＋原第5欄白灰30跨欄連動；深玫紅29仍在，不必等清空。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 70.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 29
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        },
+        "five_slots_checkpoint": {
+          "t": 70.75,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C6",
+              "count": 23,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C2",
+              "count": 29,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C7",
+              "count": 35,
+              "occupied": true,
+              "linked_group": "white35-white30"
+            },
+            {
+              "slot": 4,
+              "color_id": "C7",
+              "count": 30,
+              "occupied": true,
+              "linked_group": "white35-white30"
+            },
+            {
+              "slot": 5,
+              "color_id": "C0",
+              "count": null,
+              "occupied": false
+            }
+          ]
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 86.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "第一組白灰連動整組退場後，再留兩空格，點原第4欄白灰25＋原第5欄白灰10跨欄連動。",
+        "simple_wait": "第一組白灰連動整組退場後，再留兩空格，點原第4欄白灰25＋原第5欄白灰10跨欄連動。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 86.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 87.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "第五格可用，另點原第5欄第二張白灰10；這張沒有管線，不是上一組10的餘數。",
+        "simple_wait": "第五格可用，另點原第5欄第二張白灰10；這張沒有管線，不是上一組10的餘數。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 87.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 96,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "淡紫30及兩組白灰牌退場後，出原第5欄黑紫35；深玫紅29可很久停在7。",
+        "simple_wait": "淡紫30及兩組白灰牌退場後，出原第5欄黑紫35；深玫紅29可很久停在7。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 96.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 96.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 20,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "另有空格，接原第5欄白灰20。",
+        "simple_wait": "另有空格，接原第5欄白灰20。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 96.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 97.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "再留一格，接同欄白灰10；與20分開點。",
+        "simple_wait": "再留一格，接同欄白灰10；與20分開點。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 97.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 101.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "第五格可用，出原第4欄黑紫30；兩張黑牌都保留初始數字。",
+        "simple_wait": "第五格可用，出原第4欄黑紫30；兩張黑牌都保留初始數字。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 102.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 105.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 30,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "白灰20退場後，出原第2欄淡膚桃30；原第4欄黑30可剩16，原第5欄黑35可剩1。",
+        "simple_wait": "白灰20退場後，出原第2欄淡膚桃30；原第4欄黑30可剩16，原第5欄黑35可剩1。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 106.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 114.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FF6E74",
+            "hex": "#FF6E74",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "原第5欄黑紫35及原第4欄黑紫30退場後，出原第1欄珊瑚紅25；不是原第3欄最早紅20。",
+        "simple_wait": "原第5欄黑紫35及原第4欄黑紫30退場後，出原第1欄珊瑚紅25；不是原第3欄最早紅20。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 114.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 115.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 15,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "另有空格，接原第1欄淡膚桃15；原第2欄淡膚桃30仍可留。",
+        "simple_wait": "另有空格，接原第1欄淡膚桃15；原第2欄淡膚桃30仍可留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 115.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 123.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "前面珊瑚紅與淡膚桃退場後，出原第4欄黑紫20。",
+        "simple_wait": "前面珊瑚紅與淡膚桃退場後，出原第4欄黑紫20。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 123.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 126.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "另有空格，接原第4欄白灰10。",
+        "simple_wait": "另有空格，接原第4欄白灰10。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 126.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 127.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 10,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "再留一格，接同欄淡膚桃10；不要把白灰10誤當膚桃。",
+        "simple_wait": "再留一格，接同欄淡膚桃10；不要把白灰10誤當膚桃。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 127.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 127.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "第五格可用，接原第4欄最後黑紫20；是另一張黑20。此欄用盡，剩原1、2、3、5欄置中。",
+        "simple_wait": "第五格可用，接原第4欄最後黑紫20；是另一張黑20。此欄用盡，剩原1、2、3、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 127.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 136.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "白灰10退場、有空格後，出原第2欄黑紫25；原第4欄兩張黑20仍可留。",
+        "simple_wait": "白灰10退場、有空格後，出原第2欄黑紫25；原第4欄兩張黑20仍可留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 136.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 137.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 25,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "淡膚桃10退場後，接原第2欄淡膚桃25；與黑紫25為兩次獨立點擊。",
+        "simple_wait": "淡膚桃10退場後，接原第2欄淡膚桃25；與黑紫25為兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 137.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 137.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 16,
+            "palette_hex": "#C9C0FF",
+            "hex": "#C9C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "另有空格，接原第2欄淡紫16；藍色5／4／3是鎖的計數，不列入出牌。",
+        "simple_wait": "另有空格，接原第2欄淡紫16；藍色5／4／3是鎖的計數，不列入出牌。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 138.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 21
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 144.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "淡膚桃25及淡紫16退場後，出原第2欄白灰30；原第4欄兩張黑20與原第2欄黑25仍可長留。",
+        "simple_wait": "淡膚桃25及淡紫16退場後，出原第2欄白灰30；原第4欄兩張黑20與原第2欄黑25仍可長留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 145.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 146.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "另有空格，接原第2欄白灰25；與30是兩次獨立點擊，沒有管線。",
+        "simple_wait": "另有空格，接原第2欄白灰25；與30是兩次獨立點擊，沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 146.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 27
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 152.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#F23D5E",
+            "hex": "#F23D5E",
+            "color_name_zh": "深玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "原第4欄第一張黑紫20退場後，出原第3欄深玫紅15；不是後方珊瑚紅25。",
+        "simple_wait": "原第4欄第一張黑紫20退場後，出原第3欄深玫紅15；不是後方珊瑚紅25。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 152.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 157.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "兩張白灰退場、有空格後，出原第2欄黑紫10；舊黑25仍可剩11。",
+        "simple_wait": "兩張白灰退場、有空格後，出原第2欄黑紫10；舊黑25仍可剩11。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 157.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 158.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#C9C0FF",
+            "hex": "#C9C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "另留一格，接原第2欄淡紫30；鎖2降為1，不代表中間有新數字牌1。",
+        "simple_wait": "另留一格，接原第2欄淡紫30；鎖2降為1，不代表中間有新數字牌1。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 158.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 159.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "第五格可用，出原第3欄白灰25；原第3欄深玫紅15仍可剩3。",
+        "simple_wait": "第五格可用，出原第3欄白灰25；原第3欄深玫紅15仍可剩3。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 159.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 165.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 20,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "最早原第2欄黑紫25退場後，接原第3欄白灰20；與白灰25獨立。",
+        "simple_wait": "最早原第2欄黑紫25退場後，接原第3欄白灰20；與白灰25獨立。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 165.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 167.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FF6E74",
+            "hex": "#FF6E74",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "白灰25退場後，出原第3欄珊瑚紅25；與深玫紅15及開局珊瑚紅20分開。",
+        "simple_wait": "白灰25退場後，出原第3欄珊瑚紅25；與深玫紅15及開局珊瑚紅20分開。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 167.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 169.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FF6E74",
+            "hex": "#FF6E74",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "原第4欄最後黑紫20及原第3欄白灰20退場後，出原第3欄最後珊瑚紅10；此欄用盡，剩原1、2、5欄置中。",
+        "simple_wait": "原第4欄最後黑紫20及原第3欄白灰20退場後，出原第3欄最後珊瑚紅10；此欄用盡，剩原1、2、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 169.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 170.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "第五格可用，出原第1欄黑紫35；原第2欄淡紫30與原第3欄兩張紅牌可留。",
+        "simple_wait": "第五格可用，出原第1欄黑紫35；原第2欄淡紫30與原第3欄兩張紅牌可留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 171.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 174.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 35,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "原第3欄珊瑚紅25退場後，出原第1欄淡膚桃35；原第1欄黑35仍可剩28。",
+        "simple_wait": "原第3欄珊瑚紅25退場後，出原第1欄淡膚桃35；原第1欄黑35仍可剩28。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 174.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 175,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "另有空格，接原第1欄白灰25；不是先前原第2欄白灰25。",
+        "simple_wait": "另有空格，接原第1欄白灰25；不是先前原第2欄白灰25。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 175.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 181.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 12,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "原第3欄珊瑚紅10退場後，出原第1欄淡膚桃12；淡紫30仍可剩2。",
+        "simple_wait": "原第3欄珊瑚紅10退場後，出原第1欄淡膚桃12；淡紫30仍可剩2。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 181.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 183.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 20,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "白灰25退場後，接原第1欄白灰20；與奶膚桃12分開。",
+        "simple_wait": "白灰25退場後，接原第1欄白灰20；與奶膚桃12分開。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 183.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 184.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "再有一格，接原第1欄白灰10；淡膚桃12可剩2、淡紫30剩1仍佔格。",
+        "simple_wait": "再有一格，接原第1欄白灰10；淡膚桃12可剩2、淡紫30剩1仍佔格。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 184.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 186.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "淡紫30真正退場後，接原第1欄白灰25；不是白灰20的餘數。",
+        "simple_wait": "淡紫30真正退場後，接原第1欄白灰25；不是白灰20的餘數。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 186.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 187.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "白灰10退場後，出原第2欄黑紫10；與同欄早先黑10是不同張。",
+        "simple_wait": "白灰10退場後，出原第2欄黑紫10；與同欄早先黑10是不同張。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 187.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 188,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 15,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "另有空格，接原第2欄白灰15；與黑紫10是兩次獨立點擊。",
+        "simple_wait": "另有空格，接原第2欄白灰15；與黑紫10是兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 188.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 189,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 20,
+            "palette_hex": "#FFDFBA",
+            "hex": "#FFDFBA",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "第五格可用，接原第2欄最後淡膚桃20；此欄用盡，剩原1、5欄置中。",
+        "simple_wait": "第五格可用，接原第2欄最後淡膚桃20；此欄用盡，剩原1、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 189.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 190,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#584557",
+            "hex": "#584557",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "原第1欄淡膚桃12與白灰20退場後，出原第5欄最後黑紫20；此欄用盡，只剩原第1欄置中。",
+        "simple_wait": "原第1欄淡膚桃12與白灰20退場後，出原第5欄最後黑紫20；此欄用盡，只剩原第1欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 190.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 55,
+        "video_time_s": 190.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "原第2欄黑紫10退場後，接原第1欄白灰30；其他白灰及淡膚桃20仍可留。",
+        "simple_wait": "原第2欄黑紫10退場後，接原第1欄白灰30；其他白灰及淡膚桃20仍可留。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 190.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      },
+      {
+        "step": 56,
+        "video_time_s": 193.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 40,
+            "palette_hex": "#F0EFF2",
+            "hex": "#F0EFF2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "其餘白灰牌及原第5欄黑紫20退場後，出原第1欄最後白灰40；與白灰30分開。等五格與牌面全清，影片沒有完整Victory視窗。",
+        "simple_wait": "其餘白灰牌及原第5欄黑紫20退場後，出原第1欄最後白灰40；與白灰30分開。等五格與牌面全清，影片沒有完整Victory視窗。",
+        "source_speed": 1,
+        "verification": "Manually checked source tray, initial numerals, independent opening white cards and two consecutive white15 singles, two visible cross-column white pipe pairs, later independent white10, repeated black/white/peach cards, two distinct small mint4/sky-cyan4 cards, numeric lock counters excluded, recentering, stable face palette, source gray 2x checkpoints and complete clear. Not live tested; full Victory dialog not shown.",
+        "five_slots_ocr_support": {
+          "t": 193.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only. Initial automatic palette omitted sky-cyan4 and mixed white with empty; final palette independently recalibrated. OCR missing digits and unnumbered linked sides are not free slots."
+        }
+      }
+    ],
+    "click_count": 56,
+    "card_count": 58,
+    "linked_clicks": 2,
+    "initial_count_sum": 1211,
+    "source_url": "https://www.youtube.com/watch?v=ZvFmM7-rH2Q",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-26T02:59:46+08:00",
+    "verified_candidates": 10,
+    "source_version": "1.0.91 - 7015539401",
+    "initial_columns": 5,
+    "board_description": "黑紫外框的維京頭盔人像，白灰背景、淡紫盔頂、淡膚桃臉、兩側珊瑚紅與深玫紅辮子，底部薄荷綠及淺青藍小帶。初始五欄白灰10、黑紫21、白灰20、白灰25、淡紫30。有問號、藍紫計數鎖及兩組跨欄白灰連動。",
+    "source_ending": "198.5秒五格清空，202秒牌面全空並開始完成字樣動畫；完整Victory視窗未顯示。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "僅公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對10支精確關卡候選實際發布日期，所選為查核範圍內最新。",
+      "56次點擊、58張牌、2組跨欄連動；原第4／5欄白灰35＋30、白灰25＋10。",
+      "開局依序原3欄白20→原4欄白25→同欄白35→原1欄白10→原3欄白25。五張都獨立。",
+      "原第3欄白灰15連續兩張是獨立快速點擊，沒有管線；原第5欄跨欄連動白10之後還有一張獨立白10。",
+      "原第3欄薄荷綠4與原第5欄淺青藍4分開校準，並非同色。深玫紅與珊瑚紅、白灰與空格分開。",
+      "藍紫鎖上5／4／3／2／1是鎖計數，不能當成新卡；同色快速接牌仍需看下方換牌與初始數字。",
+      "原第4欄先用盡，其次原第3欄、第2欄、第5欄，最後原第1欄。後期同欄多張黑10、黑20、白25、白30均保留原欄身分。",
+      "珊瑚紅20可長留2；深玫紅29可長留7；原第2欄黑紫25、淡紫30與原第4欄黑紫20也會停滯。淡紫30最後剩1仍佔格，不能誤認空格。",
+      "來源0、30、60、90、120、150、180、193秒2x均灰。影片時間是約略進格檢查點，不能當固定延遲。",
+      "來源約198.5秒五格清空，202秒牌面空白並開始完成字樣動畫，未顯示完整Victory視窗；僅標完整清空。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 4,
+          "color_id": "C7",
+          "initial_count": 10,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 26,
+          "color_id": "C3",
+          "initial_count": 25,
+          "hex": "#FF6E74"
+        },
+        {
+          "step": 27,
+          "color_id": "C8",
+          "initial_count": 15,
+          "hex": "#FFDFBA"
+        },
+        {
+          "step": 44,
+          "color_id": "C1",
+          "initial_count": 35,
+          "hex": "#584557"
+        },
+        {
+          "step": 45,
+          "color_id": "C8",
+          "initial_count": 35,
+          "hex": "#FFDFBA"
+        },
+        {
+          "step": 46,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 47,
+          "color_id": "C8",
+          "initial_count": 12,
+          "hex": "#FFDFBA"
+        },
+        {
+          "step": 48,
+          "color_id": "C7",
+          "initial_count": 20,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 49,
+          "color_id": "C7",
+          "initial_count": 10,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 50,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 55,
+          "color_id": "C7",
+          "initial_count": 30,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 56,
+          "color_id": "C7",
+          "initial_count": 40,
+          "hex": "#F0EFF2"
+        }
+      ],
+      "C2": [
+        {
+          "step": 9,
+          "color_id": "C1",
+          "initial_count": 21,
+          "hex": "#584557"
+        },
+        {
+          "step": 25,
+          "color_id": "C8",
+          "initial_count": 30,
+          "hex": "#FFDFBA"
+        },
+        {
+          "step": 32,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#584557"
+        },
+        {
+          "step": 33,
+          "color_id": "C8",
+          "initial_count": 25,
+          "hex": "#FFDFBA"
+        },
+        {
+          "step": 34,
+          "color_id": "C6",
+          "initial_count": 16,
+          "hex": "#C9C0FF"
+        },
+        {
+          "step": 35,
+          "color_id": "C7",
+          "initial_count": 30,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 36,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 38,
+          "color_id": "C1",
+          "initial_count": 10,
+          "hex": "#584557"
+        },
+        {
+          "step": 39,
+          "color_id": "C6",
+          "initial_count": 30,
+          "hex": "#C9C0FF"
+        },
+        {
+          "step": 51,
+          "color_id": "C1",
+          "initial_count": 10,
+          "hex": "#584557"
+        },
+        {
+          "step": 52,
+          "color_id": "C7",
+          "initial_count": 15,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 53,
+          "color_id": "C8",
+          "initial_count": 20,
+          "hex": "#FFDFBA"
+        }
+      ],
+      "C3": [
+        {
+          "step": 1,
+          "color_id": "C7",
+          "initial_count": 20,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 5,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 6,
+          "color_id": "C7",
+          "initial_count": 15,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 7,
+          "color_id": "C7",
+          "initial_count": 15,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 10,
+          "color_id": "C3",
+          "initial_count": 20,
+          "hex": "#FF6E74"
+        },
+        {
+          "step": 11,
+          "color_id": "C12",
+          "initial_count": 4,
+          "hex": "#B1ECD8"
+        },
+        {
+          "step": 12,
+          "color_id": "C1",
+          "initial_count": 10,
+          "hex": "#584557"
+        },
+        {
+          "step": 37,
+          "color_id": "C2",
+          "initial_count": 15,
+          "hex": "#F23D5E"
+        },
+        {
+          "step": 40,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 41,
+          "color_id": "C7",
+          "initial_count": 20,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 42,
+          "color_id": "C3",
+          "initial_count": 25,
+          "hex": "#FF6E74"
+        },
+        {
+          "step": 43,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FF6E74"
+        }
+      ],
+      "C4": [
+        {
+          "step": 2,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 3,
+          "color_id": "C7",
+          "initial_count": 35,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 8,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#584557"
+        },
+        {
+          "step": 17,
+          "color_id": "C2",
+          "initial_count": 29,
+          "hex": "#F23D5E"
+        },
+        {
+          "step": 18,
+          "color_id": "C7",
+          "initial_count": 35,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 19,
+          "color_id": "C7",
+          "initial_count": 25,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 24,
+          "color_id": "C1",
+          "initial_count": 30,
+          "hex": "#584557"
+        },
+        {
+          "step": 28,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#584557"
+        },
+        {
+          "step": 29,
+          "color_id": "C7",
+          "initial_count": 10,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 30,
+          "color_id": "C8",
+          "initial_count": 10,
+          "hex": "#FFDFBA"
+        },
+        {
+          "step": 31,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#584557"
+        }
+      ],
+      "C5": [
+        {
+          "step": 13,
+          "color_id": "C6",
+          "initial_count": 30,
+          "hex": "#C9C0FF"
+        },
+        {
+          "step": 14,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#584557"
+        },
+        {
+          "step": 15,
+          "color_id": "C7",
+          "initial_count": 15,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 16,
+          "color_id": "C13",
+          "initial_count": 4,
+          "hex": "#CBECF7"
+        },
+        {
+          "step": 18,
+          "color_id": "C7",
+          "initial_count": 30,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 19,
+          "color_id": "C7",
+          "initial_count": 10,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 20,
+          "color_id": "C7",
+          "initial_count": 10,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 21,
+          "color_id": "C1",
+          "initial_count": 35,
+          "hex": "#584557"
+        },
+        {
+          "step": 22,
+          "color_id": "C7",
+          "initial_count": 20,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 23,
+          "color_id": "C7",
+          "initial_count": 10,
+          "hex": "#F0EFF2"
+        },
+        {
+          "step": 54,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#584557"
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_observed_s": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        193
+      ],
+      "instructions": "Keep original speed; timestamps are approximate arrivals or checkpoints, never fixed delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C7",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C1",
+        "initial_count": 21
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C7",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C7",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C6",
+        "initial_count": 30
+      }
+    ],
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1139.jpg"
+}
