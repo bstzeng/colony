@@ -1,0 +1,5456 @@
+{
+  "level": 1149,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=gXQIP6qriRo",
+  "channel": "Colony-Flow",
+  "published": "2026-12-01T17:48:40+08:00",
+  "version": "1.1.59-6337328710",
+  "board": "靛藍背景上的紅橘色長頸火鶴／鳥，白灰頭部、黑灰與暗紫喙，粉紅及淡膚黃陰影。初始五欄深紅25、鮮橘35、深紅10、深紅10、鮮橘25；多張問號，無管線。",
+  "initialColumns": 5,
+  "clicks": 76,
+  "cards": 76,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅公開影片核對，尚未手機實測，不花金幣、不用道具、不開廣告。",
+    "核對12支精確關卡候選實際發布日期，選查核範圍內最新。",
+    "76次獨立點擊、76張牌，無管線；原第1～5欄16、15、15、15、15張，初始數字總和1600。",
+    "原第3欄後段為深紅20→靛藍10→深紅10→白灰10→深紅39→深紅35。158.5秒看到的下方白10只是新露前排，當時中間是紅10，不能多算一張白10。",
+    "原第2欄靛藍20長留7、接著的靛藍10長留10，原第4欄粉紅36長留4；能有空格就繼續，不必把這些牌先全清。",
+    "原第5欄黑灰25可長留3，暗紫20和暗紫25與黑灰不同色；淡膚黃20與鮮橘、粉紅分開校準。",
+    "原第1欄先用盡，再原第5欄、原第4欄、原第2欄，最後原第3欄；出牌位置依畫面重新置中更新。",
+    "原第4欄後段有連續三張獨立深紅20，原第3欄深紅39／35與最後深紅30／35也都是獨立點擊。",
+    "影片時間為鄰近進格或檢查點估計，公開webm以OpenCV隨機定位可能有小幅落差；操作依牌序、空格及餘數，不能按秒差盲點。",
+    "本關有大量問號，記錄的是實際翻出後的色族與初始數字，不能用未揭露外觀猜牌。",
+    "來源9秒2x仍灰、10秒已綠，10～174秒逐秒都保持綠。這是作者手動加速，實際遊玩不主動開啟2x，以空格、餘數及新牌確認取代固定秒差。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "白灰",
+      "rgb": [
+        237,
+        237,
+        239
+      ],
+      "hex": "#EDEDEF",
+      "lab": [
+        93.65234375,
+        0.359375,
+        -0.953125
+      ],
+      "calibration": {
+        "video_time_s": 68,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C1",
+      "name_zh": "靛藍",
+      "rgb": [
+        93,
+        84,
+        194
+      ],
+      "hex": "#5D54C2",
+      "lab": [
+        41.986083984375,
+        33.640625,
+        -56.71875
+      ],
+      "calibration": {
+        "video_time_s": 31,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "深紅",
+      "rgb": [
+        211,
+        52,
+        67
+      ],
+      "hex": "#D33443",
+      "lab": [
+        47.8271484375,
+        61.515625,
+        30.078125
+      ],
+      "calibration": {
+        "video_time_s": 22,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "鮮橘",
+      "rgb": [
+        253,
+        154,
+        63
+      ],
+      "hex": "#FD9A3F",
+      "lab": [
+        72.3876953125,
+        29.96875,
+        60.875
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "淡膚黃",
+      "rgb": [
+        255,
+        216,
+        179
+      ],
+      "hex": "#FFD8B3",
+      "lab": [
+        88.65966796875,
+        8.5,
+        23.296875
+      ],
+      "calibration": {
+        "video_time_s": 99,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "暗紫",
+      "rgb": [
+        108,
+        55,
+        140
+      ],
+      "hex": "#6C378C",
+      "lab": [
+        33.50830078125,
+        39.015625,
+        -38.140625
+      ],
+      "calibration": {
+        "video_time_s": 111,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "粉紅",
+      "rgb": [
+        254,
+        136,
+        141
+      ],
+      "hex": "#FE888D",
+      "lab": [
+        69.8974609375,
+        45.125,
+        17.75
+      ],
+      "calibration": {
+        "video_time_s": 121,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "黑灰",
+      "rgb": [
+        74,
+        62,
+        80
+      ],
+      "hex": "#4A3E50",
+      "lab": [
+        27.96630859375,
+        9.078125,
+        -8.890625
+      ],
+      "calibration": {
+        "video_time_s": 60,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "空格",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "hex": "#FCFCFC",
+      "lab": [
+        98.8037109375,
+        0.015625,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 7,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 9,
+      "sourceStep": 1,
+      "wait": "開局先出原第2欄鮮橘35；原第1欄深紅25先保留。",
+      "detail": "開局先出原第2欄鮮橘35；原第1欄深紅25先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 10.25,
+      "sourceStep": 2,
+      "wait": "另有空格，出原第1欄深紅25。",
+      "detail": "另有空格，出原第1欄深紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.88,
+      "sourceStep": 3,
+      "wait": "鮮橘35退場後，出原第2欄問號翻出的深紅20；與舊深紅25不同張。",
+      "detail": "鮮橘35退場後，出原第2欄問號翻出的深紅20；與舊深紅25不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 18.5,
+      "sourceStep": 4,
+      "wait": "前兩張深紅退場後，出原第4欄深紅10；原第3欄深紅10先保留。",
+      "detail": "前兩張深紅退場後，出原第4欄深紅10；原第3欄深紅10先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 21.38,
+      "sourceStep": 5,
+      "wait": "原第4欄深紅10退場，接同欄深紅25。",
+      "detail": "原第4欄深紅10退場，接同欄深紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.38,
+      "sourceStep": 6,
+      "wait": "另有空格出原第5欄鮮橘25；深紅25仍可剩3。",
+      "detail": "另有空格出原第5欄鮮橘25；深紅25仍可剩3。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 29.38,
+      "sourceStep": 7,
+      "wait": "鮮橘25退場後，出原第3欄深紅10；與原第4欄先前的紅10不同張。",
+      "detail": "鮮橘25退場後，出原第3欄深紅10；與原第4欄先前的紅10不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 30,
+      "sourceStep": 8,
+      "wait": "另有空格，出原第1欄靛藍35；深紅10仍可剩5。",
+      "detail": "另有空格，出原第1欄靛藍35；深紅10仍可剩5。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 33,
+      "sourceStep": 9,
+      "wait": "深紅10退場，出原第2欄鮮橘10；靛藍35仍可剩16。",
+      "detail": "深紅10退場，出原第2欄鮮橘10；靛藍35仍可剩16。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 36,
+      "sourceStep": 10,
+      "wait": "靛藍35與鮮橘10退場，出原第5欄鮮橘35。",
+      "detail": "靛藍35與鮮橘10退場，出原第5欄鮮橘35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 38.5,
+      "sourceStep": 11,
+      "wait": "另有空格，接原第5欄鮮橘15；與前張35分開點。",
+      "detail": "另有空格，接原第5欄鮮橘15；與前張35分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 39.38,
+      "sourceStep": 12,
+      "wait": "第三格可用，接同欄問號翻出的深紅10；兩張鮮橘仍可剩12、9。",
+      "detail": "第三格可用，接同欄問號翻出的深紅10；兩張鮮橘仍可剩12、9。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.5,
+      "sourceStep": 13,
+      "wait": "三張牌退場後，出原第5欄鮮橘10。",
+      "detail": "三張牌退場後，出原第5欄鮮橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 44,
+      "sourceStep": 14,
+      "wait": "另有空格，出原第2欄問號翻出的靛藍25；後方另有靛藍30。",
+      "detail": "另有空格，出原第2欄問號翻出的靛藍25；後方另有靛藍30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 46.5,
+      "sourceStep": 15,
+      "wait": "鮮橘10退場後，出原第5欄鮮橘25；不是先前那張25的餘數。",
+      "detail": "鮮橘10退場後，出原第5欄鮮橘25；不是先前那張25的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 51,
+      "sourceStep": 16,
+      "wait": "靛藍25退場，有空格出原第5欄鮮橘20；它原先藏在問號。",
+      "detail": "靛藍25退場，有空格出原第5欄鮮橘20；它原先藏在問號。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 51.88,
+      "sourceStep": 17,
+      "wait": "另有空格接原第5欄白灰10；白灰與空格不同色號，必須確認新數字10。",
+      "detail": "另有空格接原第5欄白灰10；白灰與空格不同色號，必須確認新數字10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.38,
+      "sourceStep": 18,
+      "wait": "鮮橘20退場，有空格接原第5欄靛藍25。",
+      "detail": "鮮橘20退場，有空格接原第5欄靛藍25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 56,
+      "sourceStep": 19,
+      "wait": "另有空格，接原第5欄問號翻出的深紅25。",
+      "detail": "另有空格，接原第5欄問號翻出的深紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#4A3E50",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 58.38,
+      "sourceStep": 20,
+      "wait": "第三格可用，接原第5欄黑灰25；後續可長留3，不可當作空位。",
+      "detail": "第三格可用，接原第5欄黑灰25；後續可長留3，不可當作空位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 60.88,
+      "sourceStep": 21,
+      "wait": "深紅25退場後，出原第2欄靛藍30；黑灰25仍可剩8。",
+      "detail": "深紅25退場後，出原第2欄靛藍30；黑灰25仍可剩8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 66.25,
+      "sourceStep": 22,
+      "wait": "原第2欄靛藍30退場，有空格出原第1欄靛藍20；這張後面是白灰25。",
+      "detail": "原第2欄靛藍30退場，有空格出原第1欄靛藍20；這張後面是白灰25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 66.38,
+      "sourceStep": 23,
+      "wait": "另有空格接原第1欄白灰25；與靛藍20是兩次點擊，沒有管線。",
+      "detail": "另有空格接原第1欄白灰25；與靛藍20是兩次點擊，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 69.88,
+      "sourceStep": 24,
+      "wait": "靛藍20退場，出原第1欄問號翻出的靛藍35；白灰25仍可剩5，黑灰25可剩3。",
+      "detail": "靛藍20退場，出原第1欄問號翻出的靛藍35；白灰25仍可剩5，黑灰25可剩3。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 73.38,
+      "sourceStep": 25,
+      "wait": "白灰25退場，有空格接原第1欄靛藍10；舊靛藍35仍可剩14。",
+      "detail": "白灰25退場，有空格接原第1欄靛藍10；舊靛藍35仍可剩14。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.25,
+      "sourceStep": 26,
+      "wait": "第四格可用，接原第1欄深紅34；數字34不是35的餘數。",
+      "detail": "第四格可用，接原第1欄深紅34；數字34不是35的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.88,
+      "sourceStep": 27,
+      "wait": "第五格可用，迅速接原第1欄鮮橘15；與深紅34分開點。",
+      "detail": "第五格可用，迅速接原第1欄鮮橘15；與深紅34分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 80.12,
+      "sourceStep": 28,
+      "wait": "靛藍35、靛藍10、黑灰25及深紅34等舊牌退場後，出原第1欄鮮橘20。",
+      "detail": "靛藍35、靛藍10、黑灰25及深紅34等舊牌退場後，出原第1欄鮮橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 81.38,
+      "sourceStep": 29,
+      "wait": "另有空格，接同欄鮮橘10。",
+      "detail": "另有空格，接同欄鮮橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#FE888D",
+          "name": "粉紅",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 81.75,
+      "sourceStep": 30,
+      "wait": "第三格可用，迅速接原第1欄粉紅24；它與深紅不同色。",
+      "detail": "第三格可用，迅速接原第1欄粉紅24；它與深紅不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 83.88,
+      "sourceStep": 31,
+      "wait": "鮮橘20與鮮橘10退場，出原第1欄深紅25；粉紅24仍可剩8。",
+      "detail": "鮮橘20與鮮橘10退場，出原第1欄深紅25；粉紅24仍可剩8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 84.5,
+      "sourceStep": 32,
+      "wait": "另有空格接原第1欄鮮橘10；與深紅25分開點。",
+      "detail": "另有空格接原第1欄鮮橘10；與深紅25分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 88.38,
+      "sourceStep": 33,
+      "wait": "鮮橘10與粉紅24退場、前張深紅25亦清空，接原第1欄下一張深紅25。",
+      "detail": "鮮橘10與粉紅24退場、前張深紅25亦清空，接原第1欄下一張深紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 88.5,
+      "sourceStep": 34,
+      "wait": "另有空格，迅速接原第1欄白灰25；不是前張深紅變白的退場動畫。",
+      "detail": "另有空格，迅速接原第1欄白灰25；不是前張深紅變白的退場動畫。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 88.88,
+      "sourceStep": 35,
+      "wait": "第三格可用，接原第1欄最後鮮橘15；原第1欄用盡，剩原2、3、4、5欄置中。",
+      "detail": "第三格可用，接原第1欄最後鮮橘15；原第1欄用盡，剩原2、3、4、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#6C378C",
+          "name": "暗紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 93.38,
+      "sourceStep": 36,
+      "wait": "前面三張牌退場後，出原第5欄暗紫20；與黑灰25不同色。",
+      "detail": "前面三張牌退場後，出原第5欄暗紫20；與黑灰25不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 94.38,
+      "sourceStep": 37,
+      "wait": "另有空格出原第4欄靛藍32；原第5欄暗紫20仍可剩12。",
+      "detail": "另有空格出原第4欄靛藍32；原第5欄暗紫20仍可剩12。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 95.25,
+      "sourceStep": 38,
+      "wait": "第三格可用，接原第5欄鮮橘15。",
+      "detail": "第三格可用，接原第5欄鮮橘15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#FFD8B3",
+          "name": "淡膚黃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 98.12,
+      "sourceStep": 39,
+      "wait": "暗紫20退場，有空格接原第5欄淡膚黃20；它與鮮橘、粉紅都不同。",
+      "detail": "暗紫20退場，有空格接原第5欄淡膚黃20；它與鮮橘、粉紅都不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 16
+        }
+      ],
+      "linked": false,
+      "videoTime": 100,
+      "sourceStep": 40,
+      "wait": "鮮橘15退場，有空格出原第2欄白灰16；靛藍32與淡膚黃20仍可有餘數。",
+      "detail": "鮮橘15退場，有空格出原第2欄白灰16；靛藍32與淡膚黃20仍可有餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 100.25,
+      "sourceStep": 41,
+      "wait": "第四格可用，接原第2欄靛藍10。",
+      "detail": "第四格可用，接原第2欄靛藍10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 100.75,
+      "sourceStep": 42,
+      "wait": "第五格可用，接同欄深紅10；白灰16與靛藍10仍在場，三次獨立點擊。",
+      "detail": "第五格可用，接同欄深紅10；白灰16與靛藍10仍在場，三次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 103.25,
+      "sourceStep": 43,
+      "wait": "淡膚黃20退場，有空格出原第2欄靛藍20；舊靛藍10和原第4欄靛藍32仍可在場。",
+      "detail": "淡膚黃20退場，有空格出原第2欄靛藍20；舊靛藍10和原第4欄靛藍32仍可在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 103.38,
+      "sourceStep": 44,
+      "wait": "另有空格，接原第2欄問號翻出的深紅25；不是先前深紅10的餘數。",
+      "detail": "另有空格，接原第2欄問號翻出的深紅25；不是先前深紅10的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#6C378C",
+          "name": "暗紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 110.5,
+      "sourceStep": 45,
+      "wait": "白灰16、深紅25及較早靛藍退場後，出原第4欄暗紫25；原第2欄靛藍20之後會長留7。",
+      "detail": "白灰16、深紅25及較早靛藍退場後，出原第4欄暗紫25；原第2欄靛藍20之後會長留7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FE888D",
+          "name": "粉紅",
+          "count": 36
+        }
+      ],
+      "linked": false,
+      "videoTime": 119.88,
+      "sourceStep": 46,
+      "wait": "暗紫25退場，有空格接原第4欄粉紅36；它之後會長留4，不能等它先全清才繼續。",
+      "detail": "暗紫25退場，有空格接原第4欄粉紅36；它之後會長留4，不能等它先全清才繼續。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 125.5,
+      "sourceStep": 47,
+      "wait": "第三格可用，出原第2欄靛藍10；舊靛藍20仍可剩7。",
+      "detail": "第三格可用，出原第2欄靛藍10；舊靛藍20仍可剩7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 125.88,
+      "sourceStep": 48,
+      "wait": "第四格可用，接原第2欄問號翻出的深紅15；與靛藍10是兩次點擊。",
+      "detail": "第四格可用，接原第2欄問號翻出的深紅15；與靛藍10是兩次點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 127,
+      "sourceStep": 49,
+      "wait": "第五格可用，接原第2欄鮮橘35；粉紅36仍可剩4，舊靛藍20與10也可留在場上。",
+      "detail": "第五格可用，接原第2欄鮮橘35；粉紅36仍可剩4，舊靛藍20與10也可留在場上。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 135.12,
+      "sourceStep": 50,
+      "wait": "深紅15與鮮橘35退場，有空格接原第2欄鮮橘10；兩張靛藍及粉紅36仍會長留。",
+      "detail": "深紅15與鮮橘35退場，有空格接原第2欄鮮橘10；兩張靛藍及粉紅36仍會長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 140.38,
+      "sourceStep": 51,
+      "wait": "鮮橘10退場，有空格出原第4欄深紅20；此時兩張舊靛藍可剩5與9，粉紅36可剩4。",
+      "detail": "鮮橘10退場，有空格出原第4欄深紅20；此時兩張舊靛藍可剩5與9，粉紅36可剩4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 142,
+      "sourceStep": 52,
+      "wait": "第五格可用，接原第4欄靛藍25。",
+      "detail": "第五格可用，接原第4欄靛藍25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 144,
+      "sourceStep": 53,
+      "wait": "較早原第2欄靛藍20退場，有空格接原第4欄鮮橘35；原第2欄靛藍10可仍剩8。",
+      "detail": "較早原第2欄靛藍20退場，有空格接原第4欄鮮橘35；原第2欄靛藍10可仍剩8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 146.25,
+      "sourceStep": 54,
+      "wait": "深紅20退場後，接原第4欄下一張深紅20；不能把同數字當前張還在場。",
+      "detail": "深紅20退場後，接原第4欄下一張深紅20；不能把同數字當前張還在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 150,
+      "sourceStep": 55,
+      "wait": "鮮橘35退場，接原第4欄再下一張深紅20；這是第三張同欄紅20。",
+      "detail": "鮮橘35退場，接原第4欄再下一張深紅20；這是第三張同欄紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 151.25,
+      "sourceStep": 56,
+      "wait": "原第2欄舊靛藍10退場，有空格出原第4欄白灰15。",
+      "detail": "原第2欄舊靛藍10退場，有空格出原第4欄白灰15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 57,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.12,
+      "sourceStep": 57,
+      "wait": "另有空格，迅速接原第4欄鮮橘25；白灰15仍可剩10，舊靛藍25仍可剩1。",
+      "detail": "另有空格，迅速接原第4欄鮮橘25；白灰15仍可剩10，舊靛藍25仍可剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 58,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 156.5,
+      "sourceStep": 58,
+      "wait": "鮮橘25退場，接原第4欄鮮橘15；粉紅36仍可長留4。",
+      "detail": "鮮橘25退場，接原第4欄鮮橘15；粉紅36仍可長留4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 59,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 157.5,
+      "sourceStep": 59,
+      "wait": "第三格可用，出原第3欄深紅20；這張自開局一直留在牌列。",
+      "detail": "第三格可用，出原第3欄深紅20；這張自開局一直留在牌列。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 60,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 158,
+      "sourceStep": 60,
+      "wait": "第四格可用，接原第3欄靛藍10。",
+      "detail": "第四格可用，接原第3欄靛藍10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 61,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 158.75,
+      "sourceStep": 61,
+      "wait": "第五格可用，接原第3欄問號翻出的深紅10；下方新露出的白10還沒出，不能多記一次白牌。",
+      "detail": "第五格可用，接原第3欄問號翻出的深紅10；下方新露出的白10還沒出，不能多記一次白牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 62,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 160.12,
+      "sourceStep": 62,
+      "wait": "鮮橘15退場，出原第3欄白灰10；實際順序是藍10→紅10→白10，只有一張白10。",
+      "detail": "鮮橘15退場，出原第3欄白灰10；實際順序是藍10→紅10→白10，只有一張白10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 63,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 39
+        }
+      ],
+      "linked": false,
+      "videoTime": 161.25,
+      "sourceStep": 63,
+      "wait": "深紅20退場，有空格接原第3欄問號翻出的深紅39；39為初始數字。",
+      "detail": "深紅20退場，有空格接原第3欄問號翻出的深紅39；39為初始數字。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 64,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 161.5,
+      "sourceStep": 64,
+      "wait": "靛藍10退場，有空格接原第3欄深紅35；與深紅39分開點，不是連動。",
+      "detail": "靛藍10退場，有空格接原第3欄深紅35；與深紅39分開點，不是連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 65,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 161.75,
+      "sourceStep": 65,
+      "wait": "白灰10退場，有空格接原第3欄鮮橘10；深紅39與35仍可剩36及33。",
+      "detail": "白灰10退場，有空格接原第3欄鮮橘10；深紅39與35仍可剩36及33。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 66,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 163.12,
+      "sourceStep": 66,
+      "wait": "深紅10退場，第五格可用，接原第3欄靛藍20；粉紅36仍可剩4。",
+      "detail": "深紅10退場，第五格可用，接原第3欄靛藍20；粉紅36仍可剩4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 67,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 165,
+      "sourceStep": 67,
+      "wait": "鮮橘10退場，接原第3欄鮮橘20。",
+      "detail": "鮮橘10退場，接原第3欄鮮橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 68,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 166.88,
+      "sourceStep": 68,
+      "wait": "深紅39與35退場，有空格接原第3欄靛藍15；另有舊靛藍20仍在場，兩張不同初始數字。",
+      "detail": "深紅39與35退場，有空格接原第3欄靛藍15；另有舊靛藍20仍在場，兩張不同初始數字。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 69,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FD9A3F",
+          "name": "鮮橘",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 167.5,
+      "sourceStep": 69,
+      "wait": "另有空格，接原第3欄鮮橘25；粉紅36剛清空，不是新粉紅。",
+      "detail": "另有空格，接原第3欄鮮橘25；粉紅36剛清空，不是新粉紅。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 70,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 167.88,
+      "sourceStep": 70,
+      "wait": "第四格可用，接原第3欄問號翻出的深紅15。",
+      "detail": "第四格可用，接原第3欄問號翻出的深紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 71,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#4A3E50",
+          "name": "黑灰",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 169.38,
+      "sourceStep": 71,
+      "wait": "最早鮮橘20退場，出原第4欄黑灰24；與原第5欄先前黑25不同張。",
+      "detail": "最早鮮橘20退場，出原第4欄黑灰24；與原第5欄先前黑25不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 72,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 169.88,
+      "sourceStep": 72,
+      "wait": "第五格可用，出原第5欄最後靛藍20；此欄用盡，剩原2、3、4欄置中。",
+      "detail": "第五格可用，出原第5欄最後靛藍20；此欄用盡，剩原2、3、4欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 73,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EDEDEF",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 170.38,
+      "sourceStep": 73,
+      "wait": "深紅15退場，有空格出原第4欄最後白灰25；此欄用盡，剩原2、3欄置中。",
+      "detail": "深紅15退場，有空格出原第4欄最後白灰25；此欄用盡，剩原2、3欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 74,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#5D54C2",
+          "name": "靛藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 172.88,
+      "sourceStep": 74,
+      "wait": "較早原第3欄靛藍15退場，有空格出原第2欄最後靛藍20；此欄用盡，只剩原第3欄置中。",
+      "detail": "較早原第3欄靛藍15退場，有空格出原第2欄最後靛藍20；此欄用盡，只剩原第3欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 75,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 174,
+      "sourceStep": 75,
+      "wait": "黑灰24退場，出原第3欄深紅30；鮮橘25仍可剩7。",
+      "detail": "黑灰24退場，出原第3欄深紅30；鮮橘25仍可剩7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 76,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D33443",
+          "name": "深紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 174.25,
+      "sourceStep": 76,
+      "wait": "第五格可用，迅速接原第3欄最後深紅35；與深紅30分開點，兩張沒有管線。等待五格與牌面全清，再確認Victory。",
+      "detail": "第五格可用，迅速接原第3欄最後深紅35；與深紅30分開點，兩張沒有管線。等待五格與牌面全清，再確認Victory。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1149,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "白灰",
+        "rgb": [
+          237,
+          237,
+          239
+        ],
+        "hex": "#EDEDEF",
+        "lab": [
+          93.65234375,
+          0.359375,
+          -0.953125
+        ],
+        "calibration": {
+          "video_time_s": 68,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C1",
+        "name_zh": "靛藍",
+        "rgb": [
+          93,
+          84,
+          194
+        ],
+        "hex": "#5D54C2",
+        "lab": [
+          41.986083984375,
+          33.640625,
+          -56.71875
+        ],
+        "calibration": {
+          "video_time_s": 31,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "深紅",
+        "rgb": [
+          211,
+          52,
+          67
+        ],
+        "hex": "#D33443",
+        "lab": [
+          47.8271484375,
+          61.515625,
+          30.078125
+        ],
+        "calibration": {
+          "video_time_s": 22,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "鮮橘",
+        "rgb": [
+          253,
+          154,
+          63
+        ],
+        "hex": "#FD9A3F",
+        "lab": [
+          72.3876953125,
+          29.96875,
+          60.875
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "淡膚黃",
+        "rgb": [
+          255,
+          216,
+          179
+        ],
+        "hex": "#FFD8B3",
+        "lab": [
+          88.65966796875,
+          8.5,
+          23.296875
+        ],
+        "calibration": {
+          "video_time_s": 99,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "暗紫",
+        "rgb": [
+          108,
+          55,
+          140
+        ],
+        "hex": "#6C378C",
+        "lab": [
+          33.50830078125,
+          39.015625,
+          -38.140625
+        ],
+        "calibration": {
+          "video_time_s": 111,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "粉紅",
+        "rgb": [
+          254,
+          136,
+          141
+        ],
+        "hex": "#FE888D",
+        "lab": [
+          69.8974609375,
+          45.125,
+          17.75
+        ],
+        "calibration": {
+          "video_time_s": 121,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "黑灰",
+        "rgb": [
+          74,
+          62,
+          80
+        ],
+        "hex": "#4A3E50",
+        "lab": [
+          27.96630859375,
+          9.078125,
+          -8.890625
+        ],
+        "calibration": {
+          "video_time_s": 60,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "空格",
+        "rgb": [
+          252,
+          252,
+          252
+        ],
+        "hex": "#FCFCFC",
+        "lab": [
+          98.8037109375,
+          0.015625,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 7,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 9,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第2欄鮮橘35；原第1欄深紅25先保留。",
+        "simple_wait": "開局先出原第2欄鮮橘35；原第1欄深紅25先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 9.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 10.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另有空格，出原第1欄深紅25。",
+        "simple_wait": "另有空格，出原第1欄深紅25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 10.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 14.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "鮮橘35退場後，出原第2欄問號翻出的深紅20；與舊深紅25不同張。",
+        "simple_wait": "鮮橘35退場後，出原第2欄問號翻出的深紅20；與舊深紅25不同張。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 15.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 18.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "前兩張深紅退場後，出原第4欄深紅10；原第3欄深紅10先保留。",
+        "simple_wait": "前兩張深紅退場後，出原第4欄深紅10；原第3欄深紅10先保留。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 18.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 21.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "原第4欄深紅10退場，接同欄深紅25。",
+        "simple_wait": "原第4欄深紅10退場，接同欄深紅25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 21.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 24.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "另有空格出原第5欄鮮橘25；深紅25仍可剩3。",
+        "simple_wait": "另有空格出原第5欄鮮橘25；深紅25仍可剩3。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 24.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 6
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 29.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "鮮橘25退場後，出原第3欄深紅10；與原第4欄先前的紅10不同張。",
+        "simple_wait": "鮮橘25退場後，出原第3欄深紅10；與原第4欄先前的紅10不同張。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 29.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 30,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "另有空格，出原第1欄靛藍35；深紅10仍可剩5。",
+        "simple_wait": "另有空格，出原第1欄靛藍35；深紅10仍可剩5。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 30.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 33,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "深紅10退場，出原第2欄鮮橘10；靛藍35仍可剩16。",
+        "simple_wait": "深紅10退場，出原第2欄鮮橘10；靛藍35仍可剩16。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 33.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 36,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "靛藍35與鮮橘10退場，出原第5欄鮮橘35。",
+        "simple_wait": "靛藍35與鮮橘10退場，出原第5欄鮮橘35。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 36.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 38.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "另有空格，接原第5欄鮮橘15；與前張35分開點。",
+        "simple_wait": "另有空格，接原第5欄鮮橘15；與前張35分開點。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 38.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 39.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "第三格可用，接同欄問號翻出的深紅10；兩張鮮橘仍可剩12、9。",
+        "simple_wait": "第三格可用，接同欄問號翻出的深紅10；兩張鮮橘仍可剩12、9。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 39.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 42.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "三張牌退場後，出原第5欄鮮橘10。",
+        "simple_wait": "三張牌退場後，出原第5欄鮮橘10。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 44,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "另有空格，出原第2欄問號翻出的靛藍25；後方另有靛藍30。",
+        "simple_wait": "另有空格，出原第2欄問號翻出的靛藍25；後方另有靛藍30。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 46.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "鮮橘10退場後，出原第5欄鮮橘25；不是先前那張25的餘數。",
+        "simple_wait": "鮮橘10退場後，出原第5欄鮮橘25；不是先前那張25的餘數。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 46.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 51,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "靛藍25退場，有空格出原第5欄鮮橘20；它原先藏在問號。",
+        "simple_wait": "靛藍25退場，有空格出原第5欄鮮橘20；它原先藏在問號。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 51.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 51.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "另有空格接原第5欄白灰10；白灰與空格不同色號，必須確認新數字10。",
+        "simple_wait": "另有空格接原第5欄白灰10；白灰與空格不同色號，必須確認新數字10。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 52.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 54.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "鮮橘20退場，有空格接原第5欄靛藍25。",
+        "simple_wait": "鮮橘20退場，有空格接原第5欄靛藍25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 54.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 56,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "另有空格，接原第5欄問號翻出的深紅25。",
+        "simple_wait": "另有空格，接原第5欄問號翻出的深紅25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 56.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 58.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#4A3E50",
+            "hex": "#4A3E50",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "第三格可用，接原第5欄黑灰25；後續可長留3，不可當作空位。",
+        "simple_wait": "第三格可用，接原第5欄黑灰25；後續可長留3，不可當作空位。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 58.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 60.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "深紅25退場後，出原第2欄靛藍30；黑灰25仍可剩8。",
+        "simple_wait": "深紅25退場後，出原第2欄靛藍30；黑灰25仍可剩8。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 61.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 66.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "原第2欄靛藍30退場，有空格出原第1欄靛藍20；這張後面是白灰25。",
+        "simple_wait": "原第2欄靛藍30退場，有空格出原第1欄靛藍20；這張後面是白灰25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 66.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 66.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "另有空格接原第1欄白灰25；與靛藍20是兩次點擊，沒有管線。",
+        "simple_wait": "另有空格接原第1欄白灰25；與靛藍20是兩次點擊，沒有管線。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 66.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 69.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "靛藍20退場，出原第1欄問號翻出的靛藍35；白灰25仍可剩5，黑灰25可剩3。",
+        "simple_wait": "靛藍20退場，出原第1欄問號翻出的靛藍35；白灰25仍可剩5，黑灰25可剩3。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 70.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 73.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "白灰25退場，有空格接原第1欄靛藍10；舊靛藍35仍可剩14。",
+        "simple_wait": "白灰25退場，有空格接原第1欄靛藍10；舊靛藍35仍可剩14。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 73.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 74.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 34,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "第四格可用，接原第1欄深紅34；數字34不是35的餘數。",
+        "simple_wait": "第四格可用，接原第1欄深紅34；數字34不是35的餘數。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 74.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 74.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "第五格可用，迅速接原第1欄鮮橘15；與深紅34分開點。",
+        "simple_wait": "第五格可用，迅速接原第1欄鮮橘15；與深紅34分開點。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 75.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 80.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "靛藍35、靛藍10、黑灰25及深紅34等舊牌退場後，出原第1欄鮮橘20。",
+        "simple_wait": "靛藍35、靛藍10、黑灰25及深紅34等舊牌退場後，出原第1欄鮮橘20。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 80.0,
+          "slots": [],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 81.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "另有空格，接同欄鮮橘10。",
+        "simple_wait": "另有空格，接同欄鮮橘10。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 81.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 81.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 24,
+            "palette_hex": "#FE888D",
+            "hex": "#FE888D",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "第三格可用，迅速接原第1欄粉紅24；它與深紅不同色。",
+        "simple_wait": "第三格可用，迅速接原第1欄粉紅24；它與深紅不同色。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 81.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 83.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "鮮橘20與鮮橘10退場，出原第1欄深紅25；粉紅24仍可剩8。",
+        "simple_wait": "鮮橘20與鮮橘10退場，出原第1欄深紅25；粉紅24仍可剩8。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 84.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 84.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "另有空格接原第1欄鮮橘10；與深紅25分開點。",
+        "simple_wait": "另有空格接原第1欄鮮橘10；與深紅25分開點。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 84.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 88.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "鮮橘10與粉紅24退場、前張深紅25亦清空，接原第1欄下一張深紅25。",
+        "simple_wait": "鮮橘10與粉紅24退場、前張深紅25亦清空，接原第1欄下一張深紅25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 88.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 88.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "另有空格，迅速接原第1欄白灰25；不是前張深紅變白的退場動畫。",
+        "simple_wait": "另有空格，迅速接原第1欄白灰25；不是前張深紅變白的退場動畫。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 88.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 88.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "第三格可用，接原第1欄最後鮮橘15；原第1欄用盡，剩原2、3、4、5欄置中。",
+        "simple_wait": "第三格可用，接原第1欄最後鮮橘15；原第1欄用盡，剩原2、3、4、5欄置中。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 89.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 93.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#6C378C",
+            "hex": "#6C378C",
+            "color_name_zh": "暗紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "前面三張牌退場後，出原第5欄暗紫20；與黑灰25不同色。",
+        "simple_wait": "前面三張牌退場後，出原第5欄暗紫20；與黑灰25不同色。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 93.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 94.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 32,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "另有空格出原第4欄靛藍32；原第5欄暗紫20仍可剩12。",
+        "simple_wait": "另有空格出原第4欄靛藍32；原第5欄暗紫20仍可剩12。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 94.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 95.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "第三格可用，接原第5欄鮮橘15。",
+        "simple_wait": "第三格可用，接原第5欄鮮橘15。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 95.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 98.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#FFD8B3",
+            "hex": "#FFD8B3",
+            "color_name_zh": "淡膚黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "暗紫20退場，有空格接原第5欄淡膚黃20；它與鮮橘、粉紅都不同。",
+        "simple_wait": "暗紫20退場，有空格接原第5欄淡膚黃20；它與鮮橘、粉紅都不同。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 98.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 100,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 16,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "鮮橘15退場，有空格出原第2欄白灰16；靛藍32與淡膚黃20仍可有餘數。",
+        "simple_wait": "鮮橘15退場，有空格出原第2欄白灰16；靛藍32與淡膚黃20仍可有餘數。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 100.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 100.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "第四格可用，接原第2欄靛藍10。",
+        "simple_wait": "第四格可用，接原第2欄靛藍10。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 100.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 100.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "第五格可用，接同欄深紅10；白灰16與靛藍10仍在場，三次獨立點擊。",
+        "simple_wait": "第五格可用，接同欄深紅10；白灰16與靛藍10仍在場，三次獨立點擊。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 100.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 103.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "淡膚黃20退場，有空格出原第2欄靛藍20；舊靛藍10和原第4欄靛藍32仍可在場。",
+        "simple_wait": "淡膚黃20退場，有空格出原第2欄靛藍20；舊靛藍10和原第4欄靛藍32仍可在場。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 103.0,
+          "slots": [],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 103.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "另有空格，接原第2欄問號翻出的深紅25；不是先前深紅10的餘數。",
+        "simple_wait": "另有空格，接原第2欄問號翻出的深紅25；不是先前深紅10的餘數。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 103.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 110.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#6C378C",
+            "hex": "#6C378C",
+            "color_name_zh": "暗紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "白灰16、深紅25及較早靛藍退場後，出原第4欄暗紫25；原第2欄靛藍20之後會長留7。",
+        "simple_wait": "白灰16、深紅25及較早靛藍退場後，出原第4欄暗紫25；原第2欄靛藍20之後會長留7。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 110.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 119.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 36,
+            "palette_hex": "#FE888D",
+            "hex": "#FE888D",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "暗紫25退場，有空格接原第4欄粉紅36；它之後會長留4，不能等它先全清才繼續。",
+        "simple_wait": "暗紫25退場，有空格接原第4欄粉紅36；它之後會長留4，不能等它先全清才繼續。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 120.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 125.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "第三格可用，出原第2欄靛藍10；舊靛藍20仍可剩7。",
+        "simple_wait": "第三格可用，出原第2欄靛藍10；舊靛藍20仍可剩7。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 125.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 125.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "第四格可用，接原第2欄問號翻出的深紅15；與靛藍10是兩次點擊。",
+        "simple_wait": "第四格可用，接原第2欄問號翻出的深紅15；與靛藍10是兩次點擊。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 126.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 127,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "第五格可用，接原第2欄鮮橘35；粉紅36仍可剩4，舊靛藍20與10也可留在場上。",
+        "simple_wait": "第五格可用，接原第2欄鮮橘35；粉紅36仍可剩4，舊靛藍20與10也可留在場上。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 127.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        },
+        "five_slots_checkpoint": {
+          "t": 127.25,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C1",
+              "count": 7,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C6",
+              "count": 4,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C1",
+              "count": 10,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C2",
+              "count": 10,
+              "occupied": true
+            },
+            {
+              "slot": 5,
+              "color_id": "C3",
+              "count": 35,
+              "occupied": true
+            }
+          ]
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 135.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "深紅15與鮮橘35退場，有空格接原第2欄鮮橘10；兩張靛藍及粉紅36仍會長留。",
+        "simple_wait": "深紅15與鮮橘35退場，有空格接原第2欄鮮橘10；兩張靛藍及粉紅36仍會長留。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 135.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 140.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "鮮橘10退場，有空格出原第4欄深紅20；此時兩張舊靛藍可剩5與9，粉紅36可剩4。",
+        "simple_wait": "鮮橘10退場，有空格出原第4欄深紅20；此時兩張舊靛藍可剩5與9，粉紅36可剩4。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 140.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 142,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "第五格可用，接原第4欄靛藍25。",
+        "simple_wait": "第五格可用，接原第4欄靛藍25。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 142.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 144,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "較早原第2欄靛藍20退場，有空格接原第4欄鮮橘35；原第2欄靛藍10可仍剩8。",
+        "simple_wait": "較早原第2欄靛藍20退場，有空格接原第4欄鮮橘35；原第2欄靛藍10可仍剩8。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 144.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 146.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "深紅20退場後，接原第4欄下一張深紅20；不能把同數字當前張還在場。",
+        "simple_wait": "深紅20退場後，接原第4欄下一張深紅20；不能把同數字當前張還在場。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 146.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 6
+            },
+            {
+              "slot": 4,
+              "n": 22
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 55,
+        "video_time_s": 150,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "鮮橘35退場，接原第4欄再下一張深紅20；這是第三張同欄紅20。",
+        "simple_wait": "鮮橘35退場，接原第4欄再下一張深紅20；這是第三張同欄紅20。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 150.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 56,
+        "video_time_s": 151.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 15,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "原第2欄舊靛藍10退場，有空格出原第4欄白灰15。",
+        "simple_wait": "原第2欄舊靛藍10退場，有空格出原第4欄白灰15。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 151.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 4
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 57,
+        "video_time_s": 152.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-57.jpg",
+        "wait_condition": "另有空格，迅速接原第4欄鮮橘25；白灰15仍可剩10，舊靛藍25仍可剩1。",
+        "simple_wait": "另有空格，迅速接原第4欄鮮橘25；白灰15仍可剩10，舊靛藍25仍可剩1。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 152.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 58,
+        "video_time_s": 156.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-58.jpg",
+        "wait_condition": "鮮橘25退場，接原第4欄鮮橘15；粉紅36仍可長留4。",
+        "simple_wait": "鮮橘25退場，接原第4欄鮮橘15；粉紅36仍可長留4。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 156.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 4
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 59,
+        "video_time_s": 157.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-59.jpg",
+        "wait_condition": "第三格可用，出原第3欄深紅20；這張自開局一直留在牌列。",
+        "simple_wait": "第三格可用，出原第3欄深紅20；這張自開局一直留在牌列。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 157.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 60,
+        "video_time_s": 158,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-60.jpg",
+        "wait_condition": "第四格可用，接原第3欄靛藍10。",
+        "simple_wait": "第四格可用，接原第3欄靛藍10。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 158.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 61,
+        "video_time_s": 158.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-61.jpg",
+        "wait_condition": "第五格可用，接原第3欄問號翻出的深紅10；下方新露出的白10還沒出，不能多記一次白牌。",
+        "simple_wait": "第五格可用，接原第3欄問號翻出的深紅10；下方新露出的白10還沒出，不能多記一次白牌。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 158.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 62,
+        "video_time_s": 160.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-62.jpg",
+        "wait_condition": "鮮橘15退場，出原第3欄白灰10；實際順序是藍10→紅10→白10，只有一張白10。",
+        "simple_wait": "鮮橘15退場，出原第3欄白灰10；實際順序是藍10→紅10→白10，只有一張白10。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 160.0,
+          "slots": [],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 63,
+        "video_time_s": 161.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 39,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-63.jpg",
+        "wait_condition": "深紅20退場，有空格接原第3欄問號翻出的深紅39；39為初始數字。",
+        "simple_wait": "深紅20退場，有空格接原第3欄問號翻出的深紅39；39為初始數字。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 161.0,
+          "slots": [],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 64,
+        "video_time_s": 161.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-64.jpg",
+        "wait_condition": "靛藍10退場，有空格接原第3欄深紅35；與深紅39分開點，不是連動。",
+        "simple_wait": "靛藍10退場，有空格接原第3欄深紅35；與深紅39分開點，不是連動。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 161.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 65,
+        "video_time_s": 161.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-65.jpg",
+        "wait_condition": "白灰10退場，有空格接原第3欄鮮橘10；深紅39與35仍可剩36及33。",
+        "simple_wait": "白灰10退場，有空格接原第3欄鮮橘10；深紅39與35仍可剩36及33。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 161.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 66,
+        "video_time_s": 163.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-66.jpg",
+        "wait_condition": "深紅10退場，第五格可用，接原第3欄靛藍20；粉紅36仍可剩4。",
+        "simple_wait": "深紅10退場，第五格可用，接原第3欄靛藍20；粉紅36仍可剩4。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 163.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 26
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 67,
+        "video_time_s": 165,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-67.jpg",
+        "wait_condition": "鮮橘10退場，接原第3欄鮮橘20。",
+        "simple_wait": "鮮橘10退場，接原第3欄鮮橘20。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 165.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 13
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 68,
+        "video_time_s": 166.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-68.jpg",
+        "wait_condition": "深紅39與35退場，有空格接原第3欄靛藍15；另有舊靛藍20仍在場，兩張不同初始數字。",
+        "simple_wait": "深紅39與35退場，有空格接原第3欄靛藍15；另有舊靛藍20仍在場，兩張不同初始數字。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 167.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 69,
+        "video_time_s": 167.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FD9A3F",
+            "hex": "#FD9A3F",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-69.jpg",
+        "wait_condition": "另有空格，接原第3欄鮮橘25；粉紅36剛清空，不是新粉紅。",
+        "simple_wait": "另有空格，接原第3欄鮮橘25；粉紅36剛清空，不是新粉紅。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 167.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 3
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 70,
+        "video_time_s": 167.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-70.jpg",
+        "wait_condition": "第四格可用，接原第3欄問號翻出的深紅15。",
+        "simple_wait": "第四格可用，接原第3欄問號翻出的深紅15。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 168.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 71,
+        "video_time_s": 169.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 24,
+            "palette_hex": "#4A3E50",
+            "hex": "#4A3E50",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-71.jpg",
+        "wait_condition": "最早鮮橘20退場，出原第4欄黑灰24；與原第5欄先前黑25不同張。",
+        "simple_wait": "最早鮮橘20退場，出原第4欄黑灰24；與原第5欄先前黑25不同張。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 169.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 72,
+        "video_time_s": 169.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-72.jpg",
+        "wait_condition": "第五格可用，出原第5欄最後靛藍20；此欄用盡，剩原2、3、4欄置中。",
+        "simple_wait": "第五格可用，出原第5欄最後靛藍20；此欄用盡，剩原2、3、4欄置中。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 170.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 73,
+        "video_time_s": 170.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EDEDEF",
+            "hex": "#EDEDEF",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-73.jpg",
+        "wait_condition": "深紅15退場，有空格出原第4欄最後白灰25；此欄用盡，剩原2、3欄置中。",
+        "simple_wait": "深紅15退場，有空格出原第4欄最後白灰25；此欄用盡，剩原2、3欄置中。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 170.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 17
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 74,
+        "video_time_s": 172.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#5D54C2",
+            "hex": "#5D54C2",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-74.jpg",
+        "wait_condition": "較早原第3欄靛藍15退場，有空格出原第2欄最後靛藍20；此欄用盡，只剩原第3欄置中。",
+        "simple_wait": "較早原第3欄靛藍15退場，有空格出原第2欄最後靛藍20；此欄用盡，只剩原第3欄置中。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 173.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 75,
+        "video_time_s": 174,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-75.jpg",
+        "wait_condition": "黑灰24退場，出原第3欄深紅30；鮮橘25仍可剩7。",
+        "simple_wait": "黑灰24退場，出原第3欄深紅30；鮮橘25仍可剩7。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 174.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      },
+      {
+        "step": 76,
+        "video_time_s": 174.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#D33443",
+            "hex": "#D33443",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-76.jpg",
+        "wait_condition": "第五格可用，迅速接原第3欄最後深紅35；與深紅30分開點，兩張沒有管線。等待五格與牌面全清，再確認Victory。",
+        "simple_wait": "第五格可用，迅速接原第3欄最後深紅35；與深紅30分開點，兩張沒有管線。等待五格與牌面全清，再確認Victory。",
+        "source_speed": 2,
+        "verification": "Manually reviewed thirteen event sheets and focused checkpoints, all question reveals and front changes, 76 independent cards with no pipes, same-color red/orange/indigo replacements, C3 blue10 then red10 then white10 correction (new lower white10 is not an arrival), original-column recentering, long-held indigo20/10 and pink36, independently calibrated face colors, source2x integer audit and Level1149 Victory. Not live tested. Times approximate; WebM random seek can differ slightly from sequential ffmpeg frames.",
+        "five_slots_ocr_support": {
+          "t": 174.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix white/empty/shadows. Newly revealed front cards, retirement and recentering are not arrivals."
+        }
+      }
+    ],
+    "click_count": 76,
+    "card_count": 76,
+    "linked_clicks": 0,
+    "initial_count_sum": 1600,
+    "source_url": "https://www.youtube.com/watch?v=gXQIP6qriRo",
+    "source_channel": "Colony-Flow",
+    "published_at_taipei": "2026-12-01T17:48:40+08:00",
+    "verified_candidates": 12,
+    "source_version": "1.1.59-6337328710",
+    "initial_columns": 5,
+    "board_description": "靛藍背景上的紅橘色長頸火鶴／鳥，白灰頭部、黑灰與暗紫喙，粉紅及淡膚黃陰影。初始五欄深紅25、鮮橘35、深紅10、深紅10、鮮橘25；多張問號，無管線。",
+    "source_ending": "181.62秒五格全空；190秒顯示Level1149 Victory。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "僅公開影片核對，尚未手機實測，不花金幣、不用道具、不開廣告。",
+      "核對12支精確關卡候選實際發布日期，選查核範圍內最新。",
+      "76次獨立點擊、76張牌，無管線；原第1～5欄16、15、15、15、15張，初始數字總和1600。",
+      "原第3欄後段為深紅20→靛藍10→深紅10→白灰10→深紅39→深紅35。158.5秒看到的下方白10只是新露前排，當時中間是紅10，不能多算一張白10。",
+      "原第2欄靛藍20長留7、接著的靛藍10長留10，原第4欄粉紅36長留4；能有空格就繼續，不必把這些牌先全清。",
+      "原第5欄黑灰25可長留3，暗紫20和暗紫25與黑灰不同色；淡膚黃20與鮮橘、粉紅分開校準。",
+      "原第1欄先用盡，再原第5欄、原第4欄、原第2欄，最後原第3欄；出牌位置依畫面重新置中更新。",
+      "原第4欄後段有連續三張獨立深紅20，原第3欄深紅39／35與最後深紅30／35也都是獨立點擊。",
+      "影片時間為鄰近進格或檢查點估計，公開webm以OpenCV隨機定位可能有小幅落差；操作依牌序、空格及餘數，不能按秒差盲點。",
+      "本關有大量問號，記錄的是實際翻出後的色族與初始數字，不能用未揭露外觀猜牌。",
+      "來源9秒2x仍灰、10秒已綠，10～174秒逐秒都保持綠。這是作者手動加速，實際遊玩不主動開啟2x，以空格、餘數及新牌確認取代固定秒差。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 2,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 25
+        },
+        {
+          "step": 8,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 35
+        },
+        {
+          "step": 22,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 20
+        },
+        {
+          "step": 23,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 25
+        },
+        {
+          "step": 24,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 35
+        },
+        {
+          "step": 25,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 10
+        },
+        {
+          "step": 26,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 34
+        },
+        {
+          "step": 27,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 15
+        },
+        {
+          "step": 28,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 20
+        },
+        {
+          "step": 29,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 10
+        },
+        {
+          "step": 30,
+          "color_id": "C6",
+          "hex": "#FE888D",
+          "initial_count": 24
+        },
+        {
+          "step": 31,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 25
+        },
+        {
+          "step": 32,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 10
+        },
+        {
+          "step": 33,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 25
+        },
+        {
+          "step": 34,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 25
+        },
+        {
+          "step": 35,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 15
+        }
+      ],
+      "C2": [
+        {
+          "step": 1,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 35
+        },
+        {
+          "step": 3,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 20
+        },
+        {
+          "step": 9,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 10
+        },
+        {
+          "step": 14,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 25
+        },
+        {
+          "step": 21,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 30
+        },
+        {
+          "step": 40,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 16
+        },
+        {
+          "step": 41,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 10
+        },
+        {
+          "step": 42,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 10
+        },
+        {
+          "step": 43,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 20
+        },
+        {
+          "step": 44,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 25
+        },
+        {
+          "step": 47,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 10
+        },
+        {
+          "step": 48,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 15
+        },
+        {
+          "step": 49,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 35
+        },
+        {
+          "step": 50,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 10
+        },
+        {
+          "step": 74,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 20
+        }
+      ],
+      "C3": [
+        {
+          "step": 7,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 10
+        },
+        {
+          "step": 59,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 20
+        },
+        {
+          "step": 60,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 10
+        },
+        {
+          "step": 61,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 10
+        },
+        {
+          "step": 62,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 10
+        },
+        {
+          "step": 63,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 39
+        },
+        {
+          "step": 64,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 35
+        },
+        {
+          "step": 65,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 10
+        },
+        {
+          "step": 66,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 20
+        },
+        {
+          "step": 67,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 20
+        },
+        {
+          "step": 68,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 15
+        },
+        {
+          "step": 69,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 25
+        },
+        {
+          "step": 70,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 15
+        },
+        {
+          "step": 75,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 30
+        },
+        {
+          "step": 76,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 35
+        }
+      ],
+      "C4": [
+        {
+          "step": 4,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 10
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 25
+        },
+        {
+          "step": 37,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 32
+        },
+        {
+          "step": 45,
+          "color_id": "C5",
+          "hex": "#6C378C",
+          "initial_count": 25
+        },
+        {
+          "step": 46,
+          "color_id": "C6",
+          "hex": "#FE888D",
+          "initial_count": 36
+        },
+        {
+          "step": 51,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 20
+        },
+        {
+          "step": 52,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 25
+        },
+        {
+          "step": 53,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 35
+        },
+        {
+          "step": 54,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 20
+        },
+        {
+          "step": 55,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 20
+        },
+        {
+          "step": 56,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 15
+        },
+        {
+          "step": 57,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 25
+        },
+        {
+          "step": 58,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 15
+        },
+        {
+          "step": 71,
+          "color_id": "C7",
+          "hex": "#4A3E50",
+          "initial_count": 24
+        },
+        {
+          "step": 73,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 25
+        }
+      ],
+      "C5": [
+        {
+          "step": 6,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 25
+        },
+        {
+          "step": 10,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 35
+        },
+        {
+          "step": 11,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 15
+        },
+        {
+          "step": 12,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 10
+        },
+        {
+          "step": 13,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 10
+        },
+        {
+          "step": 15,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 25
+        },
+        {
+          "step": 16,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 20
+        },
+        {
+          "step": 17,
+          "color_id": "C0",
+          "hex": "#EDEDEF",
+          "initial_count": 10
+        },
+        {
+          "step": 18,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 25
+        },
+        {
+          "step": 19,
+          "color_id": "C2",
+          "hex": "#D33443",
+          "initial_count": 25
+        },
+        {
+          "step": 20,
+          "color_id": "C7",
+          "hex": "#4A3E50",
+          "initial_count": 25
+        },
+        {
+          "step": 36,
+          "color_id": "C5",
+          "hex": "#6C378C",
+          "initial_count": 20
+        },
+        {
+          "step": 38,
+          "color_id": "C3",
+          "hex": "#FD9A3F",
+          "initial_count": 15
+        },
+        {
+          "step": 39,
+          "color_id": "C4",
+          "hex": "#FFD8B3",
+          "initial_count": 20
+        },
+        {
+          "step": 72,
+          "color_id": "C1",
+          "hex": "#5D54C2",
+          "initial_count": 20
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": true,
+      "gray_observed_s": [
+        7,
+        8,
+        9
+      ],
+      "green_integer_interval": [
+        10,
+        174
+      ],
+      "transition_window_s": [
+        9,
+        10
+      ],
+      "button_hidden_from_s": 175,
+      "instructions": "Source manually enables 2x. Keep actual game at original speed and observe current free slots and remaining counts; never use fixed source second delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": true
+    },
+    "source_geometry": {
+      "native_size": [
+        884,
+        1920
+      ],
+      "normalized_size": [
+        884,
+        1920
+      ],
+      "face_roi_y": 1255,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C2",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C3",
+        "initial_count": 35
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C2",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C3",
+        "initial_count": 25
+      }
+    ],
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-00.jpg",
+      "speed-audit.json",
+      "manual-review-notes.json",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/events-12.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg",
+      "frames/critical-05.jpg",
+      "frames/critical-06.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1149.jpg"
+}
