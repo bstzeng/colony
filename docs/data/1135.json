@@ -1,0 +1,4433 @@
+{
+  "level": 1135,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=FtYmDcnhZas",
+  "channel": "ZBB gamers",
+  "published": "2026-11-26T02:53:04+08:00",
+  "version": "1.0.91 - 7015539401",
+  "board": "棕色底、黑紫輪廓的小猴，粉紅臉、灰玫紅身體與捲尾，少量磚紅與珊瑚桃細節。初始五欄棕橘20、粉紅15、棕橘30、灰玫紅20、黑紫25；第2、3、4欄及後續有紫色數字球隱藏堆牌。",
+  "initialColumns": 5,
+  "clicks": 59,
+  "cards": 59,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "只研究公開影片，尚未進手機實測；不使用金幣、道具或廣告。",
+    "核對9支精確關卡候選的實際發布日期，所選為核對範圍內最新，未宣稱窮盡全部YouTube。",
+    "59次獨立點擊、59張牌、0組連動，初始數字總和1224。多個紫色數字球是隱藏堆牌提示，不算色牌或道具。",
+    "原始欄位牌數依序12、12、12、12、11。原第3欄先用盡，其次原第2欄、第5欄、第4欄，最後只剩原第1欄。",
+    "原第3欄棕橘10接棕橘30、原第4欄黑紫10接黑紫25、原第2欄三張不同時段黑紫25都必須保留獨立點擊。",
+    "約121秒的密集段人工逐0.125秒核對：原第2欄黑紫10→黑紫25→鮮橘1→棕橘10→棕橘20。漏掉黑紫25會少一張牌，不能只用色彩事件。",
+    "原第2欄鮮橘1和原第1欄珊瑚桃23分別校準；鮮橘、棕橘不同色。灰玫紅、磚紅、珊瑚桃也分開，不能只按近似顏色合併。",
+    "同色餘數突然增加可能是新牌，不代表原牌補數；球上6、4、1等數字也不能當成一張紫牌。",
+    "影片選牌期間2x抽查均灰色，未觀察到手動開啟；手機維持原速，用實際空位、餘數和路徑，不照固定秒差重播。",
+    "來源完整清空，但未拍到獨立Victory結算；只能標為影片核對，不標已實測通關。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0.1,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "name_zh": "粉紅",
+      "rgb": [
+        255,
+        146,
+        156
+      ],
+      "hex": "#FF929C",
+      "lab": [
+        72.369384765625,
+        42.015625,
+        12.90625
+      ],
+      "calibration": {
+        "video_time_s": 64,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "棕橘",
+      "rgb": [
+        217,
+        120,
+        36
+      ],
+      "hex": "#D97824",
+      "lab": [
+        60.02197265625,
+        32.359375,
+        58.359375
+      ],
+      "calibration": {
+        "video_time_s": 4,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "暗玫紅",
+      "rgb": [
+        193,
+        101,
+        102
+      ],
+      "hex": "#C16566",
+      "lab": [
+        53.4912109375,
+        36.8125,
+        16.3125
+      ],
+      "calibration": {
+        "video_time_s": 7,
+        "slot": 3,
+        "roi": [
+          422,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "黑紫",
+      "rgb": [
+        86,
+        71,
+        88
+      ],
+      "hex": "#564758",
+      "lab": [
+        32.11669921875,
+        9.84375,
+        -7.640625
+      ],
+      "calibration": {
+        "video_time_s": 7,
+        "slot": 4,
+        "roi": [
+          558,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "磚紅",
+      "rgb": [
+        193,
+        97,
+        76
+      ],
+      "hex": "#C1614C",
+      "lab": [
+        52.191162109375,
+        36.671875,
+        29.609375
+      ],
+      "calibration": {
+        "video_time_s": 174,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "珊瑚桃",
+      "rgb": [
+        233,
+        151,
+        109
+      ],
+      "hex": "#E9976D",
+      "lab": [
+        69.7998046875,
+        26.328125,
+        34.875
+      ],
+      "calibration": {
+        "video_time_s": 159,
+        "slot": 1,
+        "roi": [
+          150,
+          1244,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "鮮橘",
+      "rgb": [
+        254,
+        163,
+        67
+      ],
+      "hex": "#FEA343",
+      "lab": [
+        74.59716796875,
+        26.09375,
+        61.4375
+      ],
+      "calibration": {
+        "video_time_s": 121.6,
+        "slot": 3,
+        "roi": [
+          422,
+          1244,
+          6,
+          6
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.25,
+      "sourceStep": 1,
+      "wait": "開局先出原第1欄棕橘20；後方黑紫10先留。",
+      "detail": "開局先出原第1欄棕橘20；後方黑紫10先留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.5,
+      "sourceStep": 2,
+      "wait": "另有空格，出原第3欄棕橘30，與前張20分開核對。",
+      "detail": "另有空格，出原第3欄棕橘30，與前張20分開核對。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 5.12,
+      "sourceStep": 3,
+      "wait": "再留一格，接原第3欄灰玫紅25；紫色數字球是隱藏堆牌標記，不是可出的色牌。",
+      "detail": "再留一格，接原第3欄灰玫紅25；紫色數字球是隱藏堆牌標記，不是可出的色牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 6.12,
+      "sourceStep": 4,
+      "wait": "再用一空格，出同欄新露出的黑紫20；球內數字不能當成牌的初始數字。",
+      "detail": "再用一空格，出同欄新露出的黑紫20；球內數字不能當成牌的初始數字。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.5,
+      "sourceStep": 5,
+      "wait": "兩張棕橘與黑紫20退場後，出原第5欄黑紫25；原第3欄灰玫紅25仍可暫留。",
+      "detail": "兩張棕橘與黑紫20退場後，出原第5欄黑紫25；原第3欄灰玫紅25仍可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 18
+        }
+      ],
+      "linked": false,
+      "videoTime": 29,
+      "sourceStep": 6,
+      "wait": "前面牌全部退場後，回原第3欄出灰玫紅18；不要誤讀成20。",
+      "detail": "前面牌全部退場後，回原第3欄出灰玫紅18；不要誤讀成20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 29.62,
+      "sourceStep": 7,
+      "wait": "另有一格，接同欄黑紫15，灰玫紅18可留。",
+      "detail": "另有一格，接同欄黑紫15，灰玫紅18可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 29.88,
+      "sourceStep": 8,
+      "wait": "另有一格，接原第3欄棕橘10，與黑紫15獨立。",
+      "detail": "另有一格，接原第3欄棕橘10，與黑紫15獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 30.12,
+      "sourceStep": 9,
+      "wait": "再用另一格，接同欄棕橘30；同色連續兩張仍是兩次點擊。",
+      "detail": "再用另一格，接同欄棕橘30；同色連續兩張仍是兩次點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 30.5,
+      "sourceStep": 10,
+      "wait": "第五格足夠時，接同欄灰玫紅10；不是前張灰玫紅18餘數，五張此時可同時運作。",
+      "detail": "第五格足夠時，接同欄灰玫紅10；不是前張灰玫紅18餘數，五張此時可同時運作。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.75,
+      "sourceStep": 11,
+      "wait": "上述五張確實退場後，出原第3欄棕橘20。",
+      "detail": "上述五張確實退場後，出原第3欄棕橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 43.12,
+      "sourceStep": 12,
+      "wait": "另有空格，出原第4欄灰玫紅20；先不動原第2欄粉紅15。",
+      "detail": "另有空格，出原第4欄灰玫紅20；先不動原第2欄粉紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 43.38,
+      "sourceStep": 13,
+      "wait": "再留一格，接原第4欄黑紫10。",
+      "detail": "再留一格，接原第4欄黑紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 43.75,
+      "sourceStep": 14,
+      "wait": "再用一格，接同欄新黑紫25；與黑紫10是兩次獨立點擊，沒有管線。",
+      "detail": "再用一格，接同欄新黑紫25；與黑紫10是兩次獨立點擊，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 48.62,
+      "sourceStep": 15,
+      "wait": "黑紫10退場、有空格後，出原第3欄灰玫紅30；原第4欄黑紫25仍可留。",
+      "detail": "黑紫10退場、有空格後，出原第3欄灰玫紅30；原第4欄黑紫25仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 49.75,
+      "sourceStep": 16,
+      "wait": "最早棕橘20退場後，出原第3欄下一張棕橘20；不要因同數字就漏記。",
+      "detail": "最早棕橘20退場後，出原第3欄下一張棕橘20；不要因同數字就漏記。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 53,
+      "sourceStep": 17,
+      "wait": "原第4欄黑紫25退場、有空格後，出原第1欄黑紫10。",
+      "detail": "原第4欄黑紫25退場、有空格後，出原第1欄黑紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.12,
+      "sourceStep": 18,
+      "wait": "另有一格，出原第5欄棕橘20；與仍在中間的原第3欄棕橘20分開。",
+      "detail": "另有一格，出原第5欄棕橘20；與仍在中間的原第3欄棕橘20分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 39
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.5,
+      "sourceStep": 19,
+      "wait": "另留一格，接原第5欄黑紫39；初始確為39，不是40。",
+      "detail": "另留一格，接原第5欄黑紫39；初始確為39，不是40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 62.5,
+      "sourceStep": 20,
+      "wait": "前面幾張退場、只剩黑紫39也可時，出原第4欄粉紅20。",
+      "detail": "前面幾張退場、只剩黑紫39也可時，出原第4欄粉紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.38,
+      "sourceStep": 21,
+      "wait": "另有一格，接同欄粉紅25；兩張同色必須分開點。",
+      "detail": "另有一格，接同欄粉紅25；兩張同色必須分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.75,
+      "sourceStep": 22,
+      "wait": "再留一格，出原第4欄新露出的黑紫30。",
+      "detail": "再留一格，出原第4欄新露出的黑紫30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 64.62,
+      "sourceStep": 23,
+      "wait": "再用另一格，接同欄棕橘20；黑紫30與兩張粉紅仍可留。",
+      "detail": "再用另一格，接同欄棕橘20；黑紫30與兩張粉紅仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 28
+        }
+      ],
+      "linked": false,
+      "videoTime": 68.38,
+      "sourceStep": 24,
+      "wait": "舊黑紫39確實退場後，接原第4欄粉紅28；不要當作粉紅25的餘數。",
+      "detail": "舊黑紫39確實退場後，接原第4欄粉紅28；不要當作粉紅25的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 71.62,
+      "sourceStep": 25,
+      "wait": "棕橘20退場後，出原第3欄最後灰玫紅10；第3欄用盡，剩原1、2、4、5欄重新置中。",
+      "detail": "棕橘20退場後，出原第3欄最後灰玫紅10；第3欄用盡，剩原1、2、4、5欄重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.12,
+      "sourceStep": 26,
+      "wait": "黑紫30退場後，出原第1欄灰玫紅10；與剛出的原第3欄10是不同張。",
+      "detail": "黑紫30退場後，出原第1欄灰玫紅10；與剛出的原第3欄10是不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 82.5,
+      "sourceStep": 27,
+      "wait": "最早粉紅20退場後，出原第5欄棕橘20；長留粉紅25、28仍可保留。",
+      "detail": "最早粉紅20退場後，出原第5欄棕橘20；長留粉紅25、28仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#C1614C",
+          "name": "磚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 82.88,
+      "sourceStep": 28,
+      "wait": "另有空格，接原第5欄磚紅30；磚紅與灰玫紅接近，需核對色號。",
+      "detail": "另有空格，接原第5欄磚紅30；磚紅與灰玫紅接近，需核對色號。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 83.75,
+      "sourceStep": 29,
+      "wait": "另留一格，接同欄黑紫25；沒有與磚紅30連動。",
+      "detail": "另留一格，接同欄黑紫25；沒有與磚紅30連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 89.5,
+      "sourceStep": 30,
+      "wait": "棕橘20退場後，出原第2欄最早的粉紅15；原第4欄粉紅25與28仍可能在場。",
+      "detail": "棕橘20退場後，出原第2欄最早的粉紅15；原第4欄粉紅25與28仍可能在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 92.5,
+      "sourceStep": 31,
+      "wait": "磚紅30退場後，出原第2欄灰玫紅20；不是粉紅15接替。",
+      "detail": "磚紅30退場後，出原第2欄灰玫紅20；不是粉紅15接替。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 93.25,
+      "sourceStep": 32,
+      "wait": "原第4欄舊粉紅25退場後，出原第2欄第一張隱藏黑紫25。",
+      "detail": "原第4欄舊粉紅25退場後，出原第2欄第一張隱藏黑紫25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 94.12,
+      "sourceStep": 33,
+      "wait": "原第5欄舊黑紫25退場後，接原第2欄第二張黑紫25；同色同數字仍是新的一次點擊。",
+      "detail": "原第5欄舊黑紫25退場後，接原第2欄第二張黑紫25；同色同數字仍是新的一次點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 99,
+      "sourceStep": 34,
+      "wait": "灰玫紅20退場後，出原第4欄棕橘35；原第2欄兩張黑紫25仍可留。",
+      "detail": "灰玫紅20退場後，出原第4欄棕橘35；原第2欄兩張黑紫25仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 101.88,
+      "sourceStep": 35,
+      "wait": "粉紅15退場、有空格後，出原第5欄黑紫20。",
+      "detail": "粉紅15退場、有空格後，出原第5欄黑紫20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 103,
+      "sourceStep": 36,
+      "wait": "另有空格，接同欄黑紫35；不要與中間舊黑紫25混淆。",
+      "detail": "另有空格，接同欄黑紫35；不要與中間舊黑紫25混淆。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 103.5,
+      "sourceStep": 37,
+      "wait": "原第2欄另一張黑紫25退場後，接原第5欄灰玫紅20。",
+      "detail": "原第2欄另一張黑紫25退場後，接原第5欄灰玫紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 103.88,
+      "sourceStep": 38,
+      "wait": "原第4欄長留粉紅28退場後，接原第5欄灰玫紅25；與前張20獨立。",
+      "detail": "原第4欄長留粉紅28退場後，接原第5欄灰玫紅25；與前張20獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.12,
+      "sourceStep": 39,
+      "wait": "前段牌全退場後，回原第2欄出黑紫10，準備核對數字球最後一段。",
+      "detail": "前段牌全退場後，回原第2欄出黑紫10，準備核對數字球最後一段。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.25,
+      "sourceStep": 40,
+      "wait": "另有空格，出同欄新露出的黑紫25；這張在黑紫10後、鮮橘1之前，不能漏掉。",
+      "detail": "另有空格，出同欄新露出的黑紫25；這張在黑紫10後、鮮橘1之前，不能漏掉。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#FEA343",
+          "name": "鮮橘",
+          "count": 1
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.38,
+      "sourceStep": 41,
+      "wait": "再留一格，出原第2欄鮮橘1；初始數字就是1，色碼與棕橘不同，不是球內數字。",
+      "detail": "再留一格，出原第2欄鮮橘1；初始數字就是1，色碼與棕橘不同，不是球內數字。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.62,
+      "sourceStep": 42,
+      "wait": "另有空格，接原第2欄棕橘10；與鮮橘1獨立。",
+      "detail": "另有空格，接原第2欄棕橘10；與鮮橘1獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.88,
+      "sourceStep": 43,
+      "wait": "第五格可用時，接同欄棕橘20；與前張棕橘10是兩次點擊。",
+      "detail": "第五格可用時，接同欄棕橘20；與前張棕橘10是兩次點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 135.88,
+      "sourceStep": 44,
+      "wait": "上述五張全部退場後，出原第2欄粉紅35。",
+      "detail": "上述五張全部退場後，出原第2欄粉紅35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 136.12,
+      "sourceStep": 45,
+      "wait": "另有空格，接同欄黑紫20；粉紅35可暫留。",
+      "detail": "另有空格，接同欄黑紫20；粉紅35可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 136.38,
+      "sourceStep": 46,
+      "wait": "另有一格，接原第2欄最後棕橘15；此欄用盡，剩原1、4、5欄重新置中。",
+      "detail": "另有一格，接原第2欄最後棕橘15；此欄用盡，剩原1、4、5欄重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 136.88,
+      "sourceStep": 47,
+      "wait": "再有空格時，出原第4欄棕橘10；不是剛出的原第2欄15。",
+      "detail": "再有空格時，出原第4欄棕橘10；不是剛出的原第2欄15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 137.62,
+      "sourceStep": 48,
+      "wait": "第五格足夠時，出原第5欄最後粉紅20；第5欄用盡，只剩原1、4欄重新置中。",
+      "detail": "第五格足夠時，出原第5欄最後粉紅20；第5欄用盡，只剩原1、4欄重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 157.25,
+      "sourceStep": 49,
+      "wait": "前面牌退場、原第5欄粉紅20即使剩1也可暫留時，出原第1欄灰玫紅25。",
+      "detail": "前面牌退場、原第5欄粉紅20即使剩1也可暫留時，出原第1欄灰玫紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 157.62,
+      "sourceStep": 50,
+      "wait": "另有空格，接原第1欄棕橘20；灰玫紅25可留。",
+      "detail": "另有空格，接原第1欄棕橘20；灰玫紅25可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#E9976D",
+          "name": "珊瑚桃",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 158,
+      "sourceStep": 51,
+      "wait": "舊粉紅20確實退場後，出原第1欄珊瑚桃23；與灰玫紅及磚紅不同色。",
+      "detail": "舊粉紅20確實退場後，出原第1欄珊瑚桃23；與灰玫紅及磚紅不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 158.12,
+      "sourceStep": 52,
+      "wait": "另有空格，接原第1欄新露出的黑紫25；紫色球只是隱藏堆牌提示。",
+      "detail": "另有空格，接原第1欄新露出的黑紫25；紫色球只是隱藏堆牌提示。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#C16566",
+          "name": "暗玫紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 158.5,
+      "sourceStep": 53,
+      "wait": "第五格可用時，接同欄灰玫紅25；與本段第一張灰玫紅25分開計數。",
+      "detail": "第五格可用時，接同欄灰玫紅25；與本段第一張灰玫紅25分開計數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#C1614C",
+          "name": "磚紅",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 172.62,
+      "sourceStep": 54,
+      "wait": "本段五張全部退場後，出原第4欄磚紅40；不要誤按原第1欄棕橘10。",
+      "detail": "本段五張全部退場後，出原第4欄磚紅40；不要誤按原第1欄棕橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#FF929C",
+          "name": "粉紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 173.25,
+      "sourceStep": 55,
+      "wait": "另有空格，接原第4欄最後粉紅10；此欄用盡，只剩原第1欄置中。",
+      "detail": "另有空格，接原第4欄最後粉紅10；此欄用盡，只剩原第1欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 175.12,
+      "sourceStep": 56,
+      "wait": "再留一格，出置中原第1欄棕橘10；磚紅40與粉紅10可暫留。",
+      "detail": "再留一格，出置中原第1欄棕橘10；磚紅40與粉紅10可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 57,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 176,
+      "sourceStep": 57,
+      "wait": "另有空格，接原第1欄棕橘20；同色接替不能省略。",
+      "detail": "另有空格，接原第1欄棕橘20；同色接替不能省略。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 58,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#564758",
+          "name": "黑紫",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 177.38,
+      "sourceStep": 58,
+      "wait": "第五格可用時，接原第1欄黑紫15；後方最後棕橘10先留。",
+      "detail": "第五格可用時，接原第1欄黑紫15；後方最後棕橘10先留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 59,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D97824",
+          "name": "棕橘",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 179.75,
+      "sourceStep": 59,
+      "wait": "前一張棕橘10退場、有空格後，出原第1欄最後棕橘10；等全部牌與盤面清空，自動加速可保留。",
+      "detail": "前一張棕橘10退場、有空格後，出原第1欄最後棕橘10；等全部牌與盤面清空，自動加速可保留。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1135,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0.1,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "name_zh": "粉紅",
+        "rgb": [
+          255,
+          146,
+          156
+        ],
+        "hex": "#FF929C",
+        "lab": [
+          72.369384765625,
+          42.015625,
+          12.90625
+        ],
+        "calibration": {
+          "video_time_s": 64,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "棕橘",
+        "rgb": [
+          217,
+          120,
+          36
+        ],
+        "hex": "#D97824",
+        "lab": [
+          60.02197265625,
+          32.359375,
+          58.359375
+        ],
+        "calibration": {
+          "video_time_s": 4,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "暗玫紅",
+        "rgb": [
+          193,
+          101,
+          102
+        ],
+        "hex": "#C16566",
+        "lab": [
+          53.4912109375,
+          36.8125,
+          16.3125
+        ],
+        "calibration": {
+          "video_time_s": 7,
+          "slot": 3,
+          "roi": [
+            422,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "黑紫",
+        "rgb": [
+          86,
+          71,
+          88
+        ],
+        "hex": "#564758",
+        "lab": [
+          32.11669921875,
+          9.84375,
+          -7.640625
+        ],
+        "calibration": {
+          "video_time_s": 7,
+          "slot": 4,
+          "roi": [
+            558,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "磚紅",
+        "rgb": [
+          193,
+          97,
+          76
+        ],
+        "hex": "#C1614C",
+        "lab": [
+          52.191162109375,
+          36.671875,
+          29.609375
+        ],
+        "calibration": {
+          "video_time_s": 174,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "珊瑚桃",
+        "rgb": [
+          233,
+          151,
+          109
+        ],
+        "hex": "#E9976D",
+        "lab": [
+          69.7998046875,
+          26.328125,
+          34.875
+        ],
+        "calibration": {
+          "video_time_s": 159,
+          "slot": 1,
+          "roi": [
+            150,
+            1244,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "鮮橘",
+        "rgb": [
+          254,
+          163,
+          67
+        ],
+        "hex": "#FEA343",
+        "lab": [
+          74.59716796875,
+          26.09375,
+          61.4375
+        ],
+        "calibration": {
+          "video_time_s": 121.6,
+          "slot": 3,
+          "roi": [
+            422,
+            1244,
+            6,
+            6
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 2.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第1欄棕橘20；後方黑紫10先留。",
+        "simple_wait": "開局先出原第1欄棕橘20；後方黑紫10先留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 3.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另有空格，出原第3欄棕橘30，與前張20分開核對。",
+        "simple_wait": "另有空格，出原第3欄棕橘30，與前張20分開核對。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 5.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "再留一格，接原第3欄灰玫紅25；紫色數字球是隱藏堆牌標記，不是可出的色牌。",
+        "simple_wait": "再留一格，接原第3欄灰玫紅25；紫色數字球是隱藏堆牌標記，不是可出的色牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 6.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "再用一空格，出同欄新露出的黑紫20；球內數字不能當成牌的初始數字。",
+        "simple_wait": "再用一空格，出同欄新露出的黑紫20；球內數字不能當成牌的初始數字。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 6.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 13.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "兩張棕橘與黑紫20退場後，出原第5欄黑紫25；原第3欄灰玫紅25仍可暫留。",
+        "simple_wait": "兩張棕橘與黑紫20退場後，出原第5欄黑紫25；原第3欄灰玫紅25仍可暫留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 29,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 18,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "前面牌全部退場後，回原第3欄出灰玫紅18；不要誤讀成20。",
+        "simple_wait": "前面牌全部退場後，回原第3欄出灰玫紅18；不要誤讀成20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 29.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 15,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "另有一格，接同欄黑紫15，灰玫紅18可留。",
+        "simple_wait": "另有一格，接同欄黑紫15，灰玫紅18可留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 29.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "另有一格，接原第3欄棕橘10，與黑紫15獨立。",
+        "simple_wait": "另有一格，接原第3欄棕橘10，與黑紫15獨立。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 30.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "再用另一格，接同欄棕橘30；同色連續兩張仍是兩次點擊。",
+        "simple_wait": "再用另一格，接同欄棕橘30；同色連續兩張仍是兩次點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 30.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "第五格足夠時，接同欄灰玫紅10；不是前張灰玫紅18餘數，五張此時可同時運作。",
+        "simple_wait": "第五格足夠時，接同欄灰玫紅10；不是前張灰玫紅18餘數，五張此時可同時運作。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 42.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "上述五張確實退場後，出原第3欄棕橘20。",
+        "simple_wait": "上述五張確實退場後，出原第3欄棕橘20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 43.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "另有空格，出原第4欄灰玫紅20；先不動原第2欄粉紅15。",
+        "simple_wait": "另有空格，出原第4欄灰玫紅20；先不動原第2欄粉紅15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 43.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 43.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "再留一格，接原第4欄黑紫10。",
+        "simple_wait": "再留一格，接原第4欄黑紫10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 43.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 43.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "再用一格，接同欄新黑紫25；與黑紫10是兩次獨立點擊，沒有管線。",
+        "simple_wait": "再用一格，接同欄新黑紫25；與黑紫10是兩次獨立點擊，沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 43.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 48.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "黑紫10退場、有空格後，出原第3欄灰玫紅30；原第4欄黑紫25仍可留。",
+        "simple_wait": "黑紫10退場、有空格後，出原第3欄灰玫紅30；原第4欄黑紫25仍可留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 49.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "最早棕橘20退場後，出原第3欄下一張棕橘20；不要因同數字就漏記。",
+        "simple_wait": "最早棕橘20退場後，出原第3欄下一張棕橘20；不要因同數字就漏記。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 49.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 27
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 53,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "原第4欄黑紫25退場、有空格後，出原第1欄黑紫10。",
+        "simple_wait": "原第4欄黑紫25退場、有空格後，出原第1欄黑紫10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 53.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 54.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "另有一格，出原第5欄棕橘20；與仍在中間的原第3欄棕橘20分開。",
+        "simple_wait": "另有一格，出原第5欄棕橘20；與仍在中間的原第3欄棕橘20分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 54.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 54.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 39,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "另留一格，接原第5欄黑紫39；初始確為39，不是40。",
+        "simple_wait": "另留一格，接原第5欄黑紫39；初始確為39，不是40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 54.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 39
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 62.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "前面幾張退場、只剩黑紫39也可時，出原第4欄粉紅20。",
+        "simple_wait": "前面幾張退場、只剩黑紫39也可時，出原第4欄粉紅20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 62.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 63.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "另有一格，接同欄粉紅25；兩張同色必須分開點。",
+        "simple_wait": "另有一格，接同欄粉紅25；兩張同色必須分開點。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 63.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 63.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "再留一格，出原第4欄新露出的黑紫30。",
+        "simple_wait": "再留一格，出原第4欄新露出的黑紫30。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 63.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 64.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "再用另一格，接同欄棕橘20；黑紫30與兩張粉紅仍可留。",
+        "simple_wait": "再用另一格，接同欄棕橘20；黑紫30與兩張粉紅仍可留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 64.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 27
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 68.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 28,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "舊黑紫39確實退場後，接原第4欄粉紅28；不要當作粉紅25的餘數。",
+        "simple_wait": "舊黑紫39確實退場後，接原第4欄粉紅28；不要當作粉紅25的餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 68.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 28
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 71.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "棕橘20退場後，出原第3欄最後灰玫紅10；第3欄用盡，剩原1、2、4、5欄重新置中。",
+        "simple_wait": "棕橘20退場後，出原第3欄最後灰玫紅10；第3欄用盡，剩原1、2、4、5欄重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 71.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 6
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 26
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 74.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "黑紫30退場後，出原第1欄灰玫紅10；與剛出的原第3欄10是不同張。",
+        "simple_wait": "黑紫30退場後，出原第1欄灰玫紅10；與剛出的原第3欄10是不同張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 74.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 26
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 82.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "最早粉紅20退場後，出原第5欄棕橘20；長留粉紅25、28仍可保留。",
+        "simple_wait": "最早粉紅20退場後，出原第5欄棕橘20；長留粉紅25、28仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 82.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 82.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#C1614C",
+            "hex": "#C1614C",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "另有空格，接原第5欄磚紅30；磚紅與灰玫紅接近，需核對色號。",
+        "simple_wait": "另有空格，接原第5欄磚紅30；磚紅與灰玫紅接近，需核對色號。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 83.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 83.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "另留一格，接同欄黑紫25；沒有與磚紅30連動。",
+        "simple_wait": "另留一格，接同欄黑紫25；沒有與磚紅30連動。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 83.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 89.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "棕橘20退場後，出原第2欄最早的粉紅15；原第4欄粉紅25與28仍可能在場。",
+        "simple_wait": "棕橘20退場後，出原第2欄最早的粉紅15；原第4欄粉紅25與28仍可能在場。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 89.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 92.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "磚紅30退場後，出原第2欄灰玫紅20；不是粉紅15接替。",
+        "simple_wait": "磚紅30退場後，出原第2欄灰玫紅20；不是粉紅15接替。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 92.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 93.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "原第4欄舊粉紅25退場後，出原第2欄第一張隱藏黑紫25。",
+        "simple_wait": "原第4欄舊粉紅25退場後，出原第2欄第一張隱藏黑紫25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 93.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 94.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原第5欄舊黑紫25退場後，接原第2欄第二張黑紫25；同色同數字仍是新的一次點擊。",
+        "simple_wait": "原第5欄舊黑紫25退場後，接原第2欄第二張黑紫25；同色同數字仍是新的一次點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 22
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 99,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "灰玫紅20退場後，出原第4欄棕橘35；原第2欄兩張黑紫25仍可留。",
+        "simple_wait": "灰玫紅20退場後，出原第4欄棕橘35；原第2欄兩張黑紫25仍可留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 99.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 101.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "粉紅15退場、有空格後，出原第5欄黑紫20。",
+        "simple_wait": "粉紅15退場、有空格後，出原第5欄黑紫20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 102.0,
+          "slots": [],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 103,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "另有空格，接同欄黑紫35；不要與中間舊黑紫25混淆。",
+        "simple_wait": "另有空格，接同欄黑紫35；不要與中間舊黑紫25混淆。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 103.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 103.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "原第2欄另一張黑紫25退場後，接原第5欄灰玫紅20。",
+        "simple_wait": "原第2欄另一張黑紫25退場後，接原第5欄灰玫紅20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 103.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 33
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 103.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "原第4欄長留粉紅28退場後，接原第5欄灰玫紅25；與前張20獨立。",
+        "simple_wait": "原第4欄長留粉紅28退場後，接原第5欄灰玫紅25；與前張20獨立。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 104.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 121.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "前段牌全退場後，回原第2欄出黑紫10，準備核對數字球最後一段。",
+        "simple_wait": "前段牌全退場後，回原第2欄出黑紫10，準備核對數字球最後一段。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 121.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 121.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "另有空格，出同欄新露出的黑紫25；這張在黑紫10後、鮮橘1之前，不能漏掉。",
+        "simple_wait": "另有空格，出同欄新露出的黑紫25；這張在黑紫10後、鮮橘1之前，不能漏掉。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 121.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 121.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 1,
+            "palette_hex": "#FEA343",
+            "hex": "#FEA343",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "再留一格，出原第2欄鮮橘1；初始數字就是1，色碼與棕橘不同，不是球內數字。",
+        "simple_wait": "再留一格，出原第2欄鮮橘1；初始數字就是1，色碼與棕橘不同，不是球內數字。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 121.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        },
+        "five_slots_checkpoint": {
+          "t": 121.5,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C5",
+              "count": 9,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C5",
+              "count": 25,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C10",
+              "count": 1,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C0",
+              "count": null,
+              "occupied": false
+            },
+            {
+              "slot": 5,
+              "color_id": "C0",
+              "count": null,
+              "occupied": false
+            }
+          ]
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 121.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "另有空格，接原第2欄棕橘10；與鮮橘1獨立。",
+        "simple_wait": "另有空格，接原第2欄棕橘10；與鮮橘1獨立。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 121.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 121.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "第五格可用時，接同欄棕橘20；與前張棕橘10是兩次點擊。",
+        "simple_wait": "第五格可用時，接同欄棕橘20；與前張棕橘10是兩次點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 122.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 9
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 135.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "上述五張全部退場後，出原第2欄粉紅35。",
+        "simple_wait": "上述五張全部退場後，出原第2欄粉紅35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 136.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 136.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "另有空格，接同欄黑紫20；粉紅35可暫留。",
+        "simple_wait": "另有空格，接同欄黑紫20；粉紅35可暫留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 136.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 136.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "另有一格，接原第2欄最後棕橘15；此欄用盡，剩原1、4、5欄重新置中。",
+        "simple_wait": "另有一格，接原第2欄最後棕橘15；此欄用盡，剩原1、4、5欄重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 136.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 34
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 136.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "再有空格時，出原第4欄棕橘10；不是剛出的原第2欄15。",
+        "simple_wait": "再有空格時，出原第4欄棕橘10；不是剛出的原第2欄15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 137.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "第五格足夠時，出原第5欄最後粉紅20；第5欄用盡，只剩原1、4欄重新置中。",
+        "simple_wait": "第五格足夠時，出原第5欄最後粉紅20；第5欄用盡，只剩原1、4欄重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 31
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 157.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "前面牌退場、原第5欄粉紅20即使剩1也可暫留時，出原第1欄灰玫紅25。",
+        "simple_wait": "前面牌退場、原第5欄粉紅20即使剩1也可暫留時，出原第1欄灰玫紅25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 157.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 157.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "另有空格，接原第1欄棕橘20；灰玫紅25可留。",
+        "simple_wait": "另有空格，接原第1欄棕橘20；灰玫紅25可留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 157.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 158,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 23,
+            "palette_hex": "#E9976D",
+            "hex": "#E9976D",
+            "color_name_zh": "珊瑚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "舊粉紅20確實退場後，出原第1欄珊瑚桃23；與灰玫紅及磚紅不同色。",
+        "simple_wait": "舊粉紅20確實退場後，出原第1欄珊瑚桃23；與灰玫紅及磚紅不同色。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 158.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 158.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "另有空格，接原第1欄新露出的黑紫25；紫色球只是隱藏堆牌提示。",
+        "simple_wait": "另有空格，接原第1欄新露出的黑紫25；紫色球只是隱藏堆牌提示。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 158.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 158.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#C16566",
+            "hex": "#C16566",
+            "color_name_zh": "暗玫紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "第五格可用時，接同欄灰玫紅25；與本段第一張灰玫紅25分開計數。",
+        "simple_wait": "第五格可用時，接同欄灰玫紅25；與本段第一張灰玫紅25分開計數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 158.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 172.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 40,
+            "palette_hex": "#C1614C",
+            "hex": "#C1614C",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "本段五張全部退場後，出原第4欄磚紅40；不要誤按原第1欄棕橘10。",
+        "simple_wait": "本段五張全部退場後，出原第4欄磚紅40；不要誤按原第1欄棕橘10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 172.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 55,
+        "video_time_s": 173.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#FF929C",
+            "hex": "#FF929C",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "另有空格，接原第4欄最後粉紅10；此欄用盡，只剩原第1欄置中。",
+        "simple_wait": "另有空格，接原第4欄最後粉紅10；此欄用盡，只剩原第1欄置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 173.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 38
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 56,
+        "video_time_s": 175.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "再留一格，出置中原第1欄棕橘10；磚紅40與粉紅10可暫留。",
+        "simple_wait": "再留一格，出置中原第1欄棕橘10；磚紅40與粉紅10可暫留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 175.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 57,
+        "video_time_s": 176,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-57.jpg",
+        "wait_condition": "另有空格，接原第1欄棕橘20；同色接替不能省略。",
+        "simple_wait": "另有空格，接原第1欄棕橘20；同色接替不能省略。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 176.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 58,
+        "video_time_s": 177.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 15,
+            "palette_hex": "#564758",
+            "hex": "#564758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-58.jpg",
+        "wait_condition": "第五格可用時，接原第1欄黑紫15；後方最後棕橘10先留。",
+        "simple_wait": "第五格可用時，接原第1欄黑紫15；後方最後棕橘10先留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 177.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      },
+      {
+        "step": 59,
+        "video_time_s": 179.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#D97824",
+            "hex": "#D97824",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-59.jpg",
+        "wait_condition": "前一張棕橘10退場、有空格後，出原第1欄最後棕橘10；等全部牌與盤面清空，自動加速可保留。",
+        "simple_wait": "前一張棕橘10退場、有空格後，出原第1欄最後棕橘10；等全部牌與盤面清空，自動加速可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed original columns, initial numerals, hidden-stack reveals, consecutive same-color cards, separate black25 cards, orange1, coral23, absence of linking pipes, four recenterings and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 179.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; OCR may miss or duplicate digits. Color classification from original automatic samples was not trusted; final palette independently calibrated on stable face patches. Animated white/gray silhouettes are not new cards."
+        }
+      }
+    ],
+    "click_count": 59,
+    "card_count": 59,
+    "linked_clicks": 0,
+    "initial_count_sum": 1224,
+    "source_url": "https://www.youtube.com/watch?v=FtYmDcnhZas",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-26T02:53:04+08:00",
+    "verified_candidates": 9,
+    "source_version": "1.0.91 - 7015539401",
+    "initial_columns": 5,
+    "board_description": "棕色底、黑紫輪廓的小猴，粉紅臉、灰玫紅身體與捲尾，少量磚紅與珊瑚桃細節。初始五欄棕橘20、粉紅15、棕橘30、灰玫紅20、黑紫25；第2、3、4欄及後續有紫色數字球隱藏堆牌。",
+    "source_ending": "最後棕橘10約179.75秒進場；183秒五格全空且盤面全清空，187秒維持全清空並出現片尾Logo；未拍到獨立Victory結算。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "只研究公開影片，尚未進手機實測；不使用金幣、道具或廣告。",
+      "核對9支精確關卡候選的實際發布日期，所選為核對範圍內最新，未宣稱窮盡全部YouTube。",
+      "59次獨立點擊、59張牌、0組連動，初始數字總和1224。多個紫色數字球是隱藏堆牌提示，不算色牌或道具。",
+      "原始欄位牌數依序12、12、12、12、11。原第3欄先用盡，其次原第2欄、第5欄、第4欄，最後只剩原第1欄。",
+      "原第3欄棕橘10接棕橘30、原第4欄黑紫10接黑紫25、原第2欄三張不同時段黑紫25都必須保留獨立點擊。",
+      "約121秒的密集段人工逐0.125秒核對：原第2欄黑紫10→黑紫25→鮮橘1→棕橘10→棕橘20。漏掉黑紫25會少一張牌，不能只用色彩事件。",
+      "原第2欄鮮橘1和原第1欄珊瑚桃23分別校準；鮮橘、棕橘不同色。灰玫紅、磚紅、珊瑚桃也分開，不能只按近似顏色合併。",
+      "同色餘數突然增加可能是新牌，不代表原牌補數；球上6、4、1等數字也不能當成一張紫牌。",
+      "影片選牌期間2x抽查均灰色，未觀察到手動開啟；手機維持原速，用實際空位、餘數和路徑，不照固定秒差重播。",
+      "來源完整清空，但未拍到獨立Victory結算；只能標為影片核對，不標已實測通關。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 17,
+          "color_id": "C5",
+          "initial_count": 10,
+          "hex": "#564758"
+        },
+        {
+          "step": 26,
+          "color_id": "C4",
+          "initial_count": 10,
+          "hex": "#C16566"
+        },
+        {
+          "step": 49,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#C16566"
+        },
+        {
+          "step": 50,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 51,
+          "color_id": "C9",
+          "initial_count": 23,
+          "hex": "#E9976D"
+        },
+        {
+          "step": 52,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 53,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#C16566"
+        },
+        {
+          "step": 56,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#D97824"
+        },
+        {
+          "step": 57,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 58,
+          "color_id": "C5",
+          "initial_count": 15,
+          "hex": "#564758"
+        },
+        {
+          "step": 59,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#D97824"
+        }
+      ],
+      "C2": [
+        {
+          "step": 30,
+          "color_id": "C1",
+          "initial_count": 15,
+          "hex": "#FF929C"
+        },
+        {
+          "step": 31,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#C16566"
+        },
+        {
+          "step": 32,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 33,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 39,
+          "color_id": "C5",
+          "initial_count": 10,
+          "hex": "#564758"
+        },
+        {
+          "step": 40,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 41,
+          "color_id": "C10",
+          "initial_count": 1,
+          "hex": "#FEA343"
+        },
+        {
+          "step": 42,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#D97824"
+        },
+        {
+          "step": 43,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 44,
+          "color_id": "C1",
+          "initial_count": 35,
+          "hex": "#FF929C"
+        },
+        {
+          "step": 45,
+          "color_id": "C5",
+          "initial_count": 20,
+          "hex": "#564758"
+        },
+        {
+          "step": 46,
+          "color_id": "C2",
+          "initial_count": 15,
+          "hex": "#D97824"
+        }
+      ],
+      "C3": [
+        {
+          "step": 2,
+          "color_id": "C2",
+          "initial_count": 30,
+          "hex": "#D97824"
+        },
+        {
+          "step": 3,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#C16566"
+        },
+        {
+          "step": 4,
+          "color_id": "C5",
+          "initial_count": 20,
+          "hex": "#564758"
+        },
+        {
+          "step": 6,
+          "color_id": "C4",
+          "initial_count": 18,
+          "hex": "#C16566"
+        },
+        {
+          "step": 7,
+          "color_id": "C5",
+          "initial_count": 15,
+          "hex": "#564758"
+        },
+        {
+          "step": 8,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#D97824"
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "initial_count": 30,
+          "hex": "#D97824"
+        },
+        {
+          "step": 10,
+          "color_id": "C4",
+          "initial_count": 10,
+          "hex": "#C16566"
+        },
+        {
+          "step": 11,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 15,
+          "color_id": "C4",
+          "initial_count": 30,
+          "hex": "#C16566"
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 25,
+          "color_id": "C4",
+          "initial_count": 10,
+          "hex": "#C16566"
+        }
+      ],
+      "C4": [
+        {
+          "step": 12,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#C16566"
+        },
+        {
+          "step": 13,
+          "color_id": "C5",
+          "initial_count": 10,
+          "hex": "#564758"
+        },
+        {
+          "step": 14,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 20,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#FF929C"
+        },
+        {
+          "step": 21,
+          "color_id": "C1",
+          "initial_count": 25,
+          "hex": "#FF929C"
+        },
+        {
+          "step": 22,
+          "color_id": "C5",
+          "initial_count": 30,
+          "hex": "#564758"
+        },
+        {
+          "step": 23,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 24,
+          "color_id": "C1",
+          "initial_count": 28,
+          "hex": "#FF929C"
+        },
+        {
+          "step": 34,
+          "color_id": "C2",
+          "initial_count": 35,
+          "hex": "#D97824"
+        },
+        {
+          "step": 47,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#D97824"
+        },
+        {
+          "step": 54,
+          "color_id": "C7",
+          "initial_count": 40,
+          "hex": "#C1614C"
+        },
+        {
+          "step": 55,
+          "color_id": "C1",
+          "initial_count": 10,
+          "hex": "#FF929C"
+        }
+      ],
+      "C5": [
+        {
+          "step": 5,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 18,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 19,
+          "color_id": "C5",
+          "initial_count": 39,
+          "hex": "#564758"
+        },
+        {
+          "step": 27,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#D97824"
+        },
+        {
+          "step": 28,
+          "color_id": "C7",
+          "initial_count": 30,
+          "hex": "#C1614C"
+        },
+        {
+          "step": 29,
+          "color_id": "C5",
+          "initial_count": 25,
+          "hex": "#564758"
+        },
+        {
+          "step": 35,
+          "color_id": "C5",
+          "initial_count": 20,
+          "hex": "#564758"
+        },
+        {
+          "step": 36,
+          "color_id": "C5",
+          "initial_count": 35,
+          "hex": "#564758"
+        },
+        {
+          "step": 37,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#C16566"
+        },
+        {
+          "step": 38,
+          "color_id": "C4",
+          "initial_count": 25,
+          "hex": "#C16566"
+        },
+        {
+          "step": 48,
+          "color_id": "C1",
+          "initial_count": 20,
+          "hex": "#FF929C"
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_button_sampled_times_s": [
+        0.1,
+        30,
+        60,
+        90,
+        120,
+        150,
+        172,
+        179
+      ],
+      "instructions": "Original speed during selection; automatic 2x after all cards allowed. Source timestamps are approximate checkpoints, not fixed click delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C2",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C1",
+        "initial_count": 15
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C2",
+        "initial_count": 30
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C4",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C5",
+        "initial_count": 25
+      }
+    ],
+    "critical_evidence": [
+      "frames/hidden-last-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1135.jpg"
+}
