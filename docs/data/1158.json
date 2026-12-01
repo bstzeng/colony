@@ -1,0 +1,5753 @@
+{
+  "level": 1158,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=cykKUDeYPgY",
+  "channel": "ZBB gamers",
+  "published": "2026-11-28T10:01:44+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "白色邊框內的紅黑色龍／怪物，朝右的綠黑翅膀、亮青天空白雲及綠地；初始深綠23、黑10、深紅15、黑10、白20。多張問號、藍色牌堆計數及黑紅同欄／跨欄管線。",
+  "initialColumns": 5,
+  "clicks": 74,
+  "cards": 82,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對11支精確關卡候選發布日期，選核對範圍內最新影片。",
+    "74次點擊、82張牌、8組雙牌連動；原第1～5欄17、17、16、16、16張，初始數字總和1681。",
+    "八組連動：原4黑10／35、原3黑15／原4黑15、兩組不同的原3黑25／原4黑15、原4深紅25／20、原4深紅10／原5深紅30、原3黑25／25、原3黑20／原4黑20。快速獨立連點不合併。",
+    "原第2欄有長串獨立黑牌、白牌及綠／紅牌；兩張黑10之間有深紅15，之後黑15、黑25不同張。藍色圓形5、4等為牌堆標記，不是卡片初始數字。",
+    "原第5欄後段有兩張獨立黑35，第一張出後問號再翻出35，第二張出後才露出白20；同色相同數字也不能省略。",
+    "深紅10／30連動有長留零數半邊；多張亮青20／25會長留，同一格顏色不變不代表沒有新牌。白20在原第4欄有兩張，原第3欄及原第1欄也各有白20。",
+    "原第1欄淺粉紅12、原第5欄珊瑚紅40和磚紅23、原第3欄碧綠12需重新取色區分，不能歸成背景、深紅或亮青。",
+    "問號翻開後，先核對實際色族、數字與管線再選；本關沒有金鎖或旋鈕障礙操作，不用道具。",
+    "原第5欄先用盡，再原第2欄、第3欄、第4欄，最後原第1欄；原第2欄最後亮青20與原第1欄保留中的亮青20需隨重新置中辨認。",
+    "原片576×1280正規化884×1964，重新校準卡面色票、白卡和空格；時間為進格附近或檢查點估計，不可按固定秒差盲點。",
+    "逐秒核對0～315秒倍速按鈕均為灰色，未觀察手動開啟2x；五格清空後仍需等到325秒方格完全清除。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        253,
+        255,
+        253
+      ],
+      "hex": "#FDFFFD",
+      "lab": [
+        99.761962890625,
+        -1.25,
+        0.90625
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C2",
+      "name_zh": "黑灰",
+      "rgb": [
+        84,
+        72,
+        89
+      ],
+      "hex": "#544859",
+      "lab": [
+        32.232666015625,
+        8.65625,
+        -8.125
+      ],
+      "calibration": {
+        "video_time_s": 9,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "深紅",
+      "rgb": [
+        217,
+        64,
+        81
+      ],
+      "hex": "#D94051",
+      "lab": [
+        50.6103515625,
+        60.046875,
+        25.515625
+      ],
+      "calibration": {
+        "video_time_s": 60,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "亮青",
+      "rgb": [
+        112,
+        229,
+        255
+      ],
+      "hex": "#70E5FF",
+      "lab": [
+        85.2294921875,
+        -25.859375,
+        -22.84375
+      ],
+      "calibration": {
+        "video_time_s": 150,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "白灰",
+      "rgb": [
+        239,
+        241,
+        242
+      ],
+      "hex": "#EFF1F2",
+      "lab": [
+        94.873046875,
+        -0.46875,
+        -0.703125
+      ],
+      "calibration": {
+        "video_time_s": 95,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "深綠",
+      "rgb": [
+        85,
+        145,
+        99
+      ],
+      "hex": "#559163",
+      "lab": [
+        55.11474609375,
+        -30.03125,
+        18.609375
+      ],
+      "calibration": {
+        "video_time_s": 16,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        255,
+        122,
+        123
+      ],
+      "hex": "#FF7A7B",
+      "lab": [
+        66.900634765625,
+        50.84375,
+        23.984375
+      ],
+      "calibration": {
+        "video_time_s": 260,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "磚紅",
+      "rgb": [
+        229,
+        115,
+        107
+      ],
+      "hex": "#E5736B",
+      "lab": [
+        61.4990234375,
+        43.46875,
+        25.09375
+      ],
+      "calibration": {
+        "video_time_s": 65,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "碧綠",
+      "rgb": [
+        103,
+        215,
+        201
+      ],
+      "hex": "#67D7C9",
+      "lab": [
+        79.3212890625,
+        -35.328125,
+        -2.890625
+      ],
+      "calibration": {
+        "video_time_s": 280,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "name_zh": "淺粉紅",
+      "rgb": [
+        255,
+        147,
+        154
+      ],
+      "hex": "#FF939A",
+      "lab": [
+        72.528076171875,
+        41.296875,
+        14.234375
+      ],
+      "calibration": {
+        "video_time_s": 247,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        },
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 3.38,
+      "sourceStep": 1,
+      "wait": "先點原第4欄黑10，連同欄黑35；下方跨欄黑15管線先保留。",
+      "detail": "先點原第4欄黑10，連同欄黑35；下方跨欄黑15管線先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 7,
+      "sourceStep": 2,
+      "wait": "第三格可用，出原第5欄白20。",
+      "detail": "第三格可用，出原第5欄白20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.75,
+      "sourceStep": 3,
+      "wait": "白20退場，有空格出原第1欄深綠23。",
+      "detail": "白20退場，有空格出原第1欄深綠23。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 28.25,
+      "sourceStep": 4,
+      "wait": "深綠23及黑10／35連動整組退場，出原第2欄黑10。",
+      "detail": "深綠23及黑10／35連動整組退場，出原第2欄黑10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 29,
+      "sourceStep": 5,
+      "wait": "另有空格，迅速接原第2欄第一張黑25。",
+      "detail": "另有空格，迅速接原第2欄第一張黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 29.75,
+      "sourceStep": 6,
+      "wait": "第三格可用，接原第2欄白20；三張無管線分開點，藍色圓形5是牌堆標記。",
+      "detail": "第三格可用，接原第2欄白20；三張無管線分開點，藍色圓形5是牌堆標記。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 39.25,
+      "sourceStep": 7,
+      "wait": "前三張退場，出原第2欄第二張黑25；不是前張25的餘數。",
+      "detail": "前三張退場，出原第2欄第二張黑25；不是前張25的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 40,
+      "sourceStep": 8,
+      "wait": "另有空格接原第2欄深綠10。",
+      "detail": "另有空格接原第2欄深綠10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 41,
+      "sourceStep": 9,
+      "wait": "第三格可用，接原第2欄黑10；與深綠10分兩次點。",
+      "detail": "第三格可用，接原第2欄黑10；與深綠10分兩次點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 46.5,
+      "sourceStep": 10,
+      "wait": "深綠10退場，有空格出原第2欄深紅15。",
+      "detail": "深綠10退場，有空格出原第2欄深紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 47.25,
+      "sourceStep": 11,
+      "wait": "另有空格迅速接原第2欄下一張黑10；不是前一步深紅15。",
+      "detail": "另有空格迅速接原第2欄下一張黑10；不是前一步深紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 48.38,
+      "sourceStep": 12,
+      "wait": "第三格可用，接原第2欄黑15；牌堆數字不算新牌。",
+      "detail": "第三格可用，接原第2欄黑15；牌堆數字不算新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 49.12,
+      "sourceStep": 13,
+      "wait": "第四格可用，接原第2欄第三張黑25；與黑15無管線。",
+      "detail": "第四格可用，接原第2欄第三張黑25；與黑15無管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 57.75,
+      "sourceStep": 14,
+      "wait": "前面黑10、黑15及深紅15退場，有空格出原第1欄深紅25；黑25仍可剩2。",
+      "detail": "前面黑10、黑15及深紅15退場，有空格出原第1欄深紅25；黑25仍可剩2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 60.38,
+      "sourceStep": 15,
+      "wait": "另有空格出原第2欄黑10；此張從上一批黑25後一直保留。",
+      "detail": "另有空格出原第2欄黑10；此張從上一批黑25後一直保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 18
+        }
+      ],
+      "linked": false,
+      "videoTime": 61.12,
+      "sourceStep": 16,
+      "wait": "第三格可用，接原第2欄黑18。",
+      "detail": "第三格可用，接原第2欄黑18。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 61.38,
+      "sourceStep": 17,
+      "wait": "第四格可用，迅速接原第2欄深綠25；與黑18分開點。",
+      "detail": "第四格可用，迅速接原第2欄深綠25；與黑18分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C11",
+          "hex": "#E5736B",
+          "name": "磚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.25,
+      "sourceStep": 18,
+      "wait": "第五格可用，接原第2欄磚紅30；與深綠25不同色。",
+      "detail": "第五格可用，接原第2欄磚紅30；與深綠25不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 73.38,
+      "sourceStep": 19,
+      "wait": "原第1欄深紅25及早先黑牌退場，有空格出原第3欄深紅15；磚紅30可仍剩9。",
+      "detail": "原第1欄深紅25及早先黑牌退場，有空格出原第3欄深紅15；磚紅30可仍剩9。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 77.25,
+      "sourceStep": 20,
+      "wait": "另有空格出原第2欄黑35；翻出亮青25後先保留。",
+      "detail": "另有空格出原第2欄黑35；翻出亮青25後先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 79.88,
+      "sourceStep": 21,
+      "wait": "原第3欄深紅15退場，接同欄深紅23；與前張15不同張。",
+      "detail": "原第3欄深紅15退場，接同欄深紅23；與前張15不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 15
+        },
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 80.12,
+      "sourceStep": 22,
+      "wait": "有兩格後，點原第3欄黑15，連原第4欄黑15跨欄；這是第一組跨欄黑牌。",
+      "detail": "有兩格後，點原第3欄黑15，連原第4欄黑15跨欄；這是第一組跨欄黑牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 92.62,
+      "sourceStep": 23,
+      "wait": "黑15／15連動與兩張獨立牌全部退場後，出原第5欄亮青20。",
+      "detail": "黑15／15連動與兩張獨立牌全部退場後，出原第5欄亮青20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 33
+        }
+      ],
+      "linked": false,
+      "videoTime": 93.62,
+      "sourceStep": 24,
+      "wait": "另有空格，接原第5欄白33；不是白30。",
+      "detail": "另有空格，接原第5欄白33；不是白30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        },
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 98.38,
+      "sourceStep": 25,
+      "wait": "另有兩格，點原第3欄黑25，連原第4欄黑15；這是第二組跨欄黑牌。",
+      "detail": "另有兩格，點原第3欄黑25，連原第4欄黑15；這是第二組跨欄黑牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 105.12,
+      "sourceStep": 26,
+      "wait": "白33退場，有空格出原第2欄亮青25；它會和原第5欄亮青20長留。",
+      "detail": "白33退場，有空格出原第2欄亮青25；它會和原第5欄亮青20長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 108.38,
+      "sourceStep": 27,
+      "wait": "第二組黑25／15整組退場，有空格出原第5欄深紅20。",
+      "detail": "第二組黑25／15整組退場，有空格出原第5欄深紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        },
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 118.12,
+      "sourceStep": 28,
+      "wait": "深紅20退場且有兩格後，再點原第3欄另一張黑25，連原第4欄另一張黑15；第三組不能當上一組餘數。",
+      "detail": "深紅20退場且有兩格後，再點原第3欄另一張黑25，連原第4欄另一張黑15；第三組不能當上一組餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 118.75,
+      "sourceStep": 29,
+      "wait": "第五格可用，接原第3欄深綠30；兩張亮青及黑25／15連動仍可在場。",
+      "detail": "第五格可用，接原第3欄深綠30；兩張亮青及黑25／15連動仍可在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 141.75,
+      "sourceStep": 30,
+      "wait": "深綠30及第三組黑25／15退場，有空格出原第4欄亮青20；原第5欄亮青20可剩2，原第2欄亮青25可剩4。",
+      "detail": "深綠30及第三組黑25／15退場，有空格出原第4欄亮青20；原第5欄亮青20可剩2，原第2欄亮青25可剩4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 25
+        },
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 142.38,
+      "sourceStep": 31,
+      "wait": "另有兩格，點原第4欄深紅25，連同欄深紅20；與原第5欄早先深紅20不同張。",
+      "detail": "另有兩格，點原第4欄深紅25，連同欄深紅20；與原第5欄早先深紅20不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 148.5,
+      "sourceStep": 32,
+      "wait": "原第5欄最早亮青20退場，出該欄下一張亮青25；不能當同色餘數。",
+      "detail": "原第5欄最早亮青20退場，出該欄下一張亮青25；不能當同色餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.38,
+      "sourceStep": 33,
+      "wait": "原第2欄亮青25退場，有空格出原第5欄黑15；兩張新的亮青仍可保留。",
+      "detail": "原第2欄亮青25退場，有空格出原第5欄黑15；兩張新的亮青仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 164,
+      "sourceStep": 34,
+      "wait": "黑15退場，有空格出原第5欄白10。",
+      "detail": "黑15退場，有空格出原第5欄白10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 164.12,
+      "sourceStep": 35,
+      "wait": "原第4欄深紅25／20整組退場，另有空格，迅速接原第5欄白25；和白10分開點。",
+      "detail": "原第4欄深紅25／20整組退場，另有空格，迅速接原第5欄白25；和白10分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 10
+        },
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 170.88,
+      "sourceStep": 36,
+      "wait": "白10退場後，加上另一個空格，點原第4欄深紅10，連原第5欄深紅30；原第5欄白25可仍剩1。",
+      "detail": "白10退場後，加上另一個空格，點原第4欄深紅10，連原第5欄深紅30；原第5欄白25可仍剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 172.5,
+      "sourceStep": 37,
+      "wait": "白25退場，有空格出原第5欄深綠25；問號翻成黑35，先保留。",
+      "detail": "白25退場，有空格出原第5欄深綠25；問號翻成黑35，先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 195.5,
+      "sourceStep": 38,
+      "wait": "深綠25及原第5欄較早亮青25退場，空出兩格後，點原第3欄黑25，連同欄另一張黑25；是直向連動，非前面黑25／15跨欄組。",
+      "detail": "深綠25及原第5欄較早亮青25退場，空出兩格後，點原第3欄黑25，連同欄另一張黑25；是直向連動，非前面黑25／15跨欄組。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 205.25,
+      "sourceStep": 39,
+      "wait": "原第4欄亮青20退場，有空格出原第3欄亮青22；深紅10／30連動仍可保留零數半邊。",
+      "detail": "原第4欄亮青20退場，有空格出原第3欄亮青22；深紅10／30連動仍可保留零數半邊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 20
+        },
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 207.88,
+      "sourceStep": 40,
+      "wait": "同欄黑25／25整組退場，點原第3欄黑20，連原第4欄黑20跨欄；下方問號等待翻開。",
+      "detail": "同欄黑25／25整組退場，點原第3欄黑20，連原第4欄黑20跨欄；下方問號等待翻開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 223.75,
+      "sourceStep": 41,
+      "wait": "亮青22退場，出原第3欄黑10；深紅30仍可剩4且佔管線兩格。",
+      "detail": "亮青22退場，出原第3欄黑10；深紅30仍可剩4且佔管線兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 225,
+      "sourceStep": 42,
+      "wait": "黑20／20連動退場，有空格出原第4欄深綠30；問號揭示後核對下一張亮青15。",
+      "detail": "黑20／20連動退場，有空格出原第4欄深綠30；問號揭示後核對下一張亮青15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 227.62,
+      "sourceStep": 43,
+      "wait": "黑10退場，接原第3欄下一張黑25；翻出深紅25後先保留。",
+      "detail": "黑10退場，接原第3欄下一張黑25；翻出深紅25後先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 236.5,
+      "sourceStep": 44,
+      "wait": "原第3欄黑25退場，出原第5欄第一張黑35；後方問號又翻成黑35，不能把同色相同數字當同一張。",
+      "detail": "原第3欄黑25退場，出原第5欄第一張黑35；後方問號又翻成黑35，不能把同色相同數字當同一張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 239.5,
+      "sourceStep": 45,
+      "wait": "深綠30退場，有空格出原第1欄亮青15；這張從開局一直保留。",
+      "detail": "深綠30退場，有空格出原第1欄亮青15；這張從開局一直保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 239.62,
+      "sourceStep": 46,
+      "wait": "第五格可用，迅速接原第1欄深綠10；與亮青15無管線。",
+      "detail": "第五格可用，迅速接原第1欄深綠10；與亮青15無管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C13",
+          "hex": "#FF939A",
+          "name": "淺粉紅",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 246.12,
+      "sourceStep": 47,
+      "wait": "深綠10退場，有空格出原第1欄淺粉紅12；和原第5欄後面的珊瑚紅40是不同色號。",
+      "detail": "深綠10退場，有空格出原第1欄淺粉紅12；和原第5欄後面的珊瑚紅40是不同色號。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#D94051",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 252.25,
+      "sourceStep": 48,
+      "wait": "原第5欄第一張黑35退場，有空格出原第3欄深紅25。",
+      "detail": "原第5欄第一張黑35退場，有空格出原第3欄深紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 255.38,
+      "sourceStep": 49,
+      "wait": "淺粉紅12退場，出原第5欄第二張黑35；這次才露出白20，不能省掉這張35。",
+      "detail": "淺粉紅12退場，出原第5欄第二張黑35；這次才露出白20，不能省掉這張35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 256.5,
+      "sourceStep": 50,
+      "wait": "原第1欄亮青15退場，有空格接原第5欄白20。",
+      "detail": "原第1欄亮青15退場，有空格接原第5欄白20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 257.88,
+      "sourceStep": 51,
+      "wait": "第四格可用，迅速接原第5欄亮青10；與白20無管線。",
+      "detail": "第四格可用，迅速接原第5欄亮青10；與白20無管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#FF7A7B",
+          "name": "珊瑚紅",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 259.12,
+      "sourceStep": 52,
+      "wait": "第五格可用，接原第5欄珊瑚紅40；後方磚紅23暫留。",
+      "detail": "第五格可用，接原第5欄珊瑚紅40；後方磚紅23暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C11",
+          "hex": "#E5736B",
+          "name": "磚紅",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 263.5,
+      "sourceStep": 53,
+      "wait": "白20退場，有空格出原第5欄最後磚紅23；此欄用盡，剩原1、2、3、4欄置中。",
+      "detail": "白20退場，有空格出原第5欄最後磚紅23；此欄用盡，剩原1、2、3、4欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 264.38,
+      "sourceStep": 54,
+      "wait": "原第5欄亮青10退場，有空格出原第4欄亮青15；後方黑25已揭示。",
+      "detail": "原第5欄亮青10退場，有空格出原第4欄亮青15；後方黑25已揭示。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 270,
+      "sourceStep": 55,
+      "wait": "原第4欄亮青15退場，有空格出原第2欄最後亮青20；此欄用盡，剩原1、3、4欄置中，別點到原第1欄仍留著的亮青20。",
+      "detail": "原第4欄亮青15退場，有空格出原第2欄最後亮青20；此欄用盡，剩原1、3、4欄置中，別點到原第1欄仍留著的亮青20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 275.88,
+      "sourceStep": 56,
+      "wait": "原第5欄第二張黑35退場，有空格出原第4欄黑25；深紅25和珊瑚紅40都可只剩1。",
+      "detail": "原第5欄第二張黑35退場，有空格出原第4欄黑25；深紅25和珊瑚紅40都可只剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 57,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 276.62,
+      "sourceStep": 57,
+      "wait": "磚紅23退場，有空格接原第4欄第一張白20；此欄還有下一張白20。",
+      "detail": "磚紅23退場，有空格接原第4欄第一張白20；此欄還有下一張白20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 58,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 278.38,
+      "sourceStep": 58,
+      "wait": "深紅25退場，有空格出原第1欄亮青20；與原第2欄前一步亮青20不同張。",
+      "detail": "深紅25退場，有空格出原第1欄亮青20；與原第2欄前一步亮青20不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 59,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C12",
+          "hex": "#67D7C9",
+          "name": "碧綠",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 278.75,
+      "sourceStep": 59,
+      "wait": "原第2欄最後亮青20退場，有空格出原第3欄碧綠12；與亮青不同色。",
+      "detail": "原第2欄最後亮青20退場，有空格出原第3欄碧綠12；與亮青不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 60,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#559163",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 279.5,
+      "sourceStep": 60,
+      "wait": "第五格可用，迅速接原第3欄深綠25；與碧綠12分開點。",
+      "detail": "第五格可用，迅速接原第3欄深綠25；與碧綠12分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 61,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 284.12,
+      "sourceStep": 61,
+      "wait": "原第4欄第一張白20退場，有空格出原第1欄亮青25。",
+      "detail": "原第4欄第一張白20退場，有空格出原第1欄亮青25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 62,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 285,
+      "sourceStep": 62,
+      "wait": "原第1欄上一張亮青20退場，迅速接同欄亮青10。",
+      "detail": "原第1欄上一張亮青20退場，迅速接同欄亮青10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 63,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 285.88,
+      "sourceStep": 63,
+      "wait": "原第4欄黑25退場，有空格接原第1欄另一張亮青25；和前張25是獨立牌。",
+      "detail": "原第4欄黑25退場，有空格接原第1欄另一張亮青25；和前張25是獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 64,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 290.88,
+      "sourceStep": 64,
+      "wait": "碧綠12及深綠25退場，有空格出原第3欄最後白20；此欄用盡，剩原1、4欄置中。",
+      "detail": "碧綠12及深綠25退場，有空格出原第3欄最後白20；此欄用盡，剩原1、4欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 65,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#70E5FF",
+          "name": "亮青",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 292,
+      "sourceStep": 65,
+      "wait": "原第1欄亮青10退場，有空格接該欄最後一張亮青20；其他兩張亮青25可繼續留在中間。",
+      "detail": "原第1欄亮青10退場，有空格接該欄最後一張亮青20；其他兩張亮青25可繼續留在中間。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 66,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 293.75,
+      "sourceStep": 66,
+      "wait": "第五格可用，出原第1欄黑10；和亮青20分開點，下面還有白20、白25等。",
+      "detail": "第五格可用，出原第1欄黑10；和亮青20分開點，下面還有白20、白25等。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 67,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 298.38,
+      "sourceStep": 67,
+      "wait": "原第3欄最後白20退場，有空格出原第4欄第二張白20；不能當第一張20餘數。",
+      "detail": "原第3欄最後白20退場，有空格出原第4欄第二張白20；不能當第一張20餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 68,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 299.25,
+      "sourceStep": 68,
+      "wait": "黑10退場，第五格可用，接原第4欄最後白25；此欄用盡，只剩原第1欄居中。",
+      "detail": "黑10退場，第五格可用，接原第4欄最後白25；此欄用盡，只剩原第1欄居中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 69,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 303.38,
+      "sourceStep": 69,
+      "wait": "較早一張原第1欄亮青25退場，有空格出原第1欄白20；兩張長留亮青仍可在場。",
+      "detail": "較早一張原第1欄亮青25退場，有空格出原第1欄白20；兩張長留亮青仍可在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 70,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 306.12,
+      "sourceStep": 70,
+      "wait": "原第4欄第二張白20退場，有空格接原第1欄白25。",
+      "detail": "原第4欄第二張白20退場，有空格接原第1欄白25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 71,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 308.5,
+      "sourceStep": 71,
+      "wait": "原第4欄白25退場，第五格可用，接原第1欄黑20。",
+      "detail": "原第4欄白25退場，第五格可用，接原第1欄黑20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 72,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 311.38,
+      "sourceStep": 72,
+      "wait": "原第1欄白20退場，有空格接同欄黑25；與黑20無管線。",
+      "detail": "原第1欄白20退場，有空格接同欄黑25；與黑20無管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 73,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#EFF1F2",
+          "name": "白灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 314.38,
+      "sourceStep": 73,
+      "wait": "原第1欄白25退場，有空格接同欄白10。",
+      "detail": "原第1欄白25退場，有空格接同欄白10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 74,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#544859",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 315.62,
+      "sourceStep": 74,
+      "wait": "黑20退場，第五格可用，接原第1欄最後黑10；等黑25、白10、黑10及兩張亮青餘數全退場，確認方格全清。",
+      "detail": "黑20退場，第五格可用，接原第1欄最後黑10；等黑25、白10、黑10及兩張亮青餘數全退場，確認方格全清。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1158,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          253,
+          255,
+          253
+        ],
+        "hex": "#FDFFFD",
+        "lab": [
+          99.761962890625,
+          -1.25,
+          0.90625
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C2",
+        "name_zh": "黑灰",
+        "rgb": [
+          84,
+          72,
+          89
+        ],
+        "hex": "#544859",
+        "lab": [
+          32.232666015625,
+          8.65625,
+          -8.125
+        ],
+        "calibration": {
+          "video_time_s": 9,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "深紅",
+        "rgb": [
+          217,
+          64,
+          81
+        ],
+        "hex": "#D94051",
+        "lab": [
+          50.6103515625,
+          60.046875,
+          25.515625
+        ],
+        "calibration": {
+          "video_time_s": 60,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "亮青",
+        "rgb": [
+          112,
+          229,
+          255
+        ],
+        "hex": "#70E5FF",
+        "lab": [
+          85.2294921875,
+          -25.859375,
+          -22.84375
+        ],
+        "calibration": {
+          "video_time_s": 150,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "白灰",
+        "rgb": [
+          239,
+          241,
+          242
+        ],
+        "hex": "#EFF1F2",
+        "lab": [
+          94.873046875,
+          -0.46875,
+          -0.703125
+        ],
+        "calibration": {
+          "video_time_s": 95,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "深綠",
+        "rgb": [
+          85,
+          145,
+          99
+        ],
+        "hex": "#559163",
+        "lab": [
+          55.11474609375,
+          -30.03125,
+          18.609375
+        ],
+        "calibration": {
+          "video_time_s": 16,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          255,
+          122,
+          123
+        ],
+        "hex": "#FF7A7B",
+        "lab": [
+          66.900634765625,
+          50.84375,
+          23.984375
+        ],
+        "calibration": {
+          "video_time_s": 260,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "磚紅",
+        "rgb": [
+          229,
+          115,
+          107
+        ],
+        "hex": "#E5736B",
+        "lab": [
+          61.4990234375,
+          43.46875,
+          25.09375
+        ],
+        "calibration": {
+          "video_time_s": 65,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "碧綠",
+        "rgb": [
+          103,
+          215,
+          201
+        ],
+        "hex": "#67D7C9",
+        "lab": [
+          79.3212890625,
+          -35.328125,
+          -2.890625
+        ],
+        "calibration": {
+          "video_time_s": 280,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C13",
+        "name_zh": "淺粉紅",
+        "rgb": [
+          255,
+          147,
+          154
+        ],
+        "hex": "#FF939A",
+        "lab": [
+          72.528076171875,
+          41.296875,
+          14.234375
+        ],
+        "calibration": {
+          "video_time_s": 247,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 3.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "先點原第4欄黑10，連同欄黑35；下方跨欄黑15管線先保留。",
+        "simple_wait": "先點原第4欄黑10，連同欄黑35；下方跨欄黑15管線先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 7,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "第三格可用，出原第5欄白20。",
+        "simple_wait": "第三格可用，出原第5欄白20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 7.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 14.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 23,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "白20退場，有空格出原第1欄深綠23。",
+        "simple_wait": "白20退場，有空格出原第1欄深綠23。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 28.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "深綠23及黑10／35連動整組退場，出原第2欄黑10。",
+        "simple_wait": "深綠23及黑10／35連動整組退場，出原第2欄黑10。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 28.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 29,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "另有空格，迅速接原第2欄第一張黑25。",
+        "simple_wait": "另有空格，迅速接原第2欄第一張黑25。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 29.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "第三格可用，接原第2欄白20；三張無管線分開點，藍色圓形5是牌堆標記。",
+        "simple_wait": "第三格可用，接原第2欄白20；三張無管線分開點，藍色圓形5是牌堆標記。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 6
+            },
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 39.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "前三張退場，出原第2欄第二張黑25；不是前張25的餘數。",
+        "simple_wait": "前三張退場，出原第2欄第二張黑25；不是前張25的餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 39.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 40,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 10,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "另有空格接原第2欄深綠10。",
+        "simple_wait": "另有空格接原第2欄深綠10。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 40.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 41,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "第三格可用，接原第2欄黑10；與深綠10分兩次點。",
+        "simple_wait": "第三格可用，接原第2欄黑10；與深綠10分兩次點。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 41.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 46.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "深綠10退場，有空格出原第2欄深紅15。",
+        "simple_wait": "深綠10退場，有空格出原第2欄深紅15。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 46.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 47.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "另有空格迅速接原第2欄下一張黑10；不是前一步深紅15。",
+        "simple_wait": "另有空格迅速接原第2欄下一張黑10；不是前一步深紅15。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 47.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 48.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "第三格可用，接原第2欄黑15；牌堆數字不算新牌。",
+        "simple_wait": "第三格可用，接原第2欄黑15；牌堆數字不算新牌。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 49.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "第四格可用，接原第2欄第三張黑25；與黑15無管線。",
+        "simple_wait": "第四格可用，接原第2欄第三張黑25；與黑15無管線。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 49.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 57.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "前面黑10、黑15及深紅15退場，有空格出原第1欄深紅25；黑25仍可剩2。",
+        "simple_wait": "前面黑10、黑15及深紅15退場，有空格出原第1欄深紅25；黑25仍可剩2。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 57.5,
+          "slots": [],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 60.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "另有空格出原第2欄黑10；此張從上一批黑25後一直保留。",
+        "simple_wait": "另有空格出原第2欄黑10；此張從上一批黑25後一直保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 60.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 61.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 18,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "第三格可用，接原第2欄黑18。",
+        "simple_wait": "第三格可用，接原第2欄黑18。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 61.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 61.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "第四格可用，迅速接原第2欄深綠25；與黑18分開點。",
+        "simple_wait": "第四格可用，迅速接原第2欄深綠25；與黑18分開點。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 61.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 63.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C11",
+            "initial_count": 30,
+            "palette_hex": "#E5736B",
+            "hex": "#E5736B",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "第五格可用，接原第2欄磚紅30；與深綠25不同色。",
+        "simple_wait": "第五格可用，接原第2欄磚紅30；與深綠25不同色。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 63.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 73.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "原第1欄深紅25及早先黑牌退場，有空格出原第3欄深紅15；磚紅30可仍剩9。",
+        "simple_wait": "原第1欄深紅25及早先黑牌退場，有空格出原第3欄深紅15；磚紅30可仍剩9。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 73.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 77.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "另有空格出原第2欄黑35；翻出亮青25後先保留。",
+        "simple_wait": "另有空格出原第2欄黑35；翻出亮青25後先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 77.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 79.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 23,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "原第3欄深紅15退場，接同欄深紅23；與前張15不同張。",
+        "simple_wait": "原第3欄深紅15退場，接同欄深紅23；與前張15不同張。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 80.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 26
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 80.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "有兩格後，點原第3欄黑15，連原第4欄黑15跨欄；這是第一組跨欄黑牌。",
+        "simple_wait": "有兩格後，點原第3欄黑15，連原第4欄黑15跨欄；這是第一組跨欄黑牌。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 80.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 26
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 92.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "黑15／15連動與兩張獨立牌全部退場後，出原第5欄亮青20。",
+        "simple_wait": "黑15／15連動與兩張獨立牌全部退場後，出原第5欄亮青20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 92.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 93.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 33,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "另有空格，接原第5欄白33；不是白30。",
+        "simple_wait": "另有空格，接原第5欄白33；不是白30。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 93.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 33
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 98.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "另有兩格，點原第3欄黑25，連原第4欄黑15；這是第二組跨欄黑牌。",
+        "simple_wait": "另有兩格，點原第3欄黑25，連原第4欄黑15；這是第二組跨欄黑牌。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 98.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        },
+        "five_slots_checkpoint": {
+          "t": 100.62,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C4",
+              "count": 15,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C5",
+              "count": 10,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C2",
+              "count": 18,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C2",
+              "count": 8,
+              "occupied": true
+            }
+          ],
+          "linked_slots": [
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 105.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "白33退場，有空格出原第2欄亮青25；它會和原第5欄亮青20長留。",
+        "simple_wait": "白33退場，有空格出原第2欄亮青25；它會和原第5欄亮青20長留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 105.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 108.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "第二組黑25／15整組退場，有空格出原第5欄深紅20。",
+        "simple_wait": "第二組黑25／15整組退場，有空格出原第5欄深紅20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 108.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 118.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "深紅20退場且有兩格後，再點原第3欄另一張黑25，連原第4欄另一張黑15；第三組不能當上一組餘數。",
+        "simple_wait": "深紅20退場且有兩格後，再點原第3欄另一張黑25，連原第4欄另一張黑15；第三組不能當上一組餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 118.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 118.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "第五格可用，接原第3欄深綠30；兩張亮青及黑25／15連動仍可在場。",
+        "simple_wait": "第五格可用，接原第3欄深綠30；兩張亮青及黑25／15連動仍可在場。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 118.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 141.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "深綠30及第三組黑25／15退場，有空格出原第4欄亮青20；原第5欄亮青20可剩2，原第2欄亮青25可剩4。",
+        "simple_wait": "深綠30及第三組黑25／15退場，有空格出原第4欄亮青20；原第5欄亮青20可剩2，原第2欄亮青25可剩4。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 141.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 142.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "另有兩格，點原第4欄深紅25，連同欄深紅20；與原第5欄早先深紅20不同張。",
+        "simple_wait": "另有兩格，點原第4欄深紅25，連同欄深紅20；與原第5欄早先深紅20不同張。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 142.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 148.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "原第5欄最早亮青20退場，出該欄下一張亮青25；不能當同色餘數。",
+        "simple_wait": "原第5欄最早亮青20退場，出該欄下一張亮青25；不能當同色餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 148.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 152.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原第2欄亮青25退場，有空格出原第5欄黑15；兩張新的亮青仍可保留。",
+        "simple_wait": "原第2欄亮青25退場，有空格出原第5欄黑15；兩張新的亮青仍可保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 152.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 164,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "黑15退場，有空格出原第5欄白10。",
+        "simple_wait": "黑15退場，有空格出原第5欄白10。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 164.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 164.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "原第4欄深紅25／20整組退場，另有空格，迅速接原第5欄白25；和白10分開點。",
+        "simple_wait": "原第4欄深紅25／20整組退場，另有空格，迅速接原第5欄白25；和白10分開點。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 164.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 170.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "白10退場後，加上另一個空格，點原第4欄深紅10，連原第5欄深紅30；原第5欄白25可仍剩1。",
+        "simple_wait": "白10退場後，加上另一個空格，點原第4欄深紅10，連原第5欄深紅30；原第5欄白25可仍剩1。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 171.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 172.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "白25退場，有空格出原第5欄深綠25；問號翻成黑35，先保留。",
+        "simple_wait": "白25退場，有空格出原第5欄深綠25；問號翻成黑35，先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 172.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 28
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 195.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "深綠25及原第5欄較早亮青25退場，空出兩格後，點原第3欄黑25，連同欄另一張黑25；是直向連動，非前面黑25／15跨欄組。",
+        "simple_wait": "深綠25及原第5欄較早亮青25退場，空出兩格後，點原第3欄黑25，連同欄另一張黑25；是直向連動，非前面黑25／15跨欄組。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 195.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 205.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 22,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "原第4欄亮青20退場，有空格出原第3欄亮青22；深紅10／30連動仍可保留零數半邊。",
+        "simple_wait": "原第4欄亮青20退場，有空格出原第3欄亮青22；深紅10／30連動仍可保留零數半邊。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 205.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 207.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "同欄黑25／25整組退場，點原第3欄黑20，連原第4欄黑20跨欄；下方問號等待翻開。",
+        "simple_wait": "同欄黑25／25整組退場，點原第3欄黑20，連原第4欄黑20跨欄；下方問號等待翻開。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 208.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 223.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "亮青22退場，出原第3欄黑10；深紅30仍可剩4且佔管線兩格。",
+        "simple_wait": "亮青22退場，出原第3欄黑10；深紅30仍可剩4且佔管線兩格。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 223.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 225,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "黑20／20連動退場，有空格出原第4欄深綠30；問號揭示後核對下一張亮青15。",
+        "simple_wait": "黑20／20連動退場，有空格出原第4欄深綠30；問號揭示後核對下一張亮青15。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 225.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 93
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 227.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "黑10退場，接原第3欄下一張黑25；翻出深紅25後先保留。",
+        "simple_wait": "黑10退場，接原第3欄下一張黑25；翻出深紅25後先保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 227.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 236.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "原第3欄黑25退場，出原第5欄第一張黑35；後方問號又翻成黑35，不能把同色相同數字當同一張。",
+        "simple_wait": "原第3欄黑25退場，出原第5欄第一張黑35；後方問號又翻成黑35，不能把同色相同數字當同一張。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 236.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 239.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "深綠30退場，有空格出原第1欄亮青15；這張從開局一直保留。",
+        "simple_wait": "深綠30退場，有空格出原第1欄亮青15；這張從開局一直保留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 239.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 13
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 239.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 10,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "第五格可用，迅速接原第1欄深綠10；與亮青15無管線。",
+        "simple_wait": "第五格可用，迅速接原第1欄深綠10；與亮青15無管線。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 239.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 13
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 246.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C13",
+            "initial_count": 12,
+            "palette_hex": "#FF939A",
+            "hex": "#FF939A",
+            "color_name_zh": "淺粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "深綠10退場，有空格出原第1欄淺粉紅12；和原第5欄後面的珊瑚紅40是不同色號。",
+        "simple_wait": "深綠10退場，有空格出原第1欄淺粉紅12；和原第5欄後面的珊瑚紅40是不同色號。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 246.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 252.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#D94051",
+            "hex": "#D94051",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "原第5欄第一張黑35退場，有空格出原第3欄深紅25。",
+        "simple_wait": "原第5欄第一張黑35退場，有空格出原第3欄深紅25。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 252.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 255.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "淺粉紅12退場，出原第5欄第二張黑35；這次才露出白20，不能省掉這張35。",
+        "simple_wait": "淺粉紅12退場，出原第5欄第二張黑35；這次才露出白20，不能省掉這張35。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 255.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 256.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "原第1欄亮青15退場，有空格接原第5欄白20。",
+        "simple_wait": "原第1欄亮青15退場，有空格接原第5欄白20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 256.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 257.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "第四格可用，迅速接原第5欄亮青10；與白20無管線。",
+        "simple_wait": "第四格可用，迅速接原第5欄亮青10；與白20無管線。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 258.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 259.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 40,
+            "palette_hex": "#FF7A7B",
+            "hex": "#FF7A7B",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "第五格可用，接原第5欄珊瑚紅40；後方磚紅23暫留。",
+        "simple_wait": "第五格可用，接原第5欄珊瑚紅40；後方磚紅23暫留。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 259.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 6
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 263.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C11",
+            "initial_count": 23,
+            "palette_hex": "#E5736B",
+            "hex": "#E5736B",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "白20退場，有空格出原第5欄最後磚紅23；此欄用盡，剩原1、2、3、4欄置中。",
+        "simple_wait": "白20退場，有空格出原第5欄最後磚紅23；此欄用盡，剩原1、2、3、4欄置中。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 263.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 264.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "原第5欄亮青10退場，有空格出原第4欄亮青15；後方黑25已揭示。",
+        "simple_wait": "原第5欄亮青10退場，有空格出原第4欄亮青15；後方黑25已揭示。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 264.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 55,
+        "video_time_s": 270,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "原第4欄亮青15退場，有空格出原第2欄最後亮青20；此欄用盡，剩原1、3、4欄置中，別點到原第1欄仍留著的亮青20。",
+        "simple_wait": "原第4欄亮青15退場，有空格出原第2欄最後亮青20；此欄用盡，剩原1、3、4欄置中，別點到原第1欄仍留著的亮青20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 270.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 56,
+        "video_time_s": 275.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "原第5欄第二張黑35退場，有空格出原第4欄黑25；深紅25和珊瑚紅40都可只剩1。",
+        "simple_wait": "原第5欄第二張黑35退場，有空格出原第4欄黑25；深紅25和珊瑚紅40都可只剩1。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 276.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 57,
+        "video_time_s": 276.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-57.jpg",
+        "wait_condition": "磚紅23退場，有空格接原第4欄第一張白20；此欄還有下一張白20。",
+        "simple_wait": "磚紅23退場，有空格接原第4欄第一張白20；此欄還有下一張白20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 276.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 58,
+        "video_time_s": 278.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-58.jpg",
+        "wait_condition": "深紅25退場，有空格出原第1欄亮青20；與原第2欄前一步亮青20不同張。",
+        "simple_wait": "深紅25退場，有空格出原第1欄亮青20；與原第2欄前一步亮青20不同張。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 278.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 59,
+        "video_time_s": 278.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C12",
+            "initial_count": 12,
+            "palette_hex": "#67D7C9",
+            "hex": "#67D7C9",
+            "color_name_zh": "碧綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-59.jpg",
+        "wait_condition": "原第2欄最後亮青20退場，有空格出原第3欄碧綠12；與亮青不同色。",
+        "simple_wait": "原第2欄最後亮青20退場，有空格出原第3欄碧綠12；與亮青不同色。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 278.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 60,
+        "video_time_s": 279.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#559163",
+            "hex": "#559163",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-60.jpg",
+        "wait_condition": "第五格可用，迅速接原第3欄深綠25；與碧綠12分開點。",
+        "simple_wait": "第五格可用，迅速接原第3欄深綠25；與碧綠12分開點。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 279.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 61,
+        "video_time_s": 284.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-61.jpg",
+        "wait_condition": "原第4欄第一張白20退場，有空格出原第1欄亮青25。",
+        "simple_wait": "原第4欄第一張白20退場，有空格出原第1欄亮青25。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 284.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 62,
+        "video_time_s": 285,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-62.jpg",
+        "wait_condition": "原第1欄上一張亮青20退場，迅速接同欄亮青10。",
+        "simple_wait": "原第1欄上一張亮青20退場，迅速接同欄亮青10。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 285.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 63,
+        "video_time_s": 285.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-63.jpg",
+        "wait_condition": "原第4欄黑25退場，有空格接原第1欄另一張亮青25；和前張25是獨立牌。",
+        "simple_wait": "原第4欄黑25退場，有空格接原第1欄另一張亮青25；和前張25是獨立牌。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 286.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 64,
+        "video_time_s": 290.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-64.jpg",
+        "wait_condition": "碧綠12及深綠25退場，有空格出原第3欄最後白20；此欄用盡，剩原1、4欄置中。",
+        "simple_wait": "碧綠12及深綠25退場，有空格出原第3欄最後白20；此欄用盡，剩原1、4欄置中。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 291.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 65,
+        "video_time_s": 292,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#70E5FF",
+            "hex": "#70E5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-65.jpg",
+        "wait_condition": "原第1欄亮青10退場，有空格接該欄最後一張亮青20；其他兩張亮青25可繼續留在中間。",
+        "simple_wait": "原第1欄亮青10退場，有空格接該欄最後一張亮青20；其他兩張亮青25可繼續留在中間。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 292.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 66,
+        "video_time_s": 293.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-66.jpg",
+        "wait_condition": "第五格可用，出原第1欄黑10；和亮青20分開點，下面還有白20、白25等。",
+        "simple_wait": "第五格可用，出原第1欄黑10；和亮青20分開點，下面還有白20、白25等。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 293.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 67,
+        "video_time_s": 298.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-67.jpg",
+        "wait_condition": "原第3欄最後白20退場，有空格出原第4欄第二張白20；不能當第一張20餘數。",
+        "simple_wait": "原第3欄最後白20退場，有空格出原第4欄第二張白20；不能當第一張20餘數。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 298.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 68,
+        "video_time_s": 299.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-68.jpg",
+        "wait_condition": "黑10退場，第五格可用，接原第4欄最後白25；此欄用盡，只剩原第1欄居中。",
+        "simple_wait": "黑10退場，第五格可用，接原第4欄最後白25；此欄用盡，只剩原第1欄居中。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 299.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 69,
+        "video_time_s": 303.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-69.jpg",
+        "wait_condition": "較早一張原第1欄亮青25退場，有空格出原第1欄白20；兩張長留亮青仍可在場。",
+        "simple_wait": "較早一張原第1欄亮青25退場，有空格出原第1欄白20；兩張長留亮青仍可在場。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 303.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 3
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 70,
+        "video_time_s": 306.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-70.jpg",
+        "wait_condition": "原第4欄第二張白20退場，有空格接原第1欄白25。",
+        "simple_wait": "原第4欄第二張白20退場，有空格接原第1欄白25。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 306.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 71,
+        "video_time_s": 308.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-71.jpg",
+        "wait_condition": "原第4欄白25退場，第五格可用，接原第1欄黑20。",
+        "simple_wait": "原第4欄白25退場，第五格可用，接原第1欄黑20。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 308.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 72,
+        "video_time_s": 311.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-72.jpg",
+        "wait_condition": "原第1欄白20退場，有空格接同欄黑25；與黑20無管線。",
+        "simple_wait": "原第1欄白20退場，有空格接同欄黑25；與黑20無管線。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 311.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 6
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 73,
+        "video_time_s": 314.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#EFF1F2",
+            "hex": "#EFF1F2",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-73.jpg",
+        "wait_condition": "原第1欄白25退場，有空格接同欄白10。",
+        "simple_wait": "原第1欄白25退場，有空格接同欄白10。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 314.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 74,
+        "video_time_s": 315.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#544859",
+            "hex": "#544859",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-74.jpg",
+        "wait_condition": "黑20退場，第五格可用，接原第1欄最後黑10；等黑25、白10、黑10及兩張亮青餘數全退場，確認方格全清。",
+        "simple_wait": "黑20退場，第五格可用，接原第1欄最後黑10；等黑25、白10、黑10及兩張亮青餘數全退場，確認方格全清。",
+        "source_speed": 1,
+        "verification": "Manual review of all19 event sheets and focused C2 stack/C5 identical-black35 replacement frames;82 cards across74 clicks and eight visible pipes. C2 long independent black/white/green/red sequence distinguished from blue round pile counters. Three separate cross-column black15/15 and25/15 pipes; same-column black25/25 and cross black20/20 verified. Two independent C5black35 confirmed with question reveal and later new35 entry. Long cyan and red half-zero holds, recentering, nine calibrated card families, gray2x integer0–315 and full board/logo325 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 315.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      }
+    ],
+    "click_count": 74,
+    "card_count": 82,
+    "linked_clicks": 8,
+    "initial_count_sum": 1681,
+    "source_url": "https://www.youtube.com/watch?v=cykKUDeYPgY",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-28T10:01:44+08:00",
+    "verified_candidates": 11,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 5,
+    "board_description": "白色邊框內的紅黑色龍／怪物，朝右的綠黑翅膀、亮青天空白雲及綠地；初始深綠23、黑10、深紅15、黑10、白20。多張問號、藍色牌堆計數及黑紅同欄／跨欄管線。",
+    "source_ending": "320.62秒五格全空；321秒方格右上仍有亮青殘留，325秒方格全清並出現COLONY FLOW完成字樣，未見完整Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對11支精確關卡候選發布日期，選核對範圍內最新影片。",
+      "74次點擊、82張牌、8組雙牌連動；原第1～5欄17、17、16、16、16張，初始數字總和1681。",
+      "八組連動：原4黑10／35、原3黑15／原4黑15、兩組不同的原3黑25／原4黑15、原4深紅25／20、原4深紅10／原5深紅30、原3黑25／25、原3黑20／原4黑20。快速獨立連點不合併。",
+      "原第2欄有長串獨立黑牌、白牌及綠／紅牌；兩張黑10之間有深紅15，之後黑15、黑25不同張。藍色圓形5、4等為牌堆標記，不是卡片初始數字。",
+      "原第5欄後段有兩張獨立黑35，第一張出後問號再翻出35，第二張出後才露出白20；同色相同數字也不能省略。",
+      "深紅10／30連動有長留零數半邊；多張亮青20／25會長留，同一格顏色不變不代表沒有新牌。白20在原第4欄有兩張，原第3欄及原第1欄也各有白20。",
+      "原第1欄淺粉紅12、原第5欄珊瑚紅40和磚紅23、原第3欄碧綠12需重新取色區分，不能歸成背景、深紅或亮青。",
+      "問號翻開後，先核對實際色族、數字與管線再選；本關沒有金鎖或旋鈕障礙操作，不用道具。",
+      "原第5欄先用盡，再原第2欄、第3欄、第4欄，最後原第1欄；原第2欄最後亮青20與原第1欄保留中的亮青20需隨重新置中辨認。",
+      "原片576×1280正規化884×1964，重新校準卡面色票、白卡和空格；時間為進格附近或檢查點估計，不可按固定秒差盲點。",
+      "逐秒核對0～315秒倍速按鈕均為灰色，未觀察手動開啟2x；五格清空後仍需等到325秒方格完全清除。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 3,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 23
+        },
+        {
+          "step": 14,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 25
+        },
+        {
+          "step": 45,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 15
+        },
+        {
+          "step": 46,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 10
+        },
+        {
+          "step": 47,
+          "color_id": "C13",
+          "hex": "#FF939A",
+          "initial_count": 12
+        },
+        {
+          "step": 58,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 20
+        },
+        {
+          "step": 61,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 25
+        },
+        {
+          "step": 62,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 10
+        },
+        {
+          "step": 63,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 25
+        },
+        {
+          "step": 65,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 20
+        },
+        {
+          "step": 66,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 69,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        },
+        {
+          "step": 70,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 25
+        },
+        {
+          "step": 71,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 20
+        },
+        {
+          "step": 72,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 73,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 10
+        },
+        {
+          "step": 74,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        }
+      ],
+      "C2": [
+        {
+          "step": 4,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 6,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        },
+        {
+          "step": 7,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 8,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 10
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 10,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 15
+        },
+        {
+          "step": 11,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 12,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 15
+        },
+        {
+          "step": 13,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 15,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 18
+        },
+        {
+          "step": 17,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 25
+        },
+        {
+          "step": 18,
+          "color_id": "C11",
+          "hex": "#E5736B",
+          "initial_count": 30
+        },
+        {
+          "step": 20,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 35
+        },
+        {
+          "step": 26,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 25
+        },
+        {
+          "step": 55,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 20
+        }
+      ],
+      "C3": [
+        {
+          "step": 19,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 15
+        },
+        {
+          "step": 21,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 23
+        },
+        {
+          "step": 22,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 15
+        },
+        {
+          "step": 25,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 28,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 29,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 30
+        },
+        {
+          "step": 38,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 38,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 39,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 22
+        },
+        {
+          "step": 40,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 20
+        },
+        {
+          "step": 41,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 43,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 48,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 25
+        },
+        {
+          "step": 59,
+          "color_id": "C12",
+          "hex": "#67D7C9",
+          "initial_count": 12
+        },
+        {
+          "step": 60,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 25
+        },
+        {
+          "step": 64,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        }
+      ],
+      "C4": [
+        {
+          "step": 1,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 10
+        },
+        {
+          "step": 1,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 35
+        },
+        {
+          "step": 22,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 15
+        },
+        {
+          "step": 25,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 15
+        },
+        {
+          "step": 28,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 15
+        },
+        {
+          "step": 30,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 20
+        },
+        {
+          "step": 31,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 25
+        },
+        {
+          "step": 31,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 20
+        },
+        {
+          "step": 36,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 10
+        },
+        {
+          "step": 40,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 20
+        },
+        {
+          "step": 42,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 30
+        },
+        {
+          "step": 54,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 15
+        },
+        {
+          "step": 56,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 25
+        },
+        {
+          "step": 57,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        },
+        {
+          "step": 67,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        },
+        {
+          "step": 68,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 25
+        }
+      ],
+      "C5": [
+        {
+          "step": 2,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 20
+        },
+        {
+          "step": 24,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 33
+        },
+        {
+          "step": 27,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 20
+        },
+        {
+          "step": 32,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 25
+        },
+        {
+          "step": 33,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 15
+        },
+        {
+          "step": 34,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 10
+        },
+        {
+          "step": 35,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 25
+        },
+        {
+          "step": 36,
+          "color_id": "C3",
+          "hex": "#D94051",
+          "initial_count": 30
+        },
+        {
+          "step": 37,
+          "color_id": "C6",
+          "hex": "#559163",
+          "initial_count": 25
+        },
+        {
+          "step": 44,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 35
+        },
+        {
+          "step": 49,
+          "color_id": "C2",
+          "hex": "#544859",
+          "initial_count": 35
+        },
+        {
+          "step": 50,
+          "color_id": "C5",
+          "hex": "#EFF1F2",
+          "initial_count": 20
+        },
+        {
+          "step": 51,
+          "color_id": "C4",
+          "hex": "#70E5FF",
+          "initial_count": 10
+        },
+        {
+          "step": 52,
+          "color_id": "C10",
+          "hex": "#FF7A7B",
+          "initial_count": 40
+        },
+        {
+          "step": 53,
+          "color_id": "C11",
+          "hex": "#E5736B",
+          "initial_count": 23
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        315
+      ],
+      "instructions": "Keep original speed. Source times are approximate arrivals/checkpoints, not fixed delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "front_face_roi_y": 1400,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C6",
+        "initial_count": 23
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C2",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C3",
+        "initial_count": 15
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C5",
+        "initial_count": 20
+      }
+    ],
+    "pile_markers": {
+      "present": true,
+      "initial_visible_round_blue_count": 5,
+      "column": "C2",
+      "instructions": "Blue round numerals are pile counters, not selectable cards. Match each new front-face count and actual middle-slot arrival."
+    },
+    "same_color_replacement_audit": {
+      "column": "C5",
+      "color_id": "C2",
+      "initial_count": 35,
+      "distinct_cards": 2,
+      "first_entry_s": 236.5,
+      "second_entry_s": 255.38,
+      "evidence": "frames/audit-00.jpg",
+      "note": "First entry reveals another black35 from question mask; only second entry reveals white20."
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-c2-stack.jpg",
+      "frames/audit-00.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/events-12.jpg",
+      "frames/events-13.jpg",
+      "frames/events-14.jpg",
+      "frames/events-15.jpg",
+      "frames/events-16.jpg",
+      "frames/events-17.jpg",
+      "frames/events-18.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg",
+      "frames/critical-05.jpg",
+      "frames/critical-06.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1158.jpg"
+}
