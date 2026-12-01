@@ -1,0 +1,3278 @@
+{
+  "level": 1125,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=crrknsPYpNo",
+  "channel": "ZBB gamers",
+  "published": "2026-11-25T14:11:59+08:00",
+  "version": "1.0.91 - 7015539401",
+  "board": "米色底，黃色、橘色與棕色的捲曲主圖，左側有紅色彎曲長尾。前排原第1欄紅25、第2欄磚紅25、第3欄黃25、第4欄黃20、第5欄黃20；第3欄黃25與第2欄下一張黃20斜向連動。",
+  "initialColumns": 5,
+  "clicks": 38,
+  "cards": 44,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅研究公開影片、未進遊戲，未用道具、金幣或廣告。核對9支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機牌面比對。",
+    "完整38次點擊、44張牌、6組跨欄雙牌連動，初始數字總和1193。時間是約略入格／穩定檢查點，不是精確觸控時間；未實測。",
+    "開局原1紅25、原2磚紅25各點一次，再點原3黃25＋原2黃20連動，最後原5黃20，剛好五格。原4黃20先保留，到第5步才出。",
+    "六組連動依序：原3黃25＋原2黃20、原4黃35＋原5黃20、原2橙棕45＋原1橙棕35、原1紅25＋原2琥珀黃17、原2奶油30＋原5磚紅20、原2紅23＋原4磚紅25。以管線端點判斷，管線經過其他牌不表示它也連動。",
+    "第9步原4黃35＋原5黃20在約29.5秒入格，約68秒才整組清完。不能誤放到約38秒：38秒是同欄下一張紅40；多張黃色移位與同色補牌會讓自動色彩事件漏判。",
+    "原5最早的單張黃20、第4步出，與第9步連動黃20、第11步問號黃20是三張不同的牌。第11步黃20在約41.5秒接替原4早期黃20退場的格子，色彩沒變仍是新牌。",
+    "原3紅20、紅30在約94.25及94.75秒連點，為兩張獨立牌；橙50前還有問號黃20。原4橘29、問號橘45後，接連兩張橘25，分別是第27及29步，中間要先出原1黃30，不能合併或漏掉。",
+    "原4橙棕25約96.38秒出，剩14長留，後續降至1到約133.75秒才退場；這是一張單牌，不是先前橙棕45＋35連動的餘數。保留它並利用其餘空位。",
+    "原1黃30前面的斜管是連到下一張紅25＋原2琥珀黃17；黃30本身單獨出。末段長斜線為原2奶油30＋原5磚紅20，跨過原4磚紅25；原4磚紅25實際連的是原2後面的紅23。",
+    "原1紅25＋原2琥珀黃17約133.5秒出，紅側歸零後琥珀黃仍剩1，整組約145.88秒才退場，兩格仍算佔用。原2奶油30＋原5磚紅20約140秒先進場，期間兩組連動共佔四格。",
+    "原3出完橘50後剩原1、2、4、5四欄；原1最後紅25出完後剩原2、4、5；原5最後橘20出完後僅剩原2紅23＋原4磚紅25。牌堆重新置中，欄位仍以原始身分記錄。",
+    "原1末段是黃20、問號黃35、紅25，只有最後一張紅25；來源147～148秒露出的下層紅25後來就是151秒的那一張，不能重複計數。",
+    "黃C0與琥珀黃C15不同，原2的17屬琥珀黃；橙棕C2、磚紅C5及橘C6也分開。奶油C13與空格C1、退場灰影C12分開。HEX從正規化卡面避開字與邊緣的小區域取樣，實機須重新校準。",
+    "來源選牌期間2x按鈕在檢查點持續為灰色，約165秒全牌出完後消失，未觀察到手動開啟。之後操作仍保持原速，依真正空格與餘數前進，全部出完後自動2x可保留。",
+    "已人工核對11頁色彩事件、5頁密集前後影格、1頁原4重複橘25影格、4頁逐步關鍵影格、原始開局、加速狀態與清空／Victory。OCR僅作數字與位置佐證，零數字連動半邊及翻面灰影不能當空格。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        254,
+        237,
+        104
+      ],
+      "hex": "#FEED68",
+      "lab": [
+        92.7490234375,
+        -9.765625,
+        65.0
+      ],
+      "n": 2227,
+      "calibration": {
+        "video_time_s": 4,
+        "slot": 3,
+        "roi": [
+          398,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "黃色"
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "n": 1367,
+      "calibration": {
+        "video_time_s": 1,
+        "slot": 1,
+        "roi": [
+          126,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "空格"
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        218,
+        123,
+        40
+      ],
+      "hex": "#DA7B28",
+      "lab": [
+        60.83984375,
+        31.3125,
+        57.6875
+      ],
+      "n": 1297,
+      "calibration": {
+        "video_time_s": 23,
+        "slot": 2,
+        "roi": [
+          262,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "橙棕"
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        255,
+        193,
+        80
+      ],
+      "hex": "#FFC150",
+      "lab": [
+        81.768798828125,
+        11.515625,
+        63.390625
+      ],
+      "n": 1040,
+      "name_zh": "背景黃橙"
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        238,
+        64,
+        95
+      ],
+      "hex": "#EE405F",
+      "lab": [
+        54.62646484375,
+        67.109375,
+        23.171875
+      ],
+      "n": 633,
+      "calibration": {
+        "video_time_s": 2,
+        "slot": 1,
+        "roi": [
+          126,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "紅色"
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        194,
+        100,
+        78
+      ],
+      "hex": "#C2644E",
+      "lab": [
+        52.99072265625,
+        35.640625,
+        29.515625
+      ],
+      "n": 522,
+      "calibration": {
+        "video_time_s": 2,
+        "slot": 2,
+        "roi": [
+          262,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "磚紅"
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        255,
+        166,
+        72
+      ],
+      "hex": "#FFA648",
+      "lab": [
+        75.421142578125,
+        25.15625,
+        60.21875
+      ],
+      "n": 489,
+      "calibration": {
+        "video_time_s": 16,
+        "slot": 2,
+        "roi": [
+          262,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "橘色"
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        254,
+        204,
+        154
+      ],
+      "hex": "#FECC9A",
+      "lab": [
+        85.2294921875,
+        11.375,
+        31.578125
+      ],
+      "n": 302,
+      "name_zh": "背景膚"
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        253,
+        189,
+        124
+      ],
+      "hex": "#FDBD7C",
+      "lab": [
+        81.04248046875,
+        15.59375,
+        41.75
+      ],
+      "n": 193,
+      "name_zh": "動畫淺橙"
+    },
+    {
+      "id": "C9",
+      "rgb": [
+        247,
+        123,
+        41
+      ],
+      "hex": "#F77B29",
+      "lab": [
+        64.892578125,
+        42.828125,
+        62.40625
+      ],
+      "n": 186,
+      "name_zh": "背面橘"
+    },
+    {
+      "id": "C10",
+      "rgb": [
+        255,
+        167,
+        35
+      ],
+      "hex": "#FFA723",
+      "lab": [
+        75.433349609375,
+        23.421875,
+        73.421875
+      ],
+      "n": 91,
+      "name_zh": "動畫琥珀"
+    },
+    {
+      "id": "C11",
+      "rgb": [
+        184,
+        44,
+        61
+      ],
+      "hex": "#B82C3D",
+      "lab": [
+        41.693115234375,
+        55.765625,
+        24.96875
+      ],
+      "n": 84,
+      "name_zh": "紅色陰影"
+    },
+    {
+      "id": "C12",
+      "rgb": [
+        205,
+        205,
+        207
+      ],
+      "hex": "#CDCDCF",
+      "lab": [
+        82.354736328125,
+        0.375,
+        -0.984375
+      ],
+      "n": 79,
+      "name_zh": "退場灰影"
+    },
+    {
+      "id": "C13",
+      "rgb": [
+        255,
+        222,
+        185
+      ],
+      "hex": "#FFDEB9",
+      "lab": [
+        90.234375,
+        6.1875,
+        22.359375
+      ],
+      "n": 66,
+      "calibration": {
+        "video_time_s": 141,
+        "slot": 4,
+        "roi": [
+          534,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "奶油"
+    },
+    {
+      "id": "C14",
+      "rgb": [
+        35,
+        27,
+        18
+      ],
+      "hex": "#231B12",
+      "lab": [
+        10.43701171875,
+        2.3125,
+        7.3125
+      ],
+      "n": 62,
+      "name_zh": "背景深色"
+    },
+    {
+      "id": "C15",
+      "rgb": [
+        255,
+        203,
+        70
+      ],
+      "hex": "#FFCB46",
+      "lab": [
+        84.112548828125,
+        5.90625,
+        69.75
+      ],
+      "n": 61,
+      "calibration": {
+        "video_time_s": 134,
+        "slot": 5,
+        "roi": [
+          670,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "琥珀黃"
+    },
+    {
+      "id": "C16",
+      "rgb": [
+        209,
+        118,
+        36
+      ],
+      "hex": "#D17624",
+      "lab": [
+        58.50830078125,
+        30.125,
+        56.609375
+      ],
+      "n": 49,
+      "name_zh": "橙棕陰影"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.38,
+      "sourceStep": 1,
+      "wait": "開局先出原1紅25。",
+      "detail": "開局先出原1紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C2644E",
+          "name": "磚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.5,
+      "sourceStep": 2,
+      "wait": "紅25入格後接原2磚紅25，兩次獨立點擊。",
+      "detail": "紅25入格後接原2磚紅25，兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 25
+        },
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 1.75,
+      "sourceStep": 3,
+      "wait": "再確認兩空格，點原3黃25＋原2下一張黃20連動。",
+      "detail": "再確認兩空格，點原3黃25＋原2下一張黃20連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 3,
+      "sourceStep": 4,
+      "wait": "四張已進格後，最後一格出原5黃20；原4黃20先留。",
+      "detail": "四張已進格後，最後一格出原5黃20；原4黃20先留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 12.2,
+      "sourceStep": 5,
+      "wait": "紅25、磚紅25退場後，出原4黃20；原3／原2黃連動及原5黃20保留。",
+      "detail": "紅25、磚紅25退場後，出原4黃20；原3／原2黃連動及原5黃20保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.5,
+      "sourceStep": 6,
+      "wait": "保留黃色餘數，有一格就出原2橘20。",
+      "detail": "保留黃色餘數，有一格就出原2橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#DA7B28",
+          "name": "橙棕",
+          "count": 19
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.38,
+      "sourceStep": 7,
+      "wait": "橘20完全退場後，在釋出的空格出原1橙棕19。",
+      "detail": "橘20完全退場後，在釋出的空格出原1橙棕19。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 28.5,
+      "sourceStep": 8,
+      "wait": "橙棕19退場後出原1紅30；早期黃連動可能剩1仍佔兩格。",
+      "detail": "橙棕19退場後出原1紅30；早期黃連動可能剩1仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 35
+        },
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 29.5,
+      "sourceStep": 9,
+      "wait": "等第一組黃25＋20整組退場，真空兩格後點原4黃35＋原5黃20。",
+      "detail": "等第一組黃25＋20整組退場，真空兩格後點原4黃35＋原5黃20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 38,
+      "sourceStep": 10,
+      "wait": "紅30退場後接原4紅40；中間黃色移位不算新牌。",
+      "detail": "紅30退場後接原4紅40；中間黃色移位不算新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 41.5,
+      "sourceStep": 11,
+      "wait": "原4早期單張黃20退場後，接原5問號黃20；另有兩張黃色仍在場。",
+      "detail": "原4早期單張黃20退場後，接原5問號黃20；另有兩張黃色仍在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#C2644E",
+          "name": "磚紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.25,
+      "sourceStep": 12,
+      "wait": "最早原5單張黃20也退場、有一格時，出原3問號磚紅20。",
+      "detail": "最早原5單張黃20也退場、有一格時，出原3問號磚紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 59,
+      "sourceStep": 13,
+      "wait": "紅40及磚紅20退場後，出原3紅15；黃連動尚未清完可留。",
+      "detail": "紅40及磚紅20退場後，出原3紅15；黃連動尚未清完可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 59.75,
+      "sourceStep": 14,
+      "wait": "紅15入格後，另有一格就出原5紅35，兩次獨立點擊。",
+      "detail": "紅15入格後，另有一格就出原5紅35，兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 75.12,
+      "sourceStep": 15,
+      "wait": "等前段全部清完、五格空，再出原3黃25。",
+      "detail": "等前段全部清完、五格空，再出原3黃25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 75.5,
+      "sourceStep": 16,
+      "wait": "原3黃25入格後接原5黃25；兩張獨立牌，不是連動。",
+      "detail": "原3黃25入格後接原5黃25；兩張獨立牌，不是連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#DA7B28",
+          "name": "橙棕",
+          "count": 45
+        },
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#DA7B28",
+          "name": "橙棕",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 78.38,
+      "sourceStep": 17,
+      "wait": "確認兩個空格，點原2橙棕45＋原1橙棕35連動。",
+      "detail": "確認兩個空格，點原2橙棕45＋原1橙棕35連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 78.75,
+      "sourceStep": 18,
+      "wait": "連動入格後，用剩下的一格出原3橘40。",
+      "detail": "連動入格後，用剩下的一格出原3橘40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 94.25,
+      "sourceStep": 19,
+      "wait": "兩張黃25與橘40退場後，出原3紅20；橙棕連動可暫留。",
+      "detail": "兩張黃25與橘40退場後，出原3紅20；橙棕連動可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 94.75,
+      "sourceStep": 20,
+      "wait": "紅20入格後接同欄紅30，兩張獨立快速點擊。",
+      "detail": "紅20入格後接同欄紅30，兩張獨立快速點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#DA7B28",
+          "name": "橙棕",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 96.38,
+      "sourceStep": 21,
+      "wait": "等橙棕45＋35連動完全退場，出原4橙棕25；這張之後會長留。",
+      "detail": "等橙棕45＋35連動完全退場，出原4橙棕25；這張之後會長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 100.25,
+      "sourceStep": 22,
+      "wait": "有一格時出原2黃35；不要等橙棕25先清空。",
+      "detail": "有一格時出原2黃35；不要等橙棕25先清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 100.88,
+      "sourceStep": 23,
+      "wait": "黃35入格後，另有一格再出原3問號黃20。",
+      "detail": "黃35入格後，另有一格再出原3問號黃20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 107.5,
+      "sourceStep": 24,
+      "wait": "原3紅20退場釋出一格後，出同欄橘50；該欄用完後四欄置中。",
+      "detail": "原3紅20退場釋出一格後，出同欄橘50；該欄用完後四欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 29
+        }
+      ],
+      "linked": false,
+      "videoTime": 116.5,
+      "sourceStep": 25,
+      "wait": "原3紅30退場後出原4橘29；保留橙棕14及黃色餘數。",
+      "detail": "原3紅30退場後出原4橘29；保留橙棕14及黃色餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 117.5,
+      "sourceStep": 26,
+      "wait": "另有一格就接原4問號橘45；橘29仍在消耗。",
+      "detail": "另有一格就接原4問號橘45；橘29仍在消耗。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 122.62,
+      "sourceStep": 27,
+      "wait": "原2黃35退場後，出原4第一張橘25；後面還有另一張橘25。",
+      "detail": "原2黃35退場後，出原4第一張橘25；後面還有另一張橘25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 126.5,
+      "sourceStep": 28,
+      "wait": "橘50及橘29退場後，有一格再出原1黃30；下方紅25連動先留。",
+      "detail": "橘50及橘29退場後，有一格再出原1黃30；下方紅25連動先留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 132,
+      "sourceStep": 29,
+      "wait": "第一張橘25、橘45等退場釋出一格後，才回原4出第二張橘25。",
+      "detail": "第一張橘25、橘45等退場釋出一格後，才回原4出第二張橘25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 25
+        },
+        {
+          "column": 2,
+          "colorId": "C15",
+          "hex": "#FFCB46",
+          "name": "琥珀黃",
+          "count": 17
+        }
+      ],
+      "linked": true,
+      "videoTime": 133.5,
+      "sourceStep": 30,
+      "wait": "確實兩空格時點原1紅25＋原2琥珀黃17；橙棕25剩1可留。",
+      "detail": "確實兩空格時點原1紅25＋原2琥珀黃17；橙棕25剩1可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 134.5,
+      "sourceStep": 31,
+      "wait": "橙棕25剩1退場釋出一格後，出原2黃25。",
+      "detail": "橙棕25剩1退場釋出一格後，出原2黃25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C13",
+          "hex": "#FFDEB9",
+          "name": "奶油",
+          "count": 30
+        },
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C2644E",
+          "name": "磚紅",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 140,
+      "sourceStep": 32,
+      "wait": "橘25退場後確實空兩格，點原2奶油30＋原5磚紅20；舊紅／琥珀黃連動仍佔兩格。",
+      "detail": "橘25退場後確實空兩格，點原2奶油30＋原5磚紅20；舊紅／琥珀黃連動仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 143.5,
+      "sourceStep": 33,
+      "wait": "原1黃30退場後，利用唯一空格出原5紅35；兩組連動可暫留。",
+      "detail": "原1黃30退場後，利用唯一空格出原5紅35；兩組連動可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 147.5,
+      "sourceStep": 34,
+      "wait": "紅25＋琥珀黃17整組清完後，出原1問號黃20；奶油／磚紅連動還在。",
+      "detail": "紅25＋琥珀黃17整組清完後，出原1問號黃20；奶油／磚紅連動還在。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#FEED68",
+          "name": "黃色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 148.5,
+      "sourceStep": 35,
+      "wait": "黃20入格後，另有一格再接原1問號黃35；兩張獨立。",
+      "detail": "黃20入格後，另有一格再接原1問號黃35；兩張獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 151,
+      "sourceStep": 36,
+      "wait": "奶油30＋磚紅20整組退場後，出原1最後紅25；此欄只剩這一張紅25。",
+      "detail": "奶油30＋磚紅20整組退場後，出原1最後紅25；此欄只剩這一張紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#FFA648",
+          "name": "橘色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 153.5,
+      "sourceStep": 37,
+      "wait": "有一格時出原5最後橘20；剩下原2與原4連動，重新置中。",
+      "detail": "有一格時出原5最後橘20；剩下原2與原4連動，重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#EE405F",
+          "name": "紅色",
+          "count": 23
+        },
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#C2644E",
+          "name": "磚紅",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 165,
+      "sourceStep": 38,
+      "wait": "等黃20、橘20等退場，確認至少兩真空格再點原2紅23＋原4磚紅25。保留紅35／紅25餘數；全牌出完後等五格、圖案清空與Victory。",
+      "detail": "等黃20、橘20等退場，確認至少兩真空格再點原2紅23＋原4磚紅25。保留紅35／紅25餘數；全牌出完後等五格、圖案清空與Victory。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1125,
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          254,
+          237,
+          104
+        ],
+        "hex": "#FEED68",
+        "lab": [
+          92.7490234375,
+          -9.765625,
+          65.0
+        ],
+        "n": 2227,
+        "calibration": {
+          "video_time_s": 4,
+          "slot": 3,
+          "roi": [
+            398,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "黃色"
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "n": 1367,
+        "calibration": {
+          "video_time_s": 1,
+          "slot": 1,
+          "roi": [
+            126,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "空格"
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          218,
+          123,
+          40
+        ],
+        "hex": "#DA7B28",
+        "lab": [
+          60.83984375,
+          31.3125,
+          57.6875
+        ],
+        "n": 1297,
+        "calibration": {
+          "video_time_s": 23,
+          "slot": 2,
+          "roi": [
+            262,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "橙棕"
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          255,
+          193,
+          80
+        ],
+        "hex": "#FFC150",
+        "lab": [
+          81.768798828125,
+          11.515625,
+          63.390625
+        ],
+        "n": 1040,
+        "name_zh": "背景黃橙"
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          238,
+          64,
+          95
+        ],
+        "hex": "#EE405F",
+        "lab": [
+          54.62646484375,
+          67.109375,
+          23.171875
+        ],
+        "n": 633,
+        "calibration": {
+          "video_time_s": 2,
+          "slot": 1,
+          "roi": [
+            126,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "紅色"
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          194,
+          100,
+          78
+        ],
+        "hex": "#C2644E",
+        "lab": [
+          52.99072265625,
+          35.640625,
+          29.515625
+        ],
+        "n": 522,
+        "calibration": {
+          "video_time_s": 2,
+          "slot": 2,
+          "roi": [
+            262,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "磚紅"
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          255,
+          166,
+          72
+        ],
+        "hex": "#FFA648",
+        "lab": [
+          75.421142578125,
+          25.15625,
+          60.21875
+        ],
+        "n": 489,
+        "calibration": {
+          "video_time_s": 16,
+          "slot": 2,
+          "roi": [
+            262,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "橘色"
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          254,
+          204,
+          154
+        ],
+        "hex": "#FECC9A",
+        "lab": [
+          85.2294921875,
+          11.375,
+          31.578125
+        ],
+        "n": 302,
+        "name_zh": "背景膚"
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          253,
+          189,
+          124
+        ],
+        "hex": "#FDBD7C",
+        "lab": [
+          81.04248046875,
+          15.59375,
+          41.75
+        ],
+        "n": 193,
+        "name_zh": "動畫淺橙"
+      },
+      {
+        "id": "C9",
+        "rgb": [
+          247,
+          123,
+          41
+        ],
+        "hex": "#F77B29",
+        "lab": [
+          64.892578125,
+          42.828125,
+          62.40625
+        ],
+        "n": 186,
+        "name_zh": "背面橘"
+      },
+      {
+        "id": "C10",
+        "rgb": [
+          255,
+          167,
+          35
+        ],
+        "hex": "#FFA723",
+        "lab": [
+          75.433349609375,
+          23.421875,
+          73.421875
+        ],
+        "n": 91,
+        "name_zh": "動畫琥珀"
+      },
+      {
+        "id": "C11",
+        "rgb": [
+          184,
+          44,
+          61
+        ],
+        "hex": "#B82C3D",
+        "lab": [
+          41.693115234375,
+          55.765625,
+          24.96875
+        ],
+        "n": 84,
+        "name_zh": "紅色陰影"
+      },
+      {
+        "id": "C12",
+        "rgb": [
+          205,
+          205,
+          207
+        ],
+        "hex": "#CDCDCF",
+        "lab": [
+          82.354736328125,
+          0.375,
+          -0.984375
+        ],
+        "n": 79,
+        "name_zh": "退場灰影"
+      },
+      {
+        "id": "C13",
+        "rgb": [
+          255,
+          222,
+          185
+        ],
+        "hex": "#FFDEB9",
+        "lab": [
+          90.234375,
+          6.1875,
+          22.359375
+        ],
+        "n": 66,
+        "calibration": {
+          "video_time_s": 141,
+          "slot": 4,
+          "roi": [
+            534,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "奶油"
+      },
+      {
+        "id": "C14",
+        "rgb": [
+          35,
+          27,
+          18
+        ],
+        "hex": "#231B12",
+        "lab": [
+          10.43701171875,
+          2.3125,
+          7.3125
+        ],
+        "n": 62,
+        "name_zh": "背景深色"
+      },
+      {
+        "id": "C15",
+        "rgb": [
+          255,
+          203,
+          70
+        ],
+        "hex": "#FFCB46",
+        "lab": [
+          84.112548828125,
+          5.90625,
+          69.75
+        ],
+        "n": 61,
+        "calibration": {
+          "video_time_s": 134,
+          "slot": 5,
+          "roi": [
+            670,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "琥珀黃"
+      },
+      {
+        "id": "C16",
+        "rgb": [
+          209,
+          118,
+          36
+        ],
+        "hex": "#D17624",
+        "lab": [
+          58.50830078125,
+          30.125,
+          56.609375
+        ],
+        "n": 49,
+        "name_zh": "橙棕陰影"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原1紅25。",
+        "simple_wait": "開局先出原1紅25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C2644E",
+            "hex": "#C2644E",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "紅25入格後接原2磚紅25，兩次獨立點擊。",
+        "simple_wait": "紅25入格後接原2磚紅25，兩次獨立點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 1.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "再確認兩空格，點原3黃25＋原2下一張黃20連動。",
+        "simple_wait": "再確認兩空格，點原3黃25＋原2下一張黃20連動。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 3,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "四張已進格後，最後一格出原5黃20；原4黃20先留。",
+        "simple_wait": "四張已進格後，最後一格出原5黃20；原4黃20先留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 21
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 12.2,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "紅25、磚紅25退場後，出原4黃20；原3／原2黃連動及原5黃20保留。",
+        "simple_wait": "紅25、磚紅25退場後，出原4黃20；原3／原2黃連動及原5黃20保留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 5,
+              "n": 14
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 15.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 20,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "保留黃色餘數，有一格就出原2橘20。",
+        "simple_wait": "保留黃色餘數，有一格就出原2橘20。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 14
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 22.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 19,
+            "palette_hex": "#DA7B28",
+            "hex": "#DA7B28",
+            "color_name_zh": "橙棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "橘20完全退場後，在釋出的空格出原1橙棕19。",
+        "simple_wait": "橘20完全退場後，在釋出的空格出原1橙棕19。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 28.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "橙棕19退場後出原1紅30；早期黃連動可能剩1仍佔兩格。",
+        "simple_wait": "橙棕19退場後出原1紅30；早期黃連動可能剩1仍佔兩格。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 28.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 29.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "等第一組黃25＋20整組退場，真空兩格後點原4黃35＋原5黃20。",
+        "simple_wait": "等第一組黃25＋20整組退場，真空兩格後點原4黃35＋原5黃20。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "紅30退場後接原4紅40；中間黃色移位不算新牌。",
+        "simple_wait": "紅30退場後接原4紅40；中間黃色移位不算新牌。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 38.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 4,
+              "n": 31
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 41.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "原4早期單張黃20退場後，接原5問號黃20；另有兩張黃色仍在場。",
+        "simple_wait": "原4早期單張黃20退場後，接原5問號黃20；另有兩張黃色仍在場。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 41.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 28
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 44.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C2644E",
+            "hex": "#C2644E",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "最早原5單張黃20也退場、有一格時，出原3問號磚紅20。",
+        "simple_wait": "最早原5單張黃20也退場、有一格時，出原3問號磚紅20。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 28
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 59,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "紅40及磚紅20退場後，出原3紅15；黃連動尚未清完可留。",
+        "simple_wait": "紅40及磚紅20退場後，出原3紅15；黃連動尚未清完可留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 59.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 59.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "紅15入格後，另有一格就出原5紅35，兩次獨立點擊。",
+        "simple_wait": "紅15入格後，另有一格就出原5紅35，兩次獨立點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 59.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 75.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "等前段全部清完、五格空，再出原3黃25。",
+        "simple_wait": "等前段全部清完、五格空，再出原3黃25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 75.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 75.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "原3黃25入格後接原5黃25；兩張獨立牌，不是連動。",
+        "simple_wait": "原3黃25入格後接原5黃25；兩張獨立牌，不是連動。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 75.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 78.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 45,
+            "palette_hex": "#DA7B28",
+            "hex": "#DA7B28",
+            "color_name_zh": "橙棕"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#DA7B28",
+            "hex": "#DA7B28",
+            "color_name_zh": "橙棕"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "確認兩個空格，點原2橙棕45＋原1橙棕35連動。",
+        "simple_wait": "確認兩個空格，點原2橙棕45＋原1橙棕35連動。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 78.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 44
+            },
+            {
+              "slot": 4,
+              "n": 34
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 78.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 40,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "連動入格後，用剩下的一格出原3橘40。",
+        "simple_wait": "連動入格後，用剩下的一格出原3橘40。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 78.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 44
+            },
+            {
+              "slot": 4,
+              "n": 34
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 94.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "兩張黃25與橘40退場後，出原3紅20；橙棕連動可暫留。",
+        "simple_wait": "兩張黃25與橘40退場後，出原3紅20；橙棕連動可暫留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 94.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "紅20入格後接同欄紅30，兩張獨立快速點擊。",
+        "simple_wait": "紅20入格後接同欄紅30，兩張獨立快速點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 30
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 96.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#DA7B28",
+            "hex": "#DA7B28",
+            "color_name_zh": "橙棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "等橙棕45＋35連動完全退場，出原4橙棕25；這張之後會長留。",
+        "simple_wait": "等橙棕45＋35連動完全退場，出原4橙棕25；這張之後會長留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 96.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 100.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "有一格時出原2黃35；不要等橙棕25先清空。",
+        "simple_wait": "有一格時出原2黃35；不要等橙棕25先清空。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 100.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 100.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "黃35入格後，另有一格再出原3問號黃20。",
+        "simple_wait": "黃35入格後，另有一格再出原3問號黃20。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 101.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 32
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 107.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 50,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "原3紅20退場釋出一格後，出同欄橘50；該欄用完後四欄置中。",
+        "simple_wait": "原3紅20退場釋出一格後，出同欄橘50；該欄用完後四欄置中。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 107.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 50
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 116.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 29,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "原3紅30退場後出原4橘29；保留橙棕14及黃色餘數。",
+        "simple_wait": "原3紅30退場後出原4橘29；保留橙棕14及黃色餘數。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 116.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 29
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 6
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 117.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 45,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "另有一格就接原4問號橘45；橘29仍在消耗。",
+        "simple_wait": "另有一格就接原4問號橘45；橘29仍在消耗。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 117.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 45
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 122.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "原2黃35退場後，出原4第一張橘25；後面還有另一張橘25。",
+        "simple_wait": "原2黃35退場後，出原4第一張橘25；後面還有另一張橘25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 122.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 28
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 126.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 30,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "橘50及橘29退場後，有一格再出原1黃30；下方紅25連動先留。",
+        "simple_wait": "橘50及橘29退場後，有一格再出原1黃30；下方紅25連動先留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 126.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 132,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "第一張橘25、橘45等退場釋出一格後，才回原4出第二張橘25。",
+        "simple_wait": "第一張橘25、橘45等退場釋出一格後，才回原4出第二張橘25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 133.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C15",
+            "initial_count": 17,
+            "palette_hex": "#FFCB46",
+            "hex": "#FFCB46",
+            "color_name_zh": "琥珀黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "確實兩空格時點原1紅25＋原2琥珀黃17；橙棕25剩1可留。",
+        "simple_wait": "確實兩空格時點原1紅25＋原2琥珀黃17；橙棕25剩1可留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 133.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 134.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "橙棕25剩1退場釋出一格後，出原2黃25。",
+        "simple_wait": "橙棕25剩1退場釋出一格後，出原2黃25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 134.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 22
+            },
+            {
+              "slot": 5,
+              "n": 14
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 140,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C13",
+            "initial_count": 30,
+            "palette_hex": "#FFDEB9",
+            "hex": "#FFDEB9",
+            "color_name_zh": "奶油"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C2644E",
+            "hex": "#C2644E",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "橘25退場後確實空兩格，點原2奶油30＋原5磚紅20；舊紅／琥珀黃連動仍佔兩格。",
+        "simple_wait": "橘25退場後確實空兩格，點原2奶油30＋原5磚紅20；舊紅／琥珀黃連動仍佔兩格。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 140.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 143.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原1黃30退場後，利用唯一空格出原5紅35；兩組連動可暫留。",
+        "simple_wait": "原1黃30退場後，利用唯一空格出原5紅35；兩組連動可暫留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 143.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 9
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 147.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "紅25＋琥珀黃17整組清完後，出原1問號黃20；奶油／磚紅連動還在。",
+        "simple_wait": "紅25＋琥珀黃17整組清完後，出原1問號黃20；奶油／磚紅連動還在。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 147.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 148.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#FEED68",
+            "hex": "#FEED68",
+            "color_name_zh": "黃色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "黃20入格後，另有一格再接原1問號黃35；兩張獨立。",
+        "simple_wait": "黃20入格後，另有一格再接原1問號黃35；兩張獨立。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 148.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 2
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 151,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "奶油30＋磚紅20整組退場後，出原1最後紅25；此欄只剩這一張紅25。",
+        "simple_wait": "奶油30＋磚紅20整組退場後，出原1最後紅25；此欄只剩這一張紅25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 151.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 26
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 153.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 20,
+            "palette_hex": "#FFA648",
+            "hex": "#FFA648",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "有一格時出原5最後橘20；剩下原2與原4連動，重新置中。",
+        "simple_wait": "有一格時出原5最後橘20；剩下原2與原4連動，重新置中。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 153.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 8
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 165,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 23,
+            "palette_hex": "#EE405F",
+            "hex": "#EE405F",
+            "color_name_zh": "紅色"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C2644E",
+            "hex": "#C2644E",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "等黃20、橘20等退場，確認至少兩真空格再點原2紅23＋原4磚紅25。保留紅35／紅25餘數；全牌出完後等五格、圖案清空與Victory。",
+        "simple_wait": "等黃20、橘20等退場，確認至少兩真空格再點原2紅23＋原4磚紅25。保留紅35／紅25餘數；全牌出完後等五格、圖案清空與Victory。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x button remained gray at reviewed checkpoints during selection, then disappeared after all cards were played. Keep original speed; video timestamps are reference only.",
+        "verification": "Manually reviewed original-column departure, initial count, arrival, six cross-column pipe endpoints, repeated orange25, independent red20/red30, mystery reveals, recentering and full-clear Victory ending; not live tested.",
+        "five_slots_ocr_support": {
+          "t": 165.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 21
+            },
+            {
+              "slot": 5,
+              "n": 23
+            }
+          ],
+          "note": "Numerals and positions only. OCR may omit digits or flight cards. Linked zero halves and gray shadows do not count as empty. Face colors calibrated separately."
+        }
+      }
+    ],
+    "click_count": 38,
+    "card_count": 44,
+    "linked_clicks": 6,
+    "initial_count_sum": 1193,
+    "source_url": "https://www.youtube.com/watch?v=crrknsPYpNo",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-25T14:11:59+08:00",
+    "verified_candidates": 9,
+    "source_version": "1.0.91 - 7015539401",
+    "initial_columns": 5,
+    "board_description": "米色底，黃色、橘色與棕色的捲曲主圖，左側有紅色彎曲長尾。前排原第1欄紅25、第2欄磚紅25、第3欄黃25、第4欄黃20、第5欄黃20；第3欄黃25與第2欄下一張黃20斜向連動。",
+    "initial_front": [
+      {
+        "original_column": "C1",
+        "color_id": "C4",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C5",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C0",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C0",
+        "initial_count": 20
+      }
+    ],
+    "source_ending": "約165秒最後原第2欄紅23＋原第4欄磚紅25入格，168.62秒五格及圖案方格清空；174秒可見Level1125 Victory與20金幣獎勵按鈕。影片約183秒，研究不操作獎勵按鈕。",
+    "live_board_match": "not_observed_research_only",
+    "research_status": "video_reviewed_not_live_tested",
+    "notes": [
+      "僅研究公開影片、未進遊戲，未用道具、金幣或廣告。核對9支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機牌面比對。",
+      "完整38次點擊、44張牌、6組跨欄雙牌連動，初始數字總和1193。時間是約略入格／穩定檢查點，不是精確觸控時間；未實測。",
+      "開局原1紅25、原2磚紅25各點一次，再點原3黃25＋原2黃20連動，最後原5黃20，剛好五格。原4黃20先保留，到第5步才出。",
+      "六組連動依序：原3黃25＋原2黃20、原4黃35＋原5黃20、原2橙棕45＋原1橙棕35、原1紅25＋原2琥珀黃17、原2奶油30＋原5磚紅20、原2紅23＋原4磚紅25。以管線端點判斷，管線經過其他牌不表示它也連動。",
+      "第9步原4黃35＋原5黃20在約29.5秒入格，約68秒才整組清完。不能誤放到約38秒：38秒是同欄下一張紅40；多張黃色移位與同色補牌會讓自動色彩事件漏判。",
+      "原5最早的單張黃20、第4步出，與第9步連動黃20、第11步問號黃20是三張不同的牌。第11步黃20在約41.5秒接替原4早期黃20退場的格子，色彩沒變仍是新牌。",
+      "原3紅20、紅30在約94.25及94.75秒連點，為兩張獨立牌；橙50前還有問號黃20。原4橘29、問號橘45後，接連兩張橘25，分別是第27及29步，中間要先出原1黃30，不能合併或漏掉。",
+      "原4橙棕25約96.38秒出，剩14長留，後續降至1到約133.75秒才退場；這是一張單牌，不是先前橙棕45＋35連動的餘數。保留它並利用其餘空位。",
+      "原1黃30前面的斜管是連到下一張紅25＋原2琥珀黃17；黃30本身單獨出。末段長斜線為原2奶油30＋原5磚紅20，跨過原4磚紅25；原4磚紅25實際連的是原2後面的紅23。",
+      "原1紅25＋原2琥珀黃17約133.5秒出，紅側歸零後琥珀黃仍剩1，整組約145.88秒才退場，兩格仍算佔用。原2奶油30＋原5磚紅20約140秒先進場，期間兩組連動共佔四格。",
+      "原3出完橘50後剩原1、2、4、5四欄；原1最後紅25出完後剩原2、4、5；原5最後橘20出完後僅剩原2紅23＋原4磚紅25。牌堆重新置中，欄位仍以原始身分記錄。",
+      "原1末段是黃20、問號黃35、紅25，只有最後一張紅25；來源147～148秒露出的下層紅25後來就是151秒的那一張，不能重複計數。",
+      "黃C0與琥珀黃C15不同，原2的17屬琥珀黃；橙棕C2、磚紅C5及橘C6也分開。奶油C13與空格C1、退場灰影C12分開。HEX從正規化卡面避開字與邊緣的小區域取樣，實機須重新校準。",
+      "來源選牌期間2x按鈕在檢查點持續為灰色，約165秒全牌出完後消失，未觀察到手動開啟。之後操作仍保持原速，依真正空格與餘數前進，全部出完後自動2x可保留。",
+      "已人工核對11頁色彩事件、5頁密集前後影格、1頁原4重複橘25影格、4頁逐步關鍵影格、原始開局、加速狀態與清空／Victory。OCR僅作數字與位置佐證，零數字連動半邊及翻面灰影不能當空格。"
+    ],
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_button_checkpoints_s": [
+        1,
+        30,
+        60,
+        75,
+        90,
+        120,
+        150,
+        164,
+        165
+      ],
+      "selection_ended_approximately_s": 165,
+      "instructions": "Keep original speed during selection; automatic 2x after all cards is allowed."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true
+    }
+  },
+  "liveActions": [],
+  "image": "images/1125.jpg"
+}
