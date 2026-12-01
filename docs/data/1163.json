@@ -1,0 +1,4772 @@
+{
+  "level": 1163,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=2zaz30-FEMI",
+  "channel": "ZBB gamers",
+  "published": "2026-11-29T03:21:59+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "棕色底、紅髮女孩，淡藍衣袖和手、右下綠色區；初始原1深紅10、原2淡膚桃10、原3炭黑紫20、原4淡膚桃35、原5酒紅棕20，多張問號牌。",
+  "initialColumns": 5,
+  "clicks": 61,
+  "cards": 61,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對11支精確關卡候選發布日期，選核對範圍內最新完整影片。",
+    "61次獨立點擊、61張牌，未見管線；原1～5欄14、12、13、11、11張，初始數字總和1156。",
+    "原5開局連續兩張黑10，原3兩張紅15，原4酒紅棕20／15／20及兩張淡膚桃35，原2兩張酒紅棕15，各自保留新點擊，不把同色接替當餘數或移位。",
+    "原5淡膚桃10後有獨立淡膚桃9，不能把9當前張10消耗後餘數；原2黑21、原3紅21、原2冰白21與白20保留原始數字。",
+    "原1紅10長留5、紅20長留20，後續原5紅10、原3紅15等同色牌須依原欄和進格跳數區分。",
+    "亮藍25與淺冰青25分開取色；冰白20長留1不是空格。問號按露出的實際色族及數字操作。",
+    "原5先用盡，再原2、原4、原1，最後原3。重新置中後依原欄身分追蹤，不沿用舊座標。",
+    "原片576×1280正規化884×1964；來源時間為進格附近或檢查點，不是固定觸控延遲。",
+    "2x按鈕核對至選牌末段保持灰色；227秒牌出完後按鈕已退場，不把按鈕缺席認成灰色或主動加速。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        255,
+        254,
+        254
+      ],
+      "hex": "#FFFEFE",
+      "lab": [
+        99.7314453125,
+        0.328125,
+        0.125
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C2",
+      "name_zh": "深紅",
+      "rgb": [
+        236,
+        63,
+        96
+      ],
+      "hex": "#EC3F60",
+      "lab": [
+        54.1748046875,
+        66.90625,
+        21.921875
+      ],
+      "calibration": {
+        "video_time_s": 75,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "酒紅棕",
+      "rgb": [
+        194,
+        106,
+        109
+      ],
+      "hex": "#C26A6D",
+      "lab": [
+        54.833984375,
+        35.28125,
+        14.09375
+      ],
+      "calibration": {
+        "video_time_s": 5,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "炭黑紫",
+      "rgb": [
+        85,
+        73,
+        91
+      ],
+      "hex": "#55495B",
+      "lab": [
+        32.70263671875,
+        8.875,
+        -8.6875
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "淡膚桃",
+      "rgb": [
+        255,
+        221,
+        191
+      ],
+      "hex": "#FFDDBF",
+      "lab": [
+        90.106201171875,
+        7.5,
+        19.078125
+      ],
+      "calibration": {
+        "video_time_s": 105,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "桃粉紅",
+      "rgb": [
+        255,
+        169,
+        221
+      ],
+      "hex": "#FFA9DD",
+      "lab": [
+        78.91845703125,
+        38.953125,
+        -13.0625
+      ],
+      "calibration": {
+        "video_time_s": 138,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "淡奶黃",
+      "rgb": [
+        255,
+        243,
+        163
+      ],
+      "hex": "#FFF3A3",
+      "lab": [
+        95.050048828125,
+        -7.046875,
+        39.96875
+      ],
+      "calibration": {
+        "video_time_s": 84,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "亮藍",
+      "rgb": [
+        109,
+        169,
+        239
+      ],
+      "hex": "#6DA9EF",
+      "lab": [
+        67.83447265625,
+        0.171875,
+        -40.828125
+      ],
+      "calibration": {
+        "video_time_s": 110,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "淺冰青",
+      "rgb": [
+        196,
+        238,
+        249
+      ],
+      "hex": "#C4EEF9",
+      "lab": [
+        91.424560546875,
+        -11.09375,
+        -9.75
+      ],
+      "calibration": {
+        "video_time_s": 23,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "name_zh": "冰白",
+      "rgb": [
+        234,
+        240,
+        241
+      ],
+      "hex": "#EAF0F1",
+      "lab": [
+        94.232177734375,
+        -1.796875,
+        -1.171875
+      ],
+      "calibration": {
+        "video_time_s": 184,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "name_zh": "深綠",
+      "rgb": [
+        86,
+        146,
+        98
+      ],
+      "hex": "#569262",
+      "lab": [
+        55.45654296875,
+        -30.375,
+        19.640625
+      ],
+      "calibration": {
+        "video_time_s": 204,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.62,
+      "sourceStep": 1,
+      "wait": "開局五格空，先取原5酒紅棕20；其他前排先留著。",
+      "detail": "開局五格空，先取原5酒紅棕20；其他前排先留著。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 7.12,
+      "sourceStep": 2,
+      "wait": "酒紅棕20入第一格後，原5問號揭黑10，取這張炭黑紫10到第二格。",
+      "detail": "酒紅棕20入第一格後，原5問號揭黑10，取這張炭黑紫10到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 8.12,
+      "sourceStep": 3,
+      "wait": "取原5下一張炭黑紫10；與上一張同色同數，仍需再點一次，沒有管線。",
+      "detail": "取原5下一張炭黑紫10；與上一張同色同數，仍需再點一次，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 8.62,
+      "sourceStep": 4,
+      "wait": "兩張黑10已起飛，取原3炭黑紫20到第四格；原3黑20與原5黑10分開追蹤。",
+      "detail": "兩張黑10已起飛，取原3炭黑紫20到第四格；原3黑20與原5黑10分開追蹤。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C12",
+          "hex": "#C4EEF9",
+          "name": "淺冰青",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 21.25,
+      "sourceStep": 5,
+      "wait": "等三張黑牌全退場、酒紅棕20仍餘約15時，取原3淺冰青32到第二格。",
+      "detail": "等三張黑牌全退場、酒紅棕20仍餘約15時，取原3淺冰青32到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.12,
+      "sourceStep": 6,
+      "wait": "等酒紅棕20及淺冰青32都退場，才取原1深紅10；後面將長留。",
+      "detail": "等酒紅棕20及淺冰青32都退場，才取原1深紅10；後面將長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 45.62,
+      "sourceStep": 7,
+      "wait": "原1問號揭深紅20，取到第二格；與首張紅10是兩張獨立牌。",
+      "detail": "原1問號揭深紅20，取到第二格；與首張紅10是兩張獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 45.88,
+      "sourceStep": 8,
+      "wait": "深紅20進格後，取原1炭黑紫10到第三格。",
+      "detail": "深紅20進格後，取原1炭黑紫10到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 47.5,
+      "sourceStep": 9,
+      "wait": "黑10入格後，取原1炭黑紫20到第四格，不把兩張黑牌合成管線。",
+      "detail": "黑10入格後，取原1炭黑紫20到第四格，不把兩張黑牌合成管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#FFF3A3",
+          "name": "淡奶黃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 48.5,
+      "sourceStep": 10,
+      "wait": "原1下一張揭成淡奶黃20，取到第五格；兩張紅牌與黑牌仍可保留，五格滿後等。",
+      "detail": "原1下一張揭成淡奶黃20，取到第五格；兩張紅牌與黑牌仍可保留，五格滿後等。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.25,
+      "sourceStep": 11,
+      "wait": "等兩張黑牌退場，保留紅10、紅20、奶黃20，再取原1下一張炭黑紫10。",
+      "detail": "等兩張黑牌退場，保留紅10、紅20、奶黃20，再取原1下一張炭黑紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 55,
+      "sourceStep": 12,
+      "wait": "新黑10進格後，取原1酒紅棕25到第四格；紅10餘5與紅20餘20仍可暫留。",
+      "detail": "新黑10進格後，取原1酒紅棕25到第四格；紅10餘5與紅20餘20仍可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 72.12,
+      "sourceStep": 13,
+      "wait": "等酒紅棕25、黑10與奶黃20全部退場，保留兩張紅牌，取原5深紅10；它是第三張獨立紅牌。",
+      "detail": "等酒紅棕25、黑10與奶黃20全部退場，保留兩張紅牌，取原5深紅10；它是第三張獨立紅牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 27
+        }
+      ],
+      "linked": false,
+      "videoTime": 72.38,
+      "sourceStep": 14,
+      "wait": "原5紅10進格後，取同欄酒紅棕27到第四格；27不能讀成25。",
+      "detail": "原5紅10進格後，取同欄酒紅棕27到第四格；27不能讀成25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 72.5,
+      "sourceStep": 15,
+      "wait": "酒紅棕27入格後，取原5炭黑紫20到第五格；三次快速點擊分開執行。",
+      "detail": "酒紅棕27入格後，取原5炭黑紫20到第五格；三次快速點擊分開執行。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#FFF3A3",
+          "name": "淡奶黃",
+          "count": 11
+        }
+      ],
+      "linked": false,
+      "videoTime": 82,
+      "sourceStep": 16,
+      "wait": "等原5黑20退場有第五格，取原3淡奶黃11；奶黃11與早先原1奶黃20不同。",
+      "detail": "等原5黑20退場有第五格，取原3淡奶黃11；奶黃11與早先原1奶黃20不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 90.25,
+      "sourceStep": 17,
+      "wait": "等原1首張紅10與酒紅棕27、奶黃11退場，仍留原1紅20及原5紅10；取原2淡膚桃10到第一格。",
+      "detail": "等原1首張紅10與酒紅棕27、奶黃11退場，仍留原1紅20及原5紅10；取原2淡膚桃10到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 90.38,
+      "sourceStep": 18,
+      "wait": "淡膚桃10已進格，取原2炭黑紫21；21不是20，沒有與淡膚桃連動。",
+      "detail": "淡膚桃10已進格，取原2炭黑紫21；21不是20，沒有與淡膚桃連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 102.25,
+      "sourceStep": 19,
+      "wait": "等淡膚桃10及黑21退場，保留兩張長留紅牌，取原1第一張淡膚桃30。",
+      "detail": "等淡膚桃10及黑21退場，保留兩張長留紅牌，取原1第一張淡膚桃30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C12",
+          "hex": "#C4EEF9",
+          "name": "淺冰青",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 102.75,
+      "sourceStep": 20,
+      "wait": "原1問號揭成淺冰青25，緊接取到第四格；與淡膚桃30分開點擊。",
+      "detail": "原1問號揭成淺冰青25，緊接取到第四格；與淡膚桃30分開點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C11",
+          "hex": "#6DA9EF",
+          "name": "亮藍",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 104.38,
+      "sourceStep": 21,
+      "wait": "淺冰青25進格後，取原2亮藍25到第五格；藍25與冰青25分色辨認。",
+      "detail": "淺冰青25進格後，取原2亮藍25到第五格；藍25與冰青25分色辨認。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 123.25,
+      "sourceStep": 22,
+      "wait": "等淡膚桃30與淺冰青25退場，亮藍25仍餘2、兩張紅牌仍可留著，取原5淡膚桃10。",
+      "detail": "等淡膚桃30與淺冰青25退場，亮藍25仍餘2、兩張紅牌仍可留著，取原5淡膚桃10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 123.38,
+      "sourceStep": 23,
+      "wait": "淡膚桃10進第一格後，取原5炭黑紫10到第四格。",
+      "detail": "淡膚桃10進第一格後，取原5炭黑紫10到第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 9
+        }
+      ],
+      "linked": false,
+      "videoTime": 125.75,
+      "sourceStep": 24,
+      "wait": "等原1深紅20離開第二格，取原5下一張淡膚桃9；9是新牌初始數字，不是前一張10的餘數。",
+      "detail": "等原1深紅20離開第二格，取原5下一張淡膚桃9；9是新牌初始數字，不是前一張10的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 127.75,
+      "sourceStep": 25,
+      "wait": "等黑10退場，原5紅10仍在第三格，取原3第一張深紅15到第四格；不要把同色紅10誤當新15。",
+      "detail": "等黑10退場，原5紅10仍在第三格，取原3第一張深紅15到第四格；不要把同色紅10誤當新15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 129.5,
+      "sourceStep": 26,
+      "wait": "等淡膚桃10離開第一格，取原3酒紅棕20；前一步紅15仍可保留。",
+      "detail": "等淡膚桃10離開第一格，取原3酒紅棕20；前一步紅15仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 132.62,
+      "sourceStep": 27,
+      "wait": "等原5淡膚桃9離開第二格，取原5炭黑紫35；同欄下一張黑30先保留。",
+      "detail": "等原5淡膚桃9離開第二格，取原5炭黑紫35；同欄下一張黑30先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#FFA9DD",
+          "name": "桃粉紅",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 137.25,
+      "sourceStep": 28,
+      "wait": "等亮藍25退場有第三格，取原1桃粉紅4；數字4雖小仍會暫留。",
+      "detail": "等亮藍25退場有第三格，取原1桃粉紅4；數字4雖小仍會暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 138.62,
+      "sourceStep": 29,
+      "wait": "桃粉紅4進格後，取原1淡膚桃20到第五格，保留酒紅棕20、黑35和紅15。",
+      "detail": "桃粉紅4進格後，取原1淡膚桃20到第五格，保留酒紅棕20、黑35和紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 143,
+      "sourceStep": 30,
+      "wait": "等酒紅棕20、粉4及淡膚桃20退場，取原3第二張深紅15；前一張15仍可能餘7在第四格，兩張各算一次。",
+      "detail": "等酒紅棕20、粉4及淡膚桃20退場，取原3第二張深紅15；前一張15仍可能餘7在第四格，兩張各算一次。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 144.88,
+      "sourceStep": 31,
+      "wait": "第二張紅15進第一格後，取原2第一張酒紅棕15到第二格。",
+      "detail": "第二張紅15進第一格後，取原2第一張酒紅棕15到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 145.75,
+      "sourceStep": 32,
+      "wait": "酒紅棕15入格後，取原1炭黑紫10到第三格；不要取後面的深紅25。",
+      "detail": "酒紅棕15入格後，取原1炭黑紫10到第三格；不要取後面的深紅25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 147,
+      "sourceStep": 33,
+      "wait": "前三張就位後，取原5炭黑紫30到第五格；原5用盡，重辨原1～4置中位置。",
+      "detail": "前三張就位後，取原5炭黑紫30到第五格；原5用盡，重辨原1～4置中位置。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 155.75,
+      "sourceStep": 34,
+      "wait": "等原5黑30、原1黑10與原2酒紅棕15退場，兩張紅15尚可保留少量，取原4第一張淡膚桃35。",
+      "detail": "等原5黑30、原1黑10與原2酒紅棕15退場，兩張紅15尚可保留少量，取原4第一張淡膚桃35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 156.5,
+      "sourceStep": 35,
+      "wait": "淡膚桃35入第二格後，取原4第一張酒紅棕20到第三格。",
+      "detail": "淡膚桃35入第二格後，取原4第一張酒紅棕20到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 157.25,
+      "sourceStep": 36,
+      "wait": "原4問號揭酒紅棕15，取到第四格；同色20與15是兩次獨立點擊。",
+      "detail": "原4問號揭酒紅棕15，取到第四格；同色20與15是兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 158,
+      "sourceStep": 37,
+      "wait": "再取原4第二張酒紅棕20到第五格；本段20、15、20三張分別點擊，沒有管線。",
+      "detail": "再取原4第二張酒紅棕20到第五格；本段20、15、20三張分別點擊，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 162.12,
+      "sourceStep": 38,
+      "wait": "等原3第二張紅15離開第一格，取原4第二張淡膚桃35；與第二格舊35是兩張不同牌。",
+      "detail": "等原3第二張紅15離開第一格，取原4第二張淡膚桃35；與第二格舊35是兩張不同牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 169,
+      "sourceStep": 39,
+      "wait": "等原4第一張淡膚桃35退場有第二格，取同欄炭黑紫10；酒紅棕20／15／20可暫留餘數。",
+      "detail": "等原4第一張淡膚桃35退場有第二格，取同欄炭黑紫10；酒紅棕20／15／20可暫留餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 172.88,
+      "sourceStep": 40,
+      "wait": "等黑10退場釋出第二格，取原2深紅10；原2後面的酒紅棕15先保留。",
+      "detail": "等黑10退場釋出第二格，取原2深紅10；原2後面的酒紅棕15先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 179.25,
+      "sourceStep": 41,
+      "wait": "等原2紅10離開第二格，取同欄第二張酒紅棕15；先前另一張酒紅棕15早已退場。",
+      "detail": "等原2紅10離開第二格，取同欄第二張酒紅棕15；先前另一張酒紅棕15早已退場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 181.38,
+      "sourceStep": 42,
+      "wait": "等舊酒紅棕20最後餘數退場，第二格空著，取原2酒紅棕20；與前一步新酒紅棕15分開點。",
+      "detail": "等舊酒紅棕20最後餘數退場，第二格空著，取原2酒紅棕20；與前一步新酒紅棕15分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 181.88,
+      "sourceStep": 43,
+      "wait": "酒紅棕20入格後，取原2炭黑紫10到第三格。",
+      "detail": "酒紅棕20入格後，取原2炭黑紫10到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C13",
+          "hex": "#EAF0F1",
+          "name": "冰白",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 182.5,
+      "sourceStep": 44,
+      "wait": "原2問號揭冰白21，黑10入格後取到第四格；冰白有數字與灰底，不是空格。",
+      "detail": "原2問號揭冰白21，黑10入格後取到第四格；冰白有數字與灰底，不是空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 184.62,
+      "sourceStep": 45,
+      "wait": "冰白21進格且第五格已空，取原3深紅21；它與原2白21分色辨認。",
+      "detail": "冰白21進格且第五格已空，取原3深紅21；它與原2白21分色辨認。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C13",
+          "hex": "#EAF0F1",
+          "name": "冰白",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 188.5,
+      "sourceStep": 46,
+      "wait": "等原2酒紅棕15離開第一格，取原2冰白20；第四格白21仍可保留。",
+      "detail": "等原2酒紅棕15離開第一格，取原2冰白20；第四格白21仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 189.12,
+      "sourceStep": 47,
+      "wait": "等第三格黑10退場，取原3下一張炭黑紫10；同色同數仍為另一張、不同原欄。",
+      "detail": "等第三格黑10退場，取原3下一張炭黑紫10；同色同數仍為另一張、不同原欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#FFF3A3",
+          "name": "淡奶黃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 190.25,
+      "sourceStep": 48,
+      "wait": "等冰白21退場有第四格，取原2淡奶黃10；冰白20、酒紅棕20、黑10及紅21可留著。",
+      "detail": "等冰白21退場有第四格，取原2淡奶黃10；冰白20、酒紅棕20、黑10及紅21可留著。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 195.62,
+      "sourceStep": 49,
+      "wait": "等原2酒紅棕20及奶黃10退場，取原2酒紅棕10到第二格；原2用盡，原1、3、4重新置中。",
+      "detail": "等原2酒紅棕20及奶黃10退場，取原2酒紅棕10到第二格；原2用盡，原1、3、4重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 201.25,
+      "sourceStep": 50,
+      "wait": "等酒紅棕10及黑10退場有第二格，取原4炭黑紫25；保留冰白20餘7及紅21餘2。",
+      "detail": "等酒紅棕10及黑10退場有第二格，取原4炭黑紫25；保留冰白20餘7及紅21餘2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C14",
+          "hex": "#569262",
+          "name": "深綠",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 201.5,
+      "sourceStep": 51,
+      "wait": "黑25入格後，取原4深綠30到第三格。",
+      "detail": "黑25入格後，取原4深綠30到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 202.5,
+      "sourceStep": 52,
+      "wait": "深綠30進格後，取原4炭黑紫20到第四格；與第二格黑25分開。",
+      "detail": "深綠30進格後，取原4炭黑紫20到第四格；與第二格黑25分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 202.75,
+      "sourceStep": 53,
+      "wait": "再取原4酒紅棕10到第五格；五格滿後等待，不先取原3黑25。",
+      "detail": "再取原4酒紅棕10到第五格；五格滿後等待，不先取原3黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C14",
+          "hex": "#569262",
+          "name": "深綠",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 210.62,
+      "sourceStep": 54,
+      "wait": "等原4黑25、黑20及酒紅棕10都退場，取原4深綠25到第二格；原4用盡，原1、3重新置中。",
+      "detail": "等原4黑25、黑20及酒紅棕10都退場，取原4深綠25到第二格；原4用盡，原1、3重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#55495B",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 211.12,
+      "sourceStep": 55,
+      "wait": "深綠25進格後，取原3炭黑紫25到第三格；與前面已退場的原4黑25不同。",
+      "detail": "深綠25進格後，取原3炭黑紫25到第三格；與前面已退場的原4黑25不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 211.38,
+      "sourceStep": 56,
+      "wait": "黑25進格後，取原3第一張深紅20到第四格。",
+      "detail": "黑25進格後，取原3第一張深紅20到第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 57,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#FFF3A3",
+          "name": "淡奶黃",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 212.38,
+      "sourceStep": 57,
+      "wait": "紅20進格後，取原3淡奶黃35到第五格；原1深紅25仍先留在前排。",
+      "detail": "紅20進格後，取原3淡奶黃35到第五格；原1深紅25仍先留在前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 58,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 218.88,
+      "sourceStep": 58,
+      "wait": "等原3第一張紅20退場有第四格，取原1深紅25；冰白20餘1、深綠25餘1與黑25都可保留。",
+      "detail": "等原3第一張紅20退場有第四格，取原1深紅25；冰白20餘1、深綠25餘1與黑25都可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 59,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 222.88,
+      "sourceStep": 59,
+      "wait": "等深綠25離開第二格，取原1最後淡膚桃30；原1用盡，剩原3重新置中。",
+      "detail": "等深綠25離開第二格，取原1最後淡膚桃30；原1用盡，剩原3重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 60,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#C26A6D",
+          "name": "酒紅棕",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 223.75,
+      "sourceStep": 60,
+      "wait": "等冰白20離開第一格，取原3酒紅棕30到第二格；淡膚桃30會整理到第一格，不是新牌。",
+      "detail": "等冰白20離開第一格，取原3酒紅棕30到第二格；淡膚桃30會整理到第一格，不是新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 61,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#EC3F60",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 226.5,
+      "sourceStep": 61,
+      "wait": "等奶黃35退場釋出第五格，取原3最後深紅20；它與第四格紅25、已退場紅20分開計。全牌出完後等淡膚桃30、酒紅棕30、黑25與兩張紅牌全部清完，不主動切2x。",
+      "detail": "等奶黃35退場釋出第五格，取原3最後深紅20；它與第四格紅25、已退場紅20分開計。全牌出完後等淡膚桃30、酒紅棕30、黑25與兩張紅牌全部清完，不主動切2x。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1163,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          255,
+          254,
+          254
+        ],
+        "hex": "#FFFEFE",
+        "lab": [
+          99.7314453125,
+          0.328125,
+          0.125
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C2",
+        "name_zh": "深紅",
+        "rgb": [
+          236,
+          63,
+          96
+        ],
+        "hex": "#EC3F60",
+        "lab": [
+          54.1748046875,
+          66.90625,
+          21.921875
+        ],
+        "calibration": {
+          "video_time_s": 75,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "酒紅棕",
+        "rgb": [
+          194,
+          106,
+          109
+        ],
+        "hex": "#C26A6D",
+        "lab": [
+          54.833984375,
+          35.28125,
+          14.09375
+        ],
+        "calibration": {
+          "video_time_s": 5,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "炭黑紫",
+        "rgb": [
+          85,
+          73,
+          91
+        ],
+        "hex": "#55495B",
+        "lab": [
+          32.70263671875,
+          8.875,
+          -8.6875
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "淡膚桃",
+        "rgb": [
+          255,
+          221,
+          191
+        ],
+        "hex": "#FFDDBF",
+        "lab": [
+          90.106201171875,
+          7.5,
+          19.078125
+        ],
+        "calibration": {
+          "video_time_s": 105,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "桃粉紅",
+        "rgb": [
+          255,
+          169,
+          221
+        ],
+        "hex": "#FFA9DD",
+        "lab": [
+          78.91845703125,
+          38.953125,
+          -13.0625
+        ],
+        "calibration": {
+          "video_time_s": 138,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "淡奶黃",
+        "rgb": [
+          255,
+          243,
+          163
+        ],
+        "hex": "#FFF3A3",
+        "lab": [
+          95.050048828125,
+          -7.046875,
+          39.96875
+        ],
+        "calibration": {
+          "video_time_s": 84,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "亮藍",
+        "rgb": [
+          109,
+          169,
+          239
+        ],
+        "hex": "#6DA9EF",
+        "lab": [
+          67.83447265625,
+          0.171875,
+          -40.828125
+        ],
+        "calibration": {
+          "video_time_s": 110,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "淺冰青",
+        "rgb": [
+          196,
+          238,
+          249
+        ],
+        "hex": "#C4EEF9",
+        "lab": [
+          91.424560546875,
+          -11.09375,
+          -9.75
+        ],
+        "calibration": {
+          "video_time_s": 23,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C13",
+        "name_zh": "冰白",
+        "rgb": [
+          234,
+          240,
+          241
+        ],
+        "hex": "#EAF0F1",
+        "lab": [
+          94.232177734375,
+          -1.796875,
+          -1.171875
+        ],
+        "calibration": {
+          "video_time_s": 184,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C14",
+        "name_zh": "深綠",
+        "rgb": [
+          86,
+          146,
+          98
+        ],
+        "hex": "#569262",
+        "lab": [
+          55.45654296875,
+          -30.375,
+          19.640625
+        ],
+        "calibration": {
+          "video_time_s": 204,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 3.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局五格空，先取原5酒紅棕20；其他前排先留著。",
+        "simple_wait": "開局五格空，先取原5酒紅棕20；其他前排先留著。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 7.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "酒紅棕20入第一格後，原5問號揭黑10，取這張炭黑紫10到第二格。",
+        "simple_wait": "酒紅棕20入第一格後，原5問號揭黑10，取這張炭黑紫10到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 7.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 8.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "取原5下一張炭黑紫10；與上一張同色同數，仍需再點一次，沒有管線。",
+        "simple_wait": "取原5下一張炭黑紫10；與上一張同色同數，仍需再點一次，沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 8.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 8.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "兩張黑10已起飛，取原3炭黑紫20到第四格；原3黑20與原5黑10分開追蹤。",
+        "simple_wait": "兩張黑10已起飛，取原3炭黑紫20到第四格；原3黑20與原5黑10分開追蹤。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 8.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 21.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C12",
+            "initial_count": 32,
+            "palette_hex": "#C4EEF9",
+            "hex": "#C4EEF9",
+            "color_name_zh": "淺冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "等三張黑牌全退場、酒紅棕20仍餘約15時，取原3淺冰青32到第二格。",
+        "simple_wait": "等三張黑牌全退場、酒紅棕20仍餘約15時，取原3淺冰青32到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 44.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "等酒紅棕20及淺冰青32都退場，才取原1深紅10；後面將長留。",
+        "simple_wait": "等酒紅棕20及淺冰青32都退場，才取原1深紅10；後面將長留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 45.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "原1問號揭深紅20，取到第二格；與首張紅10是兩張獨立牌。",
+        "simple_wait": "原1問號揭深紅20，取到第二格；與首張紅10是兩張獨立牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 45.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 45.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "深紅20進格後，取原1炭黑紫10到第三格。",
+        "simple_wait": "深紅20進格後，取原1炭黑紫10到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 46.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 47.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "黑10入格後，取原1炭黑紫20到第四格，不把兩張黑牌合成管線。",
+        "simple_wait": "黑10入格後，取原1炭黑紫20到第四格，不把兩張黑牌合成管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 47.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 48.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 20,
+            "palette_hex": "#FFF3A3",
+            "hex": "#FFF3A3",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "原1下一張揭成淡奶黃20，取到第五格；兩張紅牌與黑牌仍可保留，五格滿後等。",
+        "simple_wait": "原1下一張揭成淡奶黃20，取到第五格；兩張紅牌與黑牌仍可保留，五格滿後等。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 54.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "等兩張黑牌退場，保留紅10、紅20、奶黃20，再取原1下一張炭黑紫10。",
+        "simple_wait": "等兩張黑牌退場，保留紅10、紅20、奶黃20，再取原1下一張炭黑紫10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 54.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 55,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "新黑10進格後，取原1酒紅棕25到第四格；紅10餘5與紅20餘20仍可暫留。",
+        "simple_wait": "新黑10進格後，取原1酒紅棕25到第四格；紅10餘5與紅20餘20仍可暫留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 55.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 72.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "等酒紅棕25、黑10與奶黃20全部退場，保留兩張紅牌，取原5深紅10；它是第三張獨立紅牌。",
+        "simple_wait": "等酒紅棕25、黑10與奶黃20全部退場，保留兩張紅牌，取原5深紅10；它是第三張獨立紅牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 72.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 27
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 72.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 27,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "原5紅10進格後，取同欄酒紅棕27到第四格；27不能讀成25。",
+        "simple_wait": "原5紅10進格後，取同欄酒紅棕27到第四格；27不能讀成25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 72.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 26
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 72.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "酒紅棕27入格後，取原5炭黑紫20到第五格；三次快速點擊分開執行。",
+        "simple_wait": "酒紅棕27入格後，取原5炭黑紫20到第五格；三次快速點擊分開執行。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 72.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 26
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 82,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 11,
+            "palette_hex": "#FFF3A3",
+            "hex": "#FFF3A3",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "等原5黑20退場有第五格，取原3淡奶黃11；奶黃11與早先原1奶黃20不同。",
+        "simple_wait": "等原5黑20退場有第五格，取原3淡奶黃11；奶黃11與早先原1奶黃20不同。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 82.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 90.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 10,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "等原1首張紅10與酒紅棕27、奶黃11退場，仍留原1紅20及原5紅10；取原2淡膚桃10到第一格。",
+        "simple_wait": "等原1首張紅10與酒紅棕27、奶黃11退場，仍留原1紅20及原5紅10；取原2淡膚桃10到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 90.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 90.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 21,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "淡膚桃10已進格，取原2炭黑紫21；21不是20，沒有與淡膚桃連動。",
+        "simple_wait": "淡膚桃10已進格，取原2炭黑紫21；21不是20，沒有與淡膚桃連動。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 90.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 102.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "等淡膚桃10及黑21退場，保留兩張長留紅牌，取原1第一張淡膚桃30。",
+        "simple_wait": "等淡膚桃10及黑21退場，保留兩張長留紅牌，取原1第一張淡膚桃30。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 102.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 102.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C12",
+            "initial_count": 25,
+            "palette_hex": "#C4EEF9",
+            "hex": "#C4EEF9",
+            "color_name_zh": "淺冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "原1問號揭成淺冰青25，緊接取到第四格；與淡膚桃30分開點擊。",
+        "simple_wait": "原1問號揭成淺冰青25，緊接取到第四格；與淡膚桃30分開點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 102.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 104.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C11",
+            "initial_count": 25,
+            "palette_hex": "#6DA9EF",
+            "hex": "#6DA9EF",
+            "color_name_zh": "亮藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "淺冰青25進格後，取原2亮藍25到第五格；藍25與冰青25分色辨認。",
+        "simple_wait": "淺冰青25進格後，取原2亮藍25到第五格；藍25與冰青25分色辨認。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 104.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 123.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 10,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "等淡膚桃30與淺冰青25退場，亮藍25仍餘2、兩張紅牌仍可留著，取原5淡膚桃10。",
+        "simple_wait": "等淡膚桃30與淺冰青25退場，亮藍25仍餘2、兩張紅牌仍可留著，取原5淡膚桃10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 123.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 123.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "淡膚桃10進第一格後，取原5炭黑紫10到第四格。",
+        "simple_wait": "淡膚桃10進第一格後，取原5炭黑紫10到第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 123.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 125.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 9,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "等原1深紅20離開第二格，取原5下一張淡膚桃9；9是新牌初始數字，不是前一張10的餘數。",
+        "simple_wait": "等原1深紅20離開第二格，取原5下一張淡膚桃9；9是新牌初始數字，不是前一張10的餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 125.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 3
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        },
+        "five_slots_checkpoint": {
+          "t": 125.9,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C6",
+              "count": 3,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C6",
+              "count": 9,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C2",
+              "count": 3,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C4",
+              "count": 2,
+              "occupied": true
+            },
+            {
+              "slot": 5,
+              "color_id": "C11",
+              "count": 1,
+              "occupied": true
+            }
+          ]
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 127.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "等黑10退場，原5紅10仍在第三格，取原3第一張深紅15到第四格；不要把同色紅10誤當新15。",
+        "simple_wait": "等黑10退場，原5紅10仍在第三格，取原3第一張深紅15到第四格；不要把同色紅10誤當新15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 127.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 129.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "等淡膚桃10離開第一格，取原3酒紅棕20；前一步紅15仍可保留。",
+        "simple_wait": "等淡膚桃10離開第一格，取原3酒紅棕20；前一步紅15仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 129.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 132.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "等原5淡膚桃9離開第二格，取原5炭黑紫35；同欄下一張黑30先保留。",
+        "simple_wait": "等原5淡膚桃9離開第二格，取原5炭黑紫35；同欄下一張黑30先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 114
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 137.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 4,
+            "palette_hex": "#FFA9DD",
+            "hex": "#FFA9DD",
+            "color_name_zh": "桃粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "等亮藍25退場有第三格，取原1桃粉紅4；數字4雖小仍會暫留。",
+        "simple_wait": "等亮藍25退場有第三格，取原1桃粉紅4；數字4雖小仍會暫留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.0,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 138.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 20,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "桃粉紅4進格後，取原1淡膚桃20到第五格，保留酒紅棕20、黑35和紅15。",
+        "simple_wait": "桃粉紅4進格後，取原1淡膚桃20到第五格，保留酒紅棕20、黑35和紅15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 138.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 9
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 143,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "等酒紅棕20、粉4及淡膚桃20退場，取原3第二張深紅15；前一張15仍可能餘7在第四格，兩張各算一次。",
+        "simple_wait": "等酒紅棕20、粉4及淡膚桃20退場，取原3第二張深紅15；前一張15仍可能餘7在第四格，兩張各算一次。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 143.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 144.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "第二張紅15進第一格後，取原2第一張酒紅棕15到第二格。",
+        "simple_wait": "第二張紅15進第一格後，取原2第一張酒紅棕15到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 145.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 145.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "酒紅棕15入格後，取原1炭黑紫10到第三格；不要取後面的深紅25。",
+        "simple_wait": "酒紅棕15入格後，取原1炭黑紫10到第三格；不要取後面的深紅25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 145.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 147,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "前三張就位後，取原5炭黑紫30到第五格；原5用盡，重辨原1～4置中位置。",
+        "simple_wait": "前三張就位後，取原5炭黑紫30到第五格；原5用盡，重辨原1～4置中位置。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 147.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 6
+            },
+            {
+              "slot": 4,
+              "n": 3
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 155.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 35,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "等原5黑30、原1黑10與原2酒紅棕15退場，兩張紅15尚可保留少量，取原4第一張淡膚桃35。",
+        "simple_wait": "等原5黑30、原1黑10與原2酒紅棕15退場，兩張紅15尚可保留少量，取原4第一張淡膚桃35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 155.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 156.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "淡膚桃35入第二格後，取原4第一張酒紅棕20到第三格。",
+        "simple_wait": "淡膚桃35入第二格後，取原4第一張酒紅棕20到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 156.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 157.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "原4問號揭酒紅棕15，取到第四格；同色20與15是兩次獨立點擊。",
+        "simple_wait": "原4問號揭酒紅棕15，取到第四格；同色20與15是兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 157.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 158,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "再取原4第二張酒紅棕20到第五格；本段20、15、20三張分別點擊，沒有管線。",
+        "simple_wait": "再取原4第二張酒紅棕20到第五格；本段20、15、20三張分別點擊，沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 158.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 162.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 35,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "等原3第二張紅15離開第一格，取原4第二張淡膚桃35；與第二格舊35是兩張不同牌。",
+        "simple_wait": "等原3第二張紅15離開第一格，取原4第二張淡膚桃35；與第二格舊35是兩張不同牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 162.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 169,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "等原4第一張淡膚桃35退場有第二格，取同欄炭黑紫10；酒紅棕20／15／20可暫留餘數。",
+        "simple_wait": "等原4第一張淡膚桃35退場有第二格，取同欄炭黑紫10；酒紅棕20／15／20可暫留餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 169.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 172.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "等黑10退場釋出第二格，取原2深紅10；原2後面的酒紅棕15先保留。",
+        "simple_wait": "等黑10退場釋出第二格，取原2深紅10；原2後面的酒紅棕15先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 173.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 179.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "等原2紅10離開第二格，取同欄第二張酒紅棕15；先前另一張酒紅棕15早已退場。",
+        "simple_wait": "等原2紅10離開第二格，取同欄第二張酒紅棕15；先前另一張酒紅棕15早已退場。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 179.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 181.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "等舊酒紅棕20最後餘數退場，第二格空著，取原2酒紅棕20；與前一步新酒紅棕15分開點。",
+        "simple_wait": "等舊酒紅棕20最後餘數退場，第二格空著，取原2酒紅棕20；與前一步新酒紅棕15分開點。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 181.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 8
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 181.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "酒紅棕20入格後，取原2炭黑紫10到第三格。",
+        "simple_wait": "酒紅棕20入格後，取原2炭黑紫10到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 182.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 182.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C13",
+            "initial_count": 21,
+            "palette_hex": "#EAF0F1",
+            "hex": "#EAF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "原2問號揭冰白21，黑10入格後取到第四格；冰白有數字與灰底，不是空格。",
+        "simple_wait": "原2問號揭冰白21，黑10入格後取到第四格；冰白有數字與灰底，不是空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 182.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 184.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 21,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "冰白21進格且第五格已空，取原3深紅21；它與原2白21分色辨認。",
+        "simple_wait": "冰白21進格且第五格已空，取原3深紅21；它與原2白21分色辨認。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 184.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 188.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C13",
+            "initial_count": 20,
+            "palette_hex": "#EAF0F1",
+            "hex": "#EAF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "等原2酒紅棕15離開第一格，取原2冰白20；第四格白21仍可保留。",
+        "simple_wait": "等原2酒紅棕15離開第一格，取原2冰白20；第四格白21仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 188.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 189.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "等第三格黑10退場，取原3下一張炭黑紫10；同色同數仍為另一張、不同原欄。",
+        "simple_wait": "等第三格黑10退場，取原3下一張炭黑紫10；同色同數仍為另一張、不同原欄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 189.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 190.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#FFF3A3",
+            "hex": "#FFF3A3",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "等冰白21退場有第四格，取原2淡奶黃10；冰白20、酒紅棕20、黑10及紅21可留著。",
+        "simple_wait": "等冰白21退場有第四格，取原2淡奶黃10；冰白20、酒紅棕20、黑10及紅21可留著。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 190.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 195.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "等原2酒紅棕20及奶黃10退場，取原2酒紅棕10到第二格；原2用盡，原1、3、4重新置中。",
+        "simple_wait": "等原2酒紅棕20及奶黃10退場，取原2酒紅棕10到第二格；原2用盡，原1、3、4重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 195.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 201.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "等酒紅棕10及黑10退場有第二格，取原4炭黑紫25；保留冰白20餘7及紅21餘2。",
+        "simple_wait": "等酒紅棕10及黑10退場有第二格，取原4炭黑紫25；保留冰白20餘7及紅21餘2。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 201.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 201.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C14",
+            "initial_count": 30,
+            "palette_hex": "#569262",
+            "hex": "#569262",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "黑25入格後，取原4深綠30到第三格。",
+        "simple_wait": "黑25入格後，取原4深綠30到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 201.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 202.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "深綠30進格後，取原4炭黑紫20到第四格；與第二格黑25分開。",
+        "simple_wait": "深綠30進格後，取原4炭黑紫20到第四格；與第二格黑25分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 202.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 26
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 202.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "再取原4酒紅棕10到第五格；五格滿後等待，不先取原3黑25。",
+        "simple_wait": "再取原4酒紅棕10到第五格；五格滿後等待，不先取原3黑25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 202.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 26
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 210.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C14",
+            "initial_count": 25,
+            "palette_hex": "#569262",
+            "hex": "#569262",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "等原4黑25、黑20及酒紅棕10都退場，取原4深綠25到第二格；原4用盡，原1、3重新置中。",
+        "simple_wait": "等原4黑25、黑20及酒紅棕10都退場，取原4深綠25到第二格；原4用盡，原1、3重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 210.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 55,
+        "video_time_s": 211.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#55495B",
+            "hex": "#55495B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "深綠25進格後，取原3炭黑紫25到第三格；與前面已退場的原4黑25不同。",
+        "simple_wait": "深綠25進格後，取原3炭黑紫25到第三格；與前面已退場的原4黑25不同。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 211.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 56,
+        "video_time_s": 211.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "黑25進格後，取原3第一張深紅20到第四格。",
+        "simple_wait": "黑25進格後，取原3第一張深紅20到第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 211.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 57,
+        "video_time_s": 212.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 35,
+            "palette_hex": "#FFF3A3",
+            "hex": "#FFF3A3",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-57.jpg",
+        "wait_condition": "紅20進格後，取原3淡奶黃35到第五格；原1深紅25仍先留在前排。",
+        "simple_wait": "紅20進格後，取原3淡奶黃35到第五格；原1深紅25仍先留在前排。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 212.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 58,
+        "video_time_s": 218.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-58.jpg",
+        "wait_condition": "等原3第一張紅20退場有第四格，取原1深紅25；冰白20餘1、深綠25餘1與黑25都可保留。",
+        "simple_wait": "等原3第一張紅20退場有第四格，取原1深紅25；冰白20餘1、深綠25餘1與黑25都可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 219.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 59,
+        "video_time_s": 222.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-59.jpg",
+        "wait_condition": "等深綠25離開第二格，取原1最後淡膚桃30；原1用盡，剩原3重新置中。",
+        "simple_wait": "等深綠25離開第二格，取原1最後淡膚桃30；原1用盡，剩原3重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 223.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 60,
+        "video_time_s": 223.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#C26A6D",
+            "hex": "#C26A6D",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-60.jpg",
+        "wait_condition": "等冰白20離開第一格，取原3酒紅棕30到第二格；淡膚桃30會整理到第一格，不是新牌。",
+        "simple_wait": "等冰白20離開第一格，取原3酒紅棕30到第二格；淡膚桃30會整理到第一格，不是新牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 223.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 13
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 61,
+        "video_time_s": 226.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#EC3F60",
+            "hex": "#EC3F60",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-61.jpg",
+        "wait_condition": "等奶黃35退場釋出第五格，取原3最後深紅20；它與第四格紅25、已退場紅20分開計。全牌出完後等淡膚桃30、酒紅棕30、黑25與兩張紅牌全部清完，不主動切2x。",
+        "simple_wait": "等奶黃35退場釋出第五格，取原3最後深紅20；它與第四格紅25、已退場紅20分開計。全牌出完後等淡膚桃30、酒紅棕30、黑25與兩張紅牌全部清完，不主動切2x。",
+        "source_speed": 1,
+        "verification": "Manually reviewed14 event sheets, focused early repeated black10, C5peach9, C4wine20/15/20 singles and question reveals, palette and full ending.61 independent clicks/cards, no pipes. Same-color replacements and original-column recentering distinguished. Gray2x0–225, button absent227 after all cards; full clear/logo238, residual board pixels234. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 226.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 8
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      }
+    ],
+    "click_count": 61,
+    "card_count": 61,
+    "linked_clicks": 0,
+    "initial_count_sum": 1156,
+    "source_url": "https://www.youtube.com/watch?v=2zaz30-FEMI",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-29T03:21:59+08:00",
+    "verified_candidates": 11,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 5,
+    "board_description": "棕色底、紅髮女孩，淡藍衣袖和手、右下綠色區；初始原1深紅10、原2淡膚桃10、原3炭黑紫20、原4淡膚桃35、原5酒紅棕20，多張問號牌。",
+    "source_ending": "234秒五格全空但方格仍有紅色餘塊及螞蟻；238秒完整方格清空，出現Colony Flow結尾標誌，未見勝利對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對11支精確關卡候選發布日期，選核對範圍內最新完整影片。",
+      "61次獨立點擊、61張牌，未見管線；原1～5欄14、12、13、11、11張，初始數字總和1156。",
+      "原5開局連續兩張黑10，原3兩張紅15，原4酒紅棕20／15／20及兩張淡膚桃35，原2兩張酒紅棕15，各自保留新點擊，不把同色接替當餘數或移位。",
+      "原5淡膚桃10後有獨立淡膚桃9，不能把9當前張10消耗後餘數；原2黑21、原3紅21、原2冰白21與白20保留原始數字。",
+      "原1紅10長留5、紅20長留20，後續原5紅10、原3紅15等同色牌須依原欄和進格跳數區分。",
+      "亮藍25與淺冰青25分開取色；冰白20長留1不是空格。問號按露出的實際色族及數字操作。",
+      "原5先用盡，再原2、原4、原1，最後原3。重新置中後依原欄身分追蹤，不沿用舊座標。",
+      "原片576×1280正規化884×1964；來源時間為進格附近或檢查點，不是固定觸控延遲。",
+      "2x按鈕核對至選牌末段保持灰色；227秒牌出完後按鈕已退場，不把按鈕缺席認成灰色或主動加速。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 6,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 10
+        },
+        {
+          "step": 7,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 20
+        },
+        {
+          "step": 8,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 9,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 20
+        },
+        {
+          "step": 10,
+          "color_id": "C9",
+          "hex": "#FFF3A3",
+          "initial_count": 20
+        },
+        {
+          "step": 11,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 12,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 25
+        },
+        {
+          "step": 19,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 30
+        },
+        {
+          "step": 20,
+          "color_id": "C12",
+          "hex": "#C4EEF9",
+          "initial_count": 25
+        },
+        {
+          "step": 28,
+          "color_id": "C8",
+          "hex": "#FFA9DD",
+          "initial_count": 4
+        },
+        {
+          "step": 29,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 20
+        },
+        {
+          "step": 32,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 58,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 25
+        },
+        {
+          "step": 59,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 30
+        }
+      ],
+      "C2": [
+        {
+          "step": 17,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 10
+        },
+        {
+          "step": 18,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 21
+        },
+        {
+          "step": 21,
+          "color_id": "C11",
+          "hex": "#6DA9EF",
+          "initial_count": 25
+        },
+        {
+          "step": 31,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 15
+        },
+        {
+          "step": 40,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 10
+        },
+        {
+          "step": 41,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 15
+        },
+        {
+          "step": 42,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 20
+        },
+        {
+          "step": 43,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 44,
+          "color_id": "C13",
+          "hex": "#EAF0F1",
+          "initial_count": 21
+        },
+        {
+          "step": 46,
+          "color_id": "C13",
+          "hex": "#EAF0F1",
+          "initial_count": 20
+        },
+        {
+          "step": 48,
+          "color_id": "C9",
+          "hex": "#FFF3A3",
+          "initial_count": 10
+        },
+        {
+          "step": 49,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 10
+        }
+      ],
+      "C3": [
+        {
+          "step": 4,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 20
+        },
+        {
+          "step": 5,
+          "color_id": "C12",
+          "hex": "#C4EEF9",
+          "initial_count": 32
+        },
+        {
+          "step": 16,
+          "color_id": "C9",
+          "hex": "#FFF3A3",
+          "initial_count": 11
+        },
+        {
+          "step": 25,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 15
+        },
+        {
+          "step": 26,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 20
+        },
+        {
+          "step": 30,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 15
+        },
+        {
+          "step": 45,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 21
+        },
+        {
+          "step": 47,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 55,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 25
+        },
+        {
+          "step": 56,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 20
+        },
+        {
+          "step": 57,
+          "color_id": "C9",
+          "hex": "#FFF3A3",
+          "initial_count": 35
+        },
+        {
+          "step": 60,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 30
+        },
+        {
+          "step": 61,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 20
+        }
+      ],
+      "C4": [
+        {
+          "step": 34,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 35
+        },
+        {
+          "step": 35,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 20
+        },
+        {
+          "step": 36,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 15
+        },
+        {
+          "step": 37,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 20
+        },
+        {
+          "step": 38,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 35
+        },
+        {
+          "step": 39,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 50,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 25
+        },
+        {
+          "step": 51,
+          "color_id": "C14",
+          "hex": "#569262",
+          "initial_count": 30
+        },
+        {
+          "step": 52,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 20
+        },
+        {
+          "step": 53,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 10
+        },
+        {
+          "step": 54,
+          "color_id": "C14",
+          "hex": "#569262",
+          "initial_count": 25
+        }
+      ],
+      "C5": [
+        {
+          "step": 1,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 20
+        },
+        {
+          "step": 2,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 3,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 13,
+          "color_id": "C2",
+          "hex": "#EC3F60",
+          "initial_count": 10
+        },
+        {
+          "step": 14,
+          "color_id": "C3",
+          "hex": "#C26A6D",
+          "initial_count": 27
+        },
+        {
+          "step": 15,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 20
+        },
+        {
+          "step": 22,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 10
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 10
+        },
+        {
+          "step": 24,
+          "color_id": "C6",
+          "hex": "#FFDDBF",
+          "initial_count": 9
+        },
+        {
+          "step": 27,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 35
+        },
+        {
+          "step": 33,
+          "color_id": "C4",
+          "hex": "#55495B",
+          "initial_count": 30
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        225
+      ],
+      "button_absent_checkpoint_s": 227,
+      "instructions": "保持原速；來源時間只是進格附近或檢查點，不可依固定秒差盲點。225秒仍見灰按鈕，227秒已退場，缺席不能當成灰色或主動加速。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "front_face_roi_y": 1400,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C2",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C6",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C4",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C6",
+        "initial_count": 35
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C3",
+        "initial_count": 20
+      }
+    ],
+    "same_color_replacement_audit": [
+      {
+        "column": "C5",
+        "color_id": "C4",
+        "successive_single_counts": [
+          10,
+          10
+        ],
+        "arrival_checkpoints_s": [
+          7.12,
+          8.12
+        ],
+        "note": "Two initial black10 cards are separate clicks."
+      },
+      {
+        "column": "C4",
+        "color_id": "C3",
+        "successive_single_counts": [
+          20,
+          15,
+          20
+        ],
+        "arrival_checkpoints_s": [
+          156.5,
+          157.25,
+          158
+        ],
+        "note": "Three independent same-color singles simultaneously occupy middle slots3/4/5."
+      },
+      {
+        "column": "C5",
+        "color_id": "C6",
+        "successive_single_counts": [
+          10,
+          9
+        ],
+        "arrival_checkpoints_s": [
+          123.25,
+          125.75
+        ],
+        "note": "9 is a new peach card, not remainder of10."
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_present": true,
+      "linked_cards_observed": false,
+      "instructions": "問號以揭示的色號和數字逐一選牌。全程61張獨立卡，不把快速連點合併。原5、2、4、1依序用盡，最後原3。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/speed-225.jpg",
+      "frames/audit-early-same-color.jpg",
+      "frames/audit-questions-and-wine-singles.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/events-12.jpg",
+      "frames/events-13.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg",
+      "frames/critical-05.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1163.jpg"
+}

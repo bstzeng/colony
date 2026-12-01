@@ -1,0 +1,3150 @@
+{
+  "level": 1164,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=vvg2SiIZmsw",
+  "channel": "ZBB gamers",
+  "published": "2026-11-29T03:52:52+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "紫色星空、左上月牙，淺藍貓頭鷹坐棕色樹枝；初始原1靛藍28、原2炭黑紫25、原3炭黑紫28、原4炭黑紫25、原5靛藍30。",
+  "initialColumns": 5,
+  "clicks": 32,
+  "cards": 43,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對17支精確關卡候選發布日期，選核對範圍內最新完整影片。",
+    "32次點擊、43張牌、11組雙牌管線；原1～5欄8、9、9、9、8張，初始數字總和1024。",
+    "十一組：原1黑30／深紫25、深紫25／橘8；原3黑30／白30；原5紅棕27／靛藍30；原2黑20／白30、黑25／亮紫7；原2深紫25／原3深紫26；原4冰青33／深紫30、冰青34／深紫25；原5亮藍23／檸檬黃2、檸檬黃4／深紫26。",
+    "只有一組跨欄，即原2深紫25／原3深紫26；其他十組同欄。沒有管線的黑28接黑35、原4白20後接冰青34管線、末段深紫35接亮青6，各自點擊。",
+    "金黃4從約166秒長留2再1直到269秒附近，原3黑25長留3再1；原5紅棕／靛藍管線半邊零也長留，不能把這些佔位誤算空格。",
+    "靛藍28與30、黑28與35、白29與30、冰青33與34、亮紫10與7均依初始數字保留；不是將餘數當新牌。",
+    "金黃4、檸檬黃2／4與鮮橘8分開取色；末張亮青6和淺冰青33／34分開；深紫、亮紫、靛藍也分色。",
+    "原2先用盡，再原1、原3、原5，最後原4；重新置中時保留原欄身分。",
+    "原片576×1280正規化884×1964；來源時間為進格附近或檢查點，不可當固定延遲。本關未見問號牌。",
+    "灰2x逐整秒核對0～323；末張亮青6以324.6秒進格後穩定卡面校準，不能在324秒卡片尚飛行時取到空格色。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        255,
+        253,
+        255
+      ],
+      "hex": "#FFFDFF",
+      "lab": [
+        99.3896484375,
+        1.265625,
+        -0.890625
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C2",
+      "name_zh": "炭黑紫",
+      "rgb": [
+        83,
+        73,
+        90
+      ],
+      "hex": "#53495A",
+      "lab": [
+        32.45849609375,
+        7.859375,
+        -8.421875
+      ],
+      "calibration": {
+        "video_time_s": 6,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "金黃",
+      "rgb": [
+        255,
+        204,
+        69
+      ],
+      "hex": "#FFCC45",
+      "lab": [
+        84.3505859375,
+        5.34375,
+        70.34375
+      ],
+      "calibration": {
+        "video_time_s": 167,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "靛藍",
+      "rgb": [
+        103,
+        102,
+        204
+      ],
+      "hex": "#6766CC",
+      "lab": [
+        47.796630859375,
+        27.90625,
+        -53.078125
+      ],
+      "calibration": {
+        "video_time_s": 13,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "淡膚桃",
+      "rgb": [
+        255,
+        221,
+        191
+      ],
+      "hex": "#FFDDBF",
+      "lab": [
+        90.106201171875,
+        7.5,
+        19.078125
+      ],
+      "calibration": {
+        "video_time_s": 190,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "深紫",
+      "rgb": [
+        118,
+        65,
+        152
+      ],
+      "hex": "#764198",
+      "lab": [
+        37.56103515625,
+        39.0625,
+        -38.90625
+      ],
+      "calibration": {
+        "video_time_s": 125,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "冰白",
+      "rgb": [
+        238,
+        240,
+        242
+      ],
+      "hex": "#EEF0F2",
+      "lab": [
+        94.549560546875,
+        -0.296875,
+        -1.1875
+      ],
+      "calibration": {
+        "video_time_s": 76,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "紅棕",
+      "rgb": [
+        193,
+        100,
+        79
+      ],
+      "hex": "#C1644F",
+      "lab": [
+        52.862548828125,
+        35.328125,
+        28.765625
+      ],
+      "calibration": {
+        "video_time_s": 100,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "name_zh": "亮紫",
+      "rgb": [
+        221,
+        141,
+        255
+      ],
+      "hex": "#DD8DFF",
+      "lab": [
+        70.5810546875,
+        49.140625,
+        -44.875
+      ],
+      "calibration": {
+        "video_time_s": 39,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C16",
+      "name_zh": "淺冰青",
+      "rgb": [
+        197,
+        237,
+        251
+      ],
+      "hex": "#C5EDFB",
+      "lab": [
+        91.278076171875,
+        -9.875,
+        -10.984375
+      ],
+      "calibration": {
+        "video_time_s": 289,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C18",
+      "name_zh": "亮藍",
+      "rgb": [
+        115,
+        168,
+        242
+      ],
+      "hex": "#73A8F2",
+      "lab": [
+        67.98095703125,
+        2.921875,
+        -42.203125
+      ],
+      "calibration": {
+        "video_time_s": 92,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C19",
+      "name_zh": "檸檬黃",
+      "rgb": [
+        255,
+        237,
+        100
+      ],
+      "hex": "#FFED64",
+      "lab": [
+        92.7978515625,
+        -9.609375,
+        66.75
+      ],
+      "calibration": {
+        "video_time_s": 315.3,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C20",
+      "name_zh": "鮮橘",
+      "rgb": [
+        255,
+        169,
+        75
+      ],
+      "hex": "#FFA94B",
+      "lab": [
+        76.123046875,
+        23.75,
+        59.609375
+      ],
+      "calibration": {
+        "video_time_s": 125,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C22",
+      "name_zh": "亮青",
+      "rgb": [
+        110,
+        229,
+        255
+      ],
+      "hex": "#6EE5FF",
+      "lab": [
+        85.162353515625,
+        -26.21875,
+        -22.9375
+      ],
+      "calibration": {
+        "video_time_s": 324.6,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 0.5,
+      "sourceStep": 1,
+      "wait": "開局五格空，先取原4炭黑紫25；原3黑28與原2黑25先保留。",
+      "detail": "開局五格空，先取原4炭黑紫25；原3黑28與原2黑25先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 5.12,
+      "sourceStep": 2,
+      "wait": "原4黑25已入第一格，取原2炭黑紫25到第二格；同色同數不同原欄各點一次。",
+      "detail": "原4黑25已入第一格，取原2炭黑紫25到第二格；同色同數不同原欄各點一次。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#6766CC",
+          "name": "靛藍",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 12.75,
+      "sourceStep": 3,
+      "wait": "等兩張黑25都退場，取原5第一張靛藍30；後面有另一張30與紅棕27連動。",
+      "detail": "等兩張黑25都退場，取原5第一張靛藍30；後面有另一張30與紅棕27連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#6766CC",
+          "name": "靛藍",
+          "count": 28
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.88,
+      "sourceStep": 4,
+      "wait": "等原5靛藍30退場，取原1靛藍28；28不是30。",
+      "detail": "等原5靛藍30退場，取原1靛藍28；28不是30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 30
+        },
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 23.0,
+      "sourceStep": 5,
+      "wait": "靛藍28入格後，取原1炭黑紫30／深紫25同欄管線到第二、三格，需兩個空格。",
+      "detail": "靛藍28入格後，取原1炭黑紫30／深紫25同欄管線到第二、三格，需兩個空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 27,
+      "sourceStep": 6,
+      "wait": "黑30／紫25管線進格後，取原1下一張獨立深紫30到第四格；與管線半邊25不是同一張。",
+      "detail": "黑30／紫25管線進格後，取原1下一張獨立深紫30到第四格；與管線半邊25不是同一張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C14",
+          "hex": "#DD8DFF",
+          "name": "亮紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 38.88,
+      "sourceStep": 7,
+      "wait": "等靛藍28、黑／紫管線和獨立深紫30全退場，取原5亮紫10。",
+      "detail": "等靛藍28、黑／紫管線和獨立深紫30全退場，取原5亮紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 28
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.75,
+      "sourceStep": 8,
+      "wait": "亮紫10尚餘約1，取原3炭黑紫28到第二格；不要把28讀成25。",
+      "detail": "亮紫10尚餘約1，取原3炭黑紫28到第二格；不要把28讀成25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.12,
+      "sourceStep": 9,
+      "wait": "黑28入格後，緊接取原3炭黑紫35到第三格；兩次快速獨立點擊，沒有管線。",
+      "detail": "黑28入格後，緊接取原3炭黑紫35到第三格；兩次快速獨立點擊，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C11",
+          "hex": "#C1644F",
+          "name": "紅棕",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.75,
+      "sourceStep": 10,
+      "wait": "等亮紫10與黑28先退場，黑35仍餘約19時，取原3紅棕26到第一格。",
+      "detail": "等亮紫10與黑28先退場，黑35仍餘約19時，取原3紅棕26到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#6766CC",
+          "name": "靛藍",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 71.5,
+      "sourceStep": 11,
+      "wait": "等紅棕26與黑35全部退場，取原3靛藍30。",
+      "detail": "等紅棕26與黑35全部退場，取原3靛藍30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 30
+        },
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 72,
+      "sourceStep": 12,
+      "wait": "靛藍30進第一格後，取原3炭黑紫30／冰白30同欄管線；白牌有灰底與數字，不是空格。",
+      "detail": "靛藍30進第一格後，取原3炭黑紫30／冰白30同欄管線；白牌有灰底與數字，不是空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C18",
+          "hex": "#73A8F2",
+          "name": "亮藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 89.88,
+      "sourceStep": 13,
+      "wait": "等靛藍30退場，黑30／白30管線尚餘約4／0但仍佔兩格；取原2亮藍20到第一格。",
+      "detail": "等靛藍30退場，黑30／白30管線尚餘約4／0但仍佔兩格；取原2亮藍20到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C11",
+          "hex": "#C1644F",
+          "name": "紅棕",
+          "count": 27
+        },
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#6766CC",
+          "name": "靛藍",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 99,
+      "sourceStep": 14,
+      "wait": "等黑／白管線和亮藍20都退場，取原5紅棕27／靛藍30管線；後期紅棕半邊先變零，仍不可算空格。",
+      "detail": "等黑／白管線和亮藍20都退場，取原5紅棕27／靛藍30管線；後期紅棕半邊先變零，仍不可算空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 25
+        },
+        {
+          "column": 1,
+          "colorId": "C20",
+          "hex": "#FFA94B",
+          "name": "鮮橘",
+          "count": 8
+        }
+      ],
+      "linked": true,
+      "videoTime": 123,
+      "sourceStep": 15,
+      "wait": "紅棕27／靛藍30管線長留約0／10時，確認末兩格空著，取原1深紫25／鮮橘8管線；原1露出冰白29。",
+      "detail": "紅棕27／靛藍30管線長留約0／10時，確認末兩格空著，取原1深紫25／鮮橘8管線；原1露出冰白29。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 20
+        },
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 147.75,
+      "sourceStep": 16,
+      "wait": "等深紫25／橘8管線整組退場，取原2炭黑紫20／冰白30管線到第三、四格；原5舊管線0／2仍佔前兩格。",
+      "detail": "等深紫25／橘8管線整組退場，取原2炭黑紫20／冰白30管線到第三、四格；原5舊管線0／2仍佔前兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#FFCC45",
+          "name": "金黃",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 166.25,
+      "sourceStep": 17,
+      "wait": "等原5紅棕／靛藍管線與原2黑／白管線都離開，取原2金黃4；數字4會長留至極後段，不能因小就催點。",
+      "detail": "等原5紅棕／靛藍管線與原2黑／白管線都離開，取原2金黃4；數字4會長留至極後段，不能因小就催點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 25
+        },
+        {
+          "column": 2,
+          "colorId": "C14",
+          "hex": "#DD8DFF",
+          "name": "亮紫",
+          "count": 7
+        }
+      ],
+      "linked": true,
+      "videoTime": 172,
+      "sourceStep": 18,
+      "wait": "金黃4餘2仍在第一格，取原2炭黑紫25／亮紫7同欄管線到第二、三格。",
+      "detail": "金黃4餘2仍在第一格，取原2炭黑紫25／亮紫7同欄管線到第二、三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 26
+        }
+      ],
+      "linked": true,
+      "videoTime": 174,
+      "sourceStep": 19,
+      "wait": "黑25／亮紫7已入格，取原2深紫25／原3深紫26跨欄管線到第四、五格；是兩端25與26，非中間被線穿過的牌。",
+      "detail": "黑25／亮紫7已入格，取原2深紫25／原3深紫26跨欄管線到第四、五格；是兩端25與26，非中間被線穿過的牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 183.38,
+      "sourceStep": 20,
+      "wait": "等深紫25／26整組退場，黑25／亮紫7仍可餘15／0，取原2最後淡膚桃20到第四格；原2用盡，重辨原1、3、4、5位置。",
+      "detail": "等深紫25／26整組退場，黑25／亮紫7仍可餘15／0，取原2最後淡膚桃20到第四格；原2用盡，重辨原1、3、4、5位置。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 29
+        }
+      ],
+      "linked": false,
+      "videoTime": 201.38,
+      "sourceStep": 21,
+      "wait": "等黑25／亮紫7管線整組離開，保留金黃2與淡膚桃20餘8，取原1冰白29到第二格。",
+      "detail": "等黑25／亮紫7管線整組離開，保留金黃2與淡膚桃20餘8，取原1冰白29到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#53495A",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 220.12,
+      "sourceStep": 22,
+      "wait": "等冰白29退場，金黃1與淡膚桃20餘4仍可保留，取原3炭黑紫25到第二格；這張後期會長留3或1。",
+      "detail": "等冰白29退場，金黃1與淡膚桃20餘4仍可保留，取原3炭黑紫25到第二格；這張後期會長留3或1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 246.5,
+      "sourceStep": 23,
+      "wait": "等淡膚桃20退場，金黃1與黑25餘3仍在前兩格，取原1冰白30到第三格；原1用盡，剩原3、4、5重新置中。",
+      "detail": "等淡膚桃20退場，金黃1與黑25餘3仍在前兩格，取原1冰白30到第三格；原1用盡，剩原3、4、5重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#6766CC",
+          "name": "靛藍",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 281.25,
+      "sourceStep": 24,
+      "wait": "等金黃4最後餘1終於退場，保留黑25餘1與冰白30餘4，取原4靛藍30到第一格。",
+      "detail": "等金黃4最後餘1終於退場，保留黑25餘1與冰白30餘4，取原4靛藍30到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C16",
+          "hex": "#C5EDFB",
+          "name": "淺冰青",
+          "count": 33
+        },
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 30
+        }
+      ],
+      "linked": true,
+      "videoTime": 288,
+      "sourceStep": 25,
+      "wait": "等冰白30退場，靛藍30餘約11及黑25餘1仍可保留；取原4淺冰青33／深紫30同欄管線，需兩個真空格。",
+      "detail": "等冰白30退場，靛藍30餘約11及黑25餘1仍可保留；取原4淺冰青33／深紫30同欄管線，需兩個真空格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 300.75,
+      "sourceStep": 26,
+      "wait": "等黑25及淺冰青33／深紫30管線整組退場，只留靛藍30餘4，取原4冰白20到第二格。",
+      "detail": "等黑25及淺冰青33／深紫30管線整組退場，只留靛藍30餘4，取原4冰白20到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C16",
+          "hex": "#C5EDFB",
+          "name": "淺冰青",
+          "count": 34
+        },
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 300.88,
+      "sourceStep": 27,
+      "wait": "冰白20已進格，緊接取原4淺冰青34／深紫25管線到第三、四格；34與前組33不同。",
+      "detail": "冰白20已進格，緊接取原4淺冰青34／深紫25管線到第三、四格；34與前組33不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C8",
+          "hex": "#FFDDBF",
+          "name": "淡膚桃",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 306.75,
+      "sourceStep": 28,
+      "wait": "管線已進格，取原3最後淡膚桃23到第五格；原3用盡，重辨原4、5位置。",
+      "detail": "管線已進格，取原3最後淡膚桃23到第五格；原3用盡，重辨原4、5位置。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C18",
+          "hex": "#73A8F2",
+          "name": "亮藍",
+          "count": 23
+        },
+        {
+          "column": 5,
+          "colorId": "C19",
+          "hex": "#FFED64",
+          "name": "檸檬黃",
+          "count": 2
+        }
+      ],
+      "linked": true,
+      "videoTime": 315,
+      "sourceStep": 29,
+      "wait": "等冰白20及冰青34／深紫25管線退場，靛藍餘1與淡膚桃餘4可保留；取原5亮藍23／檸檬黃2管線。淡膚桃整理移位不是新牌。",
+      "detail": "等冰白20及冰青34／深紫25管線退場，靛藍餘1與淡膚桃餘4可保留；取原5亮藍23／檸檬黃2管線。淡膚桃整理移位不是新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C19",
+          "hex": "#FFED64",
+          "name": "檸檬黃",
+          "count": 4
+        },
+        {
+          "column": 5,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 26
+        }
+      ],
+      "linked": true,
+      "videoTime": 319.12,
+      "sourceStep": 30,
+      "wait": "待位置整理後有末兩個真空格，取原5檸檬黃4／深紫26管線；與仍在場的檸檬黃2分開。原5用盡，剩原4。",
+      "detail": "待位置整理後有末兩個真空格，取原5檸檬黃4／深紫26管線；與仍在場的檸檬黃2分開。原5用盡，剩原4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#764198",
+          "name": "深紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 323.75,
+      "sourceStep": 31,
+      "wait": "等淡膚桃23與亮藍23／檸檬黃2管線退場，深紫26／黃4仍佔兩格時，取原4深紫35到第一格。",
+      "detail": "等淡膚桃23與亮藍23／檸檬黃2管線退場，深紫26／黃4仍佔兩格時，取原4深紫35到第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C22",
+          "hex": "#6EE5FF",
+          "name": "亮青",
+          "count": 6
+        }
+      ],
+      "linked": false,
+      "videoTime": 324.6,
+      "sourceStep": 32,
+      "wait": "深紫35進格後，取原4最後亮青6到第二格；它比淺冰青33／34飽和，另有色號。全牌出完，等待深紫／黃管線、亮青6及深紫35全部退場，不主動開2x。",
+      "detail": "深紫35進格後，取原4最後亮青6到第二格；它比淺冰青33／34飽和，另有色號。全牌出完，等待深紫／黃管線、亮青6及深紫35全部退場，不主動開2x。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1164,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          255,
+          253,
+          255
+        ],
+        "hex": "#FFFDFF",
+        "lab": [
+          99.3896484375,
+          1.265625,
+          -0.890625
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C2",
+        "name_zh": "炭黑紫",
+        "rgb": [
+          83,
+          73,
+          90
+        ],
+        "hex": "#53495A",
+        "lab": [
+          32.45849609375,
+          7.859375,
+          -8.421875
+        ],
+        "calibration": {
+          "video_time_s": 6,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "金黃",
+        "rgb": [
+          255,
+          204,
+          69
+        ],
+        "hex": "#FFCC45",
+        "lab": [
+          84.3505859375,
+          5.34375,
+          70.34375
+        ],
+        "calibration": {
+          "video_time_s": 167,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "靛藍",
+        "rgb": [
+          103,
+          102,
+          204
+        ],
+        "hex": "#6766CC",
+        "lab": [
+          47.796630859375,
+          27.90625,
+          -53.078125
+        ],
+        "calibration": {
+          "video_time_s": 13,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "淡膚桃",
+        "rgb": [
+          255,
+          221,
+          191
+        ],
+        "hex": "#FFDDBF",
+        "lab": [
+          90.106201171875,
+          7.5,
+          19.078125
+        ],
+        "calibration": {
+          "video_time_s": 190,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "深紫",
+        "rgb": [
+          118,
+          65,
+          152
+        ],
+        "hex": "#764198",
+        "lab": [
+          37.56103515625,
+          39.0625,
+          -38.90625
+        ],
+        "calibration": {
+          "video_time_s": 125,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "冰白",
+        "rgb": [
+          238,
+          240,
+          242
+        ],
+        "hex": "#EEF0F2",
+        "lab": [
+          94.549560546875,
+          -0.296875,
+          -1.1875
+        ],
+        "calibration": {
+          "video_time_s": 76,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "紅棕",
+        "rgb": [
+          193,
+          100,
+          79
+        ],
+        "hex": "#C1644F",
+        "lab": [
+          52.862548828125,
+          35.328125,
+          28.765625
+        ],
+        "calibration": {
+          "video_time_s": 100,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C14",
+        "name_zh": "亮紫",
+        "rgb": [
+          221,
+          141,
+          255
+        ],
+        "hex": "#DD8DFF",
+        "lab": [
+          70.5810546875,
+          49.140625,
+          -44.875
+        ],
+        "calibration": {
+          "video_time_s": 39,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C16",
+        "name_zh": "淺冰青",
+        "rgb": [
+          197,
+          237,
+          251
+        ],
+        "hex": "#C5EDFB",
+        "lab": [
+          91.278076171875,
+          -9.875,
+          -10.984375
+        ],
+        "calibration": {
+          "video_time_s": 289,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C18",
+        "name_zh": "亮藍",
+        "rgb": [
+          115,
+          168,
+          242
+        ],
+        "hex": "#73A8F2",
+        "lab": [
+          67.98095703125,
+          2.921875,
+          -42.203125
+        ],
+        "calibration": {
+          "video_time_s": 92,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C19",
+        "name_zh": "檸檬黃",
+        "rgb": [
+          255,
+          237,
+          100
+        ],
+        "hex": "#FFED64",
+        "lab": [
+          92.7978515625,
+          -9.609375,
+          66.75
+        ],
+        "calibration": {
+          "video_time_s": 315.3,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C20",
+        "name_zh": "鮮橘",
+        "rgb": [
+          255,
+          169,
+          75
+        ],
+        "hex": "#FFA94B",
+        "lab": [
+          76.123046875,
+          23.75,
+          59.609375
+        ],
+        "calibration": {
+          "video_time_s": 125,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C22",
+        "name_zh": "亮青",
+        "rgb": [
+          110,
+          229,
+          255
+        ],
+        "hex": "#6EE5FF",
+        "lab": [
+          85.162353515625,
+          -26.21875,
+          -22.9375
+        ],
+        "calibration": {
+          "video_time_s": 324.6,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 0.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局五格空，先取原4炭黑紫25；原3黑28與原2黑25先保留。",
+        "simple_wait": "開局五格空，先取原4炭黑紫25；原3黑28與原2黑25先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 0.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 5.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "原4黑25已入第一格，取原2炭黑紫25到第二格；同色同數不同原欄各點一次。",
+        "simple_wait": "原4黑25已入第一格，取原2炭黑紫25到第二格；同色同數不同原欄各點一次。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 12.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#6766CC",
+            "hex": "#6766CC",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "等兩張黑25都退場，取原5第一張靛藍30；後面有另一張30與紅棕27連動。",
+        "simple_wait": "等兩張黑25都退場，取原5第一張靛藍30；後面有另一張30與紅棕27連動。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 22.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 28,
+            "palette_hex": "#6766CC",
+            "hex": "#6766CC",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "等原5靛藍30退場，取原1靛藍28；28不是30。",
+        "simple_wait": "等原5靛藍30退場，取原1靛藍28；28不是30。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 23.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 27
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 23.0,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "靛藍28入格後，取原1炭黑紫30／深紫25同欄管線到第二、三格，需兩個空格。",
+        "simple_wait": "靛藍28入格後，取原1炭黑紫30／深紫25同欄管線到第二、三格，需兩個空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 23.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 27
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 27,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 30,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "黑30／紫25管線進格後，取原1下一張獨立深紫30到第四格；與管線半邊25不是同一張。",
+        "simple_wait": "黑30／紫25管線進格後，取原1下一張獨立深紫30到第四格；與管線半邊25不是同一張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 27.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 38.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C14",
+            "initial_count": 10,
+            "palette_hex": "#DD8DFF",
+            "hex": "#DD8DFF",
+            "color_name_zh": "亮紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "等靛藍28、黑／紫管線和獨立深紫30全退場，取原5亮紫10。",
+        "simple_wait": "等靛藍28、黑／紫管線和獨立深紫30全退場，取原5亮紫10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 39.0,
+          "slots": [],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 42.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 28,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "亮紫10尚餘約1，取原3炭黑紫28到第二格；不要把28讀成25。",
+        "simple_wait": "亮紫10尚餘約1，取原3炭黑紫28到第二格；不要把28讀成25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 28
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 44.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "黑28入格後，緊接取原3炭黑紫35到第三格；兩次快速獨立點擊，沒有管線。",
+        "simple_wait": "黑28入格後，緊接取原3炭黑紫35到第三格；兩次快速獨立點擊，沒有管線。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 54.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C11",
+            "initial_count": 26,
+            "palette_hex": "#C1644F",
+            "hex": "#C1644F",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "等亮紫10與黑28先退場，黑35仍餘約19時，取原3紅棕26到第一格。",
+        "simple_wait": "等亮紫10與黑28先退場，黑35仍餘約19時，取原3紅棕26到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 54.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 26
+            },
+            {
+              "slot": 3,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 71.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#6766CC",
+            "hex": "#6766CC",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "等紅棕26與黑35全部退場，取原3靛藍30。",
+        "simple_wait": "等紅棕26與黑35全部退場，取原3靛藍30。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 71.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 72,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "靛藍30進第一格後，取原3炭黑紫30／冰白30同欄管線；白牌有灰底與數字，不是空格。",
+        "simple_wait": "靛藍30進第一格後，取原3炭黑紫30／冰白30同欄管線；白牌有灰底與數字，不是空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 72.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 89.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C18",
+            "initial_count": 20,
+            "palette_hex": "#73A8F2",
+            "hex": "#73A8F2",
+            "color_name_zh": "亮藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "等靛藍30退場，黑30／白30管線尚餘約4／0但仍佔兩格；取原2亮藍20到第一格。",
+        "simple_wait": "等靛藍30退場，黑30／白30管線尚餘約4／0但仍佔兩格；取原2亮藍20到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 90.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 99,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C11",
+            "initial_count": 27,
+            "palette_hex": "#C1644F",
+            "hex": "#C1644F",
+            "color_name_zh": "紅棕"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#6766CC",
+            "hex": "#6766CC",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "等黑／白管線和亮藍20都退場，取原5紅棕27／靛藍30管線；後期紅棕半邊先變零，仍不可算空格。",
+        "simple_wait": "等黑／白管線和亮藍20都退場，取原5紅棕27／靛藍30管線；後期紅棕半邊先變零，仍不可算空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 99.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 27
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 123,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C20",
+            "initial_count": 8,
+            "palette_hex": "#FFA94B",
+            "hex": "#FFA94B",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "紅棕27／靛藍30管線長留約0／10時，確認末兩格空著，取原1深紫25／鮮橘8管線；原1露出冰白29。",
+        "simple_wait": "紅棕27／靛藍30管線長留約0／10時，確認末兩格空著，取原1深紫25／鮮橘8管線；原1露出冰白29。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 123.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 147.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "等深紫25／橘8管線整組退場，取原2炭黑紫20／冰白30管線到第三、四格；原5舊管線0／2仍佔前兩格。",
+        "simple_wait": "等深紫25／橘8管線整組退場，取原2炭黑紫20／冰白30管線到第三、四格；原5舊管線0／2仍佔前兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 147.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 166.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 4,
+            "palette_hex": "#FFCC45",
+            "hex": "#FFCC45",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "等原5紅棕／靛藍管線與原2黑／白管線都離開，取原2金黃4；數字4會長留至極後段，不能因小就催點。",
+        "simple_wait": "等原5紅棕／靛藍管線與原2黑／白管線都離開，取原2金黃4；數字4會長留至極後段，不能因小就催點。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 166.0,
+          "slots": [],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 172,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C14",
+            "initial_count": 7,
+            "palette_hex": "#DD8DFF",
+            "hex": "#DD8DFF",
+            "color_name_zh": "亮紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "金黃4餘2仍在第一格，取原2炭黑紫25／亮紫7同欄管線到第二、三格。",
+        "simple_wait": "金黃4餘2仍在第一格，取原2炭黑紫25／亮紫7同欄管線到第二、三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 172.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 174,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 26,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "黑25／亮紫7已入格，取原2深紫25／原3深紫26跨欄管線到第四、五格；是兩端25與26，非中間被線穿過的牌。",
+        "simple_wait": "黑25／亮紫7已入格，取原2深紫25／原3深紫26跨欄管線到第四、五格；是兩端25與26，非中間被線穿過的牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 174.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 26
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        },
+        "five_slots_checkpoint": {
+          "t": 174,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C5",
+              "count": 2,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C2",
+              "count": 19,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C14",
+              "count": 1,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C9",
+              "count": 25,
+              "occupied": true
+            },
+            {
+              "slot": 5,
+              "color_id": "C9",
+              "count": 26,
+              "occupied": true
+            }
+          ],
+          "linked_slots": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 183.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 20,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "等深紫25／26整組退場，黑25／亮紫7仍可餘15／0，取原2最後淡膚桃20到第四格；原2用盡，重辨原1、3、4、5位置。",
+        "simple_wait": "等深紫25／26整組退場，黑25／亮紫7仍可餘15／0，取原2最後淡膚桃20到第四格；原2用盡，重辨原1、3、4、5位置。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 183.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 201.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 29,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "等黑25／亮紫7管線整組離開，保留金黃2與淡膚桃20餘8，取原1冰白29到第二格。",
+        "simple_wait": "等黑25／亮紫7管線整組離開，保留金黃2與淡膚桃20餘8，取原1冰白29到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 201.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 2,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 220.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#53495A",
+            "hex": "#53495A",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "等冰白29退場，金黃1與淡膚桃20餘4仍可保留，取原3炭黑紫25到第二格；這張後期會長留3或1。",
+        "simple_wait": "等冰白29退場，金黃1與淡膚桃20餘4仍可保留，取原3炭黑紫25到第二格；這張後期會長留3或1。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 220.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 8
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 246.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "等淡膚桃20退場，金黃1與黑25餘3仍在前兩格，取原1冰白30到第三格；原1用盡，剩原3、4、5重新置中。",
+        "simple_wait": "等淡膚桃20退場，金黃1與黑25餘3仍在前兩格，取原1冰白30到第三格；原1用盡，剩原3、4、5重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 246.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 281.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 30,
+            "palette_hex": "#6766CC",
+            "hex": "#6766CC",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "等金黃4最後餘1終於退場，保留黑25餘1與冰白30餘4，取原4靛藍30到第一格。",
+        "simple_wait": "等金黃4最後餘1終於退場，保留黑25餘1與冰白30餘4，取原4靛藍30到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 281.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 288,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C16",
+            "initial_count": 33,
+            "palette_hex": "#C5EDFB",
+            "hex": "#C5EDFB",
+            "color_name_zh": "淺冰青"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 30,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "等冰白30退場，靛藍30餘約11及黑25餘1仍可保留；取原4淺冰青33／深紫30同欄管線，需兩個真空格。",
+        "simple_wait": "等冰白30退場，靛藍30餘約11及黑25餘1仍可保留；取原4淺冰青33／深紫30同欄管線，需兩個真空格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 288.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 33
+            },
+            {
+              "slot": 4,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 300.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "等黑25及淺冰青33／深紫30管線整組退場，只留靛藍30餘4，取原4冰白20到第二格。",
+        "simple_wait": "等黑25及淺冰青33／深紫30管線整組退場，只留靛藍30餘4，取原4冰白20到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 300.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 300.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C16",
+            "initial_count": 34,
+            "palette_hex": "#C5EDFB",
+            "hex": "#C5EDFB",
+            "color_name_zh": "淺冰青"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "冰白20已進格，緊接取原4淺冰青34／深紫25管線到第三、四格；34與前組33不同。",
+        "simple_wait": "冰白20已進格，緊接取原4淺冰青34／深紫25管線到第三、四格；34與前組33不同。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 301.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 34
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 306.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C8",
+            "initial_count": 23,
+            "palette_hex": "#FFDDBF",
+            "hex": "#FFDDBF",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "管線已進格，取原3最後淡膚桃23到第五格；原3用盡，重辨原4、5位置。",
+        "simple_wait": "管線已進格，取原3最後淡膚桃23到第五格；原3用盡，重辨原4、5位置。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 306.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 28
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 315,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C18",
+            "initial_count": 23,
+            "palette_hex": "#73A8F2",
+            "hex": "#73A8F2",
+            "color_name_zh": "亮藍"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C19",
+            "initial_count": 2,
+            "palette_hex": "#FFED64",
+            "hex": "#FFED64",
+            "color_name_zh": "檸檬黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "等冰白20及冰青34／深紫25管線退場，靛藍餘1與淡膚桃餘4可保留；取原5亮藍23／檸檬黃2管線。淡膚桃整理移位不是新牌。",
+        "simple_wait": "等冰白20及冰青34／深紫25管線退場，靛藍餘1與淡膚桃餘4可保留；取原5亮藍23／檸檬黃2管線。淡膚桃整理移位不是新牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 315.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 319.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C19",
+            "initial_count": 4,
+            "palette_hex": "#FFED64",
+            "hex": "#FFED64",
+            "color_name_zh": "檸檬黃"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C9",
+            "initial_count": 26,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "待位置整理後有末兩個真空格，取原5檸檬黃4／深紫26管線；與仍在場的檸檬黃2分開。原5用盡，剩原4。",
+        "simple_wait": "待位置整理後有末兩個真空格，取原5檸檬黃4／深紫26管線；與仍在場的檸檬黃2分開。原5用盡，剩原4。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 319.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 26
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 323.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 35,
+            "palette_hex": "#764198",
+            "hex": "#764198",
+            "color_name_zh": "深紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "等淡膚桃23與亮藍23／檸檬黃2管線退場，深紫26／黃4仍佔兩格時，取原4深紫35到第一格。",
+        "simple_wait": "等淡膚桃23與亮藍23／檸檬黃2管線退場，深紫26／黃4仍佔兩格時，取原4深紫35到第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 323.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 324.6,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C22",
+            "initial_count": 6,
+            "palette_hex": "#6EE5FF",
+            "hex": "#6EE5FF",
+            "color_name_zh": "亮青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "深紫35進格後，取原4最後亮青6到第二格；它比淺冰青33／34飽和，另有色號。全牌出完，等待深紫／黃管線、亮青6及深紫35全部退場，不主動開2x。",
+        "simple_wait": "深紫35進格後，取原4最後亮青6到第二格；它比淺冰青33／34飽和，另有色號。全牌出完，等待深紫／黃管線、亮青6及深紫35全部退場，不主動開2x。",
+        "source_speed": 1,
+        "verification": "Manually reviewed11 event sheets and focused early black/purple pipe, C2/C3 cross pipe, late vivid-cyan6 entry, calibrated palette and full ending.32 clicks/43 cards/11 pipes; one cross-column pipe. Gold4 remainder2/1, black25 remainder3/1 and half-zero linked holds preserved. Gray2x through323; full clear/logo332, residual purple pixels329. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 324.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      }
+    ],
+    "click_count": 32,
+    "card_count": 43,
+    "linked_clicks": 11,
+    "initial_count_sum": 1024,
+    "source_url": "https://www.youtube.com/watch?v=vvg2SiIZmsw",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-29T03:52:52+08:00",
+    "verified_candidates": 17,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 5,
+    "board_description": "紫色星空、左上月牙，淺藍貓頭鷹坐棕色樹枝；初始原1靛藍28、原2炭黑紫25、原3炭黑紫28、原4炭黑紫25、原5靛藍30。",
+    "source_ending": "329秒五格全空但方格上緣仍有紫色餘塊；332秒完整方格清空，出現Colony Flow結尾標誌，未見勝利對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對17支精確關卡候選發布日期，選核對範圍內最新完整影片。",
+      "32次點擊、43張牌、11組雙牌管線；原1～5欄8、9、9、9、8張，初始數字總和1024。",
+      "十一組：原1黑30／深紫25、深紫25／橘8；原3黑30／白30；原5紅棕27／靛藍30；原2黑20／白30、黑25／亮紫7；原2深紫25／原3深紫26；原4冰青33／深紫30、冰青34／深紫25；原5亮藍23／檸檬黃2、檸檬黃4／深紫26。",
+      "只有一組跨欄，即原2深紫25／原3深紫26；其他十組同欄。沒有管線的黑28接黑35、原4白20後接冰青34管線、末段深紫35接亮青6，各自點擊。",
+      "金黃4從約166秒長留2再1直到269秒附近，原3黑25長留3再1；原5紅棕／靛藍管線半邊零也長留，不能把這些佔位誤算空格。",
+      "靛藍28與30、黑28與35、白29與30、冰青33與34、亮紫10與7均依初始數字保留；不是將餘數當新牌。",
+      "金黃4、檸檬黃2／4與鮮橘8分開取色；末張亮青6和淺冰青33／34分開；深紫、亮紫、靛藍也分色。",
+      "原2先用盡，再原1、原3、原5，最後原4；重新置中時保留原欄身分。",
+      "原片576×1280正規化884×1964；來源時間為進格附近或檢查點，不可當固定延遲。本關未見問號牌。",
+      "灰2x逐整秒核對0～323；末張亮青6以324.6秒進格後穩定卡面校準，不能在324秒卡片尚飛行時取到空格色。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 4,
+          "color_id": "C7",
+          "hex": "#6766CC",
+          "initial_count": 28
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 30
+        },
+        {
+          "step": 5,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 25
+        },
+        {
+          "step": 6,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 30
+        },
+        {
+          "step": 15,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 25
+        },
+        {
+          "step": 15,
+          "color_id": "C20",
+          "hex": "#FFA94B",
+          "initial_count": 8
+        },
+        {
+          "step": 21,
+          "color_id": "C10",
+          "hex": "#EEF0F2",
+          "initial_count": 29
+        },
+        {
+          "step": 23,
+          "color_id": "C10",
+          "hex": "#EEF0F2",
+          "initial_count": 30
+        }
+      ],
+      "C2": [
+        {
+          "step": 2,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 25
+        },
+        {
+          "step": 13,
+          "color_id": "C18",
+          "hex": "#73A8F2",
+          "initial_count": 20
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 20
+        },
+        {
+          "step": 16,
+          "color_id": "C10",
+          "hex": "#EEF0F2",
+          "initial_count": 30
+        },
+        {
+          "step": 17,
+          "color_id": "C5",
+          "hex": "#FFCC45",
+          "initial_count": 4
+        },
+        {
+          "step": 18,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 25
+        },
+        {
+          "step": 18,
+          "color_id": "C14",
+          "hex": "#DD8DFF",
+          "initial_count": 7
+        },
+        {
+          "step": 19,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 25
+        },
+        {
+          "step": 20,
+          "color_id": "C8",
+          "hex": "#FFDDBF",
+          "initial_count": 20
+        }
+      ],
+      "C3": [
+        {
+          "step": 8,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 28
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 35
+        },
+        {
+          "step": 10,
+          "color_id": "C11",
+          "hex": "#C1644F",
+          "initial_count": 26
+        },
+        {
+          "step": 11,
+          "color_id": "C7",
+          "hex": "#6766CC",
+          "initial_count": 30
+        },
+        {
+          "step": 12,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 30
+        },
+        {
+          "step": 12,
+          "color_id": "C10",
+          "hex": "#EEF0F2",
+          "initial_count": 30
+        },
+        {
+          "step": 19,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 26
+        },
+        {
+          "step": 22,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 25
+        },
+        {
+          "step": 28,
+          "color_id": "C8",
+          "hex": "#FFDDBF",
+          "initial_count": 23
+        }
+      ],
+      "C4": [
+        {
+          "step": 1,
+          "color_id": "C2",
+          "hex": "#53495A",
+          "initial_count": 25
+        },
+        {
+          "step": 24,
+          "color_id": "C7",
+          "hex": "#6766CC",
+          "initial_count": 30
+        },
+        {
+          "step": 25,
+          "color_id": "C16",
+          "hex": "#C5EDFB",
+          "initial_count": 33
+        },
+        {
+          "step": 25,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 30
+        },
+        {
+          "step": 26,
+          "color_id": "C10",
+          "hex": "#EEF0F2",
+          "initial_count": 20
+        },
+        {
+          "step": 27,
+          "color_id": "C16",
+          "hex": "#C5EDFB",
+          "initial_count": 34
+        },
+        {
+          "step": 27,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 25
+        },
+        {
+          "step": 31,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 35
+        },
+        {
+          "step": 32,
+          "color_id": "C22",
+          "hex": "#6EE5FF",
+          "initial_count": 6
+        }
+      ],
+      "C5": [
+        {
+          "step": 3,
+          "color_id": "C7",
+          "hex": "#6766CC",
+          "initial_count": 30
+        },
+        {
+          "step": 7,
+          "color_id": "C14",
+          "hex": "#DD8DFF",
+          "initial_count": 10
+        },
+        {
+          "step": 14,
+          "color_id": "C11",
+          "hex": "#C1644F",
+          "initial_count": 27
+        },
+        {
+          "step": 14,
+          "color_id": "C7",
+          "hex": "#6766CC",
+          "initial_count": 30
+        },
+        {
+          "step": 29,
+          "color_id": "C18",
+          "hex": "#73A8F2",
+          "initial_count": 23
+        },
+        {
+          "step": 29,
+          "color_id": "C19",
+          "hex": "#FFED64",
+          "initial_count": 2
+        },
+        {
+          "step": 30,
+          "color_id": "C19",
+          "hex": "#FFED64",
+          "initial_count": 4
+        },
+        {
+          "step": 30,
+          "color_id": "C9",
+          "hex": "#764198",
+          "initial_count": 26
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        323
+      ],
+      "instructions": "保持原速；來源時間只是進格附近或檢查點，不可依固定秒差盲點。牌出完若自動加速，不需切換。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "front_face_roi_y": 1400,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C7",
+        "initial_count": 28
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C2",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C2",
+        "initial_count": 28
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C7",
+        "initial_count": 30
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": false,
+      "linked_clicks": 11,
+      "cross_column_linked_clicks": 1,
+      "instructions": "唯一跨欄為原2深紫25／原3深紫26；其餘十組同欄。金黃4和黑25的末尾1會長留，半零管線仍佔兩格。原2、1、3、5依序用盡，最後原4。"
+    },
+    "late_color_calibration": {
+      "color_id": "C22",
+      "initial_count": 6,
+      "video_time_s": 324.6,
+      "evidence": "frames/audit-late-cyan.jpg",
+      "note": "Vivid cyan6 sampled only after stable entry; at324 card still flying and fixed tray ROI was empty, so that sample was rejected."
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-early-and-cross-pipe.jpg",
+      "frames/audit-late-cyan.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1164.jpg"
+}
