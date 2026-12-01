@@ -1,0 +1,6182 @@
+{
+  "level": 1032,
+  "status": "tested",
+  "source": "https://www.youtube.com/watch?v=Txsh6P1mt5M",
+  "channel": "Colony-Flow",
+  "published": "2026-11-26T04:11:42+08:00",
+  "version": "1.1.59",
+  "board": "",
+  "initialColumns": null,
+  "clicks": 84,
+  "cards": 84,
+  "attempts": 1,
+  "elapsed": 1132.5,
+  "notes": [
+    "17eventpages and84nativecriticalcheckpoints fullyreviewed.84independentclicks84cardsNOvisiblepipes.Initialcountsum2500=50x50.EachC1-C4has17cards,C5has16. Palettebudgets verified against independently clustered originalsourcegrid: white1134,yellow200,peach259,salmon402,dark169,brown301,coral26,red9.",
+    "C0EMPTY,C1yellow#FFF0A1,C2peach#FFDDBE,C3salmon#E57169,C4dark#58485A,C5brown#C16768,C6coral#FF9399,C7red#EF3E5F,C10white#EEEEF1. C8graytransition,C9backgroundnotcard.",
+    "Shield4atC3iscovercounterNOTcard,fallsasfrontleaves4to0.Donotclickshieldasamove.C2curtainvisualuncoverautomatic.Questionsreveal sourceconfirmedcounts.",
+    "Criticalcorrection: step36at103.62isC5white35 (samecolorreplacement), step39at109.5isC3white35 (anotherwhite35staysfront); notC1white30.Initialsumandpercolorbudgetsnowexact.",
+    "Source initial8s2xgray,by103.7s timed2xactive17m06. Live1x, use actual counts/slots rather than replayseconds; no manual2x.",
+    "C5exhauststep76=>4colsC1=123C2=189C3=255C4=321. C4exhauststep79=>3colsC1=156C2=222C3=288. C3exhauststep80=>2colsC1=189C2=255. C2exhauststep82=>lastC1=222.",
+    "Sourceversion1.1.59 live1.1.60sameboard/frontverified.Sourcewhite25around207.9separateclickafterwhite30.NOlinks.OnlyactualVictorywillbefinalized;fourstartsmax,analyzefailurebeforeretry."
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        254,
+        252,
+        255
+      ],
+      "hex": "#FEFCFF",
+      "lab": [
+        99.072265625,
+        1.4375,
+        -1.359375
+      ],
+      "n": 3574
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        255,
+        240,
+        161
+      ],
+      "hex": "#FFF0A1",
+      "lab": [
+        94.268798828125,
+        -5.78125,
+        39.953125
+      ],
+      "n": 1749
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        255,
+        221,
+        190
+      ],
+      "hex": "#FFDDBE",
+      "lab": [
+        90.087890625,
+        7.359375,
+        19.5625
+      ],
+      "n": 1327
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        229,
+        113,
+        105
+      ],
+      "hex": "#E57169",
+      "lab": [
+        61.07177734375,
+        44.296875,
+        25.65625
+      ],
+      "n": 1024
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        88,
+        72,
+        90
+      ],
+      "hex": "#58485A",
+      "lab": [
+        32.67822265625,
+        10.4375,
+        -8.046875
+      ],
+      "n": 841
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        193,
+        103,
+        104
+      ],
+      "hex": "#C16768",
+      "lab": [
+        53.948974609375,
+        35.96875,
+        15.765625
+      ],
+      "n": 756
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        255,
+        147,
+        153
+      ],
+      "hex": "#FF9399",
+      "lab": [
+        72.509765625,
+        41.1875,
+        14.765625
+      ],
+      "n": 575
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        239,
+        62,
+        95
+      ],
+      "hex": "#EF3E5F",
+      "lab": [
+        54.583740234375,
+        68.0,
+        23.15625
+      ],
+      "n": 396
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        209,
+        207,
+        210
+      ],
+      "hex": "#D1CFD2",
+      "lab": [
+        83.245849609375,
+        1.234375,
+        -1.234375
+      ],
+      "n": 178
+    },
+    {
+      "id": "C9",
+      "rgb": [
+        255,
+        196,
+        137
+      ],
+      "hex": "#FFC489",
+      "lab": [
+        83.148193359375,
+        14.171875,
+        37.609375
+      ],
+      "n": 148
+    },
+    {
+      "id": "C10",
+      "rgb": [
+        238,
+        238,
+        241
+      ],
+      "hex": "#EEEEF1",
+      "lab": [
+        94.024658203125,
+        0.546875,
+        -1.4375
+      ],
+      "name": "WHITE"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 10.38,
+      "sourceStep": 1,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄白30，五格空，來源首牌，第二欄同數白30不動。",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#58485A",
+          "name": "黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 12.5,
+      "sourceStep": 2,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄深35，四空格，開底部深輪廓。",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.25,
+      "sourceStep": 3,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄白25，三空格，藍4為遮罩不點；選白牌本體。",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#58485A",
+          "name": "黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 19.12,
+      "sourceStep": 4,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "前白25與深35已清，五格空；第三欄深25，遮罩將4降3。",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.5,
+      "sourceStep": 5,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄白20，四空格；遮罩3將降2，非額外卡牌。",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 23.75,
+      "sourceStep": 6,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄棕25，四空格；確認色碼與第四欄鮭20不同。",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 25.38,
+      "sourceStep": 7,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄鮭20，四空格，問號下一張應白50。",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 28.38,
+      "sourceStep": 8,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄白50已翻出，三空格，來源棕鮭開路後投入白50。",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.5,
+      "sourceStep": 9,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄桃30，五格空，與下方鮭25分開點。",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.6,
+      "sourceStep": 10,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄鮭25，四空格，與棕色25不同。",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 33.62,
+      "sourceStep": 11,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄首張白20，四空格；後面仍有兩張同數白20。",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 38.5,
+      "sourceStep": 12,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄鮭35，四空格；來源下一張工作鮭牌。",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 39,
+      "sourceStep": 13,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄第二白20，前白20已清，四空格，非同牌重點。",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 45.38,
+      "sourceStep": 14,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄鮭25，四空格，下一張白35將保留到第36步。",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 46.25,
+      "sourceStep": 15,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄白25，遮罩2將降1，四空格。",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 51.12,
+      "sourceStep": 16,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄初始白30現在才投入，四空格；其下白25與棕25另記。",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 51.75,
+      "sourceStep": 17,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄鮭30，四空格；遮罩1將消失，之後桃20露出。",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 56,
+      "sourceStep": 18,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄白25，四空格，下一棕25尚未翻出。",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 56.75,
+      "sourceStep": 19,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄問號已翻棕25，四空格，與下方棕45分開。",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 62.12,
+      "sourceStep": 20,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "棕25已清，五格空；第一欄黃色35。",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.62,
+      "sourceStep": 21,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄第三張白20，四空格；其下問號將翻白24。",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 65.1,
+      "sourceStep": 22,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄鮭50，三空格；黃色23白20仍工作。",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 65.38,
+      "sourceStep": 23,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄棕45，三空格，鮭50可持續開路。",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 69.12,
+      "sourceStep": 24,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄白40，兩空格，來源白牌接替。",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.75,
+      "sourceStep": 25,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "棕45白40已清，只黃4；第一欄棕30，四空格。",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 75.75,
+      "sourceStep": 26,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄問號翻白35，四空格，黃35已清。",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 81.62,
+      "sourceStep": 27,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄桃20，三空格，來源白35之後投入。",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 85.12,
+      "sourceStep": 28,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄白24，三空格，數字24原圖已確認。",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 86.12,
+      "sourceStep": 29,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄鮭30，四空格，下一紅9暫不動。",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 89.75,
+      "sourceStep": 30,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "五格空；第二欄黃色25，第三欄黃色50保持不動。",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 90.5,
+      "sourceStep": 31,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄白30，四空格；下一桃35再分開投入。",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 90.75,
+      "sourceStep": 32,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄桃35，三空格，下一桃40不同牌保留第40步。",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 96.75,
+      "sourceStep": 33,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄白20，三空格；問號下一張仍白20，同色獨立接替。",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 97.38,
+      "sourceStep": 34,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄黃色50，三空格，來源接白20後投入。",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 27
+        }
+      ],
+      "linked": false,
+      "videoTime": 98.12,
+      "sourceStep": 35,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄鮭27，三空格；下一鮭30先保留。",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 103.62,
+      "sourceStep": 36,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "修正研究步驟：第五欄首白35在354，非第一欄白20；兩空格足夠。",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 107.38,
+      "sourceStep": 37,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄鮭30，四空格；第五欄又露白35證實先前同色接替。",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 108.12,
+      "sourceStep": 38,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄棕25，三空格；下方兩張白35可見，下一步只出第一張。",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 109.5,
+      "sourceStep": 39,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "研究修正步驟：第三欄第一白35，非第一欄白30；四空格。",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 109.75,
+      "sourceStep": 40,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄桃40，四空格；下方問號下一桃39將留第45步。",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 114.38,
+      "sourceStep": 41,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄第二張白35，三空格；出後應翻珊瑚26。",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 117.25,
+      "sourceStep": 42,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄第二張白20，三空格；下一棕20不同色族。",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 118.25,
+      "sourceStep": 43,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄棕20，兩空格，下一黃25獨立卡。",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 119.12,
+      "sourceStep": 44,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "白牌已全清，棕19桃5；第一欄黃25，三空格。",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 39
+        }
+      ],
+      "linked": false,
+      "videoTime": 125.25,
+      "sourceStep": 45,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "黃25已清，五格空；第二欄桃39，前桃40另張已清。",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 125.5,
+      "sourceStep": 46,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄第二白35，四空格；下一鮭20已見。",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 126.25,
+      "sourceStep": 47,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄黃20，三空格，桃13白35工作中。",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 126.5,
+      "sourceStep": 48,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄鮭20，三空格，白35餘9持續工作。",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 133.25,
+      "sourceStep": 49,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "五格空；第一欄白25，將翻黃40。",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 135.25,
+      "sourceStep": 50,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄黃色40，四空格；與先前黃35黃25不同獨立牌。",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 136.38,
+      "sourceStep": 51,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄問號白20，四空格，下一白35留第60步。",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 138.62,
+      "sourceStep": 52,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄桃25，三空格，與第三欄白25區分色碼。",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C6",
+          "hex": "#FF9399",
+          "name": "粉紅",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 143.12,
+      "sourceStep": 53,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄珊瑚26，四空格，與鮭色C3不同。",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 144.12,
+      "sourceStep": 54,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄棕40，三空格，珊瑚26先保留工作。",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 146.62,
+      "sourceStep": 55,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄白25，兩空格，下一桃30留第57步。",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 150.75,
+      "sourceStep": 56,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "棕40白25已清，黃31珊瑚7；第二欄白30，三空格。",
+      "note": ""
+    },
+    {
+      "step": 57,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 152.38,
+      "sourceStep": 57,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄桃30，兩空格，與第二欄白30不同。",
+      "note": ""
+    },
+    {
+      "step": 58,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 159.38,
+      "sourceStep": 58,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "桃30白30已清，黃27珊瑚4；第二欄白35，三空格。",
+      "note": ""
+    },
+    {
+      "step": 59,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 161,
+      "sourceStep": 59,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄棕30，兩空格，白35仍工作。",
+      "note": ""
+    },
+    {
+      "step": 60,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 162,
+      "sourceStep": 60,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第一欄白35，上一白35餘8工作中；末格放可工作的白牌接替。",
+      "note": ""
+    },
+    {
+      "step": 61,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 169,
+      "sourceStep": 61,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "白35已清，黃27珊瑚2；第一欄白30，三空格。",
+      "note": ""
+    },
+    {
+      "step": 62,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 172.88,
+      "sourceStep": 62,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄棕40，三空格，將翻白35。",
+      "note": ""
+    },
+    {
+      "step": 63,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#EF3E5F",
+          "name": "洋紅",
+          "count": 9
+        }
+      ],
+      "linked": false,
+      "videoTime": 178.75,
+      "sourceStep": 63,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "只黃27暫留；第四欄紅9，四空格，可消狗嘴紅色塊。",
+      "note": ""
+    },
+    {
+      "step": 64,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#FFDDBE",
+          "name": "桃色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 179.5,
+      "sourceStep": 64,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄問號桃40，三空格；紅9可等待其餘路徑。",
+      "note": ""
+    },
+    {
+      "step": 65,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 179.88,
+      "sourceStep": 65,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄白50，三空格；紅9已清，桃39工作中。",
+      "note": ""
+    },
+    {
+      "step": 66,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#58485A",
+          "name": "黑紫",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 181.75,
+      "sourceStep": 66,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄深24，兩空格；白50可工作，深色清左下與旗框。",
+      "note": ""
+    },
+    {
+      "step": 67,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 185.88,
+      "sourceStep": 67,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "深24白50已清，黃4桃7；第四欄鮭30，三空格。",
+      "note": ""
+    },
+    {
+      "step": 68,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#C16768",
+          "name": "洋紅",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 188.5,
+      "sourceStep": 68,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄棕21，兩空格；下一鮭20不同卡。",
+      "note": ""
+    },
+    {
+      "step": 69,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 188.88,
+      "sourceStep": 69,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄鮭20，末空格可工作鮭牌，來源同樣快速接替；上一鮭30數已歸零離場中。",
+      "note": ""
+    },
+    {
+      "step": 70,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#58485A",
+          "name": "黑紫",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 191.5,
+      "sourceStep": 70,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第三欄深40，三空格，清左下與旗子深塊；下一鮭25留最後。",
+      "note": ""
+    },
+    {
+      "step": 71,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 193.25,
+      "sourceStep": 71,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄白35，兩空格，來源深40後投入。",
+      "note": ""
+    },
+    {
+      "step": 72,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 193.5,
+      "sourceStep": 72,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄鮭35，末空格放可工作的鮭牌；深13白35工作中。",
+      "note": ""
+    },
+    {
+      "step": 73,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 198.25,
+      "sourceStep": 73,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄白25，三空格，獨立牌無連線。",
+      "note": ""
+    },
+    {
+      "step": 74,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 199.12,
+      "sourceStep": 74,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄白35，兩空格，接替正在消除的白25。",
+      "note": ""
+    },
+    {
+      "step": 75,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 199.62,
+      "sourceStep": 75,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "前白25已清，白35餘34工作，兩空格；第五欄白40接替。",
+      "note": ""
+    },
+    {
+      "step": 76,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#58485A",
+          "name": "黑紫",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 202.75,
+      "sourceStep": 76,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第五欄末深45，末空格可工作深色，白35餘5將清出空位；完成縮四欄。",
+      "note": ""
+    },
+    {
+      "step": 77,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#FFF0A1",
+          "name": "淡黃",
+          "count": 5
+        }
+      ],
+      "linked": false,
+      "videoTime": 207.5,
+      "sourceStep": 77,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "四欄原C4在321，黃5，四空格；先前黃1桃7已清，僅深1。",
+      "note": ""
+    },
+    {
+      "step": 78,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 207.88,
+      "sourceStep": 78,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄白30，三空格，下一白25獨立卡。",
+      "note": ""
+    },
+    {
+      "step": 79,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 207.9,
+      "sourceStep": 79,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第四欄末白25，四空格，無管線獨立點擊，完成縮三欄。",
+      "note": ""
+    },
+    {
+      "step": 80,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#E57169",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 211.88,
+      "sourceStep": 80,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "三欄原C3在288，末鮭25，四空格，完成縮兩欄。",
+      "note": ""
+    },
+    {
+      "step": 81,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 212.75,
+      "sourceStep": 81,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "兩欄原C2在255，白35，四空格。",
+      "note": ""
+    },
+    {
+      "step": 82,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 212.88,
+      "sourceStep": 82,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "第二欄末白40，四空格，完成後只剩第一欄置中222。",
+      "note": ""
+    },
+    {
+      "step": 83,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 213.62,
+      "sourceStep": 83,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "原C1最後一欄置中222，白25，三空格。",
+      "note": ""
+    },
+    {
+      "step": 84,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#EEEEF1",
+          "name": "白色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 214,
+      "sourceStep": 84,
+      "wait": "有空格再點。",
+      "detail": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied.",
+      "liveWait": "末張白20置中222，三空格，84步全部出完，保留自動加速。",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1032,
+    "source_url": "https://www.youtube.com/watch?v=Txsh6P1mt5M",
+    "source_version": "1.1.59",
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          254,
+          252,
+          255
+        ],
+        "hex": "#FEFCFF",
+        "lab": [
+          99.072265625,
+          1.4375,
+          -1.359375
+        ],
+        "n": 3574
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          255,
+          240,
+          161
+        ],
+        "hex": "#FFF0A1",
+        "lab": [
+          94.268798828125,
+          -5.78125,
+          39.953125
+        ],
+        "n": 1749
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          255,
+          221,
+          190
+        ],
+        "hex": "#FFDDBE",
+        "lab": [
+          90.087890625,
+          7.359375,
+          19.5625
+        ],
+        "n": 1327
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          229,
+          113,
+          105
+        ],
+        "hex": "#E57169",
+        "lab": [
+          61.07177734375,
+          44.296875,
+          25.65625
+        ],
+        "n": 1024
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          88,
+          72,
+          90
+        ],
+        "hex": "#58485A",
+        "lab": [
+          32.67822265625,
+          10.4375,
+          -8.046875
+        ],
+        "n": 841
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          193,
+          103,
+          104
+        ],
+        "hex": "#C16768",
+        "lab": [
+          53.948974609375,
+          35.96875,
+          15.765625
+        ],
+        "n": 756
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          255,
+          147,
+          153
+        ],
+        "hex": "#FF9399",
+        "lab": [
+          72.509765625,
+          41.1875,
+          14.765625
+        ],
+        "n": 575
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          239,
+          62,
+          95
+        ],
+        "hex": "#EF3E5F",
+        "lab": [
+          54.583740234375,
+          68.0,
+          23.15625
+        ],
+        "n": 396
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          209,
+          207,
+          210
+        ],
+        "hex": "#D1CFD2",
+        "lab": [
+          83.245849609375,
+          1.234375,
+          -1.234375
+        ],
+        "n": 178
+      },
+      {
+        "id": "C9",
+        "rgb": [
+          255,
+          196,
+          137
+        ],
+        "hex": "#FFC489",
+        "lab": [
+          83.148193359375,
+          14.171875,
+          37.609375
+        ],
+        "n": 148
+      },
+      {
+        "id": "C10",
+        "rgb": [
+          238,
+          238,
+          241
+        ],
+        "hex": "#EEEEF1",
+        "lab": [
+          94.024658203125,
+          0.546875,
+          -1.4375
+        ],
+        "name": "WHITE"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 10.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 2,
+        "video_time_s": 12.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#58485A",
+            "hex": "#58485A"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 3,
+        "video_time_s": 15.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 4,
+        "video_time_s": 19.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#58485A",
+            "hex": "#58485A"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 5,
+        "video_time_s": 22.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 6,
+        "video_time_s": 23.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 7,
+        "video_time_s": 25.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 8,
+        "video_time_s": 28.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 50,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 9,
+        "video_time_s": 31.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 10,
+        "video_time_s": 31.6,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 11,
+        "video_time_s": 33.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 12,
+        "video_time_s": 38.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 13,
+        "video_time_s": 39,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 14,
+        "video_time_s": 45.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 15,
+        "video_time_s": 46.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 16,
+        "video_time_s": 51.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 17,
+        "video_time_s": 51.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 18,
+        "video_time_s": 56,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 19,
+        "video_time_s": 56.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 20,
+        "video_time_s": 62.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 21,
+        "video_time_s": 63.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 22,
+        "video_time_s": 65.1,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 50,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 23,
+        "video_time_s": 65.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 45,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 24,
+        "video_time_s": 69.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 40,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 25,
+        "video_time_s": 74.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 26,
+        "video_time_s": 75.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 27,
+        "video_time_s": 81.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 28,
+        "video_time_s": 85.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 24,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 29,
+        "video_time_s": 86.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 30,
+        "video_time_s": 89.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 31,
+        "video_time_s": 90.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 32,
+        "video_time_s": 90.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 33,
+        "video_time_s": 96.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 34,
+        "video_time_s": 97.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 50,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 35,
+        "video_time_s": 98.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 27,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 36,
+        "video_time_s": 103.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 37,
+        "video_time_s": 107.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 38,
+        "video_time_s": 108.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C5",
+            "initial_count": 25,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 39,
+        "video_time_s": 109.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 40,
+        "video_time_s": 109.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 40,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 41,
+        "video_time_s": 114.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 42,
+        "video_time_s": 117.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 43,
+        "video_time_s": 118.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 44,
+        "video_time_s": 119.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 45,
+        "video_time_s": 125.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 39,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 46,
+        "video_time_s": 125.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 47,
+        "video_time_s": 126.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 48,
+        "video_time_s": 126.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 49,
+        "video_time_s": 133.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 50,
+        "video_time_s": 135.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 40,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 51,
+        "video_time_s": 136.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 52,
+        "video_time_s": 138.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 53,
+        "video_time_s": 143.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C6",
+            "initial_count": 26,
+            "palette_hex": "#FF9399",
+            "hex": "#FF9399"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 54,
+        "video_time_s": 144.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C5",
+            "initial_count": 40,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 55,
+        "video_time_s": 146.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 56,
+        "video_time_s": 150.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 57,
+        "video_time_s": 152.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-57.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 58,
+        "video_time_s": 159.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-58.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 59,
+        "video_time_s": 161,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 30,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-59.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 60,
+        "video_time_s": 162,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-60.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 61,
+        "video_time_s": 169,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-61.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 62,
+        "video_time_s": 172.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 40,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-62.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 63,
+        "video_time_s": 178.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 9,
+            "palette_hex": "#EF3E5F",
+            "hex": "#EF3E5F"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-63.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 64,
+        "video_time_s": 179.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 40,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-64.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 65,
+        "video_time_s": 179.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 50,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-65.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 66,
+        "video_time_s": 181.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 24,
+            "palette_hex": "#58485A",
+            "hex": "#58485A"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-66.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 67,
+        "video_time_s": 185.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-67.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 68,
+        "video_time_s": 188.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 21,
+            "palette_hex": "#C16768",
+            "hex": "#C16768"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-68.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 69,
+        "video_time_s": 188.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-69.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 70,
+        "video_time_s": 191.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 40,
+            "palette_hex": "#58485A",
+            "hex": "#58485A"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-70.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 71,
+        "video_time_s": 193.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-71.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 72,
+        "video_time_s": 193.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-72.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 73,
+        "video_time_s": 198.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-73.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 74,
+        "video_time_s": 199.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-74.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 75,
+        "video_time_s": 199.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C10",
+            "initial_count": 40,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-75.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 76,
+        "video_time_s": 202.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 45,
+            "palette_hex": "#58485A",
+            "hex": "#58485A"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-76.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 77,
+        "video_time_s": 207.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 5,
+            "palette_hex": "#FFF0A1",
+            "hex": "#FFF0A1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-77.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 78,
+        "video_time_s": 207.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 30,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-78.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 79,
+        "video_time_s": 207.9,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-79.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 80,
+        "video_time_s": 211.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#E57169",
+            "hex": "#E57169"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-80.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 81,
+        "video_time_s": 212.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 35,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-81.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 82,
+        "video_time_s": 212.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 40,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-82.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 83,
+        "video_time_s": 213.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-83.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      },
+      {
+        "step": 84,
+        "video_time_s": 214,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 20,
+            "palette_hex": "#EEEEF1",
+            "hex": "#EEEEF1"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-84.jpg",
+        "wait_condition": "Need 1 actual free slots; preserve source order, confirm current card count/color and pipes; zero linked sides remain occupied."
+      }
+    ],
+    "click_count": 84,
+    "card_count": 84,
+    "linked_clicks": 0,
+    "initial_count_sum": 2500,
+    "source_ending": "Full board/slots clear219s explicitly reviewed;222s transition logo, no Victorymodal shown.",
+    "source_channel": "Colony-Flow",
+    "published_at_taipei": "2026-11-26T04:11:42+08:00",
+    "verified_candidates": 12,
+    "notes": [
+      "17eventpages and84nativecriticalcheckpoints fullyreviewed.84independentclicks84cardsNOvisiblepipes.Initialcountsum2500=50x50.EachC1-C4has17cards,C5has16. Palettebudgets verified against independently clustered originalsourcegrid: white1134,yellow200,peach259,salmon402,dark169,brown301,coral26,red9.",
+      "C0EMPTY,C1yellow#FFF0A1,C2peach#FFDDBE,C3salmon#E57169,C4dark#58485A,C5brown#C16768,C6coral#FF9399,C7red#EF3E5F,C10white#EEEEF1. C8graytransition,C9backgroundnotcard.",
+      "Shield4atC3iscovercounterNOTcard,fallsasfrontleaves4to0.Donotclickshieldasamove.C2curtainvisualuncoverautomatic.Questionsreveal sourceconfirmedcounts.",
+      "Criticalcorrection: step36at103.62isC5white35 (samecolorreplacement), step39at109.5isC3white35 (anotherwhite35staysfront); notC1white30.Initialsumandpercolorbudgetsnowexact.",
+      "Source initial8s2xgray,by103.7s timed2xactive17m06. Live1x, use actual counts/slots rather than replayseconds; no manual2x.",
+      "C5exhauststep76=>4colsC1=123C2=189C3=255C4=321. C4exhauststep79=>3colsC1=156C2=222C3=288. C3exhauststep80=>2colsC1=189C2=255. C2exhauststep82=>lastC1=222.",
+      "Sourceversion1.1.59 live1.1.60sameboard/frontverified.Sourcewhite25around207.9separateclickafterwhite30.NOlinks.OnlyactualVictorywillbefinalized;fourstartsmax,analyzefailurebeforeretry."
+    ]
+  },
+  "liveActions": [
+    {
+      "step": 1,
+      "source_step": 1,
+      "at": "2026-11-30T04:01:03.919Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 30,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D1D0D2",
+      "slots_after": [
+        "#E8E7E9",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄白30，五格空，來源首牌，第二欄同數白30不動。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#E0E6E9",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 2,
+      "source_step": 2,
+      "at": "2026-11-30T04:01:12.459Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C4",
+          "initial_count": 35,
+          "palette_hex": "#58485A",
+          "hex": "#58485A"
+        }
+      ],
+      "measured_source_hex": "#564758",
+      "slots_after": [
+        "#F0EFF1",
+        "#544756",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄深35，四空格，開底部深輪廓。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#424152",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 3,
+      "source_step": 3,
+      "at": "2026-11-30T04:01:21.873Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EBEDEC",
+      "slots_after": [
+        "#F0EFF1",
+        "#564859",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄白25，三空格，藍4為遮罩不點；選白牌本體。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#DFE5E6",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 4,
+      "source_step": 4,
+      "at": "2026-11-30T04:01:46.697Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C4",
+          "initial_count": 25,
+          "palette_hex": "#58485A",
+          "hex": "#58485A"
+        }
+      ],
+      "measured_source_hex": "#5C535D",
+      "slots_after": [
+        "#564657",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "前白25與深35已清，五格空；第三欄深25，遮罩將4降3。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#484557",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 5,
+      "source_step": 5,
+      "at": "2026-11-30T04:01:58.724Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#C2C6C5",
+      "slots_after": [
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄白20，四空格；遮罩3將降2，非額外卡牌。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#D8DDE1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 6,
+      "source_step": 6,
+      "at": "2026-11-30T04:02:07.135Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C5",
+          "initial_count": 25,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#BD676A",
+      "slots_after": [
+        "#C06669",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄棕25，四空格；確認色碼與第四欄鮭20不同。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#9E585E",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 7,
+      "source_step": 7,
+      "at": "2026-11-30T04:02:15.841Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C3",
+          "initial_count": 20,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#C77068",
+      "slots_after": [
+        "#C16869",
+        "#DE7169",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄鮭20，四空格，問號下一張應白50。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#CA645E",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 8,
+      "source_step": 8,
+      "at": "2026-11-30T04:02:24.775Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 50,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#CCD0D0",
+      "slots_after": [
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄白50已翻出，三空格，來源棕鮭開路後投入白50。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#D9DEE1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 9,
+      "source_step": 9,
+      "at": "2026-11-30T04:02:54.308Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C2",
+          "initial_count": 30,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#D7CBB8",
+      "slots_after": [
+        "#F2D9BA",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄桃30，五格空，與下方鮭25分開點。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#FCD3B7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 10,
+      "source_step": 10,
+      "at": "2026-11-30T04:03:04.248Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C3",
+          "initial_count": 25,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#D2756C",
+      "slots_after": [
+        "#E16F69",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄鮭25，四空格，與棕色25不同。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#C56863",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 11,
+      "source_step": 11,
+      "at": "2026-11-30T04:03:14.657Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#DAD9DA",
+      "slots_after": [
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄首張白20，四空格；後面仍有兩張同數白20。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#E0E6E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 12,
+      "source_step": 12,
+      "at": "2026-11-30T04:03:24.347Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C3",
+          "initial_count": 35,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#E27068",
+      "slots_after": [
+        "#E46F67",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄鮭35，四空格；來源下一張工作鮭牌。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#C96660",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 13,
+      "source_step": 13,
+      "at": "2026-11-30T04:03:38.673Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#DBDADE",
+      "slots_after": [
+        "#EFEEF0",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄第二白20，前白20已清，四空格，非同牌重點。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#E0E6E7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 14,
+      "source_step": 14,
+      "at": "2026-11-30T04:03:49.782Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C3",
+          "initial_count": 25,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#E36F67",
+      "slots_after": [
+        "#E27168",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄鮭25，四空格，下一張白35將保留到第36步。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#C96461",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 15,
+      "source_step": 15,
+      "at": "2026-11-30T04:03:58.565Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EEEEED",
+      "slots_after": [
+        "#EFEEF0",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄白25，遮罩2將降1，四空格。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#E1E5E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 16,
+      "source_step": 16,
+      "at": "2026-11-30T04:04:07.550Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 30,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D3D2D4",
+      "slots_after": [
+        "#EAE9EB",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄初始白30現在才投入，四空格；其下白25與棕25另記。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#DEE6E7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 17,
+      "source_step": 17,
+      "at": "2026-11-30T04:04:18.525Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C3",
+          "initial_count": 30,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#CD7365",
+      "slots_after": [
+        "#D37266",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄鮭30，四空格；遮罩1將消失，之後桃20露出。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#C9645C",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 18,
+      "source_step": 18,
+      "at": "2026-11-30T04:04:28.389Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EEEDEF",
+      "slots_after": [
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄白25，四空格，下一棕25尚未翻出。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#E0E7E6",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 19,
+      "source_step": 19,
+      "at": "2026-11-30T04:04:39.661Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C5",
+          "initial_count": 25,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#B36C6E",
+      "slots_after": [
+        "#BD676A",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄問號已翻棕25，四空格，與下方棕45分開。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#9B5B63",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 20,
+      "source_step": 20,
+      "at": "2026-11-30T04:05:05.579Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C1",
+          "initial_count": 35,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#FAEDA0",
+      "slots_after": [
+        "#FBEE9E",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "棕25已清，五格空；第一欄黃色35。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#FBE095",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 21,
+      "source_step": 21,
+      "at": "2026-11-30T04:05:14.770Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#DBDADC",
+      "slots_after": [
+        "#FEEE9D",
+        "#EEEBEE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄第三張白20，四空格；其下問號將翻白24。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#E0E6E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 22,
+      "source_step": 22,
+      "at": "2026-11-30T04:05:24.084Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C3",
+          "initial_count": 50,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#DB716A",
+      "slots_after": [
+        "#FFF0A3",
+        "#D76E68",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄鮭50，三空格；黃色23白20仍工作。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#C7675F",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 23,
+      "source_step": 23,
+      "at": "2026-11-30T04:05:34.406Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C5",
+          "initial_count": 45,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#BF6869",
+      "slots_after": [
+        "#FFF0A1",
+        "#E87168",
+        "#C26868",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄棕45，三空格，鮭50可持續開路。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#9C575F",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 24,
+      "source_step": 24,
+      "at": "2026-11-30T04:05:44.522Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 40,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D8DBDC",
+      "slots_after": [
+        "#FFF0A1",
+        "#ECEBED",
+        "#C16869",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄白40，兩空格，來源白牌接替。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#D8DFDF",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 25,
+      "source_step": 25,
+      "at": "2026-11-30T04:06:09.390Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C5",
+          "initial_count": 30,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#BA6765",
+      "slots_after": [
+        "#B76767",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "棕45白40已清，只黃4；第一欄棕30，四空格。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#9B5761",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 26,
+      "source_step": 26,
+      "at": "2026-11-30T04:06:18.373Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D5D7D8",
+      "slots_after": [
+        "#9D5260",
+        "#EBEAEC",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄問號翻白35，四空格，黃35已清。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#D9DFE1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 27,
+      "source_step": 27,
+      "at": "2026-11-30T04:06:28.073Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C2",
+          "initial_count": 20,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#E0C6AB",
+      "slots_after": [
+        "#F5DCBA",
+        "#F0EFF1",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄桃20，三空格，來源白35之後投入。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#FDD3B3",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 28,
+      "source_step": 28,
+      "at": "2026-11-30T04:06:38.932Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 24,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#DDDCDE",
+      "slots_after": [
+        "#EFEEEF",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄白24，三空格，數字24原圖已確認。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#E0E5E9",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 29,
+      "source_step": 29,
+      "at": "2026-11-30T04:06:47.737Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C3",
+          "initial_count": 30,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#BF756E",
+      "slots_after": [
+        "#D47167",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄鮭30，四空格，下一紅9暫不動。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#C56861",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 30,
+      "source_step": 30,
+      "at": "2026-11-30T04:07:14.392Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C1",
+          "initial_count": 25,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#FDEEA1",
+      "slots_after": [
+        "#FDEF9F",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "五格空；第二欄黃色25，第三欄黃色50保持不動。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#FCE095",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 31,
+      "source_step": 31,
+      "at": "2026-11-30T04:07:26.107Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 30,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#C2C5C5",
+      "slots_after": [
+        "#FEF0A0",
+        "#EFEEF0",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄白30，四空格；下一桃35再分開投入。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#D9DFE0",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 32,
+      "source_step": 32,
+      "at": "2026-11-30T04:07:34.756Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C2",
+          "initial_count": 35,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#E5CCB3",
+      "slots_after": [
+        "#F6DCBA",
+        "#F0EFF1",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄桃35，三空格，下一桃40不同牌保留第40步。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#F1CDB1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 33,
+      "source_step": 33,
+      "at": "2026-11-30T04:07:48.529Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D4D3D5",
+      "slots_after": [
+        "#FFDEBC",
+        "#EEECED",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄白20，三空格；問號下一張仍白20，同色獨立接替。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#E0E6E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 34,
+      "source_step": 34,
+      "at": "2026-11-30T04:07:59.802Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C1",
+          "initial_count": 50,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#EDE79D",
+      "slots_after": [
+        "#FFDEBC",
+        "#F5E79D",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄黃色50，三空格，來源接白20後投入。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#FDE093",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 35,
+      "source_step": 35,
+      "at": "2026-11-30T04:08:10.466Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C3",
+          "initial_count": 27,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#D2766F",
+      "slots_after": [
+        "#FFDEBB",
+        "#FEF0A0",
+        "#E07267",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄鮭27，三空格；下一鮭30先保留。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#C66761",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 36,
+      "source_step": 36,
+      "at": "2026-11-30T04:08:19.358Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#ECEBED",
+      "slots_after": [
+        "#EFEEF0",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "修正研究步驟：第五欄首白35在354，非第一欄白20；兩空格足夠。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#DEE5E7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 37,
+      "source_step": 37,
+      "at": "2026-11-30T04:08:27.877Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C3",
+          "initial_count": 30,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#CD7465",
+      "slots_after": [
+        "#F0EFF1",
+        "#D06D67",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄鮭30，四空格；第五欄又露白35證實先前同色接替。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#C96460",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 38,
+      "source_step": 38,
+      "at": "2026-11-30T04:08:38.421Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C5",
+          "initial_count": 25,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#B46D6E",
+      "slots_after": [
+        "#BD6669",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄棕25，三空格；下方兩張白35可見，下一步只出第一張。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#9D5B62",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 39,
+      "source_step": 39,
+      "at": "2026-11-30T04:08:46.653Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D4DBD9",
+      "slots_after": [
+        "#ECEBED",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "研究修正步驟：第三欄第一白35，非第一欄白30；四空格。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#D8DEE0",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 40,
+      "source_step": 40,
+      "at": "2026-11-30T04:08:55.443Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C2",
+          "initial_count": 40,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#F8DABA",
+      "slots_after": [
+        "#F0EFF1",
+        "#FDDCBE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄桃40，四空格；下方問號下一桃39將留第45步。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#FED3B2",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 41,
+      "source_step": 41,
+      "at": "2026-11-30T04:09:04.231Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EEEDEF",
+      "slots_after": [
+        "#EFEEF0",
+        "#F0D3B5",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄第二張白35，三空格；出後應翻珊瑚26。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#E0E4E7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 42,
+      "source_step": 42,
+      "at": "2026-11-30T04:09:14.460Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D4D3D5",
+      "slots_after": [
+        "#F0EFF1",
+        "#FFDDBD",
+        "#EBEDEC",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄第二張白20，三空格；下一棕20不同色族。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#E1E6E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 43,
+      "source_step": 43,
+      "at": "2026-11-30T04:09:22.793Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C5",
+          "initial_count": 20,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#AB696E",
+      "slots_after": [
+        "#C26869",
+        "#FFDEBB",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄棕20，兩空格，下一黃25獨立卡。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#9B5B63",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 44,
+      "source_step": 44,
+      "at": "2026-11-30T04:09:37.147Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C1",
+          "initial_count": 25,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#E1DA9B",
+      "slots_after": [
+        "#FBF09C",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "白牌已全清，棕19桃5；第一欄黃25，三空格。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#F3D992",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 45,
+      "source_step": 45,
+      "at": "2026-11-30T04:10:03.609Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C2",
+          "initial_count": 39,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#F7D5B7",
+      "slots_after": [
+        "#F8DBBC",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "黃25已清，五格空；第二欄桃39，前桃40另張已清。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#FED2B3",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 46,
+      "source_step": 46,
+      "at": "2026-11-30T04:10:13.741Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EDECED",
+      "slots_after": [
+        "#FEDEBB",
+        "#EEEDF0",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄第二白35，四空格；下一鮭20已見。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#E0E5E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 47,
+      "source_step": 47,
+      "at": "2026-11-30T04:10:21.667Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C1",
+          "initial_count": 20,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#DAD09E",
+      "slots_after": [
+        "#F4EE9D",
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄黃20，三空格，桃13白35工作中。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#FCDF91",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 48,
+      "source_step": 48,
+      "at": "2026-11-30T04:10:31.393Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C3",
+          "initial_count": 20,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#CF7367",
+      "slots_after": [
+        "#DF6F68",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄鮭20，三空格，白35餘9持續工作。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#C9645C",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 49,
+      "source_step": 49,
+      "at": "2026-11-30T04:10:57.253Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EFEEF0",
+      "slots_after": [
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "五格空；第一欄白25，將翻黃40。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#E0E6E6",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 50,
+      "source_step": 50,
+      "at": "2026-11-30T04:11:07.181Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C1",
+          "initial_count": 40,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#E3DE95",
+      "slots_after": [
+        "#F7ED9B",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄黃色40，四空格；與先前黃35黃25不同獨立牌。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#F3DA92",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 51,
+      "source_step": 51,
+      "at": "2026-11-30T04:11:15.182Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#BEC2C2",
+      "slots_after": [
+        "#FDEE9C",
+        "#F0EFF0",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄問號白20，四空格，下一白35留第60步。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#D9E0E1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 52,
+      "source_step": 52,
+      "at": "2026-11-30T04:11:24.702Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C2",
+          "initial_count": 25,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#FCDBBD",
+      "slots_after": [
+        "#FDED9D",
+        "#FDDCBC",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄桃25，三空格，與第三欄白25區分色碼。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#FED3B4",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 53,
+      "source_step": 53,
+      "at": "2026-11-30T04:11:52.166Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C6",
+          "initial_count": 26,
+          "palette_hex": "#FF9399",
+          "hex": "#FF9399"
+        }
+      ],
+      "measured_source_hex": "#E78F96",
+      "slots_after": [
+        "#FBEF9C",
+        "#FC9296",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄珊瑚26，四空格，與鮭色C3不同。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#FB878F",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 54,
+      "source_step": 54,
+      "at": "2026-11-30T04:12:00.559Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C5",
+          "initial_count": 40,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#AF6B6C",
+      "slots_after": [
+        "#FBEF9C",
+        "#FF9299",
+        "#BB6665",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄棕40，三空格，珊瑚26先保留工作。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#9D5C5F",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 55,
+      "source_step": 55,
+      "at": "2026-11-30T04:12:08.799Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EBEDEC",
+      "slots_after": [
+        "#FBEF9C",
+        "#FE9499",
+        "#C16869",
+        "#EEEEF1",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄白25，兩空格，下一桃30留第57步。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#E0E3E9",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 56,
+      "source_step": 56,
+      "at": "2026-11-30T04:12:37.322Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 30,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D3D2D4",
+      "slots_after": [
+        "#FDF0A0",
+        "#FF9398",
+        "#E3E0E3",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "棕40白25已清，黃31珊瑚7；第二欄白30，三空格。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#E0E6E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 57,
+      "source_step": 57,
+      "at": "2026-11-30T04:12:48.074Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C2",
+          "initial_count": 30,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#E0C3AB",
+      "slots_after": [
+        "#F3EB9C",
+        "#FF9399",
+        "#E9D3B4",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄桃30，兩空格，與第二欄白30不同。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#FDD3B3",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 58,
+      "source_step": 58,
+      "at": "2026-11-30T04:13:14.021Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EDECEE",
+      "slots_after": [
+        "#FEEFA1",
+        "#FF9399",
+        "#EEEDEF",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "桃30白30已清，黃27珊瑚4；第二欄白35，三空格。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#E0E6E7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 59,
+      "source_step": 59,
+      "at": "2026-11-30T04:13:22.247Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C5",
+          "initial_count": 30,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#A96C6D",
+      "slots_after": [
+        "#FEEFA1",
+        "#FF9399",
+        "#F1EEF3",
+        "#BC6669",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄棕30，兩空格，白35仍工作。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#9B5A63",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 60,
+      "source_step": 60,
+      "at": "2026-11-30T04:13:35.481Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EFEEF0",
+      "slots_after": [
+        "#FEEFA1",
+        "#FF9399",
+        "#ECEDEE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第一欄白35，上一白35餘8工作中；末格放可工作的白牌接替。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#E0E6E8",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 61,
+      "source_step": 61,
+      "at": "2026-11-30T04:14:04.446Z",
+      "original_column": "C1",
+      "current_x": 90,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 30,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#BFC1C2",
+      "slots_after": [
+        "#FDEFA3",
+        "#EEEEEF",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "白35已清，黃27珊瑚2；第一欄白30，三空格。",
+      "alternate_body_hex": {
+        "x": 106,
+        "y": 733,
+        "hex": "#D9E0E1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 62,
+      "source_step": 62,
+      "at": "2026-11-30T04:14:13.623Z",
+      "original_column": "C2",
+      "current_x": 156,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C5",
+          "initial_count": 40,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#BD6668",
+      "slots_after": [
+        "#FDEFA3",
+        "#CB7C7C",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄棕40，三空格，將翻白35。",
+      "alternate_body_hex": {
+        "x": 172,
+        "y": 733,
+        "hex": "#9B5860",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 63,
+      "source_step": 63,
+      "at": "2026-11-30T04:14:42.827Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C7",
+          "initial_count": 9,
+          "palette_hex": "#EF3E5F",
+          "hex": "#EF3E5F"
+        }
+      ],
+      "measured_source_hex": "#F03D5E",
+      "slots_after": [
+        "#FDEFA0",
+        "#EF3E5E",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "只黃27暫留；第四欄紅9，四空格，可消狗嘴紅色塊。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#DD3557",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 64,
+      "source_step": 64,
+      "at": "2026-11-30T04:14:51.862Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C2",
+          "initial_count": 40,
+          "palette_hex": "#FFDDBE",
+          "hex": "#FFDDBE"
+        }
+      ],
+      "measured_source_hex": "#DDCCB1",
+      "slots_after": [
+        "#FFEFA3",
+        "#FADABA",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄問號桃40，三空格；紅9可等待其餘路徑。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#F0CBAF",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 65,
+      "source_step": 65,
+      "at": "2026-11-30T04:15:01.413Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 50,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#CCCED0",
+      "slots_after": [
+        "#FEEE9E",
+        "#FDDDBD",
+        "#EFF0F1",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄白50，三空格；紅9已清，桃39工作中。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#D8DDE0",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 66,
+      "source_step": 66,
+      "at": "2026-11-30T04:15:12.479Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C4",
+          "initial_count": 24,
+          "palette_hex": "#58485A",
+          "hex": "#58485A"
+        }
+      ],
+      "measured_source_hex": "#544755",
+      "slots_after": [
+        "#FFF0A0",
+        "#FFDDBA",
+        "#F0EFF1",
+        "#544756",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄深24，兩空格；白50可工作，深色清左下與旗框。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#444053",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 67,
+      "source_step": 67,
+      "at": "2026-11-30T04:15:40.412Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C3",
+          "initial_count": 30,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#C46F68",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#D36E66",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "深24白50已清，黃4桃7；第四欄鮭30，三空格。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#CB665E",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 68,
+      "source_step": 68,
+      "at": "2026-11-30T04:15:49.545Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C5",
+          "initial_count": 21,
+          "palette_hex": "#C16768",
+          "hex": "#C16768"
+        }
+      ],
+      "measured_source_hex": "#B46C6F",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#D3CFCF",
+        "#B9646A",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄棕21，兩空格；下一鮭20不同卡。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#9B5B62",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 69,
+      "source_step": 69,
+      "at": "2026-11-30T04:15:58.248Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C3",
+          "initial_count": 20,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#BC736C",
+      "slots_after": [
+        "#FEF0A0",
+        "#FFDDBB",
+        "#E6726B",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄鮭20，末空格可工作鮭牌，來源同樣快速接替；上一鮭30數已歸零離場中。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#C56864",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 70,
+      "source_step": 70,
+      "at": "2026-11-30T04:16:30.038Z",
+      "original_column": "C3",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C4",
+          "initial_count": 40,
+          "palette_hex": "#58485A",
+          "hex": "#58485A"
+        }
+      ],
+      "measured_source_hex": "#554657",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#554858",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第三欄深40，三空格，清左下與旗子深塊；下一鮭25留最後。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#434153",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 71,
+      "source_step": 71,
+      "at": "2026-11-30T04:16:38.222Z",
+      "original_column": "C4",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EDECEE",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#574857",
+        "#EDEDEF",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄白35，兩空格，來源深40後投入。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#E0E5E7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 72,
+      "source_step": 72,
+      "at": "2026-11-30T04:16:46.955Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C3",
+          "initial_count": 35,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#DF7167",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#E1706B",
+        "#F0F0F1",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄鮭35，末空格放可工作的鮭牌；深13白35工作中。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#C96660",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 73,
+      "source_step": 73,
+      "at": "2026-11-30T04:17:16.371Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D9D8DA",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBC",
+        "#EDEDF0",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄白25，三空格，獨立牌無連線。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#D9DEE1",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 74,
+      "source_step": 74,
+      "at": "2026-11-30T04:17:26.607Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D7D9DA",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#E8ECEB",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄白35，兩空格，接替正在消除的白25。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#D9DEE0",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 75,
+      "source_step": 75,
+      "at": "2026-11-30T04:17:35.506Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C10",
+          "initial_count": 40,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D6D8D9",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#F1EFF0",
+        "#ECEBEE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "前白25已清，白35餘34工作，兩空格；第五欄白40接替。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#DADEDE",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 76,
+      "source_step": 76,
+      "at": "2026-11-30T04:17:47.902Z",
+      "original_column": "C5",
+      "current_x": 354,
+      "cards": [
+        {
+          "original_column": "C5",
+          "color_id": "C4",
+          "initial_count": 45,
+          "palette_hex": "#58485A",
+          "hex": "#58485A"
+        }
+      ],
+      "measured_source_hex": "#5C5460",
+      "slots_after": [
+        "#FEF0A0",
+        "#FEDEBB",
+        "#574858",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第五欄末深45，末空格可工作深色，白35餘5將清出空位；完成縮四欄。",
+      "alternate_body_hex": {
+        "x": 370,
+        "y": 733,
+        "hex": "#494656",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 77,
+      "source_step": 77,
+      "at": "2026-11-30T04:18:20.153Z",
+      "original_column": "C4",
+      "current_x": 321,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C1",
+          "initial_count": 5,
+          "palette_hex": "#FFF0A1",
+          "hex": "#FFF0A1"
+        }
+      ],
+      "measured_source_hex": "#FFF0A1",
+      "slots_after": [
+        "#FEF0A1",
+        "#FEFEFE",
+        "#574859",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "四欄原C4在321，黃5，四空格；先前黃1桃7已清，僅深1。",
+      "alternate_body_hex": {
+        "x": 337,
+        "y": 733,
+        "hex": "#ECD18E",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 78,
+      "source_step": 78,
+      "at": "2026-11-30T04:18:30.089Z",
+      "original_column": "C4",
+      "current_x": 321,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 30,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#B8BCBB",
+      "slots_after": [
+        "#EFEEF1",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄白30，三空格，下一白25獨立卡。",
+      "alternate_body_hex": {
+        "x": 337,
+        "y": 733,
+        "hex": "#D5DFDF",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 79,
+      "source_step": 79,
+      "at": "2026-11-30T04:18:39.415Z",
+      "original_column": "C4",
+      "current_x": 321,
+      "cards": [
+        {
+          "original_column": "C4",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#D6D8D9",
+      "slots_after": [
+        "#EDEDEB",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第四欄末白25，四空格，無管線獨立點擊，完成縮三欄。",
+      "alternate_body_hex": {
+        "x": 337,
+        "y": 733,
+        "hex": "#D7DFDE",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 80,
+      "source_step": 80,
+      "at": "2026-11-30T04:18:51.406Z",
+      "original_column": "C3",
+      "current_x": 288,
+      "cards": [
+        {
+          "original_column": "C3",
+          "color_id": "C3",
+          "initial_count": 25,
+          "palette_hex": "#E57169",
+          "hex": "#E57169"
+        }
+      ],
+      "measured_source_hex": "#E07168",
+      "slots_after": [
+        "#E37169",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "三欄原C3在288，末鮭25，四空格，完成縮兩欄。",
+      "alternate_body_hex": {
+        "x": 304,
+        "y": 733,
+        "hex": "#C16B63",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 81,
+      "source_step": 81,
+      "at": "2026-11-30T04:19:01.822Z",
+      "original_column": "C2",
+      "current_x": 255,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 35,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EBEDEF",
+      "slots_after": [
+        "#EFEEF0",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "兩欄原C2在255，白35，四空格。",
+      "alternate_body_hex": {
+        "x": 271,
+        "y": 733,
+        "hex": "#CFD8DB",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 82,
+      "source_step": 82,
+      "at": "2026-11-30T04:19:10.915Z",
+      "original_column": "C2",
+      "current_x": 255,
+      "cards": [
+        {
+          "original_column": "C2",
+          "color_id": "C10",
+          "initial_count": 40,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#DADBDD",
+      "slots_after": [
+        "#F0EFF1",
+        "#ECEBEE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "第二欄末白40，四空格，完成後只剩第一欄置中222。",
+      "alternate_body_hex": {
+        "x": 271,
+        "y": 733,
+        "hex": "#DADFE0",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 83,
+      "source_step": 83,
+      "at": "2026-11-30T04:19:21.306Z",
+      "original_column": "C1",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 25,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#EFEDED",
+      "slots_after": [
+        "#EFEEF0",
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "原C1最後一欄置中222，白25，三空格。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#D0D6D7",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    },
+    {
+      "step": 84,
+      "source_step": 84,
+      "at": "2026-11-30T04:19:30.382Z",
+      "original_column": "C1",
+      "current_x": 222,
+      "cards": [
+        {
+          "original_column": "C1",
+          "color_id": "C10",
+          "initial_count": 20,
+          "palette_hex": "#EEEEF1",
+          "hex": "#EEEEF1"
+        }
+      ],
+      "measured_source_hex": "#C1C8C4",
+      "slots_after": [
+        "#F0EFF1",
+        "#FEFEFE",
+        "#FFFEFE",
+        "#FEFEFE",
+        "#FEFEFE"
+      ],
+      "observed_wait_reason": "末張白20置中222，三空格，84步全部出完，保留自動加速。",
+      "alternate_body_hex": {
+        "x": 238,
+        "y": 733,
+        "hex": "#DAE0E0",
+        "reason": "Lower-rightbodycomparisonwhenpipeoccludesdefaultpatch."
+      }
+    }
+  ],
+  "image": "images/1032.jpg"
+}
