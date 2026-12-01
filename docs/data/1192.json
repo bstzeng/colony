@@ -1,0 +1,2662 @@
+{
+  "level": 1192,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=dJKXRiCAZYA",
+  "channel": "ZBB gamers",
+  "published": "2026-11-30T08:57:24+08:00",
+  "version": "not_visible_in_cropped_source",
+  "board": "白底黑框亮粉躺臥小豬，左金鑰匙、右藍鑰匙。前排原1金鎖、原2冰白70、原3冰白40；原3亮粉35後方有藍鎖。",
+  "initialColumns": 3,
+  "clicks": 34,
+  "cards": 34,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對6支精確候選實際發布日期，採核對範圍內最新完整影片；影片核對，尚未手機實測。",
+    "34次獨立點擊34張牌，沒有管線；原1／2／3分別13／11／10張，初始數字總和1232。",
+    "開局原2白70、原3白40、原2白80、原2白40、原2黑35。原2再白40、白38、第二張黑35、亮粉30、白40；38是實際初始數字。",
+    "原3亮粉35取得藍鑰匙後解鎖，再黑30、白35、粉25、粉25、粉30；後續白34、第三張粉25，最後白40保留到收尾。34不能寫35；前排白40整理升起不是已進五格。",
+    "原2第三張黑35留在前排到85秒附近才出，接原2最後白40。原3最後白40約91秒才出，是另一張；兩欄最後40不能合併成同一次。",
+    "原1金鎖正常解開後白40、粉25、白40、粉30、白40、粉25、白40、黑35，再粉25、白40、粉25、白40、粉25；六張白40、五張粉25分別保留。",
+    "原1杯2依次揭露白40與粉30；後面杯5依次揭露粉25、白40、粉25、白40、粉25。杯數在下一張揭露時遞減，所有牌仍各自點擊；不是道具。",
+    "原1用盡、原2用盡後各次辨識重新置中位置。白卡相同色不代表沒有新牌，必須核對前排揭露及五格數字上升；白閃與退出動畫也不是新卡。",
+    "原片1440×1080裁切x448寬544，正規化884×1964；重新量測卡面y1255、橫向中心左48像素，避開白卡數字4的筆畫，保留ROI核對影格。0～91秒2x灰，未見手動加速；不按固定秒差，不用道具、金幣或廣告。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "冰白",
+      "rgb": [
+        239,
+        240,
+        241
+      ],
+      "hex": "#EFF0F1",
+      "lab": [
+        94.598388671875,
+        -0.140625,
+        -0.59375
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 1,
+        "roi": [
+          128,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "黑灰",
+      "rgb": [
+        88,
+        73,
+        88
+      ],
+      "hex": "#584958",
+      "lab": [
+        32.891845703125,
+        9.359375,
+        -6.46875
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 5,
+        "roi": [
+          659,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "亮粉",
+      "rgb": [
+        255,
+        171,
+        219
+      ],
+      "hex": "#FFABDB",
+      "lab": [
+        79.290771484375,
+        37.609375,
+        -11.421875
+      ],
+      "calibration": {
+        "video_time_s": 35,
+        "slot": 4,
+        "roi": [
+          527,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        253,
+        250
+      ],
+      "hex": "#FEFDFA",
+      "lab": [
+        99.18212890625,
+        -0.015625,
+        1.609375
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 5,
+        "roi": [
+          659,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 70
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.62,
+      "sourceStep": 1,
+      "wait": "開局原1金鎖先保留，先原2冰白70進第一格。",
+      "detail": "開局原1金鎖先保留，先原2冰白70進第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.12,
+      "sourceStep": 2,
+      "wait": "接原3冰白40進第二格；原3露亮粉35。",
+      "detail": "接原3冰白40進第二格；原3露亮粉35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 80
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.5,
+      "sourceStep": 3,
+      "wait": "再原2冰白80進第三格；不是原2第一張70。",
+      "detail": "再原2冰白80進第三格；不是原2第一張70。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 3,
+      "sourceStep": 4,
+      "wait": "原2第一張冰白40進第四格，原2露黑35；四張白牌各自獨立。",
+      "detail": "原2第一張冰白40進第四格，原2露黑35；四張白牌各自獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#584958",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 5.25,
+      "sourceStep": 5,
+      "wait": "接原2第一張黑35填第五格，原2露下一張白40；黑35會長留35。",
+      "detail": "接原2第一張黑35填第五格，原2露下一張白40；黑35會長留35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.12,
+      "sourceStep": 6,
+      "wait": "原3最早白40清空後，原2第二張冰白40進第二格；同色接替要看原2前排38揭露。",
+      "detail": "原3最早白40清空後，原2第二張冰白40進第二格；同色接替要看原2前排38揭露。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 38
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.75,
+      "sourceStep": 7,
+      "wait": "原2最早白40清空釋格後，原2冰白38進第四格；38是初始數，不是40。",
+      "detail": "原2最早白40清空釋格後，原2冰白38進第四格；38是初始數，不是40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#584958",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 24,
+      "sourceStep": 8,
+      "wait": "原2最早白70清空後，原2第二張黑35進第一格；第一張黑35仍可能在第五格，不能漏記兩張。",
+      "detail": "原2最早白70清空後，原2第二張黑35進第一格；第一張黑35仍可能在第五格，不能漏記兩張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 27,
+      "sourceStep": 9,
+      "wait": "原2第二張白40清空後，原2亮粉30進第二格；原3亮粉35先保留。",
+      "detail": "原2第二張白40清空後，原2亮粉30進第二格；原3亮粉35先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 27.75,
+      "sourceStep": 10,
+      "wait": "冰白38清空後，原2第三張冰白40進第三格；原2露第三張黑35，先不出。",
+      "detail": "冰白38清空後，原2第三張冰白40進第三格；原2露第三張黑35，先不出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 30,
+      "sourceStep": 11,
+      "wait": "有第四格空位時原3亮粉35出場；正常取得藍鑰匙並解鎖後原3露黑30，不用道具。",
+      "detail": "有第四格空位時原3亮粉35出場；正常取得藍鑰匙並解鎖後原3露黑30，不用道具。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#584958",
+          "name": "黑灰",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 41.62,
+      "sourceStep": 12,
+      "wait": "原2第二張黑35清空後，原3黑30進第二格；此時第一張原2黑35也快清完。",
+      "detail": "原2第二張黑35清空後，原3黑30進第二格；此時第一張原2黑35也快清完。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 41.88,
+      "sourceStep": 13,
+      "wait": "原2第一張黑35完全清空後，原3冰白35進第一格。",
+      "detail": "原2第一張黑35完全清空後，原3冰白35進第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.12,
+      "sourceStep": 14,
+      "wait": "接原3第一張亮粉25進第三格，原3仍露另一張25。",
+      "detail": "接原3第一張亮粉25進第三格，原3仍露另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.5,
+      "sourceStep": 15,
+      "wait": "再原3第二張亮粉25進第四格；兩張25是獨立點擊。",
+      "detail": "再原3第二張亮粉25進第四格；兩張25是獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.62,
+      "sourceStep": 16,
+      "wait": "接原3亮粉30填第五格，原3露冰白34；34不是35或40。",
+      "detail": "接原3亮粉30填第五格，原3露冰白34；34不是35或40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 51,
+      "sourceStep": 17,
+      "wait": "原3第一張亮粉25清空後，原3冰白34進第三格；原3露另一張亮粉25。",
+      "detail": "原3第一張亮粉25清空後，原3冰白34進第三格；原3露另一張亮粉25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 51.5,
+      "sourceStep": 18,
+      "wait": "原3第二張亮粉25清空後，原3第三張亮粉25進第四格；原3最後白40先保留。",
+      "detail": "原3第二張亮粉25清空後，原3第三張亮粉25進第四格；原3最後白40先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.88,
+      "sourceStep": 19,
+      "wait": "金鎖正常解開且最早白35清空後，原1第一張冰白40進第一格；不點鎖或道具。",
+      "detail": "金鎖正常解開且最早白35清空後，原1第一張冰白40進第一格；不點鎖或道具。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 55.38,
+      "sourceStep": 20,
+      "wait": "原3黑30清空後，原1第一張亮粉25進第二格；杯2接著揭露白40。",
+      "detail": "原3黑30清空後，原1第一張亮粉25進第二格；杯2接著揭露白40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 56.62,
+      "sourceStep": 21,
+      "wait": "原3亮粉30清空後，原1第二張冰白40進第五格；杯列再露亮粉30。",
+      "detail": "原3亮粉30清空後，原1第二張冰白40進第五格；杯列再露亮粉30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 60,
+      "sourceStep": 22,
+      "wait": "原3第三張亮粉25清空後，原1亮粉30進第四格；原1露下一張白40。",
+      "detail": "原3第三張亮粉25清空後，原1亮粉30進第四格；原1露下一張白40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 61.75,
+      "sourceStep": 23,
+      "wait": "冰白34清空後，原1第三張冰白40進第三格；原1露亮粉25。",
+      "detail": "冰白34清空後，原1第三張冰白40進第三格；原1露亮粉25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.38,
+      "sourceStep": 24,
+      "wait": "原1第一張亮粉25清空後，原1第二張亮粉25進第二格；同色同數字是另一張。",
+      "detail": "原1第一張亮粉25清空後，原1第二張亮粉25進第二格；同色同數字是另一張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 68.12,
+      "sourceStep": 25,
+      "wait": "原1第一張冰白40清空後，原1第四張冰白40進第一格；原1露黑35與杯5。",
+      "detail": "原1第一張冰白40清空後，原1第四張冰白40進第一格；原1露黑35與杯5。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#584958",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 70.5,
+      "sourceStep": 26,
+      "wait": "原1第二張冰白40清空後，原1黑35進第五格；它與原2第三張黑35是兩張不同來源，杯5露亮粉25。",
+      "detail": "原1第二張冰白40清空後，原1黑35進第五格；它與原2第三張黑35是兩張不同來源，杯5露亮粉25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.88,
+      "sourceStep": 27,
+      "wait": "原1第三張冰白40清空後，原1第三張亮粉25進第三格；杯列露白40。",
+      "detail": "原1第三張冰白40清空後，原1第三張亮粉25進第三格；杯列露白40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 75.75,
+      "sourceStep": 28,
+      "wait": "原1亮粉30清空後，原1第五張冰白40進第四格；杯列再露亮粉25。",
+      "detail": "原1亮粉30清空後，原1第五張冰白40進第四格；杯列再露亮粉25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 76.75,
+      "sourceStep": 29,
+      "wait": "原1第二張亮粉25清空後，原1第四張亮粉25進第二格；杯列再露白40。",
+      "detail": "原1第二張亮粉25清空後，原1第四張亮粉25進第二格；杯列再露白40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 80.88,
+      "sourceStep": 30,
+      "wait": "原1第四張冰白40清空後，原1第六張冰白40進第一格；杯列最後露亮粉25。",
+      "detail": "原1第四張冰白40清空後，原1第六張冰白40進第一格；杯列最後露亮粉25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFABDB",
+          "name": "亮粉",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 81.75,
+      "sourceStep": 31,
+      "wait": "原1黑35清空後，原1第五張亮粉25進第五格；原1用盡，只剩原2／3重新置中。",
+      "detail": "原1黑35清空後，原1第五張亮粉25進第五格；原1用盡，只剩原2／3重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#584958",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 85.88,
+      "sourceStep": 32,
+      "wait": "原1第三張亮粉25清空後，原2第三張黑35出第三格；原2露最後冰白40。",
+      "detail": "原1第三張亮粉25清空後，原2第三張黑35出第三格；原2露最後冰白40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 89.5,
+      "sourceStep": 33,
+      "wait": "原1第五張冰白40清空後，原2最後冰白40進第四格；原2用盡，原3最後40居中。",
+      "detail": "原1第五張冰白40清空後，原2最後冰白40進第四格；原2用盡，原3最後40居中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EFF0F1",
+          "name": "冰白",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 91.25,
+      "sourceStep": 34,
+      "wait": "原1第四張亮粉25清空後，原3最後冰白40進第二格；與原2最後40是兩次獨立點擊，等完整清空。",
+      "detail": "原1第四張亮粉25清空後，原3最後冰白40進第二格；與原2最後40是兩次獨立點擊，等完整清空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1192,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "冰白",
+        "rgb": [
+          239,
+          240,
+          241
+        ],
+        "hex": "#EFF0F1",
+        "lab": [
+          94.598388671875,
+          -0.140625,
+          -0.59375
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 1,
+          "roi": [
+            128,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "黑灰",
+        "rgb": [
+          88,
+          73,
+          88
+        ],
+        "hex": "#584958",
+        "lab": [
+          32.891845703125,
+          9.359375,
+          -6.46875
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 5,
+          "roi": [
+            659,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "亮粉",
+        "rgb": [
+          255,
+          171,
+          219
+        ],
+        "hex": "#FFABDB",
+        "lab": [
+          79.290771484375,
+          37.609375,
+          -11.421875
+        ],
+        "calibration": {
+          "video_time_s": 35,
+          "slot": 4,
+          "roi": [
+            527,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          253,
+          250
+        ],
+        "hex": "#FEFDFA",
+        "lab": [
+          99.18212890625,
+          -0.015625,
+          1.609375
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 5,
+          "roi": [
+            659,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 70,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局原1金鎖先保留，先原2冰白70進第一格。",
+        "simple_wait": "開局原1金鎖先保留，先原2冰白70進第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 2.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "接原3冰白40進第二格；原3露亮粉35。",
+        "simple_wait": "接原3冰白40進第二格；原3露亮粉35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 68
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 2.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 80,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "再原2冰白80進第三格；不是原2第一張70。",
+        "simple_wait": "再原2冰白80進第三格；不是原2第一張70。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 66
+            },
+            {
+              "slot": 2,
+              "n": 39
+            },
+            {
+              "slot": 3,
+              "n": 80
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 3,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "原2第一張冰白40進第四格，原2露黑35；四張白牌各自獨立。",
+        "simple_wait": "原2第一張冰白40進第四格，原2露黑35；四張白牌各自獨立。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 65
+            },
+            {
+              "slot": 2,
+              "n": 38
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 5.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#584958",
+            "hex": "#584958",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "接原2第一張黑35填第五格，原2露下一張白40；黑35會長留35。",
+        "simple_wait": "接原2第一張黑35填第五格，原2露下一張白40；黑35會長留35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 57
+            },
+            {
+              "slot": 2,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 73
+            },
+            {
+              "slot": 4,
+              "n": 34
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 15.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "原3最早白40清空後，原2第二張冰白40進第二格；同色接替要看原2前排38揭露。",
+        "simple_wait": "原3最早白40清空後，原2第二張冰白40進第二格；同色接替要看原2前排38揭露。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 39
+            },
+            {
+              "slot": 3,
+              "n": 39
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 15.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 38,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "原2最早白40清空釋格後，原2冰白38進第四格；38是初始數，不是40。",
+        "simple_wait": "原2最早白40清空釋格後，原2冰白38進第四格；38是初始數，不是40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 38
+            },
+            {
+              "slot": 3,
+              "n": 88
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 24,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#584958",
+            "hex": "#584958",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "原2最早白70清空後，原2第二張黑35進第一格；第一張黑35仍可能在第五格，不能漏記兩張。",
+        "simple_wait": "原2最早白70清空後，原2第二張黑35進第一格；第一張黑35仍可能在第五格，不能漏記兩張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 27,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "原2第二張白40清空後，原2亮粉30進第二格；原3亮粉35先保留。",
+        "simple_wait": "原2第二張白40清空後，原2亮粉30進第二格；原3亮粉35先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 27.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 27.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "冰白38清空後，原2第三張冰白40進第三格；原2露第三張黑35，先不出。",
+        "simple_wait": "冰白38清空後，原2第三張冰白40進第三格；原2露第三張黑35，先不出。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 27.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 30,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "有第四格空位時原3亮粉35出場；正常取得藍鑰匙並解鎖後原3露黑30，不用道具。",
+        "simple_wait": "有第四格空位時原3亮粉35出場；正常取得藍鑰匙並解鎖後原3露黑30，不用道具。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 33
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 41.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#584958",
+            "hex": "#584958",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "原2第二張黑35清空後，原3黑30進第二格；此時第一張原2黑35也快清完。",
+        "simple_wait": "原2第二張黑35清空後，原3黑30進第二格；此時第一張原2黑35也快清完。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 41.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 41.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "原2第一張黑35完全清空後，原3冰白35進第一格。",
+        "simple_wait": "原2第一張黑35完全清空後，原3冰白35進第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 42.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "接原3第一張亮粉25進第三格，原3仍露另一張25。",
+        "simple_wait": "接原3第一張亮粉25進第三格，原3仍露另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 42.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "再原3第二張亮粉25進第四格；兩張25是獨立點擊。",
+        "simple_wait": "再原3第二張亮粉25進第四格；兩張25是獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 42.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "接原3亮粉30填第五格，原3露冰白34；34不是35或40。",
+        "simple_wait": "接原3亮粉30填第五格，原3露冰白34；34不是35或40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 51,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 34,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "原3第一張亮粉25清空後，原3冰白34進第三格；原3露另一張亮粉25。",
+        "simple_wait": "原3第一張亮粉25清空後，原3冰白34進第三格；原3露另一張亮粉25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 51.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 33
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 51.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "原3第二張亮粉25清空後，原3第三張亮粉25進第四格；原3最後白40先保留。",
+        "simple_wait": "原3第二張亮粉25清空後，原3第三張亮粉25進第四格；原3最後白40先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 51.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 32
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 54.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "金鎖正常解開且最早白35清空後，原1第一張冰白40進第一格；不點鎖或道具。",
+        "simple_wait": "金鎖正常解開且最早白35清空後，原1第一張冰白40進第一格；不點鎖或道具。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 55.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 38
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 55.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "原3黑30清空後，原1第一張亮粉25進第二格；杯2接著揭露白40。",
+        "simple_wait": "原3黑30清空後，原1第一張亮粉25進第二格；杯2接著揭露白40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 55.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 37
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 56.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "原3亮粉30清空後，原1第二張冰白40進第五格；杯列再露亮粉30。",
+        "simple_wait": "原3亮粉30清空後，原1第二張冰白40進第五格；杯列再露亮粉30。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 56.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 60,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 30,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "原3第三張亮粉25清空後，原1亮粉30進第四格；原1露下一張白40。",
+        "simple_wait": "原3第三張亮粉25清空後，原1亮粉30進第四格；原1露下一張白40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 60.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 61.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "冰白34清空後，原1第三張冰白40進第三格；原1露亮粉25。",
+        "simple_wait": "冰白34清空後，原1第三張冰白40進第三格；原1露亮粉25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 61.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 63.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "原1第一張亮粉25清空後，原1第二張亮粉25進第二格；同色同數字是另一張。",
+        "simple_wait": "原1第一張亮粉25清空後，原1第二張亮粉25進第二格；同色同數字是另一張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 63.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 36
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 68.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "原1第一張冰白40清空後，原1第四張冰白40進第一格；原1露黑35與杯5。",
+        "simple_wait": "原1第一張冰白40清空後，原1第四張冰白40進第一格；原1露黑35與杯5。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 68.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 39
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 21
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 70.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#584958",
+            "hex": "#584958",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "原1第二張冰白40清空後，原1黑35進第五格；它與原2第三張黑35是兩張不同來源，杯5露亮粉25。",
+        "simple_wait": "原1第二張冰白40清空後，原1黑35進第五格；它與原2第三張黑35是兩張不同來源，杯5露亮粉25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 70.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 74.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "原1第三張冰白40清空後，原1第三張亮粉25進第三格；杯列露白40。",
+        "simple_wait": "原1第三張冰白40清空後，原1第三張亮粉25進第三格；杯列露白40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 75.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 75.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "原1亮粉30清空後，原1第五張冰白40進第四格；杯列再露亮粉25。",
+        "simple_wait": "原1亮粉30清空後，原1第五張冰白40進第四格；杯列再露亮粉25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 75.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 76.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "原1第二張亮粉25清空後，原1第四張亮粉25進第二格；杯列再露白40。",
+        "simple_wait": "原1第二張亮粉25清空後，原1第四張亮粉25進第二格；杯列再露白40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 76.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 38
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 80.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "原1第四張冰白40清空後，原1第六張冰白40進第一格；杯列最後露亮粉25。",
+        "simple_wait": "原1第四張冰白40清空後，原1第六張冰白40進第一格；杯列最後露亮粉25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 81.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 38
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 81.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFABDB",
+            "hex": "#FFABDB",
+            "color_name_zh": "亮粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "原1黑35清空後，原1第五張亮粉25進第五格；原1用盡，只剩原2／3重新置中。",
+        "simple_wait": "原1黑35清空後，原1第五張亮粉25進第五格；原1用盡，只剩原2／3重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 81.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 37
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 85.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#584958",
+            "hex": "#584958",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "原1第三張亮粉25清空後，原2第三張黑35出第三格；原2露最後冰白40。",
+        "simple_wait": "原1第三張亮粉25清空後，原2第三張黑35出第三格；原2露最後冰白40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 86.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 89.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原1第五張冰白40清空後，原2最後冰白40進第四格；原2用盡，原3最後40居中。",
+        "simple_wait": "原1第五張冰白40清空後，原2最後冰白40進第四格；原2用盡，原3最後40居中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 89.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 40
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 91.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EFF0F1",
+            "hex": "#EFF0F1",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "原1第四張亮粉25清空後，原3最後冰白40進第二格；與原2最後40是兩次獨立點擊，等完整清空。",
+        "simple_wait": "原1第四張亮粉25清空後，原3最後冰白40進第二格；與原2最後40是兩次獨立點擊，等完整清空。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets, focused opening white70/40/80/40, exact C2white38 and C3white34, repeated black35s, C1six white40/five pink25 with cup2/5 reveals, final C2white40 then C3white40; remeasured face ROI xcenter-48/y1255 to avoid digit4,4 palette roles, complete clear100/logo102.34 independent clicks34 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 91.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      }
+    ],
+    "click_count": 34,
+    "card_count": 34,
+    "linked_clicks": 0,
+    "initial_count_sum": 1232,
+    "source_url": "https://www.youtube.com/watch?v=dJKXRiCAZYA",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-30T08:57:24+08:00",
+    "verified_candidates": 6,
+    "source_version": "not_visible_in_cropped_source",
+    "initial_columns": 3,
+    "board_description": "白底黑框亮粉躺臥小豬，左金鑰匙、右藍鑰匙。前排原1金鎖、原2冰白70、原3冰白40；原3亮粉35後方有藍鎖。",
+    "source_ending": "98秒五格與牌列已清，仍有螞蟻退場；100秒方塊完整清空，102秒完整Colony Flow標誌，未見Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對6支精確候選實際發布日期，採核對範圍內最新完整影片；影片核對，尚未手機實測。",
+      "34次獨立點擊34張牌，沒有管線；原1／2／3分別13／11／10張，初始數字總和1232。",
+      "開局原2白70、原3白40、原2白80、原2白40、原2黑35。原2再白40、白38、第二張黑35、亮粉30、白40；38是實際初始數字。",
+      "原3亮粉35取得藍鑰匙後解鎖，再黑30、白35、粉25、粉25、粉30；後續白34、第三張粉25，最後白40保留到收尾。34不能寫35；前排白40整理升起不是已進五格。",
+      "原2第三張黑35留在前排到85秒附近才出，接原2最後白40。原3最後白40約91秒才出，是另一張；兩欄最後40不能合併成同一次。",
+      "原1金鎖正常解開後白40、粉25、白40、粉30、白40、粉25、白40、黑35，再粉25、白40、粉25、白40、粉25；六張白40、五張粉25分別保留。",
+      "原1杯2依次揭露白40與粉30；後面杯5依次揭露粉25、白40、粉25、白40、粉25。杯數在下一張揭露時遞減，所有牌仍各自點擊；不是道具。",
+      "原1用盡、原2用盡後各次辨識重新置中位置。白卡相同色不代表沒有新牌，必須核對前排揭露及五格數字上升；白閃與退出動畫也不是新卡。",
+      "原片1440×1080裁切x448寬544，正規化884×1964；重新量測卡面y1255、橫向中心左48像素，避開白卡數字4的筆畫，保留ROI核對影格。0～91秒2x灰，未見手動加速；不按固定秒差，不用道具、金幣或廣告。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 19,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 20,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 21,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 22,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 30
+        },
+        {
+          "step": 23,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 24,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 25,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 26,
+          "color_id": "C2",
+          "hex": "#584958",
+          "initial_count": 35
+        },
+        {
+          "step": 27,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 28,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 29,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 30,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 31,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        }
+      ],
+      "C2": [
+        {
+          "step": 1,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 70
+        },
+        {
+          "step": 3,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 80
+        },
+        {
+          "step": 4,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "hex": "#584958",
+          "initial_count": 35
+        },
+        {
+          "step": 6,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 7,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 38
+        },
+        {
+          "step": 8,
+          "color_id": "C2",
+          "hex": "#584958",
+          "initial_count": 35
+        },
+        {
+          "step": 9,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 30
+        },
+        {
+          "step": 10,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 32,
+          "color_id": "C2",
+          "hex": "#584958",
+          "initial_count": 35
+        },
+        {
+          "step": 33,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        }
+      ],
+      "C3": [
+        {
+          "step": 2,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        },
+        {
+          "step": 11,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 35
+        },
+        {
+          "step": 12,
+          "color_id": "C2",
+          "hex": "#584958",
+          "initial_count": 30
+        },
+        {
+          "step": 13,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 35
+        },
+        {
+          "step": 14,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 15,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 16,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 30
+        },
+        {
+          "step": 17,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 34
+        },
+        {
+          "step": 18,
+          "color_id": "C3",
+          "hex": "#FFABDB",
+          "initial_count": 25
+        },
+        {
+          "step": 34,
+          "color_id": "C0",
+          "hex": "#EFF0F1",
+          "initial_count": 40
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        91
+      ],
+      "instructions": "保持原速；按空位和餘數等待，不照固定秒差。全牌出完自動加速可保留。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        1440,
+        1080
+      ],
+      "crop": [
+        448,
+        0,
+        544,
+        1080
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "middle_face_roi_x_offset": -48,
+      "version_visible": false,
+      "roi_note": "Measured actual face; xcenter-38 intersects digit4 in white cards, use xcenter-48..-40."
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": null,
+        "initial_count": null,
+        "blocker": "gold lock"
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C0",
+        "initial_count": 70
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 40
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": false,
+      "linked_clicks": 0,
+      "cross_column_linked_clicks": 0,
+      "locks_observed": [
+        "gold original C1",
+        "blue original C3"
+      ],
+      "blue_cups_observed": {
+        "C1": [
+          2,
+          5
+        ]
+      },
+      "instructions": "金、藍鑰匙正常解鎖，杯計數在下一張揭露時遞減；同色白卡升起與退出白閃不是新點擊。原1六張白40及五張粉25，原2三張黑35分別記錄。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/roi-audit.jpg",
+      "frames/audit-white34-and-final-white40-origins.jpg",
+      "frames/audit-opening-white70-80-40-and-cup2.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1192.jpg"
+}

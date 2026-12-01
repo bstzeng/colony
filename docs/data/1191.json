@@ -1,0 +1,2615 @@
+{
+  "level": 1191,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=vzVduc-9Ndk",
+  "channel": "ZBB gamers",
+  "published": "2026-11-30T08:59:52+08:00",
+  "version": "not_visible_in_cropped_source",
+  "board": "蜜桃底色、亮橘章魚與淺蜜桃觸角，木箱90。前排原1亮橘20、原2莓紅14、原3蜜桃25、原4亮橘20。",
+  "initialColumns": 4,
+  "clicks": 32,
+  "cards": 32,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對6支精確候選實際發布日期，採核對範圍內最新完整影片；影片核對，尚未手機實測。",
+    "32次獨立點擊32張牌，沒有管線；原1／2／3／4分別9／7／9／7張，初始數字總和712。",
+    "開局原3兩張蜜桃25，再原2莓紅14、兩張蜜桃25。原2莓紅14可長留至32秒附近，同色25快速接替不能只靠顏色事件還原。",
+    "原4共兩張亮橘20、五張蜜桃25：橘20、25、25、橘20、25、25、25。原4用盡後才原2橘20、淺蜜桃15、25、25；最後兩張25分別44秒與50秒附近出。",
+    "原1橘20約55秒才出，接蜜桃25、莓紅15、25、25、莓紅15、25、莓紅15，最後亮橘26。三張莓紅15分別點擊，後兩張可同時留在五格，不能誤當位移。",
+    "原3前兩張25之後先保留橘20到72秒附近，再蜜桃23、25、25、25、蜜桃24、淺蜜桃15。23與24是實際初始值，不能一律寫25。",
+    "原3兩張尾段25在82～83秒快速出，前排連續同色同數字需看升起與下方24揭露；原1最後橘26與原3淺蜜桃15分別出牌。",
+    "依序原4、原2、原1用盡後重新辨識置中欄位。木箱90依正常消除，不用金幣、道具或廣告。",
+    "原片1440×1080裁切x448寬544，正規化884×1964；本片重新量測穩定卡面取樣y1255～1263，避開y1290較暗底側，保留ROI核對影格。0～95秒2x灰，未見手動加速；時間只作進格附近或穩定檢查點，不是固定延遲。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "蜜桃",
+      "rgb": [
+        238,
+        153,
+        114
+      ],
+      "hex": "#EE9972",
+      "lab": [
+        70.9228515625,
+        27.671875,
+        33.765625
+      ],
+      "calibration": {
+        "video_time_s": 7,
+        "slot": 4,
+        "roi": [
+          537,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "亮橘",
+      "rgb": [
+        254,
+        167,
+        78
+      ],
+      "hex": "#FEA74E",
+      "lab": [
+        75.579833984375,
+        24.515625,
+        57.671875
+      ],
+      "calibration": {
+        "video_time_s": 56,
+        "slot": 1,
+        "roi": [
+          138,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          138,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C6",
+      "name_zh": "莓紅",
+      "rgb": [
+        193,
+        104,
+        107
+      ],
+      "hex": "#C1686B",
+      "lab": [
+        54.217529296875,
+        35.765625,
+        14.390625
+      ],
+      "calibration": {
+        "video_time_s": 8,
+        "slot": 3,
+        "roi": [
+          404,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "淺蜜桃",
+      "rgb": [
+        252,
+        221,
+        187
+      ],
+      "hex": "#FCDDBB",
+      "lab": [
+        89.727783203125,
+        5.6875,
+        20.578125
+      ],
+      "calibration": {
+        "video_time_s": 41,
+        "slot": 4,
+        "roi": [
+          537,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 0.88,
+      "sourceStep": 1,
+      "wait": "開局先原3第一張蜜桃25，原3仍露另一張25。",
+      "detail": "開局先原3第一張蜜桃25，原3仍露另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.38,
+      "sourceStep": 2,
+      "wait": "再原3第二張蜜桃25；兩張同色同數字仍是兩次獨立點擊，原3露亮橘20。",
+      "detail": "再原3第二張蜜桃25；兩張同色同數字仍是兩次獨立點擊，原3露亮橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#C1686B",
+          "name": "莓紅",
+          "count": 14
+        }
+      ],
+      "linked": false,
+      "videoTime": 4.38,
+      "sourceStep": 3,
+      "wait": "接原2莓紅14進第三格，原2露蜜桃25；莓紅14會長留不消。",
+      "detail": "接原2莓紅14進第三格，原2露蜜桃25；莓紅14會長留不消。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 4.75,
+      "sourceStep": 4,
+      "wait": "原2第一張蜜桃25進第四格，原2再露另一張25。",
+      "detail": "原2第一張蜜桃25進第四格，原2再露另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 5.5,
+      "sourceStep": 5,
+      "wait": "再原2第二張蜜桃25填第五格；原2露亮橘20，原1／4亮橘20先保留。",
+      "detail": "再原2第二張蜜桃25填第五格；原2露亮橘20，原1／4亮橘20先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#FEA74E",
+          "name": "亮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.62,
+      "sourceStep": 6,
+      "wait": "開局兩張原3蜜桃25清空後，先原4第一張亮橘20進第一格。",
+      "detail": "開局兩張原3蜜桃25清空後，先原4第一張亮橘20進第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.88,
+      "sourceStep": 7,
+      "wait": "接原4第一張蜜桃25進第二格，原4再露另一張25。",
+      "detail": "接原4第一張蜜桃25進第二格，原4再露另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.25,
+      "sourceStep": 8,
+      "wait": "原2較早蜜桃25清空後，原4第二張蜜桃25進第四格；原4露第二張亮橘20。",
+      "detail": "原2較早蜜桃25清空後，原4第二張蜜桃25進第四格；原4露第二張亮橘20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#FEA74E",
+          "name": "亮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.12,
+      "sourceStep": 9,
+      "wait": "原4第一張蜜桃25清空後，出原4第二張亮橘20進第二格；兩張橘20都可能長留20。",
+      "detail": "原4第一張蜜桃25清空後，出原4第二張亮橘20進第二格；兩張橘20都可能長留20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.25,
+      "sourceStep": 10,
+      "wait": "原4第二張蜜桃25清空後，原4第三張蜜桃25出第四格。",
+      "detail": "原4第二張蜜桃25清空後，原4第三張蜜桃25出第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.5,
+      "sourceStep": 11,
+      "wait": "接原4第四張蜜桃25出第五格；原4仍露最後一張25。",
+      "detail": "接原4第四張蜜桃25出第五格；原4仍露最後一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.5,
+      "sourceStep": 12,
+      "wait": "兩張蜜桃25都清空後，原4第五張蜜桃25出第四格；原4用盡，其他三欄重新置中。",
+      "detail": "兩張蜜桃25都清空後，原4第五張蜜桃25出第四格；原4用盡，其他三欄重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#FEA74E",
+          "name": "亮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 33.88,
+      "sourceStep": 13,
+      "wait": "開局莓紅14終於清空後，出原2亮橘20進第三格；原2露淺蜜桃15。",
+      "detail": "開局莓紅14終於清空後，出原2亮橘20進第三格；原2露淺蜜桃15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#FCDDBB",
+          "name": "淺蜜桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 39.5,
+      "sourceStep": 14,
+      "wait": "原4最後蜜桃25清空後，出原2淺蜜桃15；與蜜桃25分色，原2露蜜桃25。",
+      "detail": "原4最後蜜桃25清空後，出原2淺蜜桃15；與蜜桃25分色，原2露蜜桃25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.62,
+      "sourceStep": 15,
+      "wait": "淺蜜桃15清空後，原2第三張蜜桃25出第四格；原2還有另一張25。",
+      "detail": "淺蜜桃15清空後，原2第三張蜜桃25出第四格；原2還有另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 50.38,
+      "sourceStep": 16,
+      "wait": "有第五格空位時原2第四張蜜桃25出場；原2用盡，只剩原1／3置中。",
+      "detail": "有第五格空位時原2第四張蜜桃25出場；原2用盡，只剩原1／3置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#FEA74E",
+          "name": "亮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 55.25,
+      "sourceStep": 17,
+      "wait": "原2第三張蜜桃25清空後，原1第一張亮橘20出第四格；原4的兩張與原2亮橘20仍可能留餘數。",
+      "detail": "原2第三張蜜桃25清空後，原1第一張亮橘20出第四格；原4的兩張與原2亮橘20仍可能留餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 59.25,
+      "sourceStep": 18,
+      "wait": "原2最後蜜桃25清空後，原1第一張蜜桃25出第二格；原1露莓紅15。",
+      "detail": "原2最後蜜桃25清空後，原1第一張蜜桃25出第二格；原1露莓紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#C1686B",
+          "name": "莓紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 60.25,
+      "sourceStep": 19,
+      "wait": "接原1第一張莓紅15到第五格；別與開局原2莓紅14混為同張。",
+      "detail": "接原1第一張莓紅15到第五格；別與開局原2莓紅14混為同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 64,
+      "sourceStep": 20,
+      "wait": "原2亮橘20清空後，原1第二張蜜桃25進第三格；原1仍露另一張25。",
+      "detail": "原2亮橘20清空後，原1第二張蜜桃25進第三格；原1仍露另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 65.75,
+      "sourceStep": 21,
+      "wait": "原1第一張莓紅15清空後，原1第三張蜜桃25進第五格；兩張25是獨立點擊。",
+      "detail": "原1第一張莓紅15清空後，原1第三張蜜桃25進第五格；兩張25是獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#C1686B",
+          "name": "莓紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 67.5,
+      "sourceStep": 22,
+      "wait": "原1第一張蜜桃25清空後，原1第二張莓紅15進第二格；原1露蜜桃25。",
+      "detail": "原1第一張蜜桃25清空後，原1第二張莓紅15進第二格；原1露蜜桃25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 68.12,
+      "sourceStep": 23,
+      "wait": "原1亮橘20清空後，原1第四張蜜桃25進第四格；原1露另一張莓紅15。",
+      "detail": "原1亮橘20清空後，原1第四張蜜桃25進第四格；原1露另一張莓紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#C1686B",
+          "name": "莓紅",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 70,
+      "sourceStep": 24,
+      "wait": "原4最早亮橘20清空後，原1第三張莓紅15進第一格；第二張莓紅15仍可能佔第二格，兩張可同時存在。",
+      "detail": "原4最早亮橘20清空後，原1第三張莓紅15進第一格；第二張莓紅15仍可能佔第二格，兩張可同時存在。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#FEA74E",
+          "name": "亮橘",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 72.62,
+      "sourceStep": 25,
+      "wait": "原1第二張蜜桃25清空後，原3亮橘20出第三格；原3露蜜桃23。",
+      "detail": "原1第二張蜜桃25清空後，原3亮橘20出第三格；原3露蜜桃23。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 23
+        }
+      ],
+      "linked": false,
+      "videoTime": 74.62,
+      "sourceStep": 26,
+      "wait": "原1第三張蜜桃25清空後，原3蜜桃23出第五格；初始23不可寫成25。",
+      "detail": "原1第三張蜜桃25清空後，原3蜜桃23出第五格；初始23不可寫成25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 75.75,
+      "sourceStep": 27,
+      "wait": "原1第二張莓紅15清空後，原3第三張蜜桃25進第二格；第三張莓紅15仍留餘10左右。",
+      "detail": "原1第二張莓紅15清空後，原3第三張蜜桃25進第二格；第三張莓紅15仍留餘10左右。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 82.5,
+      "sourceStep": 28,
+      "wait": "原3亮橘20清空後，原3第四張蜜桃25進第三格；原3還有另一張25。",
+      "detail": "原3亮橘20清空後，原3第四張蜜桃25進第三格；原3還有另一張25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 82.88,
+      "sourceStep": 29,
+      "wait": "接原3第五張蜜桃25進第四格，原3露蜜桃24；兩張25都要記錄。",
+      "detail": "接原3第五張蜜桃25進第四格，原3露蜜桃24；兩張25都要記錄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EE9972",
+          "name": "蜜桃",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 93,
+      "sourceStep": 30,
+      "wait": "前一輪蜜桃25陸續清出位置後，原3蜜桃24出第二格；注意24不是同色的25。",
+      "detail": "前一輪蜜桃25陸續清出位置後，原3蜜桃24出第二格；注意24不是同色的25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#FEA74E",
+          "name": "亮橘",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 94.62,
+      "sourceStep": 31,
+      "wait": "原3第四張蜜桃25清空後，原1最後亮橘26出第三格；原1用盡，原3最後淺蜜桃15居中。",
+      "detail": "原3第四張蜜桃25清空後，原1最後亮橘26出第三格；原1用盡，原3最後淺蜜桃15居中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#FCDDBB",
+          "name": "淺蜜桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 95.62,
+      "sourceStep": 32,
+      "wait": "接原3最後淺蜜桃15到空格；原1第三張莓紅15可能仍有餘數，所有牌出完後等完整清空。",
+      "detail": "接原3最後淺蜜桃15到空格；原1第三張莓紅15可能仍有餘數，所有牌出完後等完整清空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1191,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "蜜桃",
+        "rgb": [
+          238,
+          153,
+          114
+        ],
+        "hex": "#EE9972",
+        "lab": [
+          70.9228515625,
+          27.671875,
+          33.765625
+        ],
+        "calibration": {
+          "video_time_s": 7,
+          "slot": 4,
+          "roi": [
+            537,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "亮橘",
+        "rgb": [
+          254,
+          167,
+          78
+        ],
+        "hex": "#FEA74E",
+        "lab": [
+          75.579833984375,
+          24.515625,
+          57.671875
+        ],
+        "calibration": {
+          "video_time_s": 56,
+          "slot": 1,
+          "roi": [
+            138,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            138,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C6",
+        "name_zh": "莓紅",
+        "rgb": [
+          193,
+          104,
+          107
+        ],
+        "hex": "#C1686B",
+        "lab": [
+          54.217529296875,
+          35.765625,
+          14.390625
+        ],
+        "calibration": {
+          "video_time_s": 8,
+          "slot": 3,
+          "roi": [
+            404,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "淺蜜桃",
+        "rgb": [
+          252,
+          221,
+          187
+        ],
+        "hex": "#FCDDBB",
+        "lab": [
+          89.727783203125,
+          5.6875,
+          20.578125
+        ],
+        "calibration": {
+          "video_time_s": 41,
+          "slot": 4,
+          "roi": [
+            537,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 0.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先原3第一張蜜桃25，原3仍露另一張25。",
+        "simple_wait": "開局先原3第一張蜜桃25，原3仍露另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "再原3第二張蜜桃25；兩張同色同數字仍是兩次獨立點擊，原3露亮橘20。",
+        "simple_wait": "再原3第二張蜜桃25；兩張同色同數字仍是兩次獨立點擊，原3露亮橘20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 4.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 14,
+            "palette_hex": "#C1686B",
+            "hex": "#C1686B",
+            "color_name_zh": "莓紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "接原2莓紅14進第三格，原2露蜜桃25；莓紅14會長留不消。",
+        "simple_wait": "接原2莓紅14進第三格，原2露蜜桃25；莓紅14會長留不消。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 4.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "原2第一張蜜桃25進第四格，原2再露另一張25。",
+        "simple_wait": "原2第一張蜜桃25進第四格，原2再露另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 5.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "再原2第二張蜜桃25填第五格；原2露亮橘20，原1／4亮橘20先保留。",
+        "simple_wait": "再原2第二張蜜桃25填第五格；原2露亮橘20，原1／4亮橘20先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 22
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 13.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#FEA74E",
+            "hex": "#FEA74E",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "開局兩張原3蜜桃25清空後，先原4第一張亮橘20進第一格。",
+        "simple_wait": "開局兩張原3蜜桃25清空後，先原4第一張亮橘20進第一格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 13.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "接原4第一張蜜桃25進第二格，原4再露另一張25。",
+        "simple_wait": "接原4第一張蜜桃25進第二格，原4再露另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 14.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "原2較早蜜桃25清空後，原4第二張蜜桃25進第四格；原4露第二張亮橘20。",
+        "simple_wait": "原2較早蜜桃25清空後，原4第二張蜜桃25進第四格；原4露第二張亮橘20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 22.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#FEA74E",
+            "hex": "#FEA74E",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "原4第一張蜜桃25清空後，出原4第二張亮橘20進第二格；兩張橘20都可能長留20。",
+        "simple_wait": "原4第一張蜜桃25清空後，出原4第二張亮橘20進第二格；兩張橘20都可能長留20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 22.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "原4第二張蜜桃25清空後，原4第三張蜜桃25出第四格。",
+        "simple_wait": "原4第二張蜜桃25清空後，原4第三張蜜桃25出第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 22.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "接原4第四張蜜桃25出第五格；原4仍露最後一張25。",
+        "simple_wait": "接原4第四張蜜桃25出第五格；原4仍露最後一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 31.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "兩張蜜桃25都清空後，原4第五張蜜桃25出第四格；原4用盡，其他三欄重新置中。",
+        "simple_wait": "兩張蜜桃25都清空後，原4第五張蜜桃25出第四格；原4用盡，其他三欄重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 33.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#FEA74E",
+            "hex": "#FEA74E",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "開局莓紅14終於清空後，出原2亮橘20進第三格；原2露淺蜜桃15。",
+        "simple_wait": "開局莓紅14終於清空後，出原2亮橘20進第三格；原2露淺蜜桃15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 34.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 17
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 39.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 15,
+            "palette_hex": "#FCDDBB",
+            "hex": "#FCDDBB",
+            "color_name_zh": "淺蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "原4最後蜜桃25清空後，出原2淺蜜桃15；與蜜桃25分色，原2露蜜桃25。",
+        "simple_wait": "原4最後蜜桃25清空後，出原2淺蜜桃15；與蜜桃25分色，原2露蜜桃25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 39.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 44.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "淺蜜桃15清空後，原2第三張蜜桃25出第四格；原2還有另一張25。",
+        "simple_wait": "淺蜜桃15清空後，原2第三張蜜桃25出第四格；原2還有另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 50.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "有第五格空位時原2第四張蜜桃25出場；原2用盡，只剩原1／3置中。",
+        "simple_wait": "有第五格空位時原2第四張蜜桃25出場；原2用盡，只剩原1／3置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 50.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 55.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#FEA74E",
+            "hex": "#FEA74E",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "原2第三張蜜桃25清空後，原1第一張亮橘20出第四格；原4的兩張與原2亮橘20仍可能留餘數。",
+        "simple_wait": "原2第三張蜜桃25清空後，原1第一張亮橘20出第四格；原4的兩張與原2亮橘20仍可能留餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 55.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 59.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "原2最後蜜桃25清空後，原1第一張蜜桃25出第二格；原1露莓紅15。",
+        "simple_wait": "原2最後蜜桃25清空後，原1第一張蜜桃25出第二格；原1露莓紅15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 59.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 60.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 15,
+            "palette_hex": "#C1686B",
+            "hex": "#C1686B",
+            "color_name_zh": "莓紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "接原1第一張莓紅15到第五格；別與開局原2莓紅14混為同張。",
+        "simple_wait": "接原1第一張莓紅15到第五格；別與開局原2莓紅14混為同張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 60.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 64,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "原2亮橘20清空後，原1第二張蜜桃25進第三格；原1仍露另一張25。",
+        "simple_wait": "原2亮橘20清空後，原1第二張蜜桃25進第三格；原1仍露另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 64.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 8
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 65.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "原1第一張莓紅15清空後，原1第三張蜜桃25進第五格；兩張25是獨立點擊。",
+        "simple_wait": "原1第一張莓紅15清空後，原1第三張蜜桃25進第五格；兩張25是獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 65.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 67.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 15,
+            "palette_hex": "#C1686B",
+            "hex": "#C1686B",
+            "color_name_zh": "莓紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "原1第一張蜜桃25清空後，原1第二張莓紅15進第二格；原1露蜜桃25。",
+        "simple_wait": "原1第一張蜜桃25清空後，原1第二張莓紅15進第二格；原1露蜜桃25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 67.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 68.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "原1亮橘20清空後，原1第四張蜜桃25進第四格；原1露另一張莓紅15。",
+        "simple_wait": "原1亮橘20清空後，原1第四張蜜桃25進第四格；原1露另一張莓紅15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 68.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 70,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 15,
+            "palette_hex": "#C1686B",
+            "hex": "#C1686B",
+            "color_name_zh": "莓紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "原4最早亮橘20清空後，原1第三張莓紅15進第一格；第二張莓紅15仍可能佔第二格，兩張可同時存在。",
+        "simple_wait": "原4最早亮橘20清空後，原1第三張莓紅15進第一格；第二張莓紅15仍可能佔第二格，兩張可同時存在。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 70.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 5
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 72.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#FEA74E",
+            "hex": "#FEA74E",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "原1第二張蜜桃25清空後，原3亮橘20出第三格；原3露蜜桃23。",
+        "simple_wait": "原1第二張蜜桃25清空後，原3亮橘20出第三格；原3露蜜桃23。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 72.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 74.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 23,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "原1第三張蜜桃25清空後，原3蜜桃23出第五格；初始23不可寫成25。",
+        "simple_wait": "原1第三張蜜桃25清空後，原3蜜桃23出第五格；初始23不可寫成25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 74.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 8
+            },
+            {
+              "slot": 5,
+              "n": 23
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 75.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "原1第二張莓紅15清空後，原3第三張蜜桃25進第二格；第三張莓紅15仍留餘10左右。",
+        "simple_wait": "原1第二張莓紅15清空後，原3第三張蜜桃25進第二格；第三張莓紅15仍留餘10左右。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 75.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 82.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "原3亮橘20清空後，原3第四張蜜桃25進第三格；原3還有另一張25。",
+        "simple_wait": "原3亮橘20清空後，原3第四張蜜桃25進第三格；原3還有另一張25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 82.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 82.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "接原3第五張蜜桃25進第四格，原3露蜜桃24；兩張25都要記錄。",
+        "simple_wait": "接原3第五張蜜桃25進第四格，原3露蜜桃24；兩張25都要記錄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 83.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 93,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 24,
+            "palette_hex": "#EE9972",
+            "hex": "#EE9972",
+            "color_name_zh": "蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "前一輪蜜桃25陸續清出位置後，原3蜜桃24出第二格；注意24不是同色的25。",
+        "simple_wait": "前一輪蜜桃25陸續清出位置後，原3蜜桃24出第二格；注意24不是同色的25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 93.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 8
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 6
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 94.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 26,
+            "palette_hex": "#FEA74E",
+            "hex": "#FEA74E",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "原3第四張蜜桃25清空後，原1最後亮橘26出第三格；原1用盡，原3最後淺蜜桃15居中。",
+        "simple_wait": "原3第四張蜜桃25清空後，原1最後亮橘26出第三格；原1用盡，原3最後淺蜜桃15居中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 3,
+              "n": 26
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 95.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 15,
+            "palette_hex": "#FCDDBB",
+            "hex": "#FCDDBB",
+            "color_name_zh": "淺蜜桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "接原3最後淺蜜桃15到空格；原1第三張莓紅15可能仍有餘數，所有牌出完後等完整清空。",
+        "simple_wait": "接原3最後淺蜜桃15到空格；原1第三張莓紅15可能仍有餘數，所有牌出完後等完整清空。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all6 event sheets, focused repeated same-color same-count peach25 replacements in C2/C3/C4, C1three independent wine15s and four peach25s, C3actual23/24 and final C1orange26 versus C3pale15; remeasured stable face ROI1255 rather than dark side1290,5 palette roles, full clear105/logo107.32 independent clicks32 cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 95.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 6
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        }
+      }
+    ],
+    "click_count": 32,
+    "card_count": 32,
+    "linked_clicks": 0,
+    "initial_count_sum": 712,
+    "source_url": "https://www.youtube.com/watch?v=vzVduc-9Ndk",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-30T08:59:52+08:00",
+    "verified_candidates": 6,
+    "source_version": "not_visible_in_cropped_source",
+    "initial_columns": 4,
+    "board_description": "蜜桃底色、亮橘章魚與淺蜜桃觸角，木箱90。前排原1亮橘20、原2莓紅14、原3蜜桃25、原4亮橘20。",
+    "source_ending": "102秒仍有少量方塊及螞蟻；105秒方塊、五格與牌列全清，107秒完整Colony Flow標誌，未見Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對6支精確候選實際發布日期，採核對範圍內最新完整影片；影片核對，尚未手機實測。",
+      "32次獨立點擊32張牌，沒有管線；原1／2／3／4分別9／7／9／7張，初始數字總和712。",
+      "開局原3兩張蜜桃25，再原2莓紅14、兩張蜜桃25。原2莓紅14可長留至32秒附近，同色25快速接替不能只靠顏色事件還原。",
+      "原4共兩張亮橘20、五張蜜桃25：橘20、25、25、橘20、25、25、25。原4用盡後才原2橘20、淺蜜桃15、25、25；最後兩張25分別44秒與50秒附近出。",
+      "原1橘20約55秒才出，接蜜桃25、莓紅15、25、25、莓紅15、25、莓紅15，最後亮橘26。三張莓紅15分別點擊，後兩張可同時留在五格，不能誤當位移。",
+      "原3前兩張25之後先保留橘20到72秒附近，再蜜桃23、25、25、25、蜜桃24、淺蜜桃15。23與24是實際初始值，不能一律寫25。",
+      "原3兩張尾段25在82～83秒快速出，前排連續同色同數字需看升起與下方24揭露；原1最後橘26與原3淺蜜桃15分別出牌。",
+      "依序原4、原2、原1用盡後重新辨識置中欄位。木箱90依正常消除，不用金幣、道具或廣告。",
+      "原片1440×1080裁切x448寬544，正規化884×1964；本片重新量測穩定卡面取樣y1255～1263，避開y1290較暗底側，保留ROI核對影格。0～95秒2x灰，未見手動加速；時間只作進格附近或穩定檢查點，不是固定延遲。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 17,
+          "color_id": "C2",
+          "hex": "#FEA74E",
+          "initial_count": 20
+        },
+        {
+          "step": 18,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 19,
+          "color_id": "C6",
+          "hex": "#C1686B",
+          "initial_count": 15
+        },
+        {
+          "step": 20,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 21,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 22,
+          "color_id": "C6",
+          "hex": "#C1686B",
+          "initial_count": 15
+        },
+        {
+          "step": 23,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 24,
+          "color_id": "C6",
+          "hex": "#C1686B",
+          "initial_count": 15
+        },
+        {
+          "step": 31,
+          "color_id": "C2",
+          "hex": "#FEA74E",
+          "initial_count": 26
+        }
+      ],
+      "C2": [
+        {
+          "step": 3,
+          "color_id": "C6",
+          "hex": "#C1686B",
+          "initial_count": 14
+        },
+        {
+          "step": 4,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 5,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 13,
+          "color_id": "C2",
+          "hex": "#FEA74E",
+          "initial_count": 20
+        },
+        {
+          "step": 14,
+          "color_id": "C10",
+          "hex": "#FCDDBB",
+          "initial_count": 15
+        },
+        {
+          "step": 15,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 16,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        }
+      ],
+      "C3": [
+        {
+          "step": 1,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 2,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 25,
+          "color_id": "C2",
+          "hex": "#FEA74E",
+          "initial_count": 20
+        },
+        {
+          "step": 26,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 23
+        },
+        {
+          "step": 27,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 28,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 29,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 30,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 24
+        },
+        {
+          "step": 32,
+          "color_id": "C10",
+          "hex": "#FCDDBB",
+          "initial_count": 15
+        }
+      ],
+      "C4": [
+        {
+          "step": 6,
+          "color_id": "C2",
+          "hex": "#FEA74E",
+          "initial_count": 20
+        },
+        {
+          "step": 7,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 8,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "hex": "#FEA74E",
+          "initial_count": 20
+        },
+        {
+          "step": 10,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 11,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        },
+        {
+          "step": 12,
+          "color_id": "C0",
+          "hex": "#EE9972",
+          "initial_count": 25
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        95
+      ],
+      "instructions": "保持原速；按空位和餘數等待，不照固定秒差。全牌出完自動加速可保留。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        1440,
+        1080
+      ],
+      "crop": [
+        448,
+        0,
+        544,
+        1080
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "version_visible": false,
+      "roi_note": "Measured actual face; y1290 is dark lower side in this source, use y1255..1263."
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C2",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C6",
+        "initial_count": 14
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 20
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": false,
+      "linked_clicks": 0,
+      "cross_column_linked_clicks": 0,
+      "board_count_block": 90,
+      "instructions": "原4兩張橘20與五張桃25全獨立；原1三張莓紅15，其中兩張可同時在中間。原3初始23／24，最後原1橘26，不以25取代實際數字。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/roi-audit.jpg",
+      "frames/audit-repeated-peach25-late.jpg",
+      "frames/audit-repeated-peach25-opening-and-final.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1191.jpg"
+}
