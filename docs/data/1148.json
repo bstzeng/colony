@@ -1,0 +1,3544 @@
+{
+  "level": 1148,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=m7sXfP-Acqs",
+  "channel": "ZBB gamers",
+  "published": "2026-11-27T09:38:54+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "黑灰背景的白色鴨子，冰藍陰影、靛藍及淡紫翅膀，亮黃與棕橘嘴腳。初始五欄黑20、黑25、暗紫1、黑10、白25；有多組同欄及跨欄管線，無問號。",
+  "initialColumns": 5,
+  "clicks": 41,
+  "cards": 50,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅公開影片核對，未手機實測，不用金幣、道具或廣告。",
+    "逐支核對9支精確關卡候選實際發布日期，選查核範圍內最新。",
+    "41次點擊、50張牌、9組雙牌連動；五欄各10張，初始數字總和1024。",
+    "開局原第1欄黑20→黑25，原第2欄黑25，原第4欄黑10→黑25，五張都是獨立點擊；不能因全黑或快速點擊而合併。",
+    "原第3欄暗紫1長留至約110秒；白32／黑25連動的白32長留1、黑半邊零，直到約94秒整組退場，仍佔兩格。",
+    "原第3欄先用盡，接著原第1欄、第2欄、第5欄，最後原第4欄；只保留原欄身分，座標須隨重新置中更新。",
+    "原第3欄白32＋黑25連動後，另有獨立黑25與黑20；不是額外白20／黑10連動。47秒左右此欄用盡，畫面上的白20屬原第4欄。",
+    "原第1欄後段白25、冰藍20、棕橘17與黑25、黑20依序出；白25長留1直到最後，不應等它先清空才續出。",
+    "來源576×1280正規化884×1964，重新量測五格取樣區；黑灰、暗紫、白灰、冰藍、靛藍與淡紫獨立色號。",
+    "同色黑牌初始數字和來源欄位必須保留，歸零動畫與重新置中不是新牌；時間只作鄰近檢查點。",
+    "來源0至171秒逐秒檢查未見綠色2x，0、20、40、60、80、120、150、165秒按鈕均灰。178.5秒Victory確認完整結尾。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "name_zh": "黑灰",
+      "rgb": [
+        84,
+        73,
+        89
+      ],
+      "hex": "#544959",
+      "lab": [
+        32.525634765625,
+        8.015625,
+        -7.6875
+      ],
+      "calibration": {
+        "video_time_s": 5.5,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "白灰",
+      "rgb": [
+        236,
+        239,
+        241
+      ],
+      "hex": "#ECEFF1",
+      "lab": [
+        94.12841796875,
+        -0.625,
+        -1.296875
+      ],
+      "calibration": {
+        "video_time_s": 60,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "暗紫",
+      "rgb": [
+        119,
+        66,
+        150
+      ],
+      "hex": "#774296",
+      "lab": [
+        37.78076171875,
+        38.3125,
+        -37.34375
+      ],
+      "calibration": {
+        "video_time_s": 13,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "磚紅",
+      "rgb": [
+        192,
+        106,
+        110
+      ],
+      "hex": "#C06A6E",
+      "lab": [
+        54.583740234375,
+        34.640625,
+        13.125
+      ],
+      "calibration": {
+        "video_time_s": 151.25,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "冰藍",
+      "rgb": [
+        195,
+        240,
+        247
+      ],
+      "hex": "#C3F0F7",
+      "lab": [
+        91.827392578125,
+        -12.828125,
+        -8.109375
+      ],
+      "calibration": {
+        "video_time_s": 55,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "棕橘",
+      "rgb": [
+        217,
+        124,
+        42
+      ],
+      "hex": "#D97C2A",
+      "lab": [
+        60.931396484375,
+        30.4375,
+        56.90625
+      ],
+      "calibration": {
+        "video_time_s": 125,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "淡紫",
+      "rgb": [
+        198,
+        192,
+        255
+      ],
+      "hex": "#C6C0FF",
+      "lab": [
+        80.059814453125,
+        15.03125,
+        -30.328125
+      ],
+      "calibration": {
+        "video_time_s": 158,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "亮黃",
+      "rgb": [
+        255,
+        238,
+        107
+      ],
+      "hex": "#FFEE6B",
+      "lab": [
+        93.109130859375,
+        -9.640625,
+        64.125
+      ],
+      "calibration": {
+        "video_time_s": 138,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "靛藍",
+      "rgb": [
+        103,
+        102,
+        207
+      ],
+      "hex": "#6766CF",
+      "lab": [
+        47.979736328125,
+        28.8125,
+        -54.5
+      ],
+      "calibration": {
+        "video_time_s": 155,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.5,
+      "sourceStep": 1,
+      "wait": "開局先出原第1欄黑灰20。",
+      "detail": "開局先出原第1欄黑灰20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 4,
+      "sourceStep": 2,
+      "wait": "接同欄黑灰25；黑20與25分開點。",
+      "detail": "接同欄黑灰25；黑20與25分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 5,
+      "sourceStep": 3,
+      "wait": "第三格可用，出原第2欄前排黑灰25；後方另有連動黑25，先不出。",
+      "detail": "第三格可用，出原第2欄前排黑灰25；後方另有連動黑25，先不出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 6,
+      "sourceStep": 4,
+      "wait": "第四格可用，出原第4欄黑灰10。",
+      "detail": "第四格可用，出原第4欄黑灰10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 6.5,
+      "sourceStep": 5,
+      "wait": "第五格可用，接原第4欄黑灰25；五張黑牌皆獨立。",
+      "detail": "第五格可用，接原第4欄黑灰25；五張黑牌皆獨立。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#774296",
+          "name": "暗紫",
+          "count": 1
+        }
+      ],
+      "linked": false,
+      "videoTime": 12.25,
+      "sourceStep": 6,
+      "wait": "原第1欄黑20與原第4欄黑10退場，有空格出原第3欄暗紫1；它會長留1很久。",
+      "detail": "原第1欄黑20與原第4欄黑10退場，有空格出原第3欄暗紫1；它會長留1很久。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 15
+        },
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 12.5,
+      "sourceStep": 7,
+      "wait": "有兩格真空，點原第3欄黑15，連原第2欄第二張黑25跨欄進場。",
+      "detail": "有兩格真空，點原第3欄黑15，連原第2欄第二張黑25跨欄進場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        },
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 14.5,
+      "sourceStep": 8,
+      "wait": "舊獨立黑牌退場並空出兩格，點原第1欄第一組黑20，連原第2欄黑20；前組黑15／25仍可剩8／18。",
+      "detail": "舊獨立黑牌退場並空出兩格，點原第1欄第一組黑20，連原第2欄黑20；前組黑15／25仍可剩8／18。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 20.5,
+      "sourceStep": 9,
+      "wait": "前組黑15／25退場，空出兩格，出原第3欄黑25＋20同欄連動；另一組黑20／20可仍剩2／2。",
+      "detail": "前組黑15／25退場，空出兩格，出原第3欄黑25＋20同欄連動；另一組黑20／20可仍剩2／2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 21.5,
+      "sourceStep": 10,
+      "wait": "黑20／20整組退場，接原第3欄黑20＋10同欄連動；這組與上一組25＋20不同。",
+      "detail": "黑20／20整組退場，接原第3欄黑20＋10同欄連動；這組與上一組25＋20不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        },
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 28.38,
+      "sourceStep": 11,
+      "wait": "兩組黑連動整組退場後，點原第1欄第二組黑20，連原第2欄黑25；暗紫1仍佔一格。",
+      "detail": "兩組黑連動整組退場後，點原第1欄第二組黑20，連原第2欄黑25；暗紫1仍佔一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 15
+        },
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 29
+        }
+      ],
+      "linked": true,
+      "videoTime": 29.5,
+      "sourceStep": 12,
+      "wait": "另有兩格，接原第2欄黑15＋29直向連動；29是初始數字，不是前張餘數。",
+      "detail": "另有兩格，接原第2欄黑15＋29直向連動；29是初始數字，不是前張餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 38.38,
+      "sourceStep": 13,
+      "wait": "前面兩組連動全退場，出原第2欄黑25；後方磚紅6＋黑10管線先保留。",
+      "detail": "前面兩組連動全退場，出原第2欄黑25；後方磚紅6＋黑10管線先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#ECEFF1",
+          "name": "白灰",
+          "count": 32
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": true,
+      "videoTime": 43.12,
+      "sourceStep": 14,
+      "wait": "有兩格，出原第3欄白灰32＋黑25直向連動；白灰32之後會長留10，黑半邊清零仍佔格。",
+      "detail": "有兩格，出原第3欄白灰32＋黑25直向連動；白灰32之後會長留10，黑半邊清零仍佔格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.75,
+      "sourceStep": 15,
+      "wait": "第五格可用，接原第3欄下一張黑25；它沒有管線，不可併入上一組。",
+      "detail": "第五格可用，接原第3欄下一張黑25；它沒有管線，不可併入上一組。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 47.25,
+      "sourceStep": 16,
+      "wait": "原第2欄黑25退場，有空格出原第3欄最後黑20；原第3欄用盡，剩原1、2、4、5欄置中。",
+      "detail": "原第2欄黑25退場，有空格出原第3欄最後黑20；原第3欄用盡，剩原1、2、4、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#ECEFF1",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 53.25,
+      "sourceStep": 17,
+      "wait": "原第3欄獨立黑20退場，出原第5欄白灰25；仍有白32／黑25連動，白25不同張。",
+      "detail": "原第3欄獨立黑20退場，出原第5欄白灰25；仍有白32／黑25連動，白25不同張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#C3F0F7",
+          "name": "冰藍",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.5,
+      "sourceStep": 18,
+      "wait": "另有空格接原第5欄冰藍10；白灰與冰藍不同色號。",
+      "detail": "另有空格接原第5欄冰藍10；白灰與冰藍不同色號。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 58.5,
+      "sourceStep": 19,
+      "wait": "冰藍10退場，出原第5欄黑35；原第3欄白32仍可剩9且佔兩格。",
+      "detail": "冰藍10退場，出原第5欄黑35；原第3欄白32仍可剩9且佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#ECEFF1",
+          "name": "白灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 93.75,
+      "sourceStep": 20,
+      "wait": "原第3欄白32／黑25連動整組退場，有空格出原第4欄白灰20；原第5欄白25仍可剩20。",
+      "detail": "原第3欄白32／黑25連動整組退場，有空格出原第4欄白灰20；原第5欄白25仍可剩20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 10
+        },
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 94.5,
+      "sourceStep": 21,
+      "wait": "空出兩格，點原第4欄黑10，連原第5欄黑20跨欄；白25與白20仍在場。",
+      "detail": "空出兩格，點原第4欄黑10，連原第5欄黑20跨欄；白25與白20仍在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#C3F0F7",
+          "name": "冰藍",
+          "count": 33
+        }
+      ],
+      "linked": false,
+      "videoTime": 101.5,
+      "sourceStep": 22,
+      "wait": "黑10／20連動整組退場，出原第4欄冰藍33；原第5欄白25可剩16。",
+      "detail": "黑10／20連動整組退場，出原第4欄冰藍33；原第5欄白25可剩16。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 101.75,
+      "sourceStep": 23,
+      "wait": "第五格可用，迅速接原第4欄黑35；與冰藍33是兩次獨立點擊。",
+      "detail": "第五格可用，迅速接原第4欄黑35；與冰藍33是兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#ECEFF1",
+          "name": "白灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 120.88,
+      "sourceStep": 24,
+      "wait": "最早暗紫1與原第5欄白25終於退場，出原第1欄白灰25；原第4欄白20先前也已退場。",
+      "detail": "最早暗紫1與原第5欄白25終於退場，出原第1欄白灰25；原第4欄白20先前也已退場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#C3F0F7",
+          "name": "冰藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.88,
+      "sourceStep": 25,
+      "wait": "另有空格接原第1欄冰藍20。",
+      "detail": "另有空格接原第1欄冰藍20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#D97C2A",
+          "name": "棕橘",
+          "count": 17
+        }
+      ],
+      "linked": false,
+      "videoTime": 124.12,
+      "sourceStep": 26,
+      "wait": "第三格可用，接原第1欄棕橘17。",
+      "detail": "第三格可用，接原第1欄棕橘17。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 124.5,
+      "sourceStep": 27,
+      "wait": "第四格可用，接原第1欄黑25。",
+      "detail": "第四格可用，接原第1欄黑25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 124.75,
+      "sourceStep": 28,
+      "wait": "第五格可用，迅速接原第1欄黑20；黑25與20沒有管線，分開點。",
+      "detail": "第五格可用，迅速接原第1欄黑20；黑25與20沒有管線，分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 131.5,
+      "sourceStep": 29,
+      "wait": "黑20退場，有空格出原第1欄最後黑10；此欄用盡，剩原2、4、5欄置中。",
+      "detail": "黑20退場，有空格出原第1欄最後黑10；此欄用盡，剩原2、4、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C11",
+          "hex": "#FFEE6B",
+          "name": "亮黃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 137.5,
+      "sourceStep": 30,
+      "wait": "原第1欄黑10退場，出原第5欄亮黃15；棕橘17與冰藍20仍可有餘數。",
+      "detail": "原第1欄黑10退場，出原第5欄亮黃15；棕橘17與冰藍20仍可有餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 137.75,
+      "sourceStep": 31,
+      "wait": "另有空格，迅速接原第5欄黑10；與亮黃15分開點。",
+      "detail": "另有空格，迅速接原第5欄黑10；與亮黃15分開點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 142.5,
+      "sourceStep": 32,
+      "wait": "原第5欄黑10退場，接同欄黑15。",
+      "detail": "原第5欄黑10退場，接同欄黑15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 147.5,
+      "sourceStep": 33,
+      "wait": "原第5欄黑15退場，有空格出同欄黑20；亮黃15此時也已清空。",
+      "detail": "原第5欄黑15退場，有空格出同欄黑20；亮黃15此時也已清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#C06A6E",
+          "name": "磚紅",
+          "count": 6
+        },
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 150.88,
+      "sourceStep": 34,
+      "wait": "棕橘17退場且有兩格，點原第2欄磚紅6＋黑10直向連動；磚紅不是棕橘。",
+      "detail": "棕橘17退場且有兩格，點原第2欄磚紅6＋黑10直向連動；磚紅不是棕橘。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C12",
+          "hex": "#6766CF",
+          "name": "靛藍",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 154.5,
+      "sourceStep": 35,
+      "wait": "磚紅6／黑10與原第5欄黑20退場，有空格出原第2欄最後靛藍20；此欄用盡，剩原4、5欄置中。",
+      "detail": "磚紅6／黑10與原第5欄黑20退場，有空格出原第2欄最後靛藍20；此欄用盡，剩原4、5欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#C6C0FF",
+          "name": "淡紫",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 155.25,
+      "sourceStep": 36,
+      "wait": "另有空格出原第4欄淡紫21；靛藍20和淡紫21不同色。",
+      "detail": "另有空格出原第4欄淡紫21；靛藍20和淡紫21不同色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 155.88,
+      "sourceStep": 37,
+      "wait": "第五格可用，接原第4欄黑35；原第1欄白25與冰藍20仍可剩4與3。",
+      "detail": "第五格可用，接原第4欄黑35；原第1欄白25與冰藍20仍可剩4與3。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 161.5,
+      "sourceStep": 38,
+      "wait": "冰藍20退場，有空格接原第4欄黑20；後方黑25先保留。",
+      "detail": "冰藍20退場，有空格接原第4欄黑20；後方黑25先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 164.25,
+      "sourceStep": 39,
+      "wait": "靛藍20退場，有空格出原第5欄黑25；淡紫21仍可剩1。",
+      "detail": "靛藍20退場，有空格出原第5欄黑25；淡紫21仍可剩1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 164.75,
+      "sourceStep": 40,
+      "wait": "原第1欄白25與原第4欄淡紫21退場，有空格接原第5欄最後黑20；此欄用盡，只剩原第4欄置中。",
+      "detail": "原第1欄白25與原第4欄淡紫21退場，有空格接原第5欄最後黑20；此欄用盡，只剩原第4欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#544959",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 165.25,
+      "sourceStep": 41,
+      "wait": "最後空格可用，出原第4欄最後黑25；目前仍有黑20、黑25、黑35等舊牌，按原順序確認，等全部退場與Victory。",
+      "detail": "最後空格可用，出原第4欄最後黑25；目前仍有黑20、黑25、黑35等舊牌，按原順序確認，等全部退場與Victory。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1148,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#FFFFFF",
+        "lab": [
+          100.0,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "name_zh": "黑灰",
+        "rgb": [
+          84,
+          73,
+          89
+        ],
+        "hex": "#544959",
+        "lab": [
+          32.525634765625,
+          8.015625,
+          -7.6875
+        ],
+        "calibration": {
+          "video_time_s": 5.5,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "白灰",
+        "rgb": [
+          236,
+          239,
+          241
+        ],
+        "hex": "#ECEFF1",
+        "lab": [
+          94.12841796875,
+          -0.625,
+          -1.296875
+        ],
+        "calibration": {
+          "video_time_s": 60,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "暗紫",
+        "rgb": [
+          119,
+          66,
+          150
+        ],
+        "hex": "#774296",
+        "lab": [
+          37.78076171875,
+          38.3125,
+          -37.34375
+        ],
+        "calibration": {
+          "video_time_s": 13,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "磚紅",
+        "rgb": [
+          192,
+          106,
+          110
+        ],
+        "hex": "#C06A6E",
+        "lab": [
+          54.583740234375,
+          34.640625,
+          13.125
+        ],
+        "calibration": {
+          "video_time_s": 151.25,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "冰藍",
+        "rgb": [
+          195,
+          240,
+          247
+        ],
+        "hex": "#C3F0F7",
+        "lab": [
+          91.827392578125,
+          -12.828125,
+          -8.109375
+        ],
+        "calibration": {
+          "video_time_s": 55,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "棕橘",
+        "rgb": [
+          217,
+          124,
+          42
+        ],
+        "hex": "#D97C2A",
+        "lab": [
+          60.931396484375,
+          30.4375,
+          56.90625
+        ],
+        "calibration": {
+          "video_time_s": 125,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "淡紫",
+        "rgb": [
+          198,
+          192,
+          255
+        ],
+        "hex": "#C6C0FF",
+        "lab": [
+          80.059814453125,
+          15.03125,
+          -30.328125
+        ],
+        "calibration": {
+          "video_time_s": 158,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "亮黃",
+        "rgb": [
+          255,
+          238,
+          107
+        ],
+        "hex": "#FFEE6B",
+        "lab": [
+          93.109130859375,
+          -9.640625,
+          64.125
+        ],
+        "calibration": {
+          "video_time_s": 138,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "靛藍",
+        "rgb": [
+          103,
+          102,
+          207
+        ],
+        "hex": "#6766CF",
+        "lab": [
+          47.979736328125,
+          28.8125,
+          -54.5
+        ],
+        "calibration": {
+          "video_time_s": 155,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 3.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原第1欄黑灰20。",
+        "simple_wait": "開局先出原第1欄黑灰20。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 4,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "接同欄黑灰25；黑20與25分開點。",
+        "simple_wait": "接同欄黑灰25；黑20與25分開點。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "第三格可用，出原第2欄前排黑灰25；後方另有連動黑25，先不出。",
+        "simple_wait": "第三格可用，出原第2欄前排黑灰25；後方另有連動黑25，先不出。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 6,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "第四格可用，出原第4欄黑灰10。",
+        "simple_wait": "第四格可用，出原第4欄黑灰10。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 6.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 6.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "第五格可用，接原第4欄黑灰25；五張黑牌皆獨立。",
+        "simple_wait": "第五格可用，接原第4欄黑灰25；五張黑牌皆獨立。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 6.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 12.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 1,
+            "palette_hex": "#774296",
+            "hex": "#774296",
+            "color_name_zh": "暗紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "原第1欄黑20與原第4欄黑10退場，有空格出原第3欄暗紫1；它會長留1很久。",
+        "simple_wait": "原第1欄黑20與原第4欄黑10退場，有空格出原第3欄暗紫1；它會長留1很久。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 12.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "有兩格真空，點原第3欄黑15，連原第2欄第二張黑25跨欄進場。",
+        "simple_wait": "有兩格真空，點原第3欄黑15，連原第2欄第二張黑25跨欄進場。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 5
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 14.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "舊獨立黑牌退場並空出兩格，點原第1欄第一組黑20，連原第2欄黑20；前組黑15／25仍可剩8／18。",
+        "simple_wait": "舊獨立黑牌退場並空出兩格，點原第1欄第一組黑20，連原第2欄黑20；前組黑15／25仍可剩8／18。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.5,
+          "slots": [
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 20.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "前組黑15／25退場，空出兩格，出原第3欄黑25＋20同欄連動；另一組黑20／20可仍剩2／2。",
+        "simple_wait": "前組黑15／25退場，空出兩格，出原第3欄黑25＋20同欄連動；另一組黑20／20可仍剩2／2。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 20.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 21.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "黑20／20整組退場，接原第3欄黑20＋10同欄連動；這組與上一組25＋20不同。",
+        "simple_wait": "黑20／20整組退場，接原第3欄黑20＋10同欄連動；這組與上一組25＋20不同。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 28.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "兩組黑連動整組退場後，點原第1欄第二組黑20，連原第2欄黑25；暗紫1仍佔一格。",
+        "simple_wait": "兩組黑連動整組退場後，點原第1欄第二組黑20，連原第2欄黑25；暗紫1仍佔一格。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 28.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 29.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 29,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "另有兩格，接原第2欄黑15＋29直向連動；29是初始數字，不是前張餘數。",
+        "simple_wait": "另有兩格，接原第2欄黑15＋29直向連動；29是初始數字，不是前張餘數。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 29
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 38.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "前面兩組連動全退場，出原第2欄黑25；後方磚紅6＋黑10管線先保留。",
+        "simple_wait": "前面兩組連動全退場，出原第2欄黑25；後方磚紅6＋黑10管線先保留。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 38.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 43.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 32,
+            "palette_hex": "#ECEFF1",
+            "hex": "#ECEFF1",
+            "color_name_zh": "白灰"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "有兩格，出原第3欄白灰32＋黑25直向連動；白灰32之後會長留10，黑半邊清零仍佔格。",
+        "simple_wait": "有兩格，出原第3欄白灰32＋黑25直向連動；白灰32之後會長留10，黑半邊清零仍佔格。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 43.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 32
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 44.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "第五格可用，接原第3欄下一張黑25；它沒有管線，不可併入上一組。",
+        "simple_wait": "第五格可用，接原第3欄下一張黑25；它沒有管線，不可併入上一組。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 28
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 47.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "原第2欄黑25退場，有空格出原第3欄最後黑20；原第3欄用盡，剩原1、2、4、5欄置中。",
+        "simple_wait": "原第2欄黑25退場，有空格出原第3欄最後黑20；原第3欄用盡，剩原1、2、4、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 47.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 53.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#ECEFF1",
+            "hex": "#ECEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "原第3欄獨立黑20退場，出原第5欄白灰25；仍有白32／黑25連動，白25不同張。",
+        "simple_wait": "原第3欄獨立黑20退場，出原第5欄白灰25；仍有白32／黑25連動，白25不同張。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 53.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 54.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 10,
+            "palette_hex": "#C3F0F7",
+            "hex": "#C3F0F7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "另有空格接原第5欄冰藍10；白灰與冰藍不同色號。",
+        "simple_wait": "另有空格接原第5欄冰藍10；白灰與冰藍不同色號。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 54.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 58.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "冰藍10退場，出原第5欄黑35；原第3欄白32仍可剩9且佔兩格。",
+        "simple_wait": "冰藍10退場，出原第5欄黑35；原第3欄白32仍可剩9且佔兩格。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 58.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 5,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        },
+        "five_slots_checkpoint": {
+          "t": 58.75,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C4",
+              "count": 1,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C1",
+              "count": 34,
+              "occupied": true,
+              "origin": "C5 black35"
+            },
+            {
+              "slot": 3,
+              "color_id": "C2",
+              "count": 9,
+              "occupied": true,
+              "linked_to_slot": 4
+            },
+            {
+              "slot": 4,
+              "color_id": "C1",
+              "count": 0,
+              "occupied": true,
+              "linked_to_slot": 3
+            },
+            {
+              "slot": 5,
+              "color_id": "C2",
+              "count": 22,
+              "occupied": true,
+              "origin": "C5 white25"
+            }
+          ]
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 93.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#ECEFF1",
+            "hex": "#ECEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "原第3欄白32／黑25連動整組退場，有空格出原第4欄白灰20；原第5欄白25仍可剩20。",
+        "simple_wait": "原第3欄白32／黑25連動整組退場，有空格出原第4欄白灰20；原第5欄白25仍可剩20。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 93.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 94.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "空出兩格，點原第4欄黑10，連原第5欄黑20跨欄；白25與白20仍在場。",
+        "simple_wait": "空出兩格，點原第4欄黑10，連原第5欄黑20跨欄；白25與白20仍在場。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 101.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 33,
+            "palette_hex": "#C3F0F7",
+            "hex": "#C3F0F7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "黑10／20連動整組退場，出原第4欄冰藍33；原第5欄白25可剩16。",
+        "simple_wait": "黑10／20連動整組退場，出原第4欄冰藍33；原第5欄白25可剩16。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 101.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 33
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 101.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "第五格可用，迅速接原第4欄黑35；與冰藍33是兩次獨立點擊。",
+        "simple_wait": "第五格可用，迅速接原第4欄黑35；與冰藍33是兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 101.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 33
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 120.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#ECEFF1",
+            "hex": "#ECEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "最早暗紫1與原第5欄白25終於退場，出原第1欄白灰25；原第4欄白20先前也已退場。",
+        "simple_wait": "最早暗紫1與原第5欄白25終於退場，出原第1欄白灰25；原第4欄白20先前也已退場。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 121.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 121.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 20,
+            "palette_hex": "#C3F0F7",
+            "hex": "#C3F0F7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "另有空格接原第1欄冰藍20。",
+        "simple_wait": "另有空格接原第1欄冰藍20。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 122.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 124.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 17,
+            "palette_hex": "#D97C2A",
+            "hex": "#D97C2A",
+            "color_name_zh": "棕橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "第三格可用，接原第1欄棕橘17。",
+        "simple_wait": "第三格可用，接原第1欄棕橘17。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 124.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 124.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "第四格可用，接原第1欄黑25。",
+        "simple_wait": "第四格可用，接原第1欄黑25。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 124.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 124.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "第五格可用，迅速接原第1欄黑20；黑25與20沒有管線，分開點。",
+        "simple_wait": "第五格可用，迅速接原第1欄黑20；黑25與20沒有管線，分開點。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 124.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 131.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "黑20退場，有空格出原第1欄最後黑10；此欄用盡，剩原2、4、5欄置中。",
+        "simple_wait": "黑20退場，有空格出原第1欄最後黑10；此欄用盡，剩原2、4、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 131.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 137.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C11",
+            "initial_count": 15,
+            "palette_hex": "#FFEE6B",
+            "hex": "#FFEE6B",
+            "color_name_zh": "亮黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "原第1欄黑10退場，出原第5欄亮黃15；棕橘17與冰藍20仍可有餘數。",
+        "simple_wait": "原第1欄黑10退場，出原第5欄亮黃15；棕橘17與冰藍20仍可有餘數。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 137.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "另有空格，迅速接原第5欄黑10；與亮黃15分開點。",
+        "simple_wait": "另有空格，迅速接原第5欄黑10；與亮黃15分開點。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 142.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 15,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "原第5欄黑10退場，接同欄黑15。",
+        "simple_wait": "原第5欄黑10退場，接同欄黑15。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 142.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 147.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原第5欄黑15退場，有空格出同欄黑20；亮黃15此時也已清空。",
+        "simple_wait": "原第5欄黑15退場，有空格出同欄黑20；亮黃15此時也已清空。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 147.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 150.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 6,
+            "palette_hex": "#C06A6E",
+            "hex": "#C06A6E",
+            "color_name_zh": "磚紅"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 10,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "棕橘17退場且有兩格，點原第2欄磚紅6＋黑10直向連動；磚紅不是棕橘。",
+        "simple_wait": "棕橘17退場且有兩格，點原第2欄磚紅6＋黑10直向連動；磚紅不是棕橘。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 151.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 154.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C12",
+            "initial_count": 20,
+            "palette_hex": "#6766CF",
+            "hex": "#6766CF",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "磚紅6／黑10與原第5欄黑20退場，有空格出原第2欄最後靛藍20；此欄用盡，剩原4、5欄置中。",
+        "simple_wait": "磚紅6／黑10與原第5欄黑20退場，有空格出原第2欄最後靛藍20；此欄用盡，剩原4、5欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 154.5,
+          "slots": [],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 155.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 21,
+            "palette_hex": "#C6C0FF",
+            "hex": "#C6C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "另有空格出原第4欄淡紫21；靛藍20和淡紫21不同色。",
+        "simple_wait": "另有空格出原第4欄淡紫21；靛藍20和淡紫21不同色。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 155.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 155.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "第五格可用，接原第4欄黑35；原第1欄白25與冰藍20仍可剩4與3。",
+        "simple_wait": "第五格可用，接原第4欄黑35；原第1欄白25與冰藍20仍可剩4與3。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 156.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 161.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "冰藍20退場，有空格接原第4欄黑20；後方黑25先保留。",
+        "simple_wait": "冰藍20退場，有空格接原第4欄黑20；後方黑25先保留。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 161.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 164.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "靛藍20退場，有空格出原第5欄黑25；淡紫21仍可剩1。",
+        "simple_wait": "靛藍20退場，有空格出原第5欄黑25；淡紫21仍可剩1。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 164.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 164.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 20,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "原第1欄白25與原第4欄淡紫21退場，有空格接原第5欄最後黑20；此欄用盡，只剩原第4欄置中。",
+        "simple_wait": "原第1欄白25與原第4欄淡紫21退場，有空格接原第5欄最後黑20；此欄用盡，只剩原第4欄置中。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 164.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 165.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#544959",
+            "hex": "#544959",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "最後空格可用，出原第4欄最後黑25；目前仍有黑20、黑25、黑35等舊牌，按原順序確認，等全部退場與Victory。",
+        "simple_wait": "最後空格可用，出原第4欄最後黑25；目前仍有黑20、黑25、黑35等舊牌，按原順序確認，等全部退場與Victory。",
+        "source_speed": 1,
+        "verification": "Manually checked twelve source event sheets, focused opening and pipe frames, all same-color black replacements, nine visible two-card pipes, exact original-column identity, C3 exhaustion at 47 seconds (remaining white20 is C4), linked zero-side occupancy and long-held white32, old purple1 retirement, black singles separated from pipes, native576x1280 normalized calibration (lavender sampled after flying black35 settled), gray2x audit and Level1148 Victory. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 165.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 5,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional colors mix shadows and white/empty. Linked zero halves and four-column recentering are not new cards."
+        }
+      }
+    ],
+    "click_count": 41,
+    "card_count": 50,
+    "linked_clicks": 9,
+    "initial_count_sum": 1024,
+    "source_url": "https://www.youtube.com/watch?v=m7sXfP-Acqs",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-27T09:38:54+08:00",
+    "verified_candidates": 9,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 5,
+    "board_description": "黑灰背景的白色鴨子，冰藍陰影、靛藍及淡紫翅膀，亮黃與棕橘嘴腳。初始五欄黑20、黑25、暗紫1、黑10、白25；有多組同欄及跨欄管線，無問號。",
+    "source_ending": "171.25秒五格全空，178.5秒顯示Level1148 Victory。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "僅公開影片核對，未手機實測，不用金幣、道具或廣告。",
+      "逐支核對9支精確關卡候選實際發布日期，選查核範圍內最新。",
+      "41次點擊、50張牌、9組雙牌連動；五欄各10張，初始數字總和1024。",
+      "開局原第1欄黑20→黑25，原第2欄黑25，原第4欄黑10→黑25，五張都是獨立點擊；不能因全黑或快速點擊而合併。",
+      "原第3欄暗紫1長留至約110秒；白32／黑25連動的白32長留1、黑半邊零，直到約94秒整組退場，仍佔兩格。",
+      "原第3欄先用盡，接著原第1欄、第2欄、第5欄，最後原第4欄；只保留原欄身分，座標須隨重新置中更新。",
+      "原第3欄白32＋黑25連動後，另有獨立黑25與黑20；不是額外白20／黑10連動。47秒左右此欄用盡，畫面上的白20屬原第4欄。",
+      "原第1欄後段白25、冰藍20、棕橘17與黑25、黑20依序出；白25長留1直到最後，不應等它先清空才續出。",
+      "來源576×1280正規化884×1964，重新量測五格取樣區；黑灰、暗紫、白灰、冰藍、靛藍與淡紫獨立色號。",
+      "同色黑牌初始數字和來源欄位必須保留，歸零動畫與重新置中不是新牌；時間只作鄰近檢查點。",
+      "來源0至171秒逐秒檢查未見綠色2x，0、20、40、60、80、120、150、165秒按鈕均灰。178.5秒Victory確認完整結尾。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 2,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 8,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 11,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 24,
+          "color_id": "C2",
+          "hex": "#ECEFF1",
+          "initial_count": 25
+        },
+        {
+          "step": 25,
+          "color_id": "C7",
+          "hex": "#C3F0F7",
+          "initial_count": 20
+        },
+        {
+          "step": 26,
+          "color_id": "C9",
+          "hex": "#D97C2A",
+          "initial_count": 17
+        },
+        {
+          "step": 27,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 28,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 29,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 10
+        }
+      ],
+      "C2": [
+        {
+          "step": 3,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 7,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 8,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 11,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 12,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 15
+        },
+        {
+          "step": 12,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 29
+        },
+        {
+          "step": 13,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 34,
+          "color_id": "C5",
+          "hex": "#C06A6E",
+          "initial_count": 6
+        },
+        {
+          "step": 34,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 10
+        },
+        {
+          "step": 35,
+          "color_id": "C12",
+          "hex": "#6766CF",
+          "initial_count": 20
+        }
+      ],
+      "C3": [
+        {
+          "step": 6,
+          "color_id": "C4",
+          "hex": "#774296",
+          "initial_count": 1
+        },
+        {
+          "step": 7,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 15
+        },
+        {
+          "step": 9,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 9,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 10,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 10,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 10
+        },
+        {
+          "step": 14,
+          "color_id": "C2",
+          "hex": "#ECEFF1",
+          "initial_count": 32
+        },
+        {
+          "step": 14,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 15,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 16,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        }
+      ],
+      "C4": [
+        {
+          "step": 4,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 10
+        },
+        {
+          "step": 5,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 20,
+          "color_id": "C2",
+          "hex": "#ECEFF1",
+          "initial_count": 20
+        },
+        {
+          "step": 21,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 10
+        },
+        {
+          "step": 22,
+          "color_id": "C7",
+          "hex": "#C3F0F7",
+          "initial_count": 33
+        },
+        {
+          "step": 23,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 36,
+          "color_id": "C10",
+          "hex": "#C6C0FF",
+          "initial_count": 21
+        },
+        {
+          "step": 37,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 38,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 41,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        }
+      ],
+      "C5": [
+        {
+          "step": 17,
+          "color_id": "C2",
+          "hex": "#ECEFF1",
+          "initial_count": 25
+        },
+        {
+          "step": 18,
+          "color_id": "C7",
+          "hex": "#C3F0F7",
+          "initial_count": 10
+        },
+        {
+          "step": 19,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 35
+        },
+        {
+          "step": 21,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 30,
+          "color_id": "C11",
+          "hex": "#FFEE6B",
+          "initial_count": 15
+        },
+        {
+          "step": 31,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 10
+        },
+        {
+          "step": 32,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 15
+        },
+        {
+          "step": 33,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        },
+        {
+          "step": 39,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 25
+        },
+        {
+          "step": 40,
+          "color_id": "C1",
+          "hex": "#544959",
+          "initial_count": 20
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_observed_s": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        120,
+        150,
+        165
+      ],
+      "integer_audit_range_s": [
+        0,
+        171
+      ],
+      "green_integer_count": 0,
+      "instructions": "Keep original speed; source times are approximate arrivals/checkpoints, never fixed delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": true
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "face_roi_y": 1255,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C1",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C1",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C4",
+        "initial_count": 1
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C1",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C2",
+        "initial_count": 25
+      }
+    ],
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-00.jpg",
+      "speed-audit.json",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1148.jpg"
+}
