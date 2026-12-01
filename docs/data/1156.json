@@ -1,0 +1,2266 @@
+{
+  "level": 1156,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=Ugm3mDjK0BU",
+  "channel": "ZBB gamers",
+  "published": "2026-11-27T09:00:00+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "白灰背景的粉紅／珊瑚紅捲心蛋糕，上方深紅草莓及兩色綠葉，黑灰外框；左下棕色障礙139。只有四欄，初始亮綠3、白38、白45、淡粉紅8；牌堆有問號及跨欄管線。",
+  "initialColumns": 4,
+  "clicks": 23,
+  "cards": 27,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對10支精確關卡候選實際發布日期，選核對範圍內最新影片。",
+    "23次點擊、27張牌、4組雙牌連動；原第1～4欄6、8、5、8張，初始數字總和676。初始只有四欄，不能套五欄座標。",
+    "最早淡粉紅8長留8；亮綠3／深綠2連動長留3／2至後段；黑20／深紅2連動黑側先歸零、深紅側長留2，仍佔兩格。長段只能用另一空格依序出牌。",
+    "單格接替段是原4珊瑚紅30、原3珊瑚紅33、原4白35、原1白35、原1珊瑚紅30；每張真的退場再接，不要因長留管線沒消耗就改順序。",
+    "四組連動為原1亮綠3／原2深綠2、原1黑20／原2深紅2、原3淡粉紅8／原4深紅6、原1深紅7／原2淡膚桃13。只有可見管線才合併，末段黑21及三張白35均獨立點擊。",
+    "問號揭示依次確認：原1白35、原2深紅2、原3淡粉紅8、原2淡膚桃13；揭示後核對色碼數字才選，不點未知問號。",
+    "原第1欄先用盡，再原第3欄、第4欄，最後原第2欄；保留原欄身分，操作座標隨重新置中更新。",
+    "重新校準白灰、亮綠、深綠、珊瑚紅、深紅、淡粉紅、淡膚桃、黑灰與空格；不能把兩種綠或兩種紅合併。原片576×1280正規化884×1964。",
+    "來源時間為進格附近或穩定檢查點估計，不是精確觸控時間，不可依固定秒差盲點。",
+    "逐秒核對0～190秒倍速按鈕均為灰色，未觀察手動開啟2x。五格全空仍需等方格白色殘留消失，201秒確認全清。"
+  ],
+  "palette": [
+    {
+      "id": "C8",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C0",
+      "name_zh": "白灰",
+      "rgb": [
+        235,
+        239,
+        241
+      ],
+      "hex": "#EBEFF1",
+      "lab": [
+        94.05517578125,
+        -0.953125,
+        -1.421875
+      ],
+      "calibration": {
+        "video_time_s": 22,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C2",
+      "name_zh": "深綠",
+      "rgb": [
+        83,
+        146,
+        99
+      ],
+      "hex": "#539263",
+      "lab": [
+        55.340576171875,
+        -31.109375,
+        18.890625
+      ],
+      "calibration": {
+        "video_time_s": 50,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "亮綠",
+      "rgb": [
+        150,
+        194,
+        120
+      ],
+      "hex": "#96C278",
+      "lab": [
+        73.736572265625,
+        -27.84375,
+        32.734375
+      ],
+      "calibration": {
+        "video_time_s": 50,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "深紅",
+      "rgb": [
+        216,
+        63,
+        77
+      ],
+      "hex": "#D83F4D",
+      "lab": [
+        50.238037109375,
+        59.859375,
+        27.375
+      ],
+      "calibration": {
+        "video_time_s": 50,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "黑灰",
+      "rgb": [
+        87,
+        72,
+        90
+      ],
+      "hex": "#57485A",
+      "lab": [
+        32.574462890625,
+        10.046875,
+        -8.203125
+      ],
+      "calibration": {
+        "video_time_s": 45,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        255,
+        147,
+        153
+      ],
+      "hex": "#FF9399",
+      "lab": [
+        72.509765625,
+        41.1875,
+        14.765625
+      ],
+      "calibration": {
+        "video_time_s": 100,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "淡粉紅",
+      "rgb": [
+        255,
+        208,
+        231
+      ],
+      "hex": "#FFD0E7",
+      "lab": [
+        87.95166015625,
+        20.21875,
+        -4.96875
+      ],
+      "calibration": {
+        "video_time_s": 30,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "淡膚桃",
+      "rgb": [
+        255,
+        221,
+        190
+      ],
+      "hex": "#FFDDBE",
+      "lab": [
+        90.087890625,
+        7.359375,
+        19.5625
+      ],
+      "calibration": {
+        "video_time_s": 181,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 38
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.75,
+      "sourceStep": 1,
+      "wait": "四欄開局，先出原第2欄白38；亮綠3／深綠2的跨欄管線先保留。",
+      "detail": "四欄開局，先出原第2欄白38；亮綠3／深綠2的跨欄管線先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.25,
+      "sourceStep": 2,
+      "wait": "另有空格，迅速出原第3欄白45；與白38分兩次點，原第3欄珊瑚紅33先保留。",
+      "detail": "另有空格，迅速出原第3欄白45；與白38分兩次點，原第3欄珊瑚紅33先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#FFD0E7",
+          "name": "淡粉紅",
+          "count": 8
+        }
+      ],
+      "linked": false,
+      "videoTime": 11.62,
+      "sourceStep": 3,
+      "wait": "第三格可用，出原第4欄淡粉紅8；它會長時間保留8。",
+      "detail": "第三格可用，出原第4欄淡粉紅8；它會長時間保留8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 12.62,
+      "sourceStep": 4,
+      "wait": "第四格可用，接原第4欄白35；後方珊瑚紅30先保留。",
+      "detail": "第四格可用，接原第4欄白35；後方珊瑚紅30先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#96C278",
+          "name": "亮綠",
+          "count": 3
+        },
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#539263",
+          "name": "深綠",
+          "count": 2
+        }
+      ],
+      "linked": true,
+      "videoTime": 17.38,
+      "sourceStep": 5,
+      "wait": "白38及白45都退場，空出兩格後，點原第1欄亮綠3，連原第2欄深綠2；兩種綠不可當同一色號，整組會長留3／2。原第1欄問號翻成白35。",
+      "detail": "白38及白45都退場，空出兩格後，點原第1欄亮綠3，連原第2欄深綠2；兩種綠不可當同一色號，整組會長留3／2。原第1欄問號翻成白35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 18.88,
+      "sourceStep": 6,
+      "wait": "第五格可用，出原第2欄白40；問號翻出深紅2並連原第1欄黑20，先保留管線。",
+      "detail": "第五格可用，出原第2欄白40；問號翻出深紅2並連原第1欄黑20，先保留管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 27,
+      "sourceStep": 7,
+      "wait": "原第4欄白35退場，有空格接原第2欄下一張白35；原第2欄白40仍可剩13。",
+      "detail": "原第4欄白35退場，有空格接原第2欄下一張白35；原第2欄白40仍可剩13。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.38,
+      "sourceStep": 8,
+      "wait": "原第2欄白40退場，有空格出原第1欄白35；不是前一步同欄的白35。",
+      "detail": "原第2欄白40退場，有空格出原第1欄白35；不是前一步同欄的白35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#57485A",
+          "name": "黑灰",
+          "count": 20
+        },
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#D83F4D",
+          "name": "深紅",
+          "count": 2
+        }
+      ],
+      "linked": true,
+      "videoTime": 42.75,
+      "sourceStep": 9,
+      "wait": "兩張白35均退場，空出兩格後，點原第1欄黑20，連原第2欄深紅2；黑側先歸零仍佔格，不能把兩組管線當空位。",
+      "detail": "兩張白35均退場，空出兩格後，點原第1欄黑20，連原第2欄深紅2；黑側先歸零仍佔格，不能把兩組管線當空位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C6",
+          "hex": "#FF9399",
+          "name": "珊瑚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 83.62,
+      "sourceStep": 10,
+      "wait": "最早淡粉紅8退場，唯一空格出原第4欄珊瑚紅30；亮綠3／深綠2及黑20／深紅2都保留，不要求它們先清空。",
+      "detail": "最早淡粉紅8退場，唯一空格出原第4欄珊瑚紅30；亮綠3／深綠2及黑20／深紅2都保留，不要求它們先清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#FF9399",
+          "name": "珊瑚紅",
+          "count": 33
+        }
+      ],
+      "linked": false,
+      "videoTime": 93.88,
+      "sourceStep": 11,
+      "wait": "珊瑚紅30退場，接原第3欄珊瑚紅33；此張不是前一30的餘數。原第3欄問號翻成淡粉紅8，連原第4欄深紅6，先留。",
+      "detail": "珊瑚紅30退場，接原第3欄珊瑚紅33；此張不是前一30的餘數。原第3欄問號翻成淡粉紅8，連原第4欄深紅6，先留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 116.38,
+      "sourceStep": 12,
+      "wait": "珊瑚紅33退場，有空格出原第4欄白35；兩組長留連動仍佔四格。",
+      "detail": "珊瑚紅33退場，有空格出原第4欄白35；兩組長留連動仍佔四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 128,
+      "sourceStep": 13,
+      "wait": "原第4欄白35退場，接原第1欄下一張白35；同色接替必須分清原欄位。",
+      "detail": "原第4欄白35退場，接原第1欄下一張白35；同色接替必須分清原欄位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#FF9399",
+          "name": "珊瑚紅",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 139.62,
+      "sourceStep": 14,
+      "wait": "原第1欄白35退場，接同欄珊瑚紅30；後方深紅7連原第2欄問號先保留。",
+      "detail": "原第1欄白35退場，接同欄珊瑚紅30；後方深紅7連原第2欄問號先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#FFD0E7",
+          "name": "淡粉紅",
+          "count": 8
+        },
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#D83F4D",
+          "name": "深紅",
+          "count": 6
+        }
+      ],
+      "linked": true,
+      "videoTime": 155.25,
+      "sourceStep": 15,
+      "wait": "黑20／深紅2整組退場，空出兩格後，點原第3欄淡粉紅8，連原第4欄深紅6；珊瑚紅30可仍剩9，亮綠3／深綠2仍保留。",
+      "detail": "黑20／深紅2整組退場，空出兩格後，點原第3欄淡粉紅8，連原第4欄深紅6；珊瑚紅30可仍剩9，亮綠3／深綠2仍保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 168.62,
+      "sourceStep": 16,
+      "wait": "淡粉紅8／深紅6整組退場，有空格出原第2欄白35；問號翻成淡膚桃13，連原第1欄深紅7。",
+      "detail": "淡粉紅8／深紅6整組退場，有空格出原第2欄白35；問號翻成淡膚桃13，連原第1欄深紅7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 170.5,
+      "sourceStep": 17,
+      "wait": "第五格可用，出原第3欄白45；與原第2欄白35獨立分開點，後方深紅10先保留。",
+      "detail": "第五格可用，出原第3欄白45；與原第2欄白35獨立分開點，後方深紅10先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#D83F4D",
+          "name": "深紅",
+          "count": 7
+        },
+        {
+          "column": 2,
+          "colorId": "C11",
+          "hex": "#FFDDBE",
+          "name": "淡膚桃",
+          "count": 13
+        }
+      ],
+      "linked": true,
+      "videoTime": 179.88,
+      "sourceStep": 18,
+      "wait": "珊瑚紅30及原第2欄白35退場，空出兩格後，點原第1欄最後深紅7，連原第2欄淡膚桃13；原第1欄用盡，剩原2、3、4欄置中。亮綠／深綠仍可剩2／2。",
+      "detail": "珊瑚紅30及原第2欄白35退場，空出兩格後，點原第1欄最後深紅7，連原第2欄淡膚桃13；原第1欄用盡，剩原2、3、4欄置中。亮綠／深綠仍可剩2／2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#D83F4D",
+          "name": "深紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 184.25,
+      "sourceStep": 19,
+      "wait": "原第3欄白45退場，有空格接此欄最後深紅10；此欄用盡，剩原2、4欄置中。兩組管線仍可能有零數半邊。",
+      "detail": "原第3欄白45退場，有空格接此欄最後深紅10；此欄用盡，剩原2、4欄置中。兩組管線仍可能有零數半邊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#57485A",
+          "name": "黑灰",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 189.12,
+      "sourceStep": 20,
+      "wait": "亮綠3／深綠2、深紅7／淡膚桃13及深紅10全部真正退場後，出原第4欄黑21；下方兩張白35都是獨立牌。",
+      "detail": "亮綠3／深綠2、深紅7／淡膚桃13及深紅10全部真正退場後，出原第4欄黑21；下方兩張白35都是獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 189.25,
+      "sourceStep": 21,
+      "wait": "另有空格，迅速接原第4欄第一張白35；與黑21無管線。",
+      "detail": "另有空格，迅速接原第4欄第一張白35；與黑21無管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 189.5,
+      "sourceStep": 22,
+      "wait": "第三格可用，迅速接原第4欄第二張白35；不能當前張35的餘數，此欄用盡，只剩原第2欄居中。",
+      "detail": "第三格可用，迅速接原第4欄第二張白35；不能當前張35的餘數，此欄用盡，只剩原第2欄居中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#EBEFF1",
+          "name": "白灰",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 190.12,
+      "sourceStep": 23,
+      "wait": "第四格可用，出原第2欄最後白35；與原第4欄兩張35分開點，等黑21及三張白35全退場、方格全清。",
+      "detail": "第四格可用，出原第2欄最後白35；與原第4欄兩張35分開點，等黑21及三張白35全退場、方格全清。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1156,
+    "palette": [
+      {
+        "id": "C8",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C0",
+        "name_zh": "白灰",
+        "rgb": [
+          235,
+          239,
+          241
+        ],
+        "hex": "#EBEFF1",
+        "lab": [
+          94.05517578125,
+          -0.953125,
+          -1.421875
+        ],
+        "calibration": {
+          "video_time_s": 22,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C2",
+        "name_zh": "深綠",
+        "rgb": [
+          83,
+          146,
+          99
+        ],
+        "hex": "#539263",
+        "lab": [
+          55.340576171875,
+          -31.109375,
+          18.890625
+        ],
+        "calibration": {
+          "video_time_s": 50,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "亮綠",
+        "rgb": [
+          150,
+          194,
+          120
+        ],
+        "hex": "#96C278",
+        "lab": [
+          73.736572265625,
+          -27.84375,
+          32.734375
+        ],
+        "calibration": {
+          "video_time_s": 50,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "深紅",
+        "rgb": [
+          216,
+          63,
+          77
+        ],
+        "hex": "#D83F4D",
+        "lab": [
+          50.238037109375,
+          59.859375,
+          27.375
+        ],
+        "calibration": {
+          "video_time_s": 50,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "黑灰",
+        "rgb": [
+          87,
+          72,
+          90
+        ],
+        "hex": "#57485A",
+        "lab": [
+          32.574462890625,
+          10.046875,
+          -8.203125
+        ],
+        "calibration": {
+          "video_time_s": 45,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          255,
+          147,
+          153
+        ],
+        "hex": "#FF9399",
+        "lab": [
+          72.509765625,
+          41.1875,
+          14.765625
+        ],
+        "calibration": {
+          "video_time_s": 100,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "淡粉紅",
+        "rgb": [
+          255,
+          208,
+          231
+        ],
+        "hex": "#FFD0E7",
+        "lab": [
+          87.95166015625,
+          20.21875,
+          -4.96875
+        ],
+        "calibration": {
+          "video_time_s": 30,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "淡膚桃",
+        "rgb": [
+          255,
+          221,
+          190
+        ],
+        "hex": "#FFDDBE",
+        "lab": [
+          90.087890625,
+          7.359375,
+          19.5625
+        ],
+        "calibration": {
+          "video_time_s": 181,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 2.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 38,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "四欄開局，先出原第2欄白38；亮綠3／深綠2的跨欄管線先保留。",
+        "simple_wait": "四欄開局，先出原第2欄白38；亮綠3／深綠2的跨欄管線先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 38
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 3.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另有空格，迅速出原第3欄白45；與白38分兩次點，原第3欄珊瑚紅33先保留。",
+        "simple_wait": "另有空格，迅速出原第3欄白45；與白38分兩次點，原第3欄珊瑚紅33先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 37
+            },
+            {
+              "slot": 2,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 11.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 8,
+            "palette_hex": "#FFD0E7",
+            "hex": "#FFD0E7",
+            "color_name_zh": "淡粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "第三格可用，出原第4欄淡粉紅8；它會長時間保留8。",
+        "simple_wait": "第三格可用，出原第4欄淡粉紅8；它會長時間保留8。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 11.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 12.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "第四格可用，接原第4欄白35；後方珊瑚紅30先保留。",
+        "simple_wait": "第四格可用，接原第4欄白35；後方珊瑚紅30先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 17.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 3,
+            "palette_hex": "#96C278",
+            "hex": "#96C278",
+            "color_name_zh": "亮綠"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 2,
+            "palette_hex": "#539263",
+            "hex": "#539263",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "白38及白45都退場，空出兩格後，點原第1欄亮綠3，連原第2欄深綠2；兩種綠不可當同一色號，整組會長留3／2。原第1欄問號翻成白35。",
+        "simple_wait": "白38及白45都退場，空出兩格後，點原第1欄亮綠3，連原第2欄深綠2；兩種綠不可當同一色號，整組會長留3／2。原第1欄問號翻成白35。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 17.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 18.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "第五格可用，出原第2欄白40；問號翻出深紅2並連原第1欄黑20，先保留管線。",
+        "simple_wait": "第五格可用，出原第2欄白40；問號翻出深紅2並連原第1欄黑20，先保留管線。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 19.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 39
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 27,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "原第4欄白35退場，有空格接原第2欄下一張白35；原第2欄白40仍可剩13。",
+        "simple_wait": "原第4欄白35退場，有空格接原第2欄下一張白35；原第2欄白40仍可剩13。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 27.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 31.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "原第2欄白40退場，有空格出原第1欄白35；不是前一步同欄的白35。",
+        "simple_wait": "原第2欄白40退場，有空格出原第1欄白35；不是前一步同欄的白35。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 42.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 20,
+            "palette_hex": "#57485A",
+            "hex": "#57485A",
+            "color_name_zh": "黑灰"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 2,
+            "palette_hex": "#D83F4D",
+            "hex": "#D83F4D",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "兩張白35均退場，空出兩格後，點原第1欄黑20，連原第2欄深紅2；黑側先歸零仍佔格，不能把兩組管線當空位。",
+        "simple_wait": "兩張白35均退場，空出兩格後，點原第1欄黑20，連原第2欄深紅2；黑側先歸零仍佔格，不能把兩組管線當空位。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 83.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#FF9399",
+            "hex": "#FF9399",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "最早淡粉紅8退場，唯一空格出原第4欄珊瑚紅30；亮綠3／深綠2及黑20／深紅2都保留，不要求它們先清空。",
+        "simple_wait": "最早淡粉紅8退場，唯一空格出原第4欄珊瑚紅30；亮綠3／深綠2及黑20／深紅2都保留，不要求它們先清空。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 83.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 93.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 33,
+            "palette_hex": "#FF9399",
+            "hex": "#FF9399",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "珊瑚紅30退場，接原第3欄珊瑚紅33；此張不是前一30的餘數。原第3欄問號翻成淡粉紅8，連原第4欄深紅6，先留。",
+        "simple_wait": "珊瑚紅30退場，接原第3欄珊瑚紅33；此張不是前一30的餘數。原第3欄問號翻成淡粉紅8，連原第4欄深紅6，先留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 94.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        },
+        "five_slots_checkpoint": {
+          "t": 100,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C6",
+              "count": 23,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C3",
+              "count": 3,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C2",
+              "count": 2,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C5",
+              "count": 0,
+              "occupied": true
+            },
+            {
+              "slot": 5,
+              "color_id": "C4",
+              "count": 2,
+              "occupied": true
+            }
+          ],
+          "linked_slots": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "note": "Black count0 is an occupied blank half of the red2 pipe."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 116.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "珊瑚紅33退場，有空格出原第4欄白35；兩組長留連動仍佔四格。",
+        "simple_wait": "珊瑚紅33退場，有空格出原第4欄白35；兩組長留連動仍佔四格。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 116.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 34
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 128,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "原第4欄白35退場，接原第1欄下一張白35；同色接替必須分清原欄位。",
+        "simple_wait": "原第4欄白35退場，接原第1欄下一張白35；同色接替必須分清原欄位。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 128.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 139.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 30,
+            "palette_hex": "#FF9399",
+            "hex": "#FF9399",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "原第1欄白35退場，接同欄珊瑚紅30；後方深紅7連原第2欄問號先保留。",
+        "simple_wait": "原第1欄白35退場，接同欄珊瑚紅30；後方深紅7連原第2欄問號先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 139.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 155.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 8,
+            "palette_hex": "#FFD0E7",
+            "hex": "#FFD0E7",
+            "color_name_zh": "淡粉紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 6,
+            "palette_hex": "#D83F4D",
+            "hex": "#D83F4D",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "黑20／深紅2整組退場，空出兩格後，點原第3欄淡粉紅8，連原第4欄深紅6；珊瑚紅30可仍剩9，亮綠3／深綠2仍保留。",
+        "simple_wait": "黑20／深紅2整組退場，空出兩格後，點原第3欄淡粉紅8，連原第4欄深紅6；珊瑚紅30可仍剩9，亮綠3／深綠2仍保留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 155.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 68
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 168.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "淡粉紅8／深紅6整組退場，有空格出原第2欄白35；問號翻成淡膚桃13，連原第1欄深紅7。",
+        "simple_wait": "淡粉紅8／深紅6整組退場，有空格出原第2欄白35；問號翻成淡膚桃13，連原第1欄深紅7。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 168.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 170.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "第五格可用，出原第3欄白45；與原第2欄白35獨立分開點，後方深紅10先保留。",
+        "simple_wait": "第五格可用，出原第3欄白45；與原第2欄白35獨立分開點，後方深紅10先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 170.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 8
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 179.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 7,
+            "palette_hex": "#D83F4D",
+            "hex": "#D83F4D",
+            "color_name_zh": "深紅"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C11",
+            "initial_count": 13,
+            "palette_hex": "#FFDDBE",
+            "hex": "#FFDDBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "珊瑚紅30及原第2欄白35退場，空出兩格後，點原第1欄最後深紅7，連原第2欄淡膚桃13；原第1欄用盡，剩原2、3、4欄置中。亮綠／深綠仍可剩2／2。",
+        "simple_wait": "珊瑚紅30及原第2欄白35退場，空出兩格後，點原第1欄最後深紅7，連原第2欄淡膚桃13；原第1欄用盡，剩原2、3、4欄置中。亮綠／深綠仍可剩2／2。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 180.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 13
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 184.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#D83F4D",
+            "hex": "#D83F4D",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "原第3欄白45退場，有空格接此欄最後深紅10；此欄用盡，剩原2、4欄置中。兩組管線仍可能有零數半邊。",
+        "simple_wait": "原第3欄白45退場，有空格接此欄最後深紅10；此欄用盡，剩原2、4欄置中。兩組管線仍可能有零數半邊。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 184.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 189.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 21,
+            "palette_hex": "#57485A",
+            "hex": "#57485A",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "亮綠3／深綠2、深紅7／淡膚桃13及深紅10全部真正退場後，出原第4欄黑21；下方兩張白35都是獨立牌。",
+        "simple_wait": "亮綠3／深綠2、深紅7／淡膚桃13及深紅10全部真正退場後，出原第4欄黑21；下方兩張白35都是獨立牌。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 189.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 189.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "另有空格，迅速接原第4欄第一張白35；與黑21無管線。",
+        "simple_wait": "另有空格，迅速接原第4欄第一張白35；與黑21無管線。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 189.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 189.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "第三格可用，迅速接原第4欄第二張白35；不能當前張35的餘數，此欄用盡，只剩原第2欄居中。",
+        "simple_wait": "第三格可用，迅速接原第4欄第二張白35；不能當前張35的餘數，此欄用盡，只剩原第2欄居中。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 189.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 190.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 35,
+            "palette_hex": "#EBEFF1",
+            "hex": "#EBEFF1",
+            "color_name_zh": "白灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "第四格可用，出原第2欄最後白35；與原第4欄兩張35分開點，等黑21及三張白35全退場、方格全清。",
+        "simple_wait": "第四格可用，出原第2欄最後白35；與原第4欄兩張35分開點，等黑21及三張白35全退場、方格全清。",
+        "source_speed": 1,
+        "verification": "Reviewed all six event sheets, focused rapid whites and four visible cross-column pipe pairs, question-mask reveals, initial four-column layout and recentering. Distinct two greens/two reds calibrated. Long initialpink8, lime3/darkgreen2 and black20/deepred2 holds verified; blank linked halves still occupy slots. Middle single-slot succession and final independent black21 plus three white35 recorded. Gray2x integer0–190, board residual198 and complete clear201 verified. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 190.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 33
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; OCR provisional color assignments are not authoritative."
+        }
+      }
+    ],
+    "click_count": 23,
+    "card_count": 27,
+    "linked_clicks": 4,
+    "initial_count_sum": 676,
+    "source_url": "https://www.youtube.com/watch?v=Ugm3mDjK0BU",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-27T09:00:00+08:00",
+    "verified_candidates": 10,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 4,
+    "board_description": "白灰背景的粉紅／珊瑚紅捲心蛋糕，上方深紅草莓及兩色綠葉，黑灰外框；左下棕色障礙139。只有四欄，初始亮綠3、白38、白45、淡粉紅8；牌堆有問號及跨欄管線。",
+    "source_ending": "197.5秒五格全空；198秒方格尚有白色殘留，201秒方格全清，未見完整Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對10支精確關卡候選實際發布日期，選核對範圍內最新影片。",
+      "23次點擊、27張牌、4組雙牌連動；原第1～4欄6、8、5、8張，初始數字總和676。初始只有四欄，不能套五欄座標。",
+      "最早淡粉紅8長留8；亮綠3／深綠2連動長留3／2至後段；黑20／深紅2連動黑側先歸零、深紅側長留2，仍佔兩格。長段只能用另一空格依序出牌。",
+      "單格接替段是原4珊瑚紅30、原3珊瑚紅33、原4白35、原1白35、原1珊瑚紅30；每張真的退場再接，不要因長留管線沒消耗就改順序。",
+      "四組連動為原1亮綠3／原2深綠2、原1黑20／原2深紅2、原3淡粉紅8／原4深紅6、原1深紅7／原2淡膚桃13。只有可見管線才合併，末段黑21及三張白35均獨立點擊。",
+      "問號揭示依次確認：原1白35、原2深紅2、原3淡粉紅8、原2淡膚桃13；揭示後核對色碼數字才選，不點未知問號。",
+      "原第1欄先用盡，再原第3欄、第4欄，最後原第2欄；保留原欄身分，操作座標隨重新置中更新。",
+      "重新校準白灰、亮綠、深綠、珊瑚紅、深紅、淡粉紅、淡膚桃、黑灰與空格；不能把兩種綠或兩種紅合併。原片576×1280正規化884×1964。",
+      "來源時間為進格附近或穩定檢查點估計，不是精確觸控時間，不可依固定秒差盲點。",
+      "逐秒核對0～190秒倍速按鈕均為灰色，未觀察手動開啟2x。五格全空仍需等方格白色殘留消失，201秒確認全清。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 5,
+          "color_id": "C3",
+          "hex": "#96C278",
+          "initial_count": 3
+        },
+        {
+          "step": 8,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 9,
+          "color_id": "C5",
+          "hex": "#57485A",
+          "initial_count": 20
+        },
+        {
+          "step": 13,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 14,
+          "color_id": "C6",
+          "hex": "#FF9399",
+          "initial_count": 30
+        },
+        {
+          "step": 18,
+          "color_id": "C4",
+          "hex": "#D83F4D",
+          "initial_count": 7
+        }
+      ],
+      "C2": [
+        {
+          "step": 1,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 38
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "hex": "#539263",
+          "initial_count": 2
+        },
+        {
+          "step": 6,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 40
+        },
+        {
+          "step": 7,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 9,
+          "color_id": "C4",
+          "hex": "#D83F4D",
+          "initial_count": 2
+        },
+        {
+          "step": 16,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 18,
+          "color_id": "C11",
+          "hex": "#FFDDBE",
+          "initial_count": 13
+        },
+        {
+          "step": 23,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        }
+      ],
+      "C3": [
+        {
+          "step": 2,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 45
+        },
+        {
+          "step": 11,
+          "color_id": "C6",
+          "hex": "#FF9399",
+          "initial_count": 33
+        },
+        {
+          "step": 15,
+          "color_id": "C7",
+          "hex": "#FFD0E7",
+          "initial_count": 8
+        },
+        {
+          "step": 17,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 45
+        },
+        {
+          "step": 19,
+          "color_id": "C4",
+          "hex": "#D83F4D",
+          "initial_count": 10
+        }
+      ],
+      "C4": [
+        {
+          "step": 3,
+          "color_id": "C7",
+          "hex": "#FFD0E7",
+          "initial_count": 8
+        },
+        {
+          "step": 4,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 10,
+          "color_id": "C6",
+          "hex": "#FF9399",
+          "initial_count": 30
+        },
+        {
+          "step": 12,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 15,
+          "color_id": "C4",
+          "hex": "#D83F4D",
+          "initial_count": 6
+        },
+        {
+          "step": 20,
+          "color_id": "C5",
+          "hex": "#57485A",
+          "initial_count": 21
+        },
+        {
+          "step": 21,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        },
+        {
+          "step": 22,
+          "color_id": "C0",
+          "hex": "#EBEFF1",
+          "initial_count": 35
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        190
+      ],
+      "instructions": "Keep original speed. Source times are approximate arrivals/checkpoints, not fixed delays."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "front_face_roi_y": 1400,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C3",
+        "initial_count": 3
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C0",
+        "initial_count": 38
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 45
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C7",
+        "initial_count": 8
+      }
+    ],
+    "board_mechanics": {
+      "initial_columns": 4,
+      "initial_brown_obstacle_count": 139,
+      "question_mask_reveals": [
+        {
+          "column": "C1",
+          "color_id": "C0",
+          "initial_count": 35
+        },
+        {
+          "column": "C2",
+          "color_id": "C4",
+          "initial_count": 2
+        },
+        {
+          "column": "C3",
+          "color_id": "C7",
+          "initial_count": 8
+        },
+        {
+          "column": "C2",
+          "color_id": "C11",
+          "initial_count": 13
+        }
+      ],
+      "instructions": "Read revealed card face and pipe before selecting; no action on unknown masks or currency."
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-00.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1156.jpg"
+}
