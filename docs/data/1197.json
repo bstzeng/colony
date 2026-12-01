@@ -1,0 +1,2674 @@
+{
+  "level": 1197,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=NqKkqverUco",
+  "channel": "ZBB gamers",
+  "published": "2026-12-01T02:40:54+08:00",
+  "version": "1.0.91",
+  "board": "藍天空白雲與金橘公雞，右下木箱1000與金鑰匙。前排原1／2冰青40跨欄管線、原3深紅25接問號、原4深紅22接磚紅35、原5冰青40接白37。",
+  "initialColumns": 5,
+  "clicks": 25,
+  "cards": 46,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對19支精確候選實際發布日期，採核對範圍內最新完整影片；影片核對，尚未手機實測。",
+    "25次點擊46張牌，21組雙牌管線、4次獨立牌，其中4組跨欄；原1／2／3／4／5各9／9／10／9／9張，初始數字總和1596。",
+    "開局原1冰青40／原2冰青40；再原1深紅20／磚紅35、金37／冰青40、冰青40／白39、亮橘40／白34。原1用盡後原2～5重新置中。",
+    "原3深紅25／珊瑚10、冰青40／冰青40，再單張金38；原2亮橘38跨到原3冰青34。原3第一張白39約92秒獨立出到第五格，下一組才是原3磚紅35／第二張白39；不能漏掉獨立白39，也不能把兩張39合成一次。",
+    "原2金40／冰青40、亮橘40／金40、冰青40／珊瑚10，再單張冰青40用盡。原2最後單張40約159秒才出，之後只剩原3／4／5。",
+    "原5冰青40／白37後，原4深紅22／磚紅35；木箱1000及金鎖靠正常消除與鑰匙開啟。接原4冰青40／深紅20，前方管線交錯不代表四牌一組。",
+    "原5珊瑚9的斜管穿過原4深紅20附近，真正端點是後面的原4磚紅35；本指南以兩端都外露時的原4磚紅35作連動入口，影片精確觸點不明，選同組任一外露端效果相同。",
+    "原3磚紅30的長斜管通向更後面的原4金40，經過原4冰青40／磚紅34但不相連；必須先出原4磚紅35／原5珊瑚9、原4冰青40／磚紅34，才出原3磚紅30／原4金40。不能把斜線穿越當端點。",
+    "原5亮橘35／亮橘38，接單張原4磚紅32，再原5金38／冰青40、最後冰青40／金38。最後兩組方向相反，是不同牌組；原4用盡後唯一置中欄是原5。",
+    "多組會半邊歸零仍佔兩格：原1磚紅35／深紅20、原3深紅25／珊瑚10、原3磚紅35／白39、原5冰青40／白37及原4冰青40／深紅20。原4最後一組深紅可餘1長停到約270秒，不能先算空格；整組退出後舊牌重新置中不是新牌。",
+    "穩定卡面交叉量測：各磚紅30／32／34／35同族，各亮橘35／38／40同族，各金37／38／40同族；珊瑚9／10另於深紅20／22／25，白34／37／39與空格分開。",
+    "原片576×1280正規化884×1964，卡面y1255、中心左44像素避字取色；0～283秒2x灰，未見手動加速。按真空位、餘數與整組退出等待，不用固定秒差、道具、金幣或廣告。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        254,
+        255,
+        251
+      ],
+      "hex": "#FEFFFB",
+      "lab": [
+        99.81689453125,
+        -1.109375,
+        2.015625
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C2",
+      "name_zh": "深紅",
+      "rgb": [
+        216,
+        64,
+        78
+      ],
+      "hex": "#D8404E",
+      "lab": [
+        50.37841796875,
+        59.5625,
+        26.953125
+      ],
+      "calibration": {
+        "video_time_s": 23,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "亮冰青",
+      "rgb": [
+        114,
+        230,
+        255
+      ],
+      "hex": "#72E6FF",
+      "lab": [
+        85.5712890625,
+        -25.953125,
+        -22.3125
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "磚紅",
+      "rgb": [
+        191,
+        101,
+        84
+      ],
+      "hex": "#BF6554",
+      "lab": [
+        52.86865234375,
+        34.421875,
+        25.859375
+      ],
+      "calibration": {
+        "video_time_s": 24,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "金黃",
+      "rgb": [
+        255,
+        204,
+        66
+      ],
+      "hex": "#FFCC42",
+      "lab": [
+        84.332275390625,
+        5.21875,
+        71.4375
+      ],
+      "calibration": {
+        "video_time_s": 76,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "亮橘",
+      "rgb": [
+        255,
+        168,
+        77
+      ],
+      "hex": "#FFA84D",
+      "lab": [
+        75.91552734375,
+        24.359375,
+        58.5
+      ],
+      "calibration": {
+        "video_time_s": 49,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        254,
+        119,
+        118
+      ],
+      "hex": "#FE7776",
+      "lab": [
+        66.107177734375,
+        51.5,
+        25.703125
+      ],
+      "calibration": {
+        "video_time_s": 76,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "冰白",
+      "rgb": [
+        238,
+        240,
+        242
+      ],
+      "hex": "#EEF0F2",
+      "lab": [
+        94.549560546875,
+        -0.296875,
+        -1.1875
+      ],
+      "calibration": {
+        "video_time_s": 34,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 5.38,
+      "sourceStep": 1,
+      "wait": "開局一次出原1冰青40／原2冰青40跨欄管線，需兩格。",
+      "detail": "開局一次出原1冰青40／原2冰青40跨欄管線，需兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#D8404E",
+          "name": "深紅",
+          "count": 20
+        },
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 18,
+      "sourceStep": 2,
+      "wait": "開局雙40整組清完後，原1深紅20／磚紅35進兩格；問號已揭露35。",
+      "detail": "開局雙40整組清完後，原1深紅20／磚紅35進兩格；問號已揭露35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 37
+        },
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 18.75,
+      "sourceStep": 3,
+      "wait": "另有兩個真空格時，原1金37／冰青40出場；上一組可保留。",
+      "detail": "另有兩個真空格時，原1金37／冰青40出場；上一組可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 1,
+          "colorId": "C11",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 39
+        }
+      ],
+      "linked": true,
+      "videoTime": 31.5,
+      "sourceStep": 4,
+      "wait": "金37／冰青40整組退出後，原1冰青40／白39進兩格；白39初始數不能寫40。",
+      "detail": "金37／冰青40整組退出後，原1冰青40／白39進兩格；白39初始數不能寫40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#FFA84D",
+          "name": "亮橘",
+          "count": 40
+        },
+        {
+          "column": 1,
+          "colorId": "C11",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 34
+        }
+      ],
+      "linked": true,
+      "videoTime": 46.5,
+      "sourceStep": 5,
+      "wait": "冰青40／白39整組退出後，原1亮橘40／白34出場；原1用盡，原2～5重新置中。",
+      "detail": "冰青40／白39整組退出後，原1亮橘40／白34出場；原1用盡，原2～5重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#D8404E",
+          "name": "深紅",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#FE7776",
+          "name": "珊瑚紅",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 70.5,
+      "sourceStep": 6,
+      "wait": "原1磚紅35／深紅20兩個卡體完全退出後，原3深紅25／珊瑚10出場；歸零半邊仍佔格。",
+      "detail": "原1磚紅35／深紅20兩個卡體完全退出後，原3深紅25／珊瑚10出場；歸零半邊仍佔格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 72.88,
+      "sourceStep": 7,
+      "wait": "另有第三、第四格空位時，原3兩張冰青40管線一起出。",
+      "detail": "另有第三、第四格空位時，原3兩張冰青40管線一起出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 38
+        }
+      ],
+      "linked": false,
+      "videoTime": 74,
+      "sourceStep": 8,
+      "wait": "單張原3金38填第五格；不是原1金37，也沒有連動。",
+      "detail": "單張原3金38填第五格；不是原1金37，也沒有連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FFA84D",
+          "name": "亮橘",
+          "count": 38
+        },
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 34
+        }
+      ],
+      "linked": true,
+      "videoTime": 88.62,
+      "sourceStep": 9,
+      "wait": "原3雙冰青40及單張金38清完、至少兩格空位後，原2亮橘38／原3冰青34跨欄出場；線端在34，不是前面已出的40。",
+      "detail": "原3雙冰青40及單張金38清完、至少兩格空位後，原2亮橘38／原3冰青34跨欄出場；線端在34，不是前面已出的40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C11",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 39
+        }
+      ],
+      "linked": false,
+      "videoTime": 91.5,
+      "sourceStep": 10,
+      "wait": "第五格空時，原3第一張白39獨立出場；下一張磚紅35仍在前排。這一張不能漏記或併入下一組。",
+      "detail": "第五格空時，原3第一張白39獨立出場；下一張磚紅35仍在前排。這一張不能漏記或併入下一組。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 35
+        },
+        {
+          "column": 3,
+          "colorId": "C11",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 39
+        }
+      ],
+      "linked": true,
+      "videoTime": 100.5,
+      "sourceStep": 11,
+      "wait": "原3深紅25／珊瑚10整組退出後，原3磚紅35／第二張白39出兩格；第一張獨立白39可仍有餘數。",
+      "detail": "原3深紅25／珊瑚10整組退出後，原3磚紅35／第二張白39出兩格；第一張獨立白39可仍有餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 40
+        },
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 118.25,
+      "sourceStep": 12,
+      "wait": "原2亮橘38／原3冰青34整組退出後，原2金40／冰青40出兩格。",
+      "detail": "原2亮橘38／原3冰青34整組退出後，原2金40／冰青40出兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FFA84D",
+          "name": "亮橘",
+          "count": 40
+        },
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 132.25,
+      "sourceStep": 13,
+      "wait": "原3磚紅35／第二張白39整組真正退出後，原2亮橘40／金40進兩格；白側餘1時仍不能算空。",
+      "detail": "原3磚紅35／第二張白39整組真正退出後，原2亮橘40／金40進兩格；白側餘1時仍不能算空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#FE7776",
+          "name": "珊瑚紅",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 134.5,
+      "sourceStep": 14,
+      "wait": "另有兩格空位時，原2冰青40／珊瑚10進兩格，亮橘／金黃可保留餘數。",
+      "detail": "另有兩格空位時，原2冰青40／珊瑚10進兩格，亮橘／金黃可保留餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 158.62,
+      "sourceStep": 15,
+      "wait": "前兩組清完、有一真空格時，原2最後單張冰青40出場；原2用盡，只剩原3／4／5。",
+      "detail": "前兩組清完、有一真空格時，原2最後單張冰青40出場；原2用盡，只剩原3／4／5。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 5,
+          "colorId": "C11",
+          "hex": "#EEF0F2",
+          "name": "冰白",
+          "count": 37
+        }
+      ],
+      "linked": true,
+      "videoTime": 182.88,
+      "sourceStep": 16,
+      "wait": "單張冰青40完成退出後，原5冰青40／白37出兩格，原5露珊瑚9。",
+      "detail": "單張冰青40完成退出後，原5冰青40／白37出兩格，原5露珊瑚9。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D8404E",
+          "name": "深紅",
+          "count": 22
+        },
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 187.38,
+      "sourceStep": 17,
+      "wait": "另有兩格空位時，原4深紅22／磚紅35進兩格；金鎖等正常開啟。",
+      "detail": "另有兩格空位時，原4深紅22／磚紅35進兩格；金鎖等正常開啟。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#D8404E",
+          "name": "深紅",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 211.62,
+      "sourceStep": 18,
+      "wait": "原4深紅22／磚紅35整組退出、金鎖正常打開後，原4冰青40／深紅20進兩格；原5白37仍可有餘6。",
+      "detail": "原4深紅22／磚紅35整組退出、金鎖正常打開後，原4冰青40／深紅20進兩格；原5白37仍可有餘6。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 35
+        },
+        {
+          "column": 5,
+          "colorId": "C9",
+          "hex": "#FE7776",
+          "name": "珊瑚紅",
+          "count": 9
+        }
+      ],
+      "linked": true,
+      "videoTime": 221,
+      "sourceStep": 19,
+      "wait": "原5冰青40／白37整組退出後，點外露原4磚紅35，帶原5珊瑚9跨欄出兩格；管線穿過深紅20旁邊但不連它。",
+      "detail": "原5冰青40／白37整組退出後，點外露原4磚紅35，帶原5珊瑚9跨欄出兩格；管線穿過深紅20旁邊但不連它。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 34
+        }
+      ],
+      "linked": true,
+      "videoTime": 232.5,
+      "sourceStep": 20,
+      "wait": "原4磚紅35／原5珊瑚9整組退出後，原4冰青40／磚紅34進兩格；初始34，不是35。",
+      "detail": "原4磚紅35／原5珊瑚9整組退出後，原4冰青40／磚紅34進兩格；初始34，不是35。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 30
+        },
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 245.25,
+      "sourceStep": 21,
+      "wait": "原4冰青40／磚紅34整組退出後，原3磚紅30／原4金40跨欄出兩格；原3用盡，兩欄重新置中。",
+      "detail": "原4冰青40／磚紅34整組退出後，原3磚紅30／原4金40跨欄出兩格；原3用盡，兩欄重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C8",
+          "hex": "#FFA84D",
+          "name": "亮橘",
+          "count": 35
+        },
+        {
+          "column": 5,
+          "colorId": "C8",
+          "hex": "#FFA84D",
+          "name": "亮橘",
+          "count": 38
+        }
+      ],
+      "linked": true,
+      "videoTime": 259.62,
+      "sourceStep": 22,
+      "wait": "磚紅30／金40整組退出後，原5亮橘35／亮橘38進兩格；原4舊冰青40／深紅20半零組仍佔兩格。",
+      "detail": "磚紅30／金40整組退出後，原5亮橘35／亮橘38進兩格；原4舊冰青40／深紅20半零組仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#BF6554",
+          "name": "磚紅",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 264.38,
+      "sourceStep": 23,
+      "wait": "有第五格真空位時，單張原4磚紅32出場；原4用盡，唯一置中欄為原5。",
+      "detail": "有第五格真空位時，單張原4磚紅32出場；原4用盡，唯一置中欄為原5。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 38
+        },
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 270.62,
+      "sourceStep": 24,
+      "wait": "原4舊冰青40／深紅20整組真正退出後，原5金38／冰青40出兩格；舊橘牌與磚32整理位置不是新牌，不要求它們先清空。",
+      "detail": "原4舊冰青40／深紅20整組真正退出後，原5金38／冰青40出兩格；舊橘牌與磚32整理位置不是新牌，不要求它們先清空。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#72E6FF",
+          "name": "亮冰青",
+          "count": 40
+        },
+        {
+          "column": 5,
+          "colorId": "C7",
+          "hex": "#FFCC42",
+          "name": "金黃",
+          "count": 38
+        }
+      ],
+      "linked": true,
+      "videoTime": 283.5,
+      "sourceStep": 25,
+      "wait": "其餘舊牌組全部清完、至少兩格空位後，原5最後冰青40／金38出場；與上一組方向相反，等五格及圖案清空。",
+      "detail": "其餘舊牌組全部清完、至少兩格空位後，原5最後冰青40／金38出場；與上一組方向相反，等五格及圖案清空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1197,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          254,
+          255,
+          251
+        ],
+        "hex": "#FEFFFB",
+        "lab": [
+          99.81689453125,
+          -1.109375,
+          2.015625
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C2",
+        "name_zh": "深紅",
+        "rgb": [
+          216,
+          64,
+          78
+        ],
+        "hex": "#D8404E",
+        "lab": [
+          50.37841796875,
+          59.5625,
+          26.953125
+        ],
+        "calibration": {
+          "video_time_s": 23,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "亮冰青",
+        "rgb": [
+          114,
+          230,
+          255
+        ],
+        "hex": "#72E6FF",
+        "lab": [
+          85.5712890625,
+          -25.953125,
+          -22.3125
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "磚紅",
+        "rgb": [
+          191,
+          101,
+          84
+        ],
+        "hex": "#BF6554",
+        "lab": [
+          52.86865234375,
+          34.421875,
+          25.859375
+        ],
+        "calibration": {
+          "video_time_s": 24,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "金黃",
+        "rgb": [
+          255,
+          204,
+          66
+        ],
+        "hex": "#FFCC42",
+        "lab": [
+          84.332275390625,
+          5.21875,
+          71.4375
+        ],
+        "calibration": {
+          "video_time_s": 76,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "亮橘",
+        "rgb": [
+          255,
+          168,
+          77
+        ],
+        "hex": "#FFA84D",
+        "lab": [
+          75.91552734375,
+          24.359375,
+          58.5
+        ],
+        "calibration": {
+          "video_time_s": 49,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          254,
+          119,
+          118
+        ],
+        "hex": "#FE7776",
+        "lab": [
+          66.107177734375,
+          51.5,
+          25.703125
+        ],
+        "calibration": {
+          "video_time_s": 76,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "冰白",
+        "rgb": [
+          238,
+          240,
+          242
+        ],
+        "hex": "#EEF0F2",
+        "lab": [
+          94.549560546875,
+          -0.296875,
+          -1.1875
+        ],
+        "calibration": {
+          "video_time_s": 34,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 5.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局一次出原1冰青40／原2冰青40跨欄管線，需兩格。",
+        "simple_wait": "開局一次出原1冰青40／原2冰青40跨欄管線，需兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 2,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 2,
+        "video_time_s": 18,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D8404E",
+            "hex": "#D8404E",
+            "color_name_zh": "深紅"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "開局雙40整組清完後，原1深紅20／磚紅35進兩格；問號已揭露35。",
+        "simple_wait": "開局雙40整組清完後，原1深紅20／磚紅35進兩格；問號已揭露35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 18.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 3,
+        "video_time_s": 18.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 37,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "另有兩個真空格時，原1金37／冰青40出場；上一組可保留。",
+        "simple_wait": "另有兩個真空格時，原1金37／冰青40出場；上一組可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 18.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 37
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 4,
+        "video_time_s": 31.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C11",
+            "initial_count": 39,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "金37／冰青40整組退出後，原1冰青40／白39進兩格；白39初始數不能寫40。",
+        "simple_wait": "金37／冰青40整組退出後，原1冰青40／白39進兩格；白39初始數不能寫40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 38
+            },
+            {
+              "slot": 4,
+              "n": 39
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 5,
+        "video_time_s": 46.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 40,
+            "palette_hex": "#FFA84D",
+            "hex": "#FFA84D",
+            "color_name_zh": "亮橘"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C11",
+            "initial_count": 34,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "冰青40／白39整組退出後，原1亮橘40／白34出場；原1用盡，原2～5重新置中。",
+        "simple_wait": "冰青40／白39整組退出後，原1亮橘40／白34出場；原1用盡，原2～5重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 46.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 6,
+        "video_time_s": 70.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#D8404E",
+            "hex": "#D8404E",
+            "color_name_zh": "深紅"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#FE7776",
+            "hex": "#FE7776",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "原1磚紅35／深紅20兩個卡體完全退出後，原3深紅25／珊瑚10出場；歸零半邊仍佔格。",
+        "simple_wait": "原1磚紅35／深紅20兩個卡體完全退出後，原3深紅25／珊瑚10出場；歸零半邊仍佔格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 70.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 7,
+        "video_time_s": 72.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "另有第三、第四格空位時，原3兩張冰青40管線一起出。",
+        "simple_wait": "另有第三、第四格空位時，原3兩張冰青40管線一起出。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 73.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 8,
+        "video_time_s": 74,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 38,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "單張原3金38填第五格；不是原1金37，也沒有連動。",
+        "simple_wait": "單張原3金38填第五格；不是原1金37，也沒有連動。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 74.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 36
+            },
+            {
+              "slot": 4,
+              "n": 36
+            },
+            {
+              "slot": 5,
+              "n": 38
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Independent card; not a linked movement."
+      },
+      {
+        "step": 9,
+        "video_time_s": 88.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 38,
+            "palette_hex": "#FFA84D",
+            "hex": "#FFA84D",
+            "color_name_zh": "亮橘"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 34,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "原3雙冰青40及單張金38清完、至少兩格空位後，原2亮橘38／原3冰青34跨欄出場；線端在34，不是前面已出的40。",
+        "simple_wait": "原3雙冰青40及單張金38清完、至少兩格空位後，原2亮橘38／原3冰青34跨欄出場；線端在34，不是前面已出的40。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 88.5,
+          "slots": [],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 10,
+        "video_time_s": 91.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C11",
+            "initial_count": 39,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "第五格空時，原3第一張白39獨立出場；下一張磚紅35仍在前排。這一張不能漏記或併入下一組。",
+        "simple_wait": "第五格空時，原3第一張白39獨立出場；下一張磚紅35仍在前排。這一張不能漏記或併入下一組。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 91.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 29
+            },
+            {
+              "slot": 5,
+              "n": 38
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Independent card; not a linked movement."
+      },
+      {
+        "step": 11,
+        "video_time_s": 100.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C11",
+            "initial_count": 39,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "原3深紅25／珊瑚10整組退出後，原3磚紅35／第二張白39出兩格；第一張獨立白39可仍有餘數。",
+        "simple_wait": "原3深紅25／珊瑚10整組退出後，原3磚紅35／第二張白39出兩格；第一張獨立白39可仍有餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 100.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 12,
+        "video_time_s": 118.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 40,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "原2亮橘38／原3冰青34整組退出後，原2金40／冰青40出兩格。",
+        "simple_wait": "原2亮橘38／原3冰青34整組退出後，原2金40／冰青40出兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 118.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 13,
+        "video_time_s": 132.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 40,
+            "palette_hex": "#FFA84D",
+            "hex": "#FFA84D",
+            "color_name_zh": "亮橘"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 40,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "原3磚紅35／第二張白39整組真正退出後，原2亮橘40／金40進兩格；白側餘1時仍不能算空。",
+        "simple_wait": "原3磚紅35／第二張白39整組真正退出後，原2亮橘40／金40進兩格；白側餘1時仍不能算空。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            },
+            {
+              "slot": 2,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 14,
+        "video_time_s": 134.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#FE7776",
+            "hex": "#FE7776",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "另有兩格空位時，原2冰青40／珊瑚10進兩格，亮橘／金黃可保留餘數。",
+        "simple_wait": "另有兩格空位時，原2冰青40／珊瑚10進兩格，亮橘／金黃可保留餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 134.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 2,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 15,
+        "video_time_s": 158.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "前兩組清完、有一真空格時，原2最後單張冰青40出場；原2用盡，只剩原3／4／5。",
+        "simple_wait": "前兩組清完、有一真空格時，原2最後單張冰青40出場；原2用盡，只剩原3／4／5。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 158.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Independent card; not a linked movement."
+      },
+      {
+        "step": 16,
+        "video_time_s": 182.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C11",
+            "initial_count": 37,
+            "palette_hex": "#EEF0F2",
+            "hex": "#EEF0F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "單張冰青40完成退出後，原5冰青40／白37出兩格，原5露珊瑚9。",
+        "simple_wait": "單張冰青40完成退出後，原5冰青40／白37出兩格，原5露珊瑚9。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 183.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 39
+            },
+            {
+              "slot": 2,
+              "n": 36
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 17,
+        "video_time_s": 187.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 22,
+            "palette_hex": "#D8404E",
+            "hex": "#D8404E",
+            "color_name_zh": "深紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "另有兩格空位時，原4深紅22／磚紅35進兩格；金鎖等正常開啟。",
+        "simple_wait": "另有兩格空位時，原4深紅22／磚紅35進兩格；金鎖等正常開啟。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 187.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 18,
+        "video_time_s": 211.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#D8404E",
+            "hex": "#D8404E",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "原4深紅22／磚紅35整組退出、金鎖正常打開後，原4冰青40／深紅20進兩格；原5白37仍可有餘6。",
+        "simple_wait": "原4深紅22／磚紅35整組退出、金鎖正常打開後，原4冰青40／深紅20進兩格；原5白37仍可有餘6。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 211.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 6
+            },
+            {
+              "slot": 3,
+              "n": 40
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 19,
+        "video_time_s": 221,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 35,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C9",
+            "initial_count": 9,
+            "palette_hex": "#FE7776",
+            "hex": "#FE7776",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "原5冰青40／白37整組退出後，點外露原4磚紅35，帶原5珊瑚9跨欄出兩格；管線穿過深紅20旁邊但不連它。",
+        "simple_wait": "原5冰青40／白37整組退出後，點外露原4磚紅35，帶原5珊瑚9跨欄出兩格；管線穿過深紅20旁邊但不連它。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 221.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 20,
+        "video_time_s": 232.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 34,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "原4磚紅35／原5珊瑚9整組退出後，原4冰青40／磚紅34進兩格；初始34，不是35。",
+        "simple_wait": "原4磚紅35／原5珊瑚9整組退出後，原4冰青40／磚紅34進兩格；初始34，不是35。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 232.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 34
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 21,
+        "video_time_s": 245.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 40,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "原4冰青40／磚紅34整組退出後，原3磚紅30／原4金40跨欄出兩格；原3用盡，兩欄重新置中。",
+        "simple_wait": "原4冰青40／磚紅34整組退出後，原3磚紅30／原4金40跨欄出兩格；原3用盡，兩欄重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 245.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 22,
+        "video_time_s": 259.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C8",
+            "initial_count": 35,
+            "palette_hex": "#FFA84D",
+            "hex": "#FFA84D",
+            "color_name_zh": "亮橘"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C8",
+            "initial_count": 38,
+            "palette_hex": "#FFA84D",
+            "hex": "#FFA84D",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "磚紅30／金40整組退出後，原5亮橘35／亮橘38進兩格；原4舊冰青40／深紅20半零組仍佔兩格。",
+        "simple_wait": "磚紅30／金40整組退出後，原5亮橘35／亮橘38進兩格；原4舊冰青40／深紅20半零組仍佔兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 259.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 38
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 23,
+        "video_time_s": 264.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 32,
+            "palette_hex": "#BF6554",
+            "hex": "#BF6554",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "有第五格真空位時，單張原4磚紅32出場；原4用盡，唯一置中欄為原5。",
+        "simple_wait": "有第五格真空位時，單張原4磚紅32出場；原4用盡，唯一置中欄為原5。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 264.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 21
+            },
+            {
+              "slot": 5,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Independent card; not a linked movement."
+      },
+      {
+        "step": 24,
+        "video_time_s": 270.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 38,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "原4舊冰青40／深紅20整組真正退出後，原5金38／冰青40出兩格；舊橘牌與磚32整理位置不是新牌，不要求它們先清空。",
+        "simple_wait": "原4舊冰青40／深紅20整組真正退出後，原5金38／冰青40出兩格；舊橘牌與磚32整理位置不是新牌，不要求它們先清空。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 270.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 38
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      },
+      {
+        "step": 25,
+        "video_time_s": 283.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 40,
+            "palette_hex": "#72E6FF",
+            "hex": "#72E6FF",
+            "color_name_zh": "亮冰青"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C7",
+            "initial_count": 38,
+            "palette_hex": "#FFCC42",
+            "hex": "#FFCC42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "其餘舊牌組全部清完、至少兩格空位後，原5最後冰青40／金38出場；與上一組方向相反，等五格及圖案清空。",
+        "simple_wait": "其餘舊牌組全部清完、至少兩格空位後，原5最後冰青40／金38出場；與上一組方向相反，等五格及圖案清空。",
+        "source_speed": 1,
+        "verification": "Manually reviewed all11 event sheets and focused pipe endpoint/hidden-card sequences: independent first C3white39 at91.5 then C3brick35/second white39 pair, C2orange38/C3cyan34, C5coral9/C4brick35 passing behind red20, C3brick30/C4gold40 passing behind cyan40/brick34; half-zero occupancy and recenter, final gold/cyan reversed pair.25 clicks46 cards21 pairs4 cross-column pairs,1596 observed total. Clear290/logo292. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 283.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 39
+            },
+            {
+              "slot": 2,
+              "n": 37
+            }
+          ],
+          "note": "Numeral support only; provisional OCR colors are not authoritative."
+        },
+        "click_anchor_note": "Guide uses the exposed front card in original_column as a valid linked-group entry. Exact source touch is not observable; pair membership/order is manually verified."
+      }
+    ],
+    "click_count": 25,
+    "card_count": 46,
+    "linked_clicks": 21,
+    "initial_count_sum": 1596,
+    "source_url": "https://www.youtube.com/watch?v=NqKkqverUco",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-12-01T02:40:54+08:00",
+    "verified_candidates": 19,
+    "source_version": "1.0.91",
+    "initial_columns": 5,
+    "board_description": "藍天空白雲與金橘公雞，右下木箱1000與金鑰匙。前排原1／2冰青40跨欄管線、原3深紅25接問號、原4深紅22接磚紅35、原5冰青40接白37。",
+    "source_ending": "288.5秒五格已清，方塊仍少量退場；290秒圖案方塊清空，292秒完整Colony Flow標誌，未見Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對19支精確候選實際發布日期，採核對範圍內最新完整影片；影片核對，尚未手機實測。",
+      "25次點擊46張牌，21組雙牌管線、4次獨立牌，其中4組跨欄；原1／2／3／4／5各9／9／10／9／9張，初始數字總和1596。",
+      "開局原1冰青40／原2冰青40；再原1深紅20／磚紅35、金37／冰青40、冰青40／白39、亮橘40／白34。原1用盡後原2～5重新置中。",
+      "原3深紅25／珊瑚10、冰青40／冰青40，再單張金38；原2亮橘38跨到原3冰青34。原3第一張白39約92秒獨立出到第五格，下一組才是原3磚紅35／第二張白39；不能漏掉獨立白39，也不能把兩張39合成一次。",
+      "原2金40／冰青40、亮橘40／金40、冰青40／珊瑚10，再單張冰青40用盡。原2最後單張40約159秒才出，之後只剩原3／4／5。",
+      "原5冰青40／白37後，原4深紅22／磚紅35；木箱1000及金鎖靠正常消除與鑰匙開啟。接原4冰青40／深紅20，前方管線交錯不代表四牌一組。",
+      "原5珊瑚9的斜管穿過原4深紅20附近，真正端點是後面的原4磚紅35；本指南以兩端都外露時的原4磚紅35作連動入口，影片精確觸點不明，選同組任一外露端效果相同。",
+      "原3磚紅30的長斜管通向更後面的原4金40，經過原4冰青40／磚紅34但不相連；必須先出原4磚紅35／原5珊瑚9、原4冰青40／磚紅34，才出原3磚紅30／原4金40。不能把斜線穿越當端點。",
+      "原5亮橘35／亮橘38，接單張原4磚紅32，再原5金38／冰青40、最後冰青40／金38。最後兩組方向相反，是不同牌組；原4用盡後唯一置中欄是原5。",
+      "多組會半邊歸零仍佔兩格：原1磚紅35／深紅20、原3深紅25／珊瑚10、原3磚紅35／白39、原5冰青40／白37及原4冰青40／深紅20。原4最後一組深紅可餘1長停到約270秒，不能先算空格；整組退出後舊牌重新置中不是新牌。",
+      "穩定卡面交叉量測：各磚紅30／32／34／35同族，各亮橘35／38／40同族，各金37／38／40同族；珊瑚9／10另於深紅20／22／25，白34／37／39與空格分開。",
+      "原片576×1280正規化884×1964，卡面y1255、中心左44像素避字取色；0～283秒2x灰，未見手動加速。按真空位、餘數與整組退出等待，不用固定秒差、道具、金幣或廣告。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 2,
+          "color_id": "C2",
+          "hex": "#D8404E",
+          "initial_count": 20
+        },
+        {
+          "step": 2,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 35
+        },
+        {
+          "step": 3,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 37
+        },
+        {
+          "step": 3,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 4,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 4,
+          "color_id": "C11",
+          "hex": "#EEF0F2",
+          "initial_count": 39
+        },
+        {
+          "step": 5,
+          "color_id": "C8",
+          "hex": "#FFA84D",
+          "initial_count": 40
+        },
+        {
+          "step": 5,
+          "color_id": "C11",
+          "hex": "#EEF0F2",
+          "initial_count": 34
+        }
+      ],
+      "C2": [
+        {
+          "step": 1,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 9,
+          "color_id": "C8",
+          "hex": "#FFA84D",
+          "initial_count": 38
+        },
+        {
+          "step": 12,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 40
+        },
+        {
+          "step": 12,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 13,
+          "color_id": "C8",
+          "hex": "#FFA84D",
+          "initial_count": 40
+        },
+        {
+          "step": 13,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 40
+        },
+        {
+          "step": 14,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 14,
+          "color_id": "C9",
+          "hex": "#FE7776",
+          "initial_count": 10
+        },
+        {
+          "step": 15,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        }
+      ],
+      "C3": [
+        {
+          "step": 6,
+          "color_id": "C2",
+          "hex": "#D8404E",
+          "initial_count": 25
+        },
+        {
+          "step": 6,
+          "color_id": "C9",
+          "hex": "#FE7776",
+          "initial_count": 10
+        },
+        {
+          "step": 7,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 7,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 8,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 38
+        },
+        {
+          "step": 9,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 34
+        },
+        {
+          "step": 10,
+          "color_id": "C11",
+          "hex": "#EEF0F2",
+          "initial_count": 39
+        },
+        {
+          "step": 11,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 35
+        },
+        {
+          "step": 11,
+          "color_id": "C11",
+          "hex": "#EEF0F2",
+          "initial_count": 39
+        },
+        {
+          "step": 21,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 30
+        }
+      ],
+      "C4": [
+        {
+          "step": 17,
+          "color_id": "C2",
+          "hex": "#D8404E",
+          "initial_count": 22
+        },
+        {
+          "step": 17,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 35
+        },
+        {
+          "step": 18,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 18,
+          "color_id": "C2",
+          "hex": "#D8404E",
+          "initial_count": 20
+        },
+        {
+          "step": 19,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 35
+        },
+        {
+          "step": 20,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 20,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 34
+        },
+        {
+          "step": 21,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 40
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "hex": "#BF6554",
+          "initial_count": 32
+        }
+      ],
+      "C5": [
+        {
+          "step": 16,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 16,
+          "color_id": "C11",
+          "hex": "#EEF0F2",
+          "initial_count": 37
+        },
+        {
+          "step": 19,
+          "color_id": "C9",
+          "hex": "#FE7776",
+          "initial_count": 9
+        },
+        {
+          "step": 22,
+          "color_id": "C8",
+          "hex": "#FFA84D",
+          "initial_count": 35
+        },
+        {
+          "step": 22,
+          "color_id": "C8",
+          "hex": "#FFA84D",
+          "initial_count": 38
+        },
+        {
+          "step": 24,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 38
+        },
+        {
+          "step": 24,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 25,
+          "color_id": "C3",
+          "hex": "#72E6FF",
+          "initial_count": 40
+        },
+        {
+          "step": 25,
+          "color_id": "C7",
+          "hex": "#FFCC42",
+          "initial_count": 38
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        283
+      ],
+      "instructions": "保持原速；按空位和餘數等待，不照固定秒差。全牌出完自動加速可保留。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "middle_face_roi_x_offset": -44,
+      "version_visible": true,
+      "initial_frame_time_s": 0
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C3",
+        "initial_count": 40
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C3",
+        "initial_count": 40
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C2",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 22
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C3",
+        "initial_count": 40
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": true,
+      "linked_clicks": 21,
+      "two_card_linked_clicks": 21,
+      "three_card_linked_clicks": 0,
+      "cross_column_linked_clicks": 4,
+      "locks_observed": [
+        "gold original C4"
+      ],
+      "wooden_box_counts": [
+        1000
+      ],
+      "difficulty": "hard",
+      "instructions": "斜管穿過卡片不是端點：C5珊瑚9連C4磚紅35；C3磚紅30連更後面C4金40。不是四牌一組。多組半零仍佔兩格，尤其C4冰青40/深紅20可長停到269秒。C3兩張白39，第一張單獨出，第二張與磚35連動。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-opening-and-cross-orange38-cyan34.jpg",
+      "frames/audit-pipes-pass-behind-red20.jpg",
+      "frames/audit-late-cross-endpoints-and-final-pairs.jpg",
+      "frames/audit-single-white39-before-linked-white39.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1197.jpg"
+}
