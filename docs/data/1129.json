@@ -1,0 +1,2457 @@
+{
+  "level": 1129,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=hvGYd0qTbQA",
+  "channel": "ZBB gamers",
+  "published": "2026-11-25T13:54:09+08:00",
+  "version": "1.0.91 - 7015539401",
+  "board": "橘色背景，中央紅色圓臉角色、白色雙眼、黑紫眼珠與鼻口，外緣淡黃。原始四欄：原1淡黃16、原2紅20、原3橘25、原4橘8。",
+  "initialColumns": 4,
+  "clicks": 27,
+  "cards": 27,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅研究公開影片，未進遊戲、未用金幣、道具或廣告。核對7支精確關卡候選的實際發布日期，所選為核對範圍內最新；尚未與手機牌面比對。",
+    "完整27次點擊、27張獨立牌，沒有管線連動，初始數字總和380。原1共6張，原2、3、4各7張；時間為約略入格或穩定檢查點，不是精確觸控時間。",
+    "開局原4橘8、橘10、原3橘25是三次快速獨立點擊；再出原3紅10、橘20，五格全滿。原1淡黃16留到第21步，不是開局先點。",
+    "原2紅20、橘25約5.6秒快速分開進場；前一段原3紅10與原2後來紅10也不能混淆。原2第二張紅10約7.88秒出。",
+    "原4淡黃16後有三張連續橘10，各自於約12、13.38、13.75秒出，再出最後橘15；四張橘卡顏色相同仍分四次點擊。原4在第13步已用盡。",
+    "原2紅10後還有兩張橘10及一張橘20，約18.88、19、19.12秒分別出，最後黑紫6先留著。這些橘10屬原2，不是已用盡的原4。",
+    "原3先白13、紅24、另一張白13，再出橘10；兩張白13是獨立牌，中間隔一張紅24。第一張白13後來剩7長留，第二張剩9長留，直到最後橘色與黃色路徑打開才繼續消耗。",
+    "原1淡黃16約30.12秒出；其後橘25、淡黃4、紅10約39.88～40.5秒快速分別出，再淡黃20、橘10約47.75、48.38秒出。淡黃4是另一張卡，不能把它當成早先淡黃16的餘數。",
+    "原2黑紫6是可點的最後一張牌，不是木門或計數。它在下方長留到約55.75秒，入格後不到一秒清完；錯誤取樣區容易漏掉這一步，已用55.4～56.4秒密集影格確認。",
+    "原4用盡後剩原1、2、3；原3最後橘10後剩原1、2；原1最後橘10後只剩原2黑紫6置中。按原欄身分核對，勿沿用原座標。",
+    "白C7與空格C2分開；淡黃C4、橘C3、紅C9、黑紫C5分列。來源1440×1080裁切[448,0,544,1080]後正規化884×1964，畫面含側邊框，本關五格中心約200、321、442、563、684，已重新選卡面取色，不沿用其他關的取樣位置。",
+    "來源1～55秒選牌檢查點2x均灰色，最後黑紫6出完後按鈕消失，未觀察手動開啟。之後原速選牌、依實際空格和路徑等待，全牌出完後自動加速可保留。",
+    "已人工核對5頁色彩事件、4頁密集影格、1頁早期紅20與最後黑紫6補查、3頁逐步關鍵影格、四欄開局、速度狀態及完整清空結尾。OCR僅輔助讀數，不能用色彩事件當全部出牌表。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        253,
+        189,
+        124
+      ],
+      "hex": "#FDBD7C",
+      "lab": [
+        81.04248046875,
+        15.59375,
+        41.75
+      ],
+      "n": 955,
+      "name_zh": "背景橙"
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        250,
+        202,
+        152
+      ],
+      "hex": "#FACA98",
+      "lab": [
+        84.283447265625,
+        10.453125,
+        31.28125
+      ],
+      "n": 352,
+      "name_zh": "背景膚"
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        254,
+        254,
+        254
+      ],
+      "hex": "#FEFEFE",
+      "lab": [
+        99.658203125,
+        0.0,
+        0.0
+      ],
+      "n": 321,
+      "calibration": {
+        "video_time_s": 1,
+        "slot": 1,
+        "roi": [
+          160,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "空格"
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        251,
+        168,
+        75
+      ],
+      "hex": "#FBA84B",
+      "lab": [
+        75.37841796875,
+        22.421875,
+        58.671875
+      ],
+      "n": 156,
+      "calibration": {
+        "video_time_s": 2.5,
+        "slot": 3,
+        "roi": [
+          402,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "橘色"
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        255,
+        243,
+        158
+      ],
+      "hex": "#FFF39E",
+      "lab": [
+        94.976806640625,
+        -7.59375,
+        42.34375
+      ],
+      "n": 156,
+      "calibration": {
+        "video_time_s": 30.5,
+        "slot": 4,
+        "roi": [
+          523,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "淡黃"
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        88,
+        73,
+        89
+      ],
+      "hex": "#584959",
+      "lab": [
+        32.928466796875,
+        9.578125,
+        -7.046875
+      ],
+      "n": 147,
+      "calibration": {
+        "video_time_s": 55.8,
+        "slot": 1,
+        "roi": [
+          160,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "黑紫"
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        211,
+        128,
+        116
+      ],
+      "hex": "#D38074",
+      "lab": [
+        62.0849609375,
+        30.5625,
+        20.390625
+      ],
+      "n": 115,
+      "name_zh": "橘色陰影"
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        241,
+        241,
+        243
+      ],
+      "hex": "#F1F1F3",
+      "lab": [
+        95.0439453125,
+        0.359375,
+        -0.953125
+      ],
+      "n": 82,
+      "calibration": {
+        "video_time_s": 26,
+        "slot": 1,
+        "roi": [
+          160,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "白色"
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        255,
+        200,
+        116
+      ],
+      "hex": "#FFC874",
+      "lab": [
+        83.807373046875,
+        10.234375,
+        49.1875
+      ],
+      "n": 75,
+      "name_zh": "動畫黃橙"
+    },
+    {
+      "id": "C9",
+      "rgb": [
+        221,
+        62,
+        78
+      ],
+      "hex": "#DD3E4E",
+      "lab": [
+        51.031494140625,
+        61.765625,
+        27.96875
+      ],
+      "n": 59,
+      "calibration": {
+        "video_time_s": 6,
+        "slot": 1,
+        "roi": [
+          160,
+          1230,
+          8,
+          8
+        ]
+      },
+      "name_zh": "紅色"
+    },
+    {
+      "id": "C10",
+      "rgb": [
+        50,
+        45,
+        59
+      ],
+      "hex": "#322D3B",
+      "lab": [
+        19.464111328125,
+        5.703125,
+        -8.0
+      ],
+      "n": 51,
+      "name_zh": "黑紫陰影"
+    },
+    {
+      "id": "C11",
+      "rgb": [
+        252,
+        210,
+        178
+      ],
+      "hex": "#FCD2B2",
+      "lab": [
+        86.87744140625,
+        10.15625,
+        21.3125
+      ],
+      "n": 47,
+      "name_zh": "動畫膚"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 8
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.5,
+      "sourceStep": 1,
+      "wait": "開局先出原4橘8。",
+      "detail": "開局先出原4橘8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.75,
+      "sourceStep": 2,
+      "wait": "橘8入格後接同欄橘10，兩次獨立點擊。",
+      "detail": "橘8入格後接同欄橘10，兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.88,
+      "sourceStep": 3,
+      "wait": "第三格出原3橘25。",
+      "detail": "第三格出原3橘25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#DD3E4E",
+          "name": "紅色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.9,
+      "sourceStep": 4,
+      "wait": "另有一格再出原3紅10。",
+      "detail": "另有一格再出原3紅10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 4.12,
+      "sourceStep": 5,
+      "wait": "最後一格接原3橘20；與紅10是兩張獨立牌。",
+      "detail": "最後一格接原3橘20；與紅10是兩張獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#DD3E4E",
+          "name": "紅色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 5.6,
+      "sourceStep": 6,
+      "wait": "最早橘8退場釋出一格後，出原2紅20。",
+      "detail": "最早橘8退場釋出一格後，出原2紅20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 5.75,
+      "sourceStep": 7,
+      "wait": "原4最早橘10也退場後，再接原2橘25。",
+      "detail": "原4最早橘10也退場後，再接原2橘25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#DD3E4E",
+          "name": "紅色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 7.88,
+      "sourceStep": 8,
+      "wait": "原3紅10退場後出原2紅10，勿把同色當舊牌。",
+      "detail": "原3紅10退場後出原2紅10，勿把同色當舊牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#FFF39E",
+          "name": "淡黃",
+          "count": 16
+        }
+      ],
+      "linked": false,
+      "videoTime": 11.5,
+      "sourceStep": 9,
+      "wait": "原3最早橘25退場後，出原4淡黃16。",
+      "detail": "原3最早橘25退場後，出原4淡黃16。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 12,
+      "sourceStep": 10,
+      "wait": "另有一格再出原4第一張橘10。",
+      "detail": "另有一格再出原4第一張橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.38,
+      "sourceStep": 11,
+      "wait": "原2紅20退場後，出原4第二張橘10。",
+      "detail": "原2紅20退場後，出原4第二張橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.75,
+      "sourceStep": 12,
+      "wait": "另有一格出原4第三張橘10；同色仍是新牌。",
+      "detail": "另有一格出原4第三張橘10；同色仍是新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.38,
+      "sourceStep": 13,
+      "wait": "原2橘25退場後，出原4最後橘15；該欄用盡後三欄置中。",
+      "detail": "原2橘25退場後，出原4最後橘15；該欄用盡後三欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 18.88,
+      "sourceStep": 14,
+      "wait": "原4較早的橘10退場後，出原2第一張橘10。",
+      "detail": "原4較早的橘10退場後，出原2第一張橘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 19,
+      "sourceStep": 15,
+      "wait": "另一空格接原2第二張橘10，兩次獨立點擊。",
+      "detail": "另一空格接原2第二張橘10，兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 19.12,
+      "sourceStep": 16,
+      "wait": "再有空格就出原2橘20；最後黑紫6先留。",
+      "detail": "再有空格就出原2橘20；最後黑紫6先留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F1F1F3",
+          "name": "白色",
+          "count": 13
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.5,
+      "sourceStep": 17,
+      "wait": "前段多張橘牌退場、有空格後，出原3第一張白13。",
+      "detail": "前段多張橘牌退場、有空格後，出原3第一張白13。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#DD3E4E",
+          "name": "紅色",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.62,
+      "sourceStep": 18,
+      "wait": "另有一格再出原3紅24。",
+      "detail": "另有一格再出原3紅24。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#F1F1F3",
+          "name": "白色",
+          "count": 13
+        }
+      ],
+      "linked": false,
+      "videoTime": 25.38,
+      "sourceStep": 19,
+      "wait": "再有一格出原3第二張白13；不要與第一張混為同一張。",
+      "detail": "再有一格出原3第二張白13；不要與第一張混為同一張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 26.25,
+      "sourceStep": 20,
+      "wait": "另有一格時出原3最後橘10；用完後只剩原1與原2。",
+      "detail": "另有一格時出原3最後橘10；用完後只剩原1與原2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#FFF39E",
+          "name": "淡黃",
+          "count": 16
+        }
+      ],
+      "linked": false,
+      "videoTime": 30.12,
+      "sourceStep": 21,
+      "wait": "橘10等退場後，出原1最早留著的淡黃16；兩張白13可暫留。",
+      "detail": "橘10等退場後，出原1最早留著的淡黃16；兩張白13可暫留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 39.88,
+      "sourceStep": 22,
+      "wait": "紅24及先前淡黃16退場後，出原1橘25；兩張白13剩7／9仍可留。",
+      "detail": "紅24及先前淡黃16退場後，出原1橘25；兩張白13剩7／9仍可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#FFF39E",
+          "name": "淡黃",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 40.12,
+      "sourceStep": 23,
+      "wait": "橘25入格後，另有一格接原1淡黃4；它不是舊16的餘數。",
+      "detail": "橘25入格後，另有一格接原1淡黃4；它不是舊16的餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#DD3E4E",
+          "name": "紅色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 40.5,
+      "sourceStep": 24,
+      "wait": "另有一格再接原1紅10，三張獨立快速點擊。",
+      "detail": "另有一格再接原1紅10，三張獨立快速點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#FFF39E",
+          "name": "淡黃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 47.75,
+      "sourceStep": 25,
+      "wait": "淡黃4、紅10退場後，出原1淡黃20；白卡與橘25仍在消耗。",
+      "detail": "淡黃4、紅10退場後，出原1淡黃20；白卡與橘25仍在消耗。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FBA84B",
+          "name": "橘色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 48.38,
+      "sourceStep": 26,
+      "wait": "另一空格接原1最後橘10；原1用盡後只剩原2黑紫6置中。",
+      "detail": "另一空格接原1最後橘10；原1用盡後只剩原2黑紫6置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#584959",
+          "name": "黑紫",
+          "count": 6
+        }
+      ],
+      "linked": false,
+      "videoTime": 55.75,
+      "sourceStep": 27,
+      "wait": "等待白13等清開黑紫路徑，再出原2最後黑紫6，來源約55.75秒入格後快速清完。全牌出完後繼續等淡黃與橘餘數退場，確認五格、圖案方格全空。",
+      "detail": "等待白13等清開黑紫路徑，再出原2最後黑紫6，來源約55.75秒入格後快速清完。全牌出完後繼續等淡黃與橘餘數退場，確認五格、圖案方格全空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1129,
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          253,
+          189,
+          124
+        ],
+        "hex": "#FDBD7C",
+        "lab": [
+          81.04248046875,
+          15.59375,
+          41.75
+        ],
+        "n": 955,
+        "name_zh": "背景橙"
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          250,
+          202,
+          152
+        ],
+        "hex": "#FACA98",
+        "lab": [
+          84.283447265625,
+          10.453125,
+          31.28125
+        ],
+        "n": 352,
+        "name_zh": "背景膚"
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          254,
+          254,
+          254
+        ],
+        "hex": "#FEFEFE",
+        "lab": [
+          99.658203125,
+          0.0,
+          0.0
+        ],
+        "n": 321,
+        "calibration": {
+          "video_time_s": 1,
+          "slot": 1,
+          "roi": [
+            160,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "空格"
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          251,
+          168,
+          75
+        ],
+        "hex": "#FBA84B",
+        "lab": [
+          75.37841796875,
+          22.421875,
+          58.671875
+        ],
+        "n": 156,
+        "calibration": {
+          "video_time_s": 2.5,
+          "slot": 3,
+          "roi": [
+            402,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "橘色"
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          255,
+          243,
+          158
+        ],
+        "hex": "#FFF39E",
+        "lab": [
+          94.976806640625,
+          -7.59375,
+          42.34375
+        ],
+        "n": 156,
+        "calibration": {
+          "video_time_s": 30.5,
+          "slot": 4,
+          "roi": [
+            523,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "淡黃"
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          88,
+          73,
+          89
+        ],
+        "hex": "#584959",
+        "lab": [
+          32.928466796875,
+          9.578125,
+          -7.046875
+        ],
+        "n": 147,
+        "calibration": {
+          "video_time_s": 55.8,
+          "slot": 1,
+          "roi": [
+            160,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "黑紫"
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          211,
+          128,
+          116
+        ],
+        "hex": "#D38074",
+        "lab": [
+          62.0849609375,
+          30.5625,
+          20.390625
+        ],
+        "n": 115,
+        "name_zh": "橘色陰影"
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          241,
+          241,
+          243
+        ],
+        "hex": "#F1F1F3",
+        "lab": [
+          95.0439453125,
+          0.359375,
+          -0.953125
+        ],
+        "n": 82,
+        "calibration": {
+          "video_time_s": 26,
+          "slot": 1,
+          "roi": [
+            160,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "白色"
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          255,
+          200,
+          116
+        ],
+        "hex": "#FFC874",
+        "lab": [
+          83.807373046875,
+          10.234375,
+          49.1875
+        ],
+        "n": 75,
+        "name_zh": "動畫黃橙"
+      },
+      {
+        "id": "C9",
+        "rgb": [
+          221,
+          62,
+          78
+        ],
+        "hex": "#DD3E4E",
+        "lab": [
+          51.031494140625,
+          61.765625,
+          27.96875
+        ],
+        "n": 59,
+        "calibration": {
+          "video_time_s": 6,
+          "slot": 1,
+          "roi": [
+            160,
+            1230,
+            8,
+            8
+          ]
+        },
+        "name_zh": "紅色"
+      },
+      {
+        "id": "C10",
+        "rgb": [
+          50,
+          45,
+          59
+        ],
+        "hex": "#322D3B",
+        "lab": [
+          19.464111328125,
+          5.703125,
+          -8.0
+        ],
+        "n": 51,
+        "name_zh": "黑紫陰影"
+      },
+      {
+        "id": "C11",
+        "rgb": [
+          252,
+          210,
+          178
+        ],
+        "hex": "#FCD2B2",
+        "lab": [
+          86.87744140625,
+          10.15625,
+          21.3125
+        ],
+        "n": 47,
+        "name_zh": "動畫膚"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 8,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先出原4橘8。",
+        "simple_wait": "開局先出原4橘8。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "橘8入格後接同欄橘10，兩次獨立點擊。",
+        "simple_wait": "橘8入格後接同欄橘10，兩次獨立點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 1.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "第三格出原3橘25。",
+        "simple_wait": "第三格出原3橘25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 3.9,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#DD3E4E",
+            "hex": "#DD3E4E",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "另有一格再出原3紅10。",
+        "simple_wait": "另有一格再出原3紅10。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 4.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "最後一格接原3橘20；與紅10是兩張獨立牌。",
+        "simple_wait": "最後一格接原3橘20；與紅10是兩張獨立牌。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 5.6,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 20,
+            "palette_hex": "#DD3E4E",
+            "hex": "#DD3E4E",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "最早橘8退場釋出一格後，出原2紅20。",
+        "simple_wait": "最早橘8退場釋出一格後，出原2紅20。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 5.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "原4最早橘10也退場後，再接原2橘25。",
+        "simple_wait": "原4最早橘10也退場後，再接原2橘25。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 5.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 7.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#DD3E4E",
+            "hex": "#DD3E4E",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "原3紅10退場後出原2紅10，勿把同色當舊牌。",
+        "simple_wait": "原3紅10退場後出原2紅10，勿把同色當舊牌。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 8.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 11.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 16,
+            "palette_hex": "#FFF39E",
+            "hex": "#FFF39E",
+            "color_name_zh": "淡黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "原3最早橘25退場後，出原4淡黃16。",
+        "simple_wait": "原3最早橘25退場後，出原4淡黃16。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 11.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 3
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 3
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "另有一格再出原4第一張橘10。",
+        "simple_wait": "另有一格再出原4第一張橘10。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 12.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 2
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 13.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "原2紅20退場後，出原4第二張橘10。",
+        "simple_wait": "原2紅20退場後，出原4第二張橘10。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 13.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "另有一格出原4第三張橘10；同色仍是新牌。",
+        "simple_wait": "另有一格出原4第三張橘10；同色仍是新牌。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 14.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "原2橘25退場後，出原4最後橘15；該欄用盡後三欄置中。",
+        "simple_wait": "原2橘25退場後，出原4最後橘15；該欄用盡後三欄置中。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 15
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 18.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "原4較早的橘10退場後，出原2第一張橘10。",
+        "simple_wait": "原4較早的橘10退場後，出原2第一張橘10。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 19.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 19,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "另一空格接原2第二張橘10，兩次獨立點擊。",
+        "simple_wait": "另一空格接原2第二張橘10，兩次獨立點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 19.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 19.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "再有空格就出原2橘20；最後黑紫6先留。",
+        "simple_wait": "再有空格就出原2橘20；最後黑紫6先留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 19.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 24.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 13,
+            "palette_hex": "#F1F1F3",
+            "hex": "#F1F1F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "前段多張橘牌退場、有空格後，出原3第一張白13。",
+        "simple_wait": "前段多張橘牌退場、有空格後，出原3第一張白13。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 24.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 24,
+            "palette_hex": "#DD3E4E",
+            "hex": "#DD3E4E",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "另有一格再出原3紅24。",
+        "simple_wait": "另有一格再出原3紅24。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 11
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 25.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 13,
+            "palette_hex": "#F1F1F3",
+            "hex": "#F1F1F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "再有一格出原3第二張白13；不要與第一張混為同一張。",
+        "simple_wait": "再有一格出原3第二張白13；不要與第一張混為同一張。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 25.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 13
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 26.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "另有一格時出原3最後橘10；用完後只剩原1與原2。",
+        "simple_wait": "另有一格時出原3最後橘10；用完後只剩原1與原2。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 26.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 30.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 16,
+            "palette_hex": "#FFF39E",
+            "hex": "#FFF39E",
+            "color_name_zh": "淡黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "橘10等退場後，出原1最早留著的淡黃16；兩張白13可暫留。",
+        "simple_wait": "橘10等退場後，出原1最早留著的淡黃16；兩張白13可暫留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 30.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 16
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 39.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "紅24及先前淡黃16退場後，出原1橘25；兩張白13剩7／9仍可留。",
+        "simple_wait": "紅24及先前淡黃16退場後，出原1橘25；兩張白13剩7／9仍可留。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 40.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 4
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 40.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 4,
+            "palette_hex": "#FFF39E",
+            "hex": "#FFF39E",
+            "color_name_zh": "淡黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "橘25入格後，另有一格接原1淡黃4；它不是舊16的餘數。",
+        "simple_wait": "橘25入格後，另有一格接原1淡黃4；它不是舊16的餘數。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 40.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 4
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 40.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#DD3E4E",
+            "hex": "#DD3E4E",
+            "color_name_zh": "紅色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "另有一格再接原1紅10，三張獨立快速點擊。",
+        "simple_wait": "另有一格再接原1紅10，三張獨立快速點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 40.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 23
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 47.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#FFF39E",
+            "hex": "#FFF39E",
+            "color_name_zh": "淡黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "淡黃4、紅10退場後，出原1淡黃20；白卡與橘25仍在消耗。",
+        "simple_wait": "淡黃4、紅10退場後，出原1淡黃20；白卡與橘25仍在消耗。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 47.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 6
+            },
+            {
+              "slot": 3,
+              "n": 20
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 48.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#FBA84B",
+            "hex": "#FBA84B",
+            "color_name_zh": "橘色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "另一空格接原1最後橘10；原1用盡後只剩原2黑紫6置中。",
+        "simple_wait": "另一空格接原1最後橘10；原1用盡後只剩原2黑紫6置中。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 18
+            }
+          ],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 55.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 6,
+            "palette_hex": "#584959",
+            "hex": "#584959",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "等待白13等清開黑紫路徑，再出原2最後黑紫6，來源約55.75秒入格後快速清完。全牌出完後繼續等淡黃與橘餘數退場，確認五格、圖案方格全空。",
+        "simple_wait": "等待白13等清開黑紫路徑，再出原2最後黑紫6，來源約55.75秒入格後快速清完。全牌出完後繼續等淡黃與橘餘數退場，確認五格、圖案方格全空。",
+        "source_speed": 1,
+        "source_speed_note": "Source 2x remained gray during selection through 55 seconds, then disappeared after the final black6. No manual speed action observed; keep original speed.",
+        "verification": "Manually checked four original columns, all 27 independent cards, repeated orange10, two separate white13 cards, the quick final black6, recentering and full-clear ending. No linked cards. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 55.5,
+          "slots": [],
+          "note": "Numeral and position support only. OCR can omit moving cards or digits; no numeral does not mean an empty slot. Face colors independently calibrated for the actual slot centers."
+        }
+      }
+    ],
+    "click_count": 27,
+    "card_count": 27,
+    "linked_clicks": 0,
+    "initial_count_sum": 380,
+    "source_url": "https://www.youtube.com/watch?v=hvGYd0qTbQA",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-25T13:54:09+08:00",
+    "verified_candidates": 7,
+    "source_version": "1.0.91 - 7015539401",
+    "initial_columns": 4,
+    "board_description": "橘色背景，中央紅色圓臉角色、白色雙眼、黑紫眼珠與鼻口，外緣淡黃。原始四欄：原1淡黃16、原2紅20、原3橘25、原4橘8。",
+    "initial_front": [
+      {
+        "original_column": "C1",
+        "color_id": "C4",
+        "initial_count": 16
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C9",
+        "initial_count": 20
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C3",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C3",
+        "initial_count": 8
+      }
+    ],
+    "source_ending": "約55.75秒最後原2黑紫6進格，56.4秒退場；約59秒五格全空，62秒圖案方格完全清空，只剩離場螞蟻。影片約63秒，沒有獨立Victory畫面。",
+    "live_board_match": "not_observed_research_only",
+    "research_status": "video_reviewed_not_live_tested",
+    "notes": [
+      "僅研究公開影片，未進遊戲、未用金幣、道具或廣告。核對7支精確關卡候選的實際發布日期，所選為核對範圍內最新；尚未與手機牌面比對。",
+      "完整27次點擊、27張獨立牌，沒有管線連動，初始數字總和380。原1共6張，原2、3、4各7張；時間為約略入格或穩定檢查點，不是精確觸控時間。",
+      "開局原4橘8、橘10、原3橘25是三次快速獨立點擊；再出原3紅10、橘20，五格全滿。原1淡黃16留到第21步，不是開局先點。",
+      "原2紅20、橘25約5.6秒快速分開進場；前一段原3紅10與原2後來紅10也不能混淆。原2第二張紅10約7.88秒出。",
+      "原4淡黃16後有三張連續橘10，各自於約12、13.38、13.75秒出，再出最後橘15；四張橘卡顏色相同仍分四次點擊。原4在第13步已用盡。",
+      "原2紅10後還有兩張橘10及一張橘20，約18.88、19、19.12秒分別出，最後黑紫6先留著。這些橘10屬原2，不是已用盡的原4。",
+      "原3先白13、紅24、另一張白13，再出橘10；兩張白13是獨立牌，中間隔一張紅24。第一張白13後來剩7長留，第二張剩9長留，直到最後橘色與黃色路徑打開才繼續消耗。",
+      "原1淡黃16約30.12秒出；其後橘25、淡黃4、紅10約39.88～40.5秒快速分別出，再淡黃20、橘10約47.75、48.38秒出。淡黃4是另一張卡，不能把它當成早先淡黃16的餘數。",
+      "原2黑紫6是可點的最後一張牌，不是木門或計數。它在下方長留到約55.75秒，入格後不到一秒清完；錯誤取樣區容易漏掉這一步，已用55.4～56.4秒密集影格確認。",
+      "原4用盡後剩原1、2、3；原3最後橘10後剩原1、2；原1最後橘10後只剩原2黑紫6置中。按原欄身分核對，勿沿用原座標。",
+      "白C7與空格C2分開；淡黃C4、橘C3、紅C9、黑紫C5分列。來源1440×1080裁切[448,0,544,1080]後正規化884×1964，畫面含側邊框，本關五格中心約200、321、442、563、684，已重新選卡面取色，不沿用其他關的取樣位置。",
+      "來源1～55秒選牌檢查點2x均灰色，最後黑紫6出完後按鈕消失，未觀察手動開啟。之後原速選牌、依實際空格和路徑等待，全牌出完後自動加速可保留。",
+      "已人工核對5頁色彩事件、4頁密集影格、1頁早期紅20與最後黑紫6補查、3頁逐步關鍵影格、四欄開局、速度狀態及完整清空結尾。OCR僅輔助讀數，不能用色彩事件當全部出牌表。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 21,
+          "color_id": "C4",
+          "initial_count": 16,
+          "hex": "#FFF39E"
+        },
+        {
+          "step": 22,
+          "color_id": "C3",
+          "initial_count": 25,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "initial_count": 4,
+          "hex": "#FFF39E"
+        },
+        {
+          "step": 24,
+          "color_id": "C9",
+          "initial_count": 10,
+          "hex": "#DD3E4E"
+        },
+        {
+          "step": 25,
+          "color_id": "C4",
+          "initial_count": 20,
+          "hex": "#FFF39E"
+        },
+        {
+          "step": 26,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        }
+      ],
+      "C2": [
+        {
+          "step": 6,
+          "color_id": "C9",
+          "initial_count": 20,
+          "hex": "#DD3E4E"
+        },
+        {
+          "step": 7,
+          "color_id": "C3",
+          "initial_count": 25,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 8,
+          "color_id": "C9",
+          "initial_count": 10,
+          "hex": "#DD3E4E"
+        },
+        {
+          "step": 14,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 15,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 16,
+          "color_id": "C3",
+          "initial_count": 20,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 27,
+          "color_id": "C5",
+          "initial_count": 6,
+          "hex": "#584959"
+        }
+      ],
+      "C3": [
+        {
+          "step": 3,
+          "color_id": "C3",
+          "initial_count": 25,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 4,
+          "color_id": "C9",
+          "initial_count": 10,
+          "hex": "#DD3E4E"
+        },
+        {
+          "step": 5,
+          "color_id": "C3",
+          "initial_count": 20,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 17,
+          "color_id": "C7",
+          "initial_count": 13,
+          "hex": "#F1F1F3"
+        },
+        {
+          "step": 18,
+          "color_id": "C9",
+          "initial_count": 24,
+          "hex": "#DD3E4E"
+        },
+        {
+          "step": 19,
+          "color_id": "C7",
+          "initial_count": 13,
+          "hex": "#F1F1F3"
+        },
+        {
+          "step": 20,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        }
+      ],
+      "C4": [
+        {
+          "step": 1,
+          "color_id": "C3",
+          "initial_count": 8,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 2,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 9,
+          "color_id": "C4",
+          "initial_count": 16,
+          "hex": "#FFF39E"
+        },
+        {
+          "step": 10,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 11,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 12,
+          "color_id": "C3",
+          "initial_count": 10,
+          "hex": "#FBA84B"
+        },
+        {
+          "step": 13,
+          "color_id": "C3",
+          "initial_count": 15,
+          "hex": "#FBA84B"
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_button_checkpoints_s": [
+        1,
+        10,
+        20,
+        30,
+        40,
+        50,
+        55
+      ],
+      "selection_ended_approximately_s": 55.75,
+      "instructions": "Keep original speed during selection; automatic 2x after all cards is allowed."
+    },
+    "source_crop": {
+      "native_dimensions": [
+        1440,
+        1080
+      ],
+      "rect": [
+        448,
+        0,
+        544,
+        1080
+      ],
+      "normalized_dimensions": [
+        884,
+        1964
+      ]
+    },
+    "sampling_calibration": {
+      "slot_centers_x": [
+        200,
+        321,
+        442,
+        563,
+        684
+      ],
+      "face_roi_y": [
+        1230,
+        1238
+      ],
+      "note": "This source includes side borders. Do not reuse sample positions from another video. Color-event candidates alone miss the fast black6."
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true
+    }
+  },
+  "liveActions": [],
+  "image": "images/1129.jpg"
+}

@@ -1,0 +1,1981 @@
+{
+  "level": 1128,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=n3QAchK-H1g",
+  "channel": "ZBB gamers",
+  "published": "2026-11-25T14:01:00+08:00",
+  "version": "影片裁切未顯示版本號",
+  "board": "冰藍底的奶油色小貓，棕色耳朵、鼻口與尾巴，黑紫輪廓。原始只有四欄：原1冰藍10、原2黑紫10、原3冰藍25、原4冰藍40；原1兩張冰藍10垂直連動，原3冰藍25與原4冰藍40水平連動。",
+  "initialColumns": 4,
+  "clicks": 18,
+  "cards": 26,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "僅研究公開影片，未進遊戲，未用金幣、道具或廣告。核對6支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機牌面比對。",
+    "完整18次點擊、26張牌、8組雙牌連動，初始數字總和420。原始只有四欄，原1與原3各6張，原2與原4各7張。時間是約略入格／檢查點，不是精確觸控時間。",
+    "開局原1冰藍10＋10連動後，原2連續兩張黑紫10各點一次；第三張黑紫10仍留著，與原1冰藍20連動，到第7步才出。不能把三張黑紫10合成同一張或同一組。",
+    "原3冰藍25＋原4冰藍40約9.12秒入格；原3奶油29＋35約13.5秒入格。奶油29先歸零後管線與卡體仍佔兩格，奶油35側繼續消耗，整組約49秒才退場。",
+    "第7步原1冰藍20＋原2黑紫10後，第10步是原1另一張冰藍20＋原3冰藍10，斜管經過原2黑紫5，但黑紫5不是端點；第11步才單獨點原2黑紫5。",
+    "第12步原2冰藍10＋原3冰藍31，管線端點是10與31，不是前一組冰藍20／10。兩組會同時佔四格，先等原3奶油連動完全退場才有位置。",
+    "第14步原1黑紫30＋原2奶油10，另一條斜線則是原2下一張奶油20＋原3奶油10，留到第16步。經過同一張牌旁邊不代表三張連動，本關全部連動都只有兩張。",
+    "原4牌序依次為冰藍40（與原3連動）、黑紫17、磚紅10、玫瑰紅1、磚紅17、冰藍10、奶油10。玫瑰紅1另建C11色票，不能與磚紅10／17視為同色，也不能把黑紫17與磚紅17混淆。",
+    "原1在黑紫30＋奶油10出完後用盡，剩原2、3、4三欄；第16步奶油20＋10跨欄出完後，原2、3同時用盡，只剩原4置中。最後冰藍10與奶油10是兩張快速獨立點擊。",
+    "原1黑紫30＋原2奶油10從約58.25秒長留到83.25秒；奶油側歸零後仍佔兩格，黑紫最後剩2／1。不要要求它先清完才出原4最後兩張。",
+    "來源1440×1080，已核對遊戲區裁切[448,0,544,1080]並正規化884×1964，再重新選卡面取色。冰藍C0、奶油C2、黑紫C4、磚紅C5、玫瑰紅C11分開；空格C1與退場灰影C9不算卡。實機須重新校準HEX。",
+    "來源選牌檢查點1～80秒2x均灰色；約81秒全部牌離開牌堆階段短暫顯示綠2x，之後按鈕消失，未觀察到選牌期間手動開啟。未重播任何速度操作，之後原速選牌，全部出完後自動2x可保留。",
+    "已人工核對7頁色彩事件、2頁密集前後影格、2頁逐步關鍵影格、四欄開局、速度狀態及完整清空結尾。OCR只輔助數字和位置，半空連動仍佔格，色彩事件不直接當攻略。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "rgb": [
+        202,
+        237,
+        247
+      ],
+      "hex": "#CAEDF7",
+      "lab": [
+        91.473388671875,
+        -9.21875,
+        -8.59375
+      ],
+      "n": 738,
+      "calibration": {
+        "video_time_s": 2,
+        "slot": 1,
+        "roi": [
+          126,
+          1260,
+          8,
+          8
+        ]
+      },
+      "name_zh": "冰藍"
+    },
+    {
+      "id": "C1",
+      "rgb": [
+        255,
+        254,
+        255
+      ],
+      "hex": "#FFFEFF",
+      "lab": [
+        99.755859375,
+        0.5,
+        -0.359375
+      ],
+      "n": 665,
+      "calibration": {
+        "video_time_s": 1,
+        "slot": 1,
+        "roi": [
+          126,
+          1260,
+          8,
+          8
+        ]
+      },
+      "name_zh": "空格"
+    },
+    {
+      "id": "C2",
+      "rgb": [
+        249,
+        223,
+        186
+      ],
+      "hex": "#F9DFBA",
+      "lab": [
+        89.94140625,
+        3.421875,
+        21.34375
+      ],
+      "n": 637,
+      "calibration": {
+        "video_time_s": 14,
+        "slot": 3,
+        "roi": [
+          398,
+          1260,
+          8,
+          8
+        ]
+      },
+      "name_zh": "奶油"
+    },
+    {
+      "id": "C3",
+      "rgb": [
+        254,
+        204,
+        154
+      ],
+      "hex": "#FECC9A",
+      "lab": [
+        85.2294921875,
+        11.375,
+        31.578125
+      ],
+      "n": 419,
+      "name_zh": "背景膚"
+    },
+    {
+      "id": "C4",
+      "rgb": [
+        89,
+        71,
+        88
+      ],
+      "hex": "#594758",
+      "lab": [
+        32.440185546875,
+        11.015625,
+        -7.125
+      ],
+      "n": 275,
+      "calibration": {
+        "video_time_s": 6,
+        "slot": 3,
+        "roi": [
+          398,
+          1260,
+          8,
+          8
+        ]
+      },
+      "name_zh": "黑紫"
+    },
+    {
+      "id": "C5",
+      "rgb": [
+        196,
+        100,
+        77
+      ],
+      "hex": "#C4644D",
+      "lab": [
+        53.265380859375,
+        36.34375,
+        30.484375
+      ],
+      "n": 212,
+      "calibration": {
+        "video_time_s": 43,
+        "slot": 3,
+        "roi": [
+          398,
+          1260,
+          8,
+          8
+        ]
+      },
+      "name_zh": "磚紅"
+    },
+    {
+      "id": "C6",
+      "rgb": [
+        146,
+        211,
+        224
+      ],
+      "hex": "#92D3E0",
+      "lab": [
+        80.682373046875,
+        -17.265625,
+        -12.921875
+      ],
+      "n": 127,
+      "name_zh": "冰藍陰影"
+    },
+    {
+      "id": "C7",
+      "rgb": [
+        253,
+        189,
+        124
+      ],
+      "hex": "#FDBD7C",
+      "lab": [
+        81.04248046875,
+        15.59375,
+        41.75
+      ],
+      "n": 127,
+      "name_zh": "背景橙"
+    },
+    {
+      "id": "C8",
+      "rgb": [
+        139,
+        185,
+        194
+      ],
+      "hex": "#8BB9C2",
+      "lab": [
+        72.216796875,
+        -12.984375,
+        -9.453125
+      ],
+      "n": 105,
+      "name_zh": "動畫藍灰"
+    },
+    {
+      "id": "C9",
+      "rgb": [
+        207,
+        207,
+        207
+      ],
+      "hex": "#CFCFCF",
+      "lab": [
+        83.013916015625,
+        0.0,
+        0.0
+      ],
+      "n": 46,
+      "name_zh": "退場灰影"
+    },
+    {
+      "id": "C10",
+      "rgb": [
+        242,
+        191,
+        165
+      ],
+      "hex": "#F2BFA5",
+      "lab": [
+        81.109619140625,
+        14.65625,
+        20.03125
+      ],
+      "n": 40,
+      "name_zh": "動畫膚"
+    },
+    {
+      "id": "C11",
+      "rgb": [
+        195,
+        104,
+        106
+      ],
+      "hex": "#C3686A",
+      "lab": [
+        54.473876953125,
+        36.40625,
+        15.375
+      ],
+      "calibration": {
+        "video_time_s": 45.3,
+        "slot": 4,
+        "roi": [
+          534,
+          1260,
+          8,
+          8
+        ]
+      },
+      "name_zh": "玫瑰紅"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 10
+        },
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 1.62,
+      "sourceStep": 1,
+      "wait": "開局先點原1冰藍10＋冰藍10連動，需兩格。",
+      "detail": "開局先點原1冰藍10＋冰藍10連動，需兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#594758",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.75,
+      "sourceStep": 2,
+      "wait": "另有一格時出原2第一張黑紫10。",
+      "detail": "另有一格時出原2第一張黑紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#594758",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 4.38,
+      "sourceStep": 3,
+      "wait": "第一張黑紫10進格後，再點同欄第二張黑紫10；兩次獨立點擊。",
+      "detail": "第一張黑紫10進格後，再點同欄第二張黑紫10；兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 25
+        },
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 40
+        }
+      ],
+      "linked": true,
+      "videoTime": 9.12,
+      "sourceStep": 4,
+      "wait": "原1冰藍10＋10整組退場後，兩空格點原3冰藍25＋原4冰藍40。",
+      "detail": "原1冰藍10＋10整組退場後，兩空格點原3冰藍25＋原4冰藍40。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#F9DFBA",
+          "name": "奶油",
+          "count": 29
+        },
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#F9DFBA",
+          "name": "奶油",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 13.5,
+      "sourceStep": 5,
+      "wait": "兩張黑紫10退場後，兩空格出原3奶油29＋奶油35連動。",
+      "detail": "兩張黑紫10退場後，兩空格出原3奶油29＋奶油35連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#594758",
+          "name": "黑紫",
+          "count": 17
+        }
+      ],
+      "linked": false,
+      "videoTime": 24,
+      "sourceStep": 6,
+      "wait": "原3／原4冰藍25＋40整組退場後，出原4黑紫17；奶油連動保留。",
+      "detail": "原3／原4冰藍25＋40整組退場後，出原4黑紫17；奶油連動保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 20
+        },
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#594758",
+          "name": "黑紫",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 31.75,
+      "sourceStep": 7,
+      "wait": "黑紫17退場後，兩空格出原1冰藍20＋原2第三張黑紫10。",
+      "detail": "黑紫17退場後，兩空格出原1冰藍20＋原2第三張黑紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#C4644D",
+          "name": "磚紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 42.62,
+      "sourceStep": 8,
+      "wait": "冰藍20＋黑紫10整組退場後，出原4磚紅10；奶油連動仍佔兩格。",
+      "detail": "冰藍20＋黑紫10整組退場後，出原4磚紅10；奶油連動仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C11",
+          "hex": "#C3686A",
+          "name": "玫瑰紅",
+          "count": 1
+        }
+      ],
+      "linked": false,
+      "videoTime": 45,
+      "sourceStep": 9,
+      "wait": "另有一格時接原4玫瑰紅1；它與磚紅10是不同色的獨立牌。",
+      "detail": "另有一格時接原4玫瑰紅1；它與磚紅10是不同色的獨立牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 20
+        },
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 48.12,
+      "sourceStep": 10,
+      "wait": "磚紅10與玫瑰紅1退場後，確認兩空格再點原1冰藍20＋原3冰藍10；奶油連動剩1可保留。",
+      "detail": "磚紅10與玫瑰紅1退場後，確認兩空格再點原1冰藍20＋原3冰藍10；奶油連動剩1可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#594758",
+          "name": "黑紫",
+          "count": 5
+        }
+      ],
+      "linked": false,
+      "videoTime": 49.38,
+      "sourceStep": 11,
+      "wait": "剩下的一格出原2黑紫5；它不是上一組斜管端點。",
+      "detail": "剩下的一格出原2黑紫5；它不是上一組斜管端點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 10
+        },
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 31
+        }
+      ],
+      "linked": true,
+      "videoTime": 50,
+      "sourceStep": 12,
+      "wait": "舊奶油29＋35整組退場後，兩空格點原2冰藍10＋原3冰藍31。",
+      "detail": "舊奶油29＋35整組退場後，兩空格點原2冰藍10＋原3冰藍31。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#C4644D",
+          "name": "磚紅",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 56,
+      "sourceStep": 13,
+      "wait": "黑紫5退場後出原1磚紅10；兩組冰藍連動仍可在場。",
+      "detail": "黑紫5退場後出原1磚紅10；兩組冰藍連動仍可在場。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#594758",
+          "name": "黑紫",
+          "count": 30
+        },
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#F9DFBA",
+          "name": "奶油",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 58.25,
+      "sourceStep": 14,
+      "wait": "原1冰藍20＋原3冰藍10整組退場後，兩空格點原1黑紫30＋原2奶油10；原1用盡後三欄置中。",
+      "detail": "原1冰藍20＋原3冰藍10整組退場後，兩空格點原1黑紫30＋原2奶油10；原1用盡後三欄置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C5",
+          "hex": "#C4644D",
+          "name": "磚紅",
+          "count": 17
+        }
+      ],
+      "linked": false,
+      "videoTime": 67.5,
+      "sourceStep": 15,
+      "wait": "磚紅10與剩餘冰藍10＋31連動退場後，出原4磚紅17；黑紫／奶油連動保留。",
+      "detail": "磚紅10與剩餘冰藍10＋31連動退場後，出原4磚紅17；黑紫／奶油連動保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#F9DFBA",
+          "name": "奶油",
+          "count": 20
+        },
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#F9DFBA",
+          "name": "奶油",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 68.5,
+      "sourceStep": 16,
+      "wait": "另外確實有兩空格時，點原2奶油20＋原3奶油10。兩欄同時用盡，只剩原4置中。",
+      "detail": "另外確實有兩空格時，點原2奶油20＋原3奶油10。兩欄同時用盡，只剩原4置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#CAEDF7",
+          "name": "冰藍",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 80.88,
+      "sourceStep": 17,
+      "wait": "磚紅17與奶油20＋10連動退場後，出原4最後冰藍10；舊黑紫30連動剩2可留。",
+      "detail": "磚紅17與奶油20＋10連動退場後，出原4最後冰藍10；舊黑紫30連動剩2可留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#F9DFBA",
+          "name": "奶油",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 81.0,
+      "sourceStep": 18,
+      "wait": "冰藍10進格後，另有一格再接原4奶油10；兩次獨立點擊。全牌出完後等黑紫／奶油連動及最後兩牌退場，五格與圖案方格全空才算完成。",
+      "detail": "冰藍10進格後，另有一格再接原4奶油10；兩次獨立點擊。全牌出完後等黑紫／奶油連動及最後兩牌退場，五格與圖案方格全空才算完成。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1128,
+    "palette": [
+      {
+        "id": "C0",
+        "rgb": [
+          202,
+          237,
+          247
+        ],
+        "hex": "#CAEDF7",
+        "lab": [
+          91.473388671875,
+          -9.21875,
+          -8.59375
+        ],
+        "n": 738,
+        "calibration": {
+          "video_time_s": 2,
+          "slot": 1,
+          "roi": [
+            126,
+            1260,
+            8,
+            8
+          ]
+        },
+        "name_zh": "冰藍"
+      },
+      {
+        "id": "C1",
+        "rgb": [
+          255,
+          254,
+          255
+        ],
+        "hex": "#FFFEFF",
+        "lab": [
+          99.755859375,
+          0.5,
+          -0.359375
+        ],
+        "n": 665,
+        "calibration": {
+          "video_time_s": 1,
+          "slot": 1,
+          "roi": [
+            126,
+            1260,
+            8,
+            8
+          ]
+        },
+        "name_zh": "空格"
+      },
+      {
+        "id": "C2",
+        "rgb": [
+          249,
+          223,
+          186
+        ],
+        "hex": "#F9DFBA",
+        "lab": [
+          89.94140625,
+          3.421875,
+          21.34375
+        ],
+        "n": 637,
+        "calibration": {
+          "video_time_s": 14,
+          "slot": 3,
+          "roi": [
+            398,
+            1260,
+            8,
+            8
+          ]
+        },
+        "name_zh": "奶油"
+      },
+      {
+        "id": "C3",
+        "rgb": [
+          254,
+          204,
+          154
+        ],
+        "hex": "#FECC9A",
+        "lab": [
+          85.2294921875,
+          11.375,
+          31.578125
+        ],
+        "n": 419,
+        "name_zh": "背景膚"
+      },
+      {
+        "id": "C4",
+        "rgb": [
+          89,
+          71,
+          88
+        ],
+        "hex": "#594758",
+        "lab": [
+          32.440185546875,
+          11.015625,
+          -7.125
+        ],
+        "n": 275,
+        "calibration": {
+          "video_time_s": 6,
+          "slot": 3,
+          "roi": [
+            398,
+            1260,
+            8,
+            8
+          ]
+        },
+        "name_zh": "黑紫"
+      },
+      {
+        "id": "C5",
+        "rgb": [
+          196,
+          100,
+          77
+        ],
+        "hex": "#C4644D",
+        "lab": [
+          53.265380859375,
+          36.34375,
+          30.484375
+        ],
+        "n": 212,
+        "calibration": {
+          "video_time_s": 43,
+          "slot": 3,
+          "roi": [
+            398,
+            1260,
+            8,
+            8
+          ]
+        },
+        "name_zh": "磚紅"
+      },
+      {
+        "id": "C6",
+        "rgb": [
+          146,
+          211,
+          224
+        ],
+        "hex": "#92D3E0",
+        "lab": [
+          80.682373046875,
+          -17.265625,
+          -12.921875
+        ],
+        "n": 127,
+        "name_zh": "冰藍陰影"
+      },
+      {
+        "id": "C7",
+        "rgb": [
+          253,
+          189,
+          124
+        ],
+        "hex": "#FDBD7C",
+        "lab": [
+          81.04248046875,
+          15.59375,
+          41.75
+        ],
+        "n": 127,
+        "name_zh": "背景橙"
+      },
+      {
+        "id": "C8",
+        "rgb": [
+          139,
+          185,
+          194
+        ],
+        "hex": "#8BB9C2",
+        "lab": [
+          72.216796875,
+          -12.984375,
+          -9.453125
+        ],
+        "n": 105,
+        "name_zh": "動畫藍灰"
+      },
+      {
+        "id": "C9",
+        "rgb": [
+          207,
+          207,
+          207
+        ],
+        "hex": "#CFCFCF",
+        "lab": [
+          83.013916015625,
+          0.0,
+          0.0
+        ],
+        "n": 46,
+        "name_zh": "退場灰影"
+      },
+      {
+        "id": "C10",
+        "rgb": [
+          242,
+          191,
+          165
+        ],
+        "hex": "#F2BFA5",
+        "lab": [
+          81.109619140625,
+          14.65625,
+          20.03125
+        ],
+        "n": 40,
+        "name_zh": "動畫膚"
+      },
+      {
+        "id": "C11",
+        "rgb": [
+          195,
+          104,
+          106
+        ],
+        "hex": "#C3686A",
+        "lab": [
+          54.473876953125,
+          36.40625,
+          15.375
+        ],
+        "calibration": {
+          "video_time_s": 45.3,
+          "slot": 4,
+          "roi": [
+            534,
+            1260,
+            8,
+            8
+          ]
+        },
+        "name_zh": "玫瑰紅"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局先點原1冰藍10＋冰藍10連動，需兩格。",
+        "simple_wait": "開局先點原1冰藍10＋冰藍10連動，需兩格。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 3.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#594758",
+            "hex": "#594758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "另有一格時出原2第一張黑紫10。",
+        "simple_wait": "另有一格時出原2第一張黑紫10。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 4.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#594758",
+            "hex": "#594758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "第一張黑紫10進格後，再點同欄第二張黑紫10；兩次獨立點擊。",
+        "simple_wait": "第一張黑紫10進格後，再點同欄第二張黑紫10；兩次獨立點擊。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 4.5,
+          "slots": [
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 9.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 40,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "原1冰藍10＋10整組退場後，兩空格點原3冰藍25＋原4冰藍40。",
+        "simple_wait": "原1冰藍10＋10整組退場後，兩空格點原3冰藍25＋原4冰藍40。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 9.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 40
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 13.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 29,
+            "palette_hex": "#F9DFBA",
+            "hex": "#F9DFBA",
+            "color_name_zh": "奶油"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#F9DFBA",
+            "hex": "#F9DFBA",
+            "color_name_zh": "奶油"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "兩張黑紫10退場後，兩空格出原3奶油29＋奶油35連動。",
+        "simple_wait": "兩張黑紫10退場後，兩空格出原3奶油29＋奶油35連動。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 24,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 17,
+            "palette_hex": "#594758",
+            "hex": "#594758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "原3／原4冰藍25＋40整組退場後，出原4黑紫17；奶油連動保留。",
+        "simple_wait": "原3／原4冰藍25＋40整組退場後，出原4黑紫17；奶油連動保留。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 27
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 31.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#594758",
+            "hex": "#594758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "黑紫17退場後，兩空格出原1冰藍20＋原2第三張黑紫10。",
+        "simple_wait": "黑紫17退場後，兩空格出原1冰藍20＋原2第三張黑紫10。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 31.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 42.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#C4644D",
+            "hex": "#C4644D",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "冰藍20＋黑紫10整組退場後，出原4磚紅10；奶油連動仍佔兩格。",
+        "simple_wait": "冰藍20＋黑紫10整組退場後，出原4磚紅10；奶油連動仍佔兩格。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 42.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 13
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 45,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C11",
+            "initial_count": 1,
+            "palette_hex": "#C3686A",
+            "hex": "#C3686A",
+            "color_name_zh": "玫瑰紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "另有一格時接原4玫瑰紅1；它與磚紅10是不同色的獨立牌。",
+        "simple_wait": "另有一格時接原4玫瑰紅1；它與磚紅10是不同色的獨立牌。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 45.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 1
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 48.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "磚紅10與玫瑰紅1退場後，確認兩空格再點原1冰藍20＋原3冰藍10；奶油連動剩1可保留。",
+        "simple_wait": "磚紅10與玫瑰紅1退場後，確認兩空格再點原1冰藍20＋原3冰藍10；奶油連動剩1可保留。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 49.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 5,
+            "palette_hex": "#594758",
+            "hex": "#594758",
+            "color_name_zh": "黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "剩下的一格出原2黑紫5；它不是上一組斜管端點。",
+        "simple_wait": "剩下的一格出原2黑紫5；它不是上一組斜管端點。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 49.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 4
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 50,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 31,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "舊奶油29＋35整組退場後，兩空格點原2冰藍10＋原3冰藍31。",
+        "simple_wait": "舊奶油29＋35整組退場後，兩空格點原2冰藍10＋原3冰藍31。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 50.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 3
+            },
+            {
+              "slot": 2,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 31
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 56,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 10,
+            "palette_hex": "#C4644D",
+            "hex": "#C4644D",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "黑紫5退場後出原1磚紅10；兩組冰藍連動仍可在場。",
+        "simple_wait": "黑紫5退場後出原1磚紅10；兩組冰藍連動仍可在場。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 56.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 21
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 58.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 30,
+            "palette_hex": "#594758",
+            "hex": "#594758",
+            "color_name_zh": "黑紫"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#F9DFBA",
+            "hex": "#F9DFBA",
+            "color_name_zh": "奶油"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "原1冰藍20＋原3冰藍10整組退場後，兩空格點原1黑紫30＋原2奶油10；原1用盡後三欄置中。",
+        "simple_wait": "原1冰藍20＋原3冰藍10整組退場後，兩空格點原1黑紫30＋原2奶油10；原1用盡後三欄置中。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 58.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 67.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C5",
+            "initial_count": 17,
+            "palette_hex": "#C4644D",
+            "hex": "#C4644D",
+            "color_name_zh": "磚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "磚紅10與剩餘冰藍10＋31連動退場後，出原4磚紅17；黑紫／奶油連動保留。",
+        "simple_wait": "磚紅10與剩餘冰藍10＋31連動退場後，出原4磚紅17；黑紫／奶油連動保留。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 67.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 4,
+              "n": 6
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 68.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#F9DFBA",
+            "hex": "#F9DFBA",
+            "color_name_zh": "奶油"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#F9DFBA",
+            "hex": "#F9DFBA",
+            "color_name_zh": "奶油"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "另外確實有兩空格時，點原2奶油20＋原3奶油10。兩欄同時用盡，只剩原4置中。",
+        "simple_wait": "另外確實有兩空格時，點原2奶油20＋原3奶油10。兩欄同時用盡，只剩原4置中。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 68.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 80.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 10,
+            "palette_hex": "#CAEDF7",
+            "hex": "#CAEDF7",
+            "color_name_zh": "冰藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "磚紅17與奶油20＋10連動退場後，出原4最後冰藍10；舊黑紫30連動剩2可留。",
+        "simple_wait": "磚紅17與奶油20＋10連動退場後，出原4最後冰藍10；舊黑紫30連動剩2可留。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 81.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 81.0,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#F9DFBA",
+            "hex": "#F9DFBA",
+            "color_name_zh": "奶油"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "冰藍10進格後，另有一格再接原4奶油10；兩次獨立點擊。全牌出完後等黑紫／奶油連動及最後兩牌退場，五格與圖案方格全空才算完成。",
+        "simple_wait": "冰藍10進格後，另有一格再接原4奶油10；兩次獨立點擊。全牌出完後等黑紫／奶油連動及最後兩牌退場，五格與圖案方格全空才算完成。",
+        "source_speed": 1,
+        "source_speed_note": "Gray 2x button observed during selection through 80 seconds. Green appears around the final-card departure at 81 seconds, then disappears. No manual speed action observed; keep original speed, allow automatic post-selection 2x.",
+        "verification": "Manually reviewed four original columns, eight visible double-card pipes, independent repeated black10, the distinct rose1, crossed endpoints, same-color replacements, recentering and full-clear ending. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 81.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numerals and position support only. Flight cards, pipe halves and zero digits may be omitted. Missing numerals do not mean empty slots. Face colors calibrated separately."
+        }
+      }
+    ],
+    "click_count": 18,
+    "card_count": 26,
+    "linked_clicks": 8,
+    "initial_count_sum": 420,
+    "source_url": "https://www.youtube.com/watch?v=n3QAchK-H1g",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-25T14:01:00+08:00",
+    "verified_candidates": 6,
+    "source_version": "影片裁切未顯示版本號",
+    "initial_columns": 4,
+    "board_description": "冰藍底的奶油色小貓，棕色耳朵、鼻口與尾巴，黑紫輪廓。原始只有四欄：原1冰藍10、原2黑紫10、原3冰藍25、原4冰藍40；原1兩張冰藍10垂直連動，原3冰藍25與原4冰藍40水平連動。",
+    "initial_front": [
+      {
+        "original_column": "C1",
+        "color_id": "C0",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C4",
+        "initial_count": 10
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C0",
+        "initial_count": 40
+      }
+    ],
+    "source_ending": "約81秒原4最後奶油10進場；84.75秒五格全空，88秒圖案方格也完全清空，只剩離場螞蟻。影片約89秒，沒有獨立Victory畫面。",
+    "live_board_match": "not_observed_research_only",
+    "research_status": "video_reviewed_not_live_tested",
+    "notes": [
+      "僅研究公開影片，未進遊戲，未用金幣、道具或廣告。核對6支精確關卡候選的實際發布日期，所選為核對範圍內最新；未與手機牌面比對。",
+      "完整18次點擊、26張牌、8組雙牌連動，初始數字總和420。原始只有四欄，原1與原3各6張，原2與原4各7張。時間是約略入格／檢查點，不是精確觸控時間。",
+      "開局原1冰藍10＋10連動後，原2連續兩張黑紫10各點一次；第三張黑紫10仍留著，與原1冰藍20連動，到第7步才出。不能把三張黑紫10合成同一張或同一組。",
+      "原3冰藍25＋原4冰藍40約9.12秒入格；原3奶油29＋35約13.5秒入格。奶油29先歸零後管線與卡體仍佔兩格，奶油35側繼續消耗，整組約49秒才退場。",
+      "第7步原1冰藍20＋原2黑紫10後，第10步是原1另一張冰藍20＋原3冰藍10，斜管經過原2黑紫5，但黑紫5不是端點；第11步才單獨點原2黑紫5。",
+      "第12步原2冰藍10＋原3冰藍31，管線端點是10與31，不是前一組冰藍20／10。兩組會同時佔四格，先等原3奶油連動完全退場才有位置。",
+      "第14步原1黑紫30＋原2奶油10，另一條斜線則是原2下一張奶油20＋原3奶油10，留到第16步。經過同一張牌旁邊不代表三張連動，本關全部連動都只有兩張。",
+      "原4牌序依次為冰藍40（與原3連動）、黑紫17、磚紅10、玫瑰紅1、磚紅17、冰藍10、奶油10。玫瑰紅1另建C11色票，不能與磚紅10／17視為同色，也不能把黑紫17與磚紅17混淆。",
+      "原1在黑紫30＋奶油10出完後用盡，剩原2、3、4三欄；第16步奶油20＋10跨欄出完後，原2、3同時用盡，只剩原4置中。最後冰藍10與奶油10是兩張快速獨立點擊。",
+      "原1黑紫30＋原2奶油10從約58.25秒長留到83.25秒；奶油側歸零後仍佔兩格，黑紫最後剩2／1。不要要求它先清完才出原4最後兩張。",
+      "來源1440×1080，已核對遊戲區裁切[448,0,544,1080]並正規化884×1964，再重新選卡面取色。冰藍C0、奶油C2、黑紫C4、磚紅C5、玫瑰紅C11分開；空格C1與退場灰影C9不算卡。實機須重新校準HEX。",
+      "來源選牌檢查點1～80秒2x均灰色；約81秒全部牌離開牌堆階段短暫顯示綠2x，之後按鈕消失，未觀察到選牌期間手動開啟。未重播任何速度操作，之後原速選牌，全部出完後自動2x可保留。",
+      "已人工核對7頁色彩事件、2頁密集前後影格、2頁逐步關鍵影格、四欄開局、速度狀態及完整清空結尾。OCR只輔助數字和位置，半空連動仍佔格，色彩事件不直接當攻略。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C0",
+          "initial_count": 10,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 1,
+          "color_id": "C0",
+          "initial_count": 10,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 7,
+          "color_id": "C0",
+          "initial_count": 20,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 10,
+          "color_id": "C0",
+          "initial_count": 20,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 13,
+          "color_id": "C5",
+          "initial_count": 10,
+          "hex": "#C4644D"
+        },
+        {
+          "step": 14,
+          "color_id": "C4",
+          "initial_count": 30,
+          "hex": "#594758"
+        }
+      ],
+      "C2": [
+        {
+          "step": 2,
+          "color_id": "C4",
+          "initial_count": 10,
+          "hex": "#594758"
+        },
+        {
+          "step": 3,
+          "color_id": "C4",
+          "initial_count": 10,
+          "hex": "#594758"
+        },
+        {
+          "step": 7,
+          "color_id": "C4",
+          "initial_count": 10,
+          "hex": "#594758"
+        },
+        {
+          "step": 11,
+          "color_id": "C4",
+          "initial_count": 5,
+          "hex": "#594758"
+        },
+        {
+          "step": 12,
+          "color_id": "C0",
+          "initial_count": 10,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 14,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#F9DFBA"
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "initial_count": 20,
+          "hex": "#F9DFBA"
+        }
+      ],
+      "C3": [
+        {
+          "step": 4,
+          "color_id": "C0",
+          "initial_count": 25,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "initial_count": 29,
+          "hex": "#F9DFBA"
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "initial_count": 35,
+          "hex": "#F9DFBA"
+        },
+        {
+          "step": 10,
+          "color_id": "C0",
+          "initial_count": 10,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 12,
+          "color_id": "C0",
+          "initial_count": 31,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#F9DFBA"
+        }
+      ],
+      "C4": [
+        {
+          "step": 4,
+          "color_id": "C0",
+          "initial_count": 40,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 6,
+          "color_id": "C4",
+          "initial_count": 17,
+          "hex": "#594758"
+        },
+        {
+          "step": 8,
+          "color_id": "C5",
+          "initial_count": 10,
+          "hex": "#C4644D"
+        },
+        {
+          "step": 9,
+          "color_id": "C11",
+          "initial_count": 1,
+          "hex": "#C3686A"
+        },
+        {
+          "step": 15,
+          "color_id": "C5",
+          "initial_count": 17,
+          "hex": "#C4644D"
+        },
+        {
+          "step": 17,
+          "color_id": "C0",
+          "initial_count": 10,
+          "hex": "#CAEDF7"
+        },
+        {
+          "step": 18,
+          "color_id": "C2",
+          "initial_count": 10,
+          "hex": "#F9DFBA"
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_button_checkpoints_s": [
+        1,
+        10,
+        30,
+        50,
+        60,
+        80
+      ],
+      "green_observed_around_final_departure_s": 81,
+      "selection_ended_approximately_s": 81,
+      "instructions": "Keep original speed during selection. Automatic 2x after all cards is allowed."
+    },
+    "source_crop": {
+      "native_dimensions": [
+        1440,
+        1080
+      ],
+      "rect": [
+        448,
+        0,
+        544,
+        1080
+      ],
+      "normalized_dimensions": [
+        884,
+        1964
+      ]
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true
+    }
+  },
+  "liveActions": [],
+  "image": "images/1128.jpg"
+}
