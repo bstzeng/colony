@@ -2,6 +2,10 @@
 
 使用者授權：依序整理1107～1200；相鄰新關卡的YouTube查詢開始至少間隔7分鐘，每五關推送並合併一次。這是研究工作，不進遊戲、不扣生命、不花金幣、不用任何道具、不開廣告。遇到真正的人機驗證立即停止，不解驗證、不繞過。
 
+## 目前暫停
+
+使用者最新指示：完成1152關後立即上傳合併並休息，這次不等五關。排程已暫停，續接點為1153；未收到使用者恢復指示時，不得因排隊中的heartbeat而開始研究。
+
 ## 依序研究，查詢至少間隔7分鐘
 
 1. 工作區 `/Users/patrick/Desktop/codex/iphone_use`；倉庫 `colony-guide-site`，遠端 `bstzeng/colony`。先讀 `.automation/progress.json`、這份流程與 `colony-flow-walkthrough` skill。不要恢復舊的遊玩目標。
