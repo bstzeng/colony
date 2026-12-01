@@ -1,0 +1,4588 @@
+{
+  "level": 1166,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=ydCEWaAB3M8",
+  "channel": "ZBB gamers",
+  "published": "2026-11-29T03:26:36+08:00",
+  "version": "1.0.91-7015539401",
+  "board": "淡黃角落背景、深紫黑髮與紅棕鬍鬚人物，桃色臉；初始原1炭黑紫15、原2酒紅棕28、原3奶黃25／10同欄管線、原4炭黑紫15、原5酒紅棕20。",
+  "initialColumns": 5,
+  "clicks": 56,
+  "cards": 59,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+    "逐支核對11支精確關卡候選發布日期，選核對範圍內最新完整影片。",
+    "56次點擊、59張牌、3組雙牌管線；原1～4各12張、原5為11張，初始數字總和1156。",
+    "三組管線：原3奶黃25／10；原1黑10／原2黑15；原2黑30／原3黑20。後兩組跨欄，其他快速黑25、黑35等均獨立點擊。",
+    "原2酒紅棕28、酒紅棕25及原3酒紅棕20分別長留於五格，最後一張可留到175秒附近；不能把舊餘數當新牌。",
+    "原3冰白2一直留前排到131.88秒才取；77秒附近取的是原2淡膚桃10，不能按顏色候選事件誤認欄位。原1冰青2約132秒另取，兩張2不同色。",
+    "原4有淡膚桃34、奶黃34、黑32，及三張獨立淡膚桃10；依前排揭示與新進格數字辨認。原1黑10後問號揭淡膚桃10、再揭黑20。",
+    "原2先用盡，再原3、原1、原4，最後原5；167秒後全部新選牌皆為原5。原5連續黑20、黑10、黑20、黑20均分開記錄。",
+    "冰白、冰青、純白空格分開；酒紅棕與紅棕、奶黃與鮮橘分開。管線一半為零仍佔兩格。",
+    "原片576×1280正規化884×1964；來源時間為進格附近或檢查點，不是固定觸控延遲。",
+    "灰2x逐整秒核對0～185，未見手動加速；冰白2與冰青2各在穩定餘1的卡面重新校準。"
+  ],
+  "palette": [
+    {
+      "id": "C5",
+      "name_zh": "空格",
+      "rgb": [
+        253,
+        254,
+        254
+      ],
+      "hex": "#FDFEFE",
+      "lab": [
+        99.54833984375,
+        -0.484375,
+        -0.171875
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C0",
+      "name_zh": "酒紅棕",
+      "rgb": [
+        190,
+        107,
+        112
+      ],
+      "hex": "#BE6B70",
+      "lab": [
+        54.571533203125,
+        33.5625,
+        11.90625
+      ],
+      "calibration": {
+        "video_time_s": 70,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "炭黑紫",
+      "rgb": [
+        85,
+        74,
+        91
+      ],
+      "hex": "#554A5B",
+      "lab": [
+        32.989501953125,
+        8.234375,
+        -8.25
+      ],
+      "calibration": {
+        "video_time_s": 18,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "淺冰青",
+      "rgb": [
+        193,
+        241,
+        253
+      ],
+      "hex": "#C1F1FD",
+      "lab": [
+        92.138671875,
+        -12.640625,
+        -10.765625
+      ],
+      "calibration": {
+        "video_time_s": 132.6,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "淡膚桃",
+      "rgb": [
+        255,
+        220,
+        190
+      ],
+      "hex": "#FFDCBE",
+      "lab": [
+        89.84375,
+        7.875,
+        19.234375
+      ],
+      "calibration": {
+        "video_time_s": 40,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "冰白",
+      "rgb": [
+        235,
+        241,
+        242
+      ],
+      "hex": "#EBF1F2",
+      "lab": [
+        94.580078125,
+        -1.78125,
+        -1.171875
+      ],
+      "calibration": {
+        "video_time_s": 134,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "紅棕",
+      "rgb": [
+        191,
+        101,
+        80
+      ],
+      "hex": "#BF6550",
+      "lab": [
+        52.79541015625,
+        34.09375,
+        28.0625
+      ],
+      "calibration": {
+        "video_time_s": 70,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "淡奶黃",
+      "rgb": [
+        255,
+        241,
+        160
+      ],
+      "hex": "#FFF1A0",
+      "lab": [
+        94.500732421875,
+        -6.390625,
+        40.75
+      ],
+      "calibration": {
+        "video_time_s": 112,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "鮮橘",
+      "rgb": [
+        255,
+        167,
+        74
+      ],
+      "hex": "#FFA74A",
+      "lab": [
+        75.6591796875,
+        24.734375,
+        59.578125
+      ],
+      "calibration": {
+        "video_time_s": 177.5,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.5,
+      "sourceStep": 1,
+      "wait": "開局五格空，先取原1炭黑紫15。",
+      "detail": "開局五格空，先取原1炭黑紫15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.88,
+      "sourceStep": 2,
+      "wait": "黑15入第一格後，取原1炭黑紫10到第二格。",
+      "detail": "黑15入第一格後，取原1炭黑紫10到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.25,
+      "sourceStep": 3,
+      "wait": "原1黑10已起飛，再取原4炭黑紫15到第三格；與原1同數字15分開。",
+      "detail": "原1黑10已起飛，再取原4炭黑紫15到第三格；與原1同數字15分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.5,
+      "sourceStep": 4,
+      "wait": "原4黑15入格後，取同欄炭黑紫10到第四格。",
+      "detail": "原4黑15入格後，取同欄炭黑紫10到第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.25,
+      "sourceStep": 5,
+      "wait": "四張已入格，取原1炭黑紫20到第五格；這五張各點一次，五格滿後等。",
+      "detail": "四張已入格，取原1炭黑紫20到第五格；這五張各點一次，五格滿後等。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#FFF1A0",
+          "name": "淡奶黃",
+          "count": 25
+        },
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#FFF1A0",
+          "name": "淡奶黃",
+          "count": 10
+        }
+      ],
+      "linked": true,
+      "videoTime": 7.25,
+      "sourceStep": 6,
+      "wait": "等先前四張黑牌先後退場，原1黑20餘7可保留，取原3奶黃25／10管線到第二、三格。",
+      "detail": "等先前四張黑牌先後退場，原1黑20餘7可保留，取原3奶黃25／10管線到第二、三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 8.38,
+      "sourceStep": 7,
+      "wait": "奶黃管線進格後，取原3炭黑紫25到第四格。",
+      "detail": "奶黃管線進格後，取原3炭黑紫25到第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 9.12,
+      "sourceStep": 8,
+      "wait": "黑25入格後，取原3炭黑紫10到第五格；不要取原3下一張淡膚桃20。",
+      "detail": "黑25入格後，取原3炭黑紫10到第五格；不要取原3下一張淡膚桃20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.25,
+      "sourceStep": 9,
+      "wait": "等原1黑20退場有第一格，取原1炭黑紫35；奶黃管線一半歸零仍佔兩格。",
+      "detail": "等原1黑20退場有第一格，取原1炭黑紫35；奶黃管線一半歸零仍佔兩格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#BE6B70",
+          "name": "酒紅棕",
+          "count": 28
+        }
+      ],
+      "linked": false,
+      "videoTime": 21,
+      "sourceStep": 10,
+      "wait": "等奶黃25／10管線整組退場，黑35仍有餘數，取原2酒紅棕28到第二格。",
+      "detail": "等奶黃25／10管線整組退場，黑35仍有餘數，取原2酒紅棕28到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 21.5,
+      "sourceStep": 11,
+      "wait": "酒紅棕28入格後，取原2紅棕20到第三格；兩種棕色分開。",
+      "detail": "酒紅棕28入格後，取原2紅棕20到第三格；兩種棕色分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#BE6B70",
+          "name": "酒紅棕",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 21.75,
+      "sourceStep": 12,
+      "wait": "紅棕20入格後，取原2酒紅棕25到第四格；與第二格28是不同卡。",
+      "detail": "紅棕20入格後，取原2酒紅棕25到第四格；與第二格28是不同卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C10",
+          "hex": "#FFF1A0",
+          "name": "淡奶黃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.25,
+      "sourceStep": 13,
+      "wait": "酒紅棕25入格後，取原2淡奶黃10到第五格；四次快速點擊分別執行。",
+      "detail": "酒紅棕25入格後，取原2淡奶黃10到第五格；四次快速點擊分別執行。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 10
+        },
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 15
+        }
+      ],
+      "linked": true,
+      "videoTime": 26.5,
+      "sourceStep": 14,
+      "wait": "等奶黃10與原1黑35退場，有末兩個真空格後，取原1黑10／原2黑15跨欄管線；酒紅棕28、25與紅棕20仍可保留。",
+      "detail": "等奶黃10與原1黑35退場，有末兩個真空格後，取原1黑10／原2黑15跨欄管線；酒紅棕28、25與紅棕20仍可保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 34.25,
+      "sourceStep": 15,
+      "wait": "等紅棕20及黑10／15管線退場，保留兩張酒紅棕，取原3淡膚桃20到第二格。",
+      "detail": "等紅棕20及黑10／15管線退場，保留兩張酒紅棕，取原3淡膚桃20到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 30
+        },
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 34.38,
+      "sourceStep": 16,
+      "wait": "淡膚桃20已起飛，再取原2黑30／原3黑20跨欄管線到第四、五格；原3前排揭成酒紅棕20。",
+      "detail": "淡膚桃20已起飛，再取原2黑30／原3黑20跨欄管線到第四、五格；原3前排揭成酒紅棕20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 43.88,
+      "sourceStep": 17,
+      "wait": "等黑30／20管線整組退場，取原2炭黑紫25到第四格。",
+      "detail": "等黑30／20管線整組退場，取原2炭黑紫25到第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.25,
+      "sourceStep": 18,
+      "wait": "黑25進格後，緊接取原2炭黑紫35到第五格；無管線，兩次獨立點擊。",
+      "detail": "黑25進格後，緊接取原2炭黑紫35到第五格；無管線，兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#BE6B70",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 62.25,
+      "sourceStep": 19,
+      "wait": "等原2黑25退場有第四格，保留淡膚桃20與兩張酒紅棕，取原3酒紅棕20；它會長留。",
+      "detail": "等原2黑25退場有第四格，保留淡膚桃20與兩張酒紅棕，取原3酒紅棕20；它會長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 62.5,
+      "sourceStep": 20,
+      "wait": "等原2黑35離開第五格，取原3炭黑紫20；中間三張酒紅棕不可混成一張。",
+      "detail": "等原2黑35離開第五格，取原3炭黑紫20；中間三張酒紅棕不可混成一張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 67.88,
+      "sourceStep": 21,
+      "wait": "等原3淡膚桃20退場有第二格，取原3紅棕30。",
+      "detail": "等原3淡膚桃20退場有第二格，取原3紅棕30。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 40
+        }
+      ],
+      "linked": false,
+      "videoTime": 69.12,
+      "sourceStep": 22,
+      "wait": "等原3黑20退場有第五格，取原3下一張紅棕40；與第二格30分開點，40不是餘數。",
+      "detail": "等原3黑20退場有第五格，取原3下一張紅棕40；與第二格30分開點，40不是餘數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 77.62,
+      "sourceStep": 23,
+      "wait": "等紅棕30退場有第二格，取原2淡膚桃10；原3冰白2仍留在前排，不能點錯原欄。",
+      "detail": "等紅棕30退場有第二格，取原2淡膚桃10；原3冰白2仍留在前排，不能點錯原欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 81.25,
+      "sourceStep": 24,
+      "wait": "等淡膚桃10退場，取原2炭黑紫35到第二格；此35與較早原2黑35是不同牌。",
+      "detail": "等淡膚桃10退場，取原2炭黑紫35到第二格；此35與較早原2黑35是不同牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 82.25,
+      "sourceStep": 25,
+      "wait": "等紅棕40退場有第五格，取原2紅棕10；原3冰白2繼續留前排。",
+      "detail": "等紅棕40退場有第五格，取原2紅棕10；原3冰白2繼續留前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 86.12,
+      "sourceStep": 26,
+      "wait": "等紅棕10退場有第五格，取原4淡膚桃15；三張酒紅棕仍長留。",
+      "detail": "等紅棕10退場有第五格，取原4淡膚桃15；三張酒紅棕仍長留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 91.12,
+      "sourceStep": 27,
+      "wait": "等淡膚桃15退場，取原4問號揭出的炭黑紫32到第五格。",
+      "detail": "等淡膚桃15退場，取原4問號揭出的炭黑紫32到第五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 93.25,
+      "sourceStep": 28,
+      "wait": "等原2黑35退場有第二格，取原4淡膚桃34；34與黑32分開。",
+      "detail": "等原2黑35退場有第二格，取原4淡膚桃34；34與黑32分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 101,
+      "sourceStep": 29,
+      "wait": "等原4黑32退場有第五格，取原4第一張淡膚桃10。",
+      "detail": "等原4黑32退場有第五格，取原4第一張淡膚桃10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C10",
+          "hex": "#FFF1A0",
+          "name": "淡奶黃",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 111.38,
+      "sourceStep": 30,
+      "wait": "等這張淡膚桃10退場，取原4淡奶黃34到第五格；與第二格淡膚桃34分色辨認。",
+      "detail": "等這張淡膚桃10退場，取原4淡奶黃34到第五格；與第二格淡膚桃34分色辨認。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 114.88,
+      "sourceStep": 31,
+      "wait": "等淡膚桃34離開第二格，取原4第二張淡膚桃10；不是第一張10移位。",
+      "detail": "等淡膚桃34離開第二格，取原4第二張淡膚桃10；不是第一張10移位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 119.75,
+      "sourceStep": 32,
+      "wait": "等第二張淡膚桃10退場，取原4炭黑紫30到第二格。",
+      "detail": "等第二張淡膚桃10退場，取原4炭黑紫30到第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 122.38,
+      "sourceStep": 33,
+      "wait": "等奶黃34離開第五格，取原4第三張淡膚桃10；三張10均為獨立新牌。",
+      "detail": "等奶黃34離開第五格，取原4第三張淡膚桃10；三張10均為獨立新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#EBF1F2",
+          "name": "冰白",
+          "count": 2
+        }
+      ],
+      "linked": false,
+      "videoTime": 131.88,
+      "sourceStep": 34,
+      "wait": "等黑30退場有第二格，取原3冰白2；白2雖小仍會長留1，與純白空格分開。",
+      "detail": "等黑30退場有第二格，取原3冰白2；白2雖小仍會長留1，與純白空格分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#C1F1FD",
+          "name": "淺冰青",
+          "count": 2
+        }
+      ],
+      "linked": false,
+      "videoTime": 132.25,
+      "sourceStep": 35,
+      "wait": "冰白2入第二格後，取原1淺冰青2到第五格；兩張2是不同色與原欄。",
+      "detail": "冰白2入第二格後，取原1淺冰青2到第五格；兩張2是不同色與原欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 137,
+      "sourceStep": 36,
+      "wait": "等淺冰青2退場有第五格，取原4紅棕10；不可把冰青2離開誤算成冰白2離開。",
+      "detail": "等淺冰青2退場有第五格，取原4紅棕10；不可把冰青2離開誤算成冰白2離開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 139.62,
+      "sourceStep": 37,
+      "wait": "等冰白2最後餘1退場，取原2最後炭黑紫20到第二格；原2用盡，其餘欄位重新置中。",
+      "detail": "等冰白2最後餘1退場，取原2最後炭黑紫20到第二格；原2用盡，其餘欄位重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 140.75,
+      "sourceStep": 38,
+      "wait": "等紅棕10退場有第五格，取原3最後炭黑紫25；原3用盡，剩原1、4、5重新置中。",
+      "detail": "等紅棕10退場有第五格，取原3最後炭黑紫25；原3用盡，剩原1、4、5重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#FFF1A0",
+          "name": "淡奶黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 146.5,
+      "sourceStep": 39,
+      "wait": "等原2黑20退場有第二格，取原1淡奶黃25；其後黑10仍留前排。",
+      "detail": "等原2黑20退場有第二格，取原1淡奶黃25；其後黑10仍留前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 149.12,
+      "sourceStep": 40,
+      "wait": "等原3黑25退場有第五格，取原1炭黑紫10；同欄問號隨後揭淡膚桃10。",
+      "detail": "等原3黑25退場有第五格，取原1炭黑紫10；同欄問號隨後揭淡膚桃10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 151.75,
+      "sourceStep": 41,
+      "wait": "等原2酒紅棕28最後餘1退場，取原1淡膚桃10到第一格；後面問號揭黑20，先保留。",
+      "detail": "等原2酒紅棕28最後餘1退場，取原1淡膚桃10到第一格；後面問號揭黑20，先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 154.12,
+      "sourceStep": 42,
+      "wait": "等原1黑10退場有第五格，取原1炭黑紫20。",
+      "detail": "等原1黑10退場有第五格，取原1炭黑紫20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 155.75,
+      "sourceStep": 43,
+      "wait": "等淡膚桃10退場有第一格，取原1炭黑紫35；與第五格黑20分開。",
+      "detail": "等淡膚桃10退場有第一格，取原1炭黑紫35；與第五格黑20分開。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 162.12,
+      "sourceStep": 44,
+      "wait": "等黑20退場有第五格，取原1最後淡膚桃25；原1用盡，剩原4、5。",
+      "detail": "等黑20退場有第五格，取原1最後淡膚桃25；原1用盡，剩原4、5。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 167.12,
+      "sourceStep": 45,
+      "wait": "等黑35退場有第一格，取原4最後紅棕20；原4用盡，現在只剩原5。",
+      "detail": "等黑35退場有第一格，取原4最後紅棕20；原4用盡，現在只剩原5。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C0",
+          "hex": "#BE6B70",
+          "name": "酒紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 167.5,
+      "sourceStep": 46,
+      "wait": "等奶黃25離開第二格，取原5開局一直保留的酒紅棕20；原2酒紅棕25及原3酒紅棕20尚可保留少量。",
+      "detail": "等奶黃25離開第二格，取原5開局一直保留的酒紅棕20；原2酒紅棕25及原3酒紅棕20尚可保留少量。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 47,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 169,
+      "sourceStep": 47,
+      "wait": "等原2酒紅棕25退場有第三格，取原5第一張淡膚桃20。",
+      "detail": "等原2酒紅棕25退場有第三格，取原5第一張淡膚桃20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 48,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 170.62,
+      "sourceStep": 48,
+      "wait": "等原1淡膚桃25退場有第五格，取原5炭黑紫25。",
+      "detail": "等原1淡膚桃25退場有第五格，取原5炭黑紫25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 49,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 173.75,
+      "sourceStep": 49,
+      "wait": "等原4紅棕20離開第一格，取原5第二張淡膚桃20；與第三格第一張20分開計。",
+      "detail": "等原4紅棕20離開第一格，取原5第二張淡膚桃20；與第三格第一張20分開計。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 50,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C9",
+          "hex": "#BF6550",
+          "name": "紅棕",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 176,
+      "sourceStep": 50,
+      "wait": "等第三格第一張淡膚桃20退場，取原5紅棕20到第三格。",
+      "detail": "等第三格第一張淡膚桃20退場，取原5紅棕20到第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 51,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C12",
+          "hex": "#FFA74A",
+          "name": "鮮橘",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 177.5,
+      "sourceStep": 51,
+      "wait": "等原3酒紅棕20最後餘數退場，有第四格後，取原5鮮橘4；數字4與奶黃牌分色。",
+      "detail": "等原3酒紅棕20最後餘數退場，有第四格後，取原5鮮橘4；數字4與奶黃牌分色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 52,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 179.88,
+      "sourceStep": 52,
+      "wait": "等鮮橘4退場有第四格，取原5問號揭成的炭黑紫20。",
+      "detail": "等鮮橘4退場有第四格，取原5問號揭成的炭黑紫20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 53,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 181,
+      "sourceStep": 53,
+      "wait": "等第二張淡膚桃20退場有第一格，取原5炭黑紫10。",
+      "detail": "等第二張淡膚桃20退場有第一格，取原5炭黑紫10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 54,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 181.38,
+      "sourceStep": 54,
+      "wait": "等黑25退場有第五格，取原5下一張炭黑紫20；與第四格黑20不同的新牌。",
+      "detail": "等黑25退場有第五格，取原5下一張炭黑紫20；與第四格黑20不同的新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 55,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C2",
+          "hex": "#554A5B",
+          "name": "炭黑紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 184.5,
+      "sourceStep": 55,
+      "wait": "等黑10退場有第一格，再取原5第三張炭黑紫20；同色同數的黑20逐張記錄，不能漏點。",
+      "detail": "等黑10退場有第一格，再取原5第三張炭黑紫20；同色同數的黑20逐張記錄，不能漏點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 56,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C4",
+          "hex": "#FFDCBE",
+          "name": "淡膚桃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 185.25,
+      "sourceStep": 56,
+      "wait": "等紅棕20退場有第三格，取原5最後淡膚桃20；所有牌出完後，等兩張黑20及淡膚桃20全部退場並確認完整方格清空，不主動開2x。",
+      "detail": "等紅棕20退場有第三格，取原5最後淡膚桃20；所有牌出完後，等兩張黑20及淡膚桃20全部退場並確認完整方格清空，不主動開2x。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1166,
+    "palette": [
+      {
+        "id": "C5",
+        "name_zh": "空格",
+        "rgb": [
+          253,
+          254,
+          254
+        ],
+        "hex": "#FDFEFE",
+        "lab": [
+          99.54833984375,
+          -0.484375,
+          -0.171875
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C0",
+        "name_zh": "酒紅棕",
+        "rgb": [
+          190,
+          107,
+          112
+        ],
+        "hex": "#BE6B70",
+        "lab": [
+          54.571533203125,
+          33.5625,
+          11.90625
+        ],
+        "calibration": {
+          "video_time_s": 70,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "炭黑紫",
+        "rgb": [
+          85,
+          74,
+          91
+        ],
+        "hex": "#554A5B",
+        "lab": [
+          32.989501953125,
+          8.234375,
+          -8.25
+        ],
+        "calibration": {
+          "video_time_s": 18,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "淺冰青",
+        "rgb": [
+          193,
+          241,
+          253
+        ],
+        "hex": "#C1F1FD",
+        "lab": [
+          92.138671875,
+          -12.640625,
+          -10.765625
+        ],
+        "calibration": {
+          "video_time_s": 132.6,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "淡膚桃",
+        "rgb": [
+          255,
+          220,
+          190
+        ],
+        "hex": "#FFDCBE",
+        "lab": [
+          89.84375,
+          7.875,
+          19.234375
+        ],
+        "calibration": {
+          "video_time_s": 40,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "冰白",
+        "rgb": [
+          235,
+          241,
+          242
+        ],
+        "hex": "#EBF1F2",
+        "lab": [
+          94.580078125,
+          -1.78125,
+          -1.171875
+        ],
+        "calibration": {
+          "video_time_s": 134,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "紅棕",
+        "rgb": [
+          191,
+          101,
+          80
+        ],
+        "hex": "#BF6550",
+        "lab": [
+          52.79541015625,
+          34.09375,
+          28.0625
+        ],
+        "calibration": {
+          "video_time_s": 70,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "淡奶黃",
+        "rgb": [
+          255,
+          241,
+          160
+        ],
+        "hex": "#FFF1A0",
+        "lab": [
+          94.500732421875,
+          -6.390625,
+          40.75
+        ],
+        "calibration": {
+          "video_time_s": 112,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "鮮橘",
+        "rgb": [
+          255,
+          167,
+          74
+        ],
+        "hex": "#FFA74A",
+        "lab": [
+          75.6591796875,
+          24.734375,
+          59.578125
+        ],
+        "calibration": {
+          "video_time_s": 177.5,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "開局五格空，先取原1炭黑紫15。",
+        "simple_wait": "開局五格空，先取原1炭黑紫15。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 2,
+        "video_time_s": 1.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "黑15入第一格後，取原1炭黑紫10到第二格。",
+        "simple_wait": "黑15入第一格後，取原1炭黑紫10到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 3,
+        "video_time_s": 2.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "原1黑10已起飛，再取原4炭黑紫15到第三格；與原1同數字15分開。",
+        "simple_wait": "原1黑10已起飛，再取原4炭黑紫15到第三格；與原1同數字15分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 4,
+        "video_time_s": 2.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "原4黑15入格後，取同欄炭黑紫10到第四格。",
+        "simple_wait": "原4黑15入格後，取同欄炭黑紫10到第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 8
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 5,
+        "video_time_s": 3.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "四張已入格，取原1炭黑紫20到第五格；這五張各點一次，五格滿後等。",
+        "simple_wait": "四張已入格，取原1炭黑紫20到第五格；這五張各點一次，五格滿後等。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 6
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 6,
+        "video_time_s": 7.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#FFF1A0",
+            "hex": "#FFF1A0",
+            "color_name_zh": "淡奶黃"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 10,
+            "palette_hex": "#FFF1A0",
+            "hex": "#FFF1A0",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "等先前四張黑牌先後退場，原1黑20餘7可保留，取原3奶黃25／10管線到第二、三格。",
+        "simple_wait": "等先前四張黑牌先後退場，原1黑20餘7可保留，取原3奶黃25／10管線到第二、三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 7.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 7,
+        "video_time_s": 8.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "奶黃管線進格後，取原3炭黑紫25到第四格。",
+        "simple_wait": "奶黃管線進格後，取原3炭黑紫25到第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 8.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 6
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 8,
+        "video_time_s": 9.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "黑25入格後，取原3炭黑紫10到第五格；不要取原3下一張淡膚桃20。",
+        "simple_wait": "黑25入格後，取原3炭黑紫10到第五格；不要取原3下一張淡膚桃20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 9.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 23
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 9,
+        "video_time_s": 14.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "等原1黑20退場有第一格，取原1炭黑紫35；奶黃管線一半歸零仍佔兩格。",
+        "simple_wait": "等原1黑20退場有第一格，取原1炭黑紫35；奶黃管線一半歸零仍佔兩格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.0,
+          "slots": [],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 10,
+        "video_time_s": 21,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 28,
+            "palette_hex": "#BE6B70",
+            "hex": "#BE6B70",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "等奶黃25／10管線整組退場，黑35仍有餘數，取原2酒紅棕28到第二格。",
+        "simple_wait": "等奶黃25／10管線整組退場，黑35仍有餘數，取原2酒紅棕28到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 28
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 11,
+        "video_time_s": 21.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 20,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "酒紅棕28入格後，取原2紅棕20到第三格；兩種棕色分開。",
+        "simple_wait": "酒紅棕28入格後，取原2紅棕20到第三格；兩種棕色分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 12,
+        "video_time_s": 21.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 25,
+            "palette_hex": "#BE6B70",
+            "hex": "#BE6B70",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "紅棕20入格後，取原2酒紅棕25到第四格；與第二格28是不同卡。",
+        "simple_wait": "紅棕20入格後，取原2酒紅棕25到第四格；與第二格28是不同卡。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 13,
+        "video_time_s": 22.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C10",
+            "initial_count": 10,
+            "palette_hex": "#FFF1A0",
+            "hex": "#FFF1A0",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "酒紅棕25入格後，取原2淡奶黃10到第五格；四次快速點擊分別執行。",
+        "simple_wait": "酒紅棕25入格後，取原2淡奶黃10到第五格；四次快速點擊分別執行。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 14,
+        "video_time_s": 26.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "等奶黃10與原1黑35退場，有末兩個真空格後，取原1黑10／原2黑15跨欄管線；酒紅棕28、25與紅棕20仍可保留。",
+        "simple_wait": "等奶黃10與原1黑35退場，有末兩個真空格後，取原1黑10／原2黑15跨欄管線；酒紅棕28、25與紅棕20仍可保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 26.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 15,
+        "video_time_s": 34.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "等紅棕20及黑10／15管線退場，保留兩張酒紅棕，取原3淡膚桃20到第二格。",
+        "simple_wait": "等紅棕20及黑10／15管線退場，保留兩張酒紅棕，取原3淡膚桃20到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 34.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 16,
+        "video_time_s": 34.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "淡膚桃20已起飛，再取原2黑30／原3黑20跨欄管線到第四、五格；原3前排揭成酒紅棕20。",
+        "simple_wait": "淡膚桃20已起飛，再取原2黑30／原3黑20跨欄管線到第四、五格；原3前排揭成酒紅棕20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 34.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 30
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 17,
+        "video_time_s": 43.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "等黑30／20管線整組退場，取原2炭黑紫25到第四格。",
+        "simple_wait": "等黑30／20管線整組退場，取原2炭黑紫25到第四格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 18,
+        "video_time_s": 44.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "黑25進格後，緊接取原2炭黑紫35到第五格；無管線，兩次獨立點擊。",
+        "simple_wait": "黑25進格後，緊接取原2炭黑紫35到第五格；無管線，兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 28
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 19,
+        "video_time_s": 62.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#BE6B70",
+            "hex": "#BE6B70",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "等原2黑25退場有第四格，保留淡膚桃20與兩張酒紅棕，取原3酒紅棕20；它會長留。",
+        "simple_wait": "等原2黑25退場有第四格，保留淡膚桃20與兩張酒紅棕，取原3酒紅棕20；它會長留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 62.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 20,
+        "video_time_s": 62.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "等原2黑35離開第五格，取原3炭黑紫20；中間三張酒紅棕不可混成一張。",
+        "simple_wait": "等原2黑35離開第五格，取原3炭黑紫20；中間三張酒紅棕不可混成一張。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 62.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 21,
+        "video_time_s": 67.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 30,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "等原3淡膚桃20退場有第二格，取原3紅棕30。",
+        "simple_wait": "等原3淡膚桃20退場有第二格，取原3紅棕30。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 68.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 22,
+        "video_time_s": 69.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 40,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "等原3黑20退場有第五格，取原3下一張紅棕40；與第二格30分開點，40不是餘數。",
+        "simple_wait": "等原3黑20退場有第五格，取原3下一張紅棕40；與第二格30分開點，40不是餘數。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 69.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 26
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 40
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 23,
+        "video_time_s": 77.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "等紅棕30退場有第二格，取原2淡膚桃10；原3冰白2仍留在前排，不能點錯原欄。",
+        "simple_wait": "等紅棕30退場有第二格，取原2淡膚桃10；原3冰白2仍留在前排，不能點錯原欄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 77.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 24,
+        "video_time_s": 81.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "等淡膚桃10退場，取原2炭黑紫35到第二格；此35與較早原2黑35是不同牌。",
+        "simple_wait": "等淡膚桃10退場，取原2炭黑紫35到第二格；此35與較早原2黑35是不同牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 81.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 25,
+        "video_time_s": 82.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "等紅棕40退場有第五格，取原2紅棕10；原3冰白2繼續留前排。",
+        "simple_wait": "等紅棕40退場有第五格，取原2紅棕10；原3冰白2繼續留前排。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 82.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 33
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 26,
+        "video_time_s": 86.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 15,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "等紅棕10退場有第五格，取原4淡膚桃15；三張酒紅棕仍長留。",
+        "simple_wait": "等紅棕10退場有第五格，取原4淡膚桃15；三張酒紅棕仍長留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 86.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 27,
+        "video_time_s": 91.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 32,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "等淡膚桃15退場，取原4問號揭出的炭黑紫32到第五格。",
+        "simple_wait": "等淡膚桃15退場，取原4問號揭出的炭黑紫32到第五格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 91.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 28,
+        "video_time_s": 93.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 34,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "等原2黑35退場有第二格，取原4淡膚桃34；34與黑32分開。",
+        "simple_wait": "等原2黑35退場有第二格，取原4淡膚桃34；34與黑32分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 93.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 29,
+        "video_time_s": 101,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "等原4黑32退場有第五格，取原4第一張淡膚桃10。",
+        "simple_wait": "等原4黑32退場有第五格，取原4第一張淡膚桃10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 101.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 21
+            },
+            {
+              "slot": 2,
+              "n": 15
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 30,
+        "video_time_s": 111.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C10",
+            "initial_count": 34,
+            "palette_hex": "#FFF1A0",
+            "hex": "#FFF1A0",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "等這張淡膚桃10退場，取原4淡奶黃34到第五格；與第二格淡膚桃34分色辨認。",
+        "simple_wait": "等這張淡膚桃10退場，取原4淡奶黃34到第五格；與第二格淡膚桃34分色辨認。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 111.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 31,
+        "video_time_s": 114.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "等淡膚桃34離開第二格，取原4第二張淡膚桃10；不是第一張10移位。",
+        "simple_wait": "等淡膚桃34離開第二格，取原4第二張淡膚桃10；不是第一張10移位。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 115.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 32,
+        "video_time_s": 119.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 30,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "等第二張淡膚桃10退場，取原4炭黑紫30到第二格。",
+        "simple_wait": "等第二張淡膚桃10退場，取原4炭黑紫30到第二格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 119.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 33,
+        "video_time_s": 122.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "等奶黃34離開第五格，取原4第三張淡膚桃10；三張10均為獨立新牌。",
+        "simple_wait": "等奶黃34離開第五格，取原4第三張淡膚桃10；三張10均為獨立新牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 122.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 22
+            },
+            {
+              "slot": 4,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 34,
+        "video_time_s": 131.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 2,
+            "palette_hex": "#EBF1F2",
+            "hex": "#EBF1F2",
+            "color_name_zh": "冰白"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "等黑30退場有第二格，取原3冰白2；白2雖小仍會長留1，與純白空格分開。",
+        "simple_wait": "等黑30退場有第二格，取原3冰白2；白2雖小仍會長留1，與純白空格分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 35,
+        "video_time_s": 132.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 2,
+            "palette_hex": "#C1F1FD",
+            "hex": "#C1F1FD",
+            "color_name_zh": "淺冰青"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "冰白2入第二格後，取原1淺冰青2到第五格；兩張2是不同色與原欄。",
+        "simple_wait": "冰白2入第二格後，取原1淺冰青2到第五格；兩張2是不同色與原欄。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 132.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 21
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 36,
+        "video_time_s": 137,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 10,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "等淺冰青2退場有第五格，取原4紅棕10；不可把冰青2離開誤算成冰白2離開。",
+        "simple_wait": "等淺冰青2退場有第五格，取原4紅棕10；不可把冰青2離開誤算成冰白2離開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 37,
+        "video_time_s": 139.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "等冰白2最後餘1退場，取原2最後炭黑紫20到第二格；原2用盡，其餘欄位重新置中。",
+        "simple_wait": "等冰白2最後餘1退場，取原2最後炭黑紫20到第二格；原2用盡，其餘欄位重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 139.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 38,
+        "video_time_s": 140.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "等紅棕10退場有第五格，取原3最後炭黑紫25；原3用盡，剩原1、4、5重新置中。",
+        "simple_wait": "等紅棕10退場有第五格，取原3最後炭黑紫25；原3用盡，剩原1、4、5重新置中。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 140.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 39,
+        "video_time_s": 146.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 25,
+            "palette_hex": "#FFF1A0",
+            "hex": "#FFF1A0",
+            "color_name_zh": "淡奶黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "等原2黑20退場有第二格，取原1淡奶黃25；其後黑10仍留前排。",
+        "simple_wait": "等原2黑20退場有第二格，取原1淡奶黃25；其後黑10仍留前排。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 146.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 6
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 40,
+        "video_time_s": 149.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "等原3黑25退場有第五格，取原1炭黑紫10；同欄問號隨後揭淡膚桃10。",
+        "simple_wait": "等原3黑25退場有第五格，取原1炭黑紫10；同欄問號隨後揭淡膚桃10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 149.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 41,
+        "video_time_s": 151.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 10,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "等原2酒紅棕28最後餘1退場，取原1淡膚桃10到第一格；後面問號揭黑20，先保留。",
+        "simple_wait": "等原2酒紅棕28最後餘1退場，取原1淡膚桃10到第一格；後面問號揭黑20，先保留。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 151.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 42,
+        "video_time_s": 154.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "等原1黑10退場有第五格，取原1炭黑紫20。",
+        "simple_wait": "等原1黑10退場有第五格，取原1炭黑紫20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 154.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 13
+            },
+            {
+              "slot": 4,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 43,
+        "video_time_s": 155.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 35,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "等淡膚桃10退場有第一格，取原1炭黑紫35；與第五格黑20分開。",
+        "simple_wait": "等淡膚桃10退場有第一格，取原1炭黑紫35；與第五格黑20分開。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 155.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 44,
+        "video_time_s": 162.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C4",
+            "initial_count": 25,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "等黑20退場有第五格，取原1最後淡膚桃25；原1用盡，剩原4、5。",
+        "simple_wait": "等黑20退場有第五格，取原1最後淡膚桃25；原1用盡，剩原4、5。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 162.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 6
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 45,
+        "video_time_s": 167.12,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C9",
+            "initial_count": 20,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "等黑35退場有第一格，取原4最後紅棕20；原4用盡，現在只剩原5。",
+        "simple_wait": "等黑35退場有第一格，取原4最後紅棕20；原4用盡，現在只剩原5。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 167.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 9
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 46,
+        "video_time_s": 167.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C0",
+            "initial_count": 20,
+            "palette_hex": "#BE6B70",
+            "hex": "#BE6B70",
+            "color_name_zh": "酒紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "等奶黃25離開第二格，取原5開局一直保留的酒紅棕20；原2酒紅棕25及原3酒紅棕20尚可保留少量。",
+        "simple_wait": "等奶黃25離開第二格，取原5開局一直保留的酒紅棕20；原2酒紅棕25及原3酒紅棕20尚可保留少量。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 167.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 17
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 47,
+        "video_time_s": 169,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-47.jpg",
+        "wait_condition": "等原2酒紅棕25退場有第三格，取原5第一張淡膚桃20。",
+        "simple_wait": "等原2酒紅棕25退場有第三格，取原5第一張淡膚桃20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 169.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        },
+        "five_slots_checkpoint": {
+          "t": 168.9,
+          "slots": [
+            {
+              "slot": 1,
+              "color_id": "C9",
+              "count": 13,
+              "occupied": true
+            },
+            {
+              "slot": 2,
+              "color_id": "C0",
+              "count": 20,
+              "occupied": true
+            },
+            {
+              "slot": 3,
+              "color_id": "C4",
+              "count": 20,
+              "occupied": true
+            },
+            {
+              "slot": 4,
+              "color_id": "C0",
+              "count": 7,
+              "occupied": true
+            },
+            {
+              "slot": 5,
+              "color_id": "C4",
+              "count": 3,
+              "occupied": true
+            }
+          ]
+        }
+      },
+      {
+        "step": 48,
+        "video_time_s": 170.62,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 25,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-48.jpg",
+        "wait_condition": "等原1淡膚桃25退場有第五格，取原5炭黑紫25。",
+        "simple_wait": "等原1淡膚桃25退場有第五格，取原5炭黑紫25。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 170.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 49,
+        "video_time_s": 173.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-49.jpg",
+        "wait_condition": "等原4紅棕20離開第一格，取原5第二張淡膚桃20；與第三格第一張20分開計。",
+        "simple_wait": "等原4紅棕20離開第一格，取原5第二張淡膚桃20；與第三格第一張20分開計。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 173.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 50,
+        "video_time_s": 176,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C9",
+            "initial_count": 20,
+            "palette_hex": "#BF6550",
+            "hex": "#BF6550",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-50.jpg",
+        "wait_condition": "等第三格第一張淡膚桃20退場，取原5紅棕20到第三格。",
+        "simple_wait": "等第三格第一張淡膚桃20退場，取原5紅棕20到第三格。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 176.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 12
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 51,
+        "video_time_s": 177.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C12",
+            "initial_count": 4,
+            "palette_hex": "#FFA74A",
+            "hex": "#FFA74A",
+            "color_name_zh": "鮮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-51.jpg",
+        "wait_condition": "等原3酒紅棕20最後餘數退場，有第四格後，取原5鮮橘4；數字4與奶黃牌分色。",
+        "simple_wait": "等原3酒紅棕20最後餘數退場，有第四格後，取原5鮮橘4；數字4與奶黃牌分色。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 177.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 3,
+              "n": 15
+            },
+            {
+              "slot": 4,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 2
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 52,
+        "video_time_s": 179.88,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-52.jpg",
+        "wait_condition": "等鮮橘4退場有第四格，取原5問號揭成的炭黑紫20。",
+        "simple_wait": "等鮮橘4退場有第四格，取原5問號揭成的炭黑紫20。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 180.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 53,
+        "video_time_s": 181,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-53.jpg",
+        "wait_condition": "等第二張淡膚桃20退場有第一格，取原5炭黑紫10。",
+        "simple_wait": "等第二張淡膚桃20退場有第一格，取原5炭黑紫10。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 181.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 16
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 54,
+        "video_time_s": 181.38,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-54.jpg",
+        "wait_condition": "等黑25退場有第五格，取原5下一張炭黑紫20；與第四格黑20不同的新牌。",
+        "simple_wait": "等黑25退場有第五格，取原5下一張炭黑紫20；與第四格黑20不同的新牌。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 181.5,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 2
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 55,
+        "video_time_s": 184.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#554A5B",
+            "hex": "#554A5B",
+            "color_name_zh": "炭黑紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-55.jpg",
+        "wait_condition": "等黑10退場有第一格，再取原5第三張炭黑紫20；同色同數的黑20逐張記錄，不能漏點。",
+        "simple_wait": "等黑10退場有第一格，再取原5第三張炭黑紫20；同色同數的黑20逐張記錄，不能漏點。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 184.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 5
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      },
+      {
+        "step": 56,
+        "video_time_s": 185.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C4",
+            "initial_count": 20,
+            "palette_hex": "#FFDCBE",
+            "hex": "#FFDCBE",
+            "color_name_zh": "淡膚桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-56.jpg",
+        "wait_condition": "等紅棕20退場有第三格，取原5最後淡膚桃20；所有牌出完後，等兩張黑20及淡膚桃20全部退場並確認完整方格清空，不主動開2x。",
+        "simple_wait": "等紅棕20退場有第三格，取原5最後淡膚桃20；所有牌出完後，等兩張黑20及淡膚桃20全部退場並確認完整方格清空，不主動開2x。",
+        "source_speed": 1,
+        "verification": "Manually reviewed13 event sheets and focused C1 hidden peach10, final C5 column reveals, palette and full ending.56 clicks/59 cards/three pipes. C3white2 stays front until131.88;77.62 peach10 belongs toC2. White2/cyan2 and long wine28/25/20 holds distinguished. All final cards after167.5 belong toC5, including separate black20/10/20/20. Gray2x0–185; complete board/tray clear192–194. Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 185.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 20
+            },
+            {
+              "slot": 4,
+              "n": 3
+            },
+            {
+              "slot": 5,
+              "n": 8
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color assignments are not authoritative."
+        }
+      }
+    ],
+    "click_count": 56,
+    "card_count": 59,
+    "linked_clicks": 3,
+    "initial_count_sum": 1156,
+    "source_url": "https://www.youtube.com/watch?v=ydCEWaAB3M8",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-11-29T03:26:36+08:00",
+    "verified_candidates": 11,
+    "source_version": "1.0.91-7015539401",
+    "initial_columns": 5,
+    "board_description": "淡黃角落背景、深紫黑髮與紅棕鬍鬚人物，桃色臉；初始原1炭黑紫15、原2酒紅棕28、原3奶黃25／10同欄管線、原4炭黑紫15、原5酒紅棕20。",
+    "source_ending": "192秒五格與完整方格均已清空，僅餘收尾螞蟻；194秒全幅方格與五格空白，未見勝利對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "公開影片核對，尚未手機實測，不使用金幣、道具或廣告。",
+      "逐支核對11支精確關卡候選發布日期，選核對範圍內最新完整影片。",
+      "56次點擊、59張牌、3組雙牌管線；原1～4各12張、原5為11張，初始數字總和1156。",
+      "三組管線：原3奶黃25／10；原1黑10／原2黑15；原2黑30／原3黑20。後兩組跨欄，其他快速黑25、黑35等均獨立點擊。",
+      "原2酒紅棕28、酒紅棕25及原3酒紅棕20分別長留於五格，最後一張可留到175秒附近；不能把舊餘數當新牌。",
+      "原3冰白2一直留前排到131.88秒才取；77秒附近取的是原2淡膚桃10，不能按顏色候選事件誤認欄位。原1冰青2約132秒另取，兩張2不同色。",
+      "原4有淡膚桃34、奶黃34、黑32，及三張獨立淡膚桃10；依前排揭示與新進格數字辨認。原1黑10後問號揭淡膚桃10、再揭黑20。",
+      "原2先用盡，再原3、原1、原4，最後原5；167秒後全部新選牌皆為原5。原5連續黑20、黑10、黑20、黑20均分開記錄。",
+      "冰白、冰青、純白空格分開；酒紅棕與紅棕、奶黃與鮮橘分開。管線一半為零仍佔兩格。",
+      "原片576×1280正規化884×1964；來源時間為進格附近或檢查點，不是固定觸控延遲。",
+      "灰2x逐整秒核對0～185，未見手動加速；冰白2與冰青2各在穩定餘1的卡面重新校準。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 15
+        },
+        {
+          "step": 2,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 10
+        },
+        {
+          "step": 5,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 9,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 35
+        },
+        {
+          "step": 14,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 10
+        },
+        {
+          "step": 35,
+          "color_id": "C3",
+          "hex": "#C1F1FD",
+          "initial_count": 2
+        },
+        {
+          "step": 39,
+          "color_id": "C10",
+          "hex": "#FFF1A0",
+          "initial_count": 25
+        },
+        {
+          "step": 40,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 10
+        },
+        {
+          "step": 41,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 10
+        },
+        {
+          "step": 42,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 43,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 35
+        },
+        {
+          "step": 44,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 25
+        }
+      ],
+      "C2": [
+        {
+          "step": 10,
+          "color_id": "C0",
+          "hex": "#BE6B70",
+          "initial_count": 28
+        },
+        {
+          "step": 11,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 20
+        },
+        {
+          "step": 12,
+          "color_id": "C0",
+          "hex": "#BE6B70",
+          "initial_count": 25
+        },
+        {
+          "step": 13,
+          "color_id": "C10",
+          "hex": "#FFF1A0",
+          "initial_count": 10
+        },
+        {
+          "step": 14,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 15
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 30
+        },
+        {
+          "step": 17,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 25
+        },
+        {
+          "step": 18,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 35
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 10
+        },
+        {
+          "step": 24,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 35
+        },
+        {
+          "step": 25,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 10
+        },
+        {
+          "step": 37,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        }
+      ],
+      "C3": [
+        {
+          "step": 6,
+          "color_id": "C10",
+          "hex": "#FFF1A0",
+          "initial_count": 25
+        },
+        {
+          "step": 6,
+          "color_id": "C10",
+          "hex": "#FFF1A0",
+          "initial_count": 10
+        },
+        {
+          "step": 7,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 25
+        },
+        {
+          "step": 8,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 10
+        },
+        {
+          "step": 15,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 20
+        },
+        {
+          "step": 16,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 19,
+          "color_id": "C0",
+          "hex": "#BE6B70",
+          "initial_count": 20
+        },
+        {
+          "step": 20,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 21,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 30
+        },
+        {
+          "step": 22,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 40
+        },
+        {
+          "step": 34,
+          "color_id": "C6",
+          "hex": "#EBF1F2",
+          "initial_count": 2
+        },
+        {
+          "step": 38,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 25
+        }
+      ],
+      "C4": [
+        {
+          "step": 3,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 15
+        },
+        {
+          "step": 4,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 10
+        },
+        {
+          "step": 26,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 15
+        },
+        {
+          "step": 27,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 32
+        },
+        {
+          "step": 28,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 34
+        },
+        {
+          "step": 29,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 10
+        },
+        {
+          "step": 30,
+          "color_id": "C10",
+          "hex": "#FFF1A0",
+          "initial_count": 34
+        },
+        {
+          "step": 31,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 10
+        },
+        {
+          "step": 32,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 30
+        },
+        {
+          "step": 33,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 10
+        },
+        {
+          "step": 36,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 10
+        },
+        {
+          "step": 45,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 20
+        }
+      ],
+      "C5": [
+        {
+          "step": 46,
+          "color_id": "C0",
+          "hex": "#BE6B70",
+          "initial_count": 20
+        },
+        {
+          "step": 47,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 20
+        },
+        {
+          "step": 48,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 25
+        },
+        {
+          "step": 49,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 20
+        },
+        {
+          "step": 50,
+          "color_id": "C9",
+          "hex": "#BF6550",
+          "initial_count": 20
+        },
+        {
+          "step": 51,
+          "color_id": "C12",
+          "hex": "#FFA74A",
+          "initial_count": 4
+        },
+        {
+          "step": 52,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 53,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 10
+        },
+        {
+          "step": 54,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 55,
+          "color_id": "C2",
+          "hex": "#554A5B",
+          "initial_count": 20
+        },
+        {
+          "step": 56,
+          "color_id": "C4",
+          "hex": "#FFDCBE",
+          "initial_count": 20
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_audit_range_s": [
+        0,
+        185
+      ],
+      "instructions": "保持原速；來源時間只是進格附近或檢查點，不可依固定秒差盲點。出完牌若自動加速，不需切換。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "front_face_roi_y": 1400,
+      "version_visible": true
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C2",
+        "initial_count": 15
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C0",
+        "initial_count": 28
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C10",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 15
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C0",
+        "initial_count": 20
+      }
+    ],
+    "same_color_replacement_audit": {
+      "column": "C5",
+      "independent_counts_and_colors": [
+        {
+          "step": 52,
+          "color_id": "C2",
+          "count": 20
+        },
+        {
+          "step": 53,
+          "color_id": "C2",
+          "count": 10
+        },
+        {
+          "step": 54,
+          "color_id": "C2",
+          "count": 20
+        },
+        {
+          "step": 55,
+          "color_id": "C2",
+          "count": 20
+        }
+      ],
+      "evidence": "frames/audit-final-column-b.jpg",
+      "note": "Original C5 is the only remaining front column; successive new black cards tracked by reveals and arrivals."
+    },
+    "board_mechanics": {
+      "question_cards_present": true,
+      "linked_clicks": 3,
+      "cross_column_linked_clicks": 2,
+      "instructions": "原2、3、1、4依序用盡，最後原5。原3白2長留前排至131.88，原1冰青2另外選；原1黑10後隱藏淡膚桃10與黑20要按揭示逐張選。半零奶黃管線仍佔兩格。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/audit-final-column-a.jpg",
+      "frames/audit-final-column-b.jpg",
+      "frames/audit-c1-hidden-peach.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/events-11.jpg",
+      "frames/events-12.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg",
+      "frames/critical-04.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1166.jpg"
+}
