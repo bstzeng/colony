@@ -1,0 +1,3789 @@
+{
+  "level": 1205,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=YwNSa4PdPlk",
+  "channel": "ZBB gamers",
+  "published": "2026-12-02T02:49:33+08:00",
+  "version": "1.0.91",
+  "board": "白格背景的紫色碗，紅色湯面及黃綠、棕色食材。三欄前排原1白25、原2白35、原3白35，沒有可見管線、鎖或木樁。",
+  "initialColumns": 3,
+  "clicks": 46,
+  "cards": 46,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對12支精確候選實際發布日期，採本次核對範圍中最新完整來源，台北時間2026-12-02 02:49:33發布。僅影片核對，未手機實測。",
+    "46次單張點擊46張牌，無管線連動。原1／2／3各16／15／15張，初始數字總和1296，其中20張白牌。空格與白牌必須分開，不能靠顏色事件數量計步。",
+    "開局原1白25、另一張白25、白32，接原2白35、白30，先填五格。等空位後原3連出三張獨立白35；原1黑灰25、白30接第四、第五格。原1白32不是靛藍32，也不能漏掉第二張白25。",
+    "原3靛藍34後，原2淡紫25、原2白35、原3第四張白35、原2淡紫20。白牌快速換入沒有明顯RGB變化，須看原欄初始數字與五格跳數。",
+    "原2約36～38秒連出白35、黑灰25、白30、白35四張，分四次點擊；接珊瑚紅20、金黃20、黑灰25、黑灰18、白35、珊瑚紅25。原2約63秒先用盡，原1／3重新置中。",
+    "原3酒紅24、靛藍32、白35後，黑灰25保留前排到約126秒。原3靛藍34與32為兩張，和原1開局白32不同色族。原3白35前排上移並不等於已點出。",
+    "原1金黃25約73秒才出；與原2較早金黃20同族，但不同原欄不同卡。原1淡紫25、白35、亮橘35、白34、深綠15依序出；白34與原3末段奶油黃34不同色族。",
+    "原1深綠15進第五格，清完後才珊瑚紅24接第五格；它不佔第四格。第四格原1金黃25可長停小餘數，到約123秒才退出，由原1白35接上。第二格原2金黃20也可長停，到約128秒才原1珊瑚紅25接上。",
+    "原1珊瑚紅24後出白35；原3黑灰25約127秒進第五格，再原1珊瑚紅25、酒紅25、淡紫22。原1約137秒用盡，只剩原3置中。",
+    "原3深綠15進第一格、酒紅25進第二格、白35與奶油黃34先後進第五格，最後珊瑚紅22進第四格、金黃25接第一格。原3深綠15可停餘1到約177秒，和原1早先已清掉的深綠15不同卡。",
+    "酒紅24／25與珊瑚紅20／24／25／22分色，金黃20／25與亮橘35分色，淡紫與靛藍分色。兩張深綠15經第一格與第五格交叉校準為同族；避免把第四格舊金黃25誤作深綠取樣。",
+    "多張牌會長停小餘數，尤其靛藍32、金黃20／25、亮橘35、深綠15。按照每步指定的實際空格推進，不要一律等全部清空；來源額外停留是否必要尚未實測。時間只作進場或穩定牌面參考。",
+    "原片576×1280正規化884×1964，五格卡面y1255、中心170／306／442／578／714左44像素避字，以ffmpeg準確取幀核對。177.5秒2x仍灰，全牌出完後177.75秒變綠，符合可保留的自動加速；沒有手動兩倍、金幣或道具操作。"
+  ],
+  "palette": [
+    {
+      "id": "C16",
+      "name_zh": "空格",
+      "rgb": [
+        252,
+        252,
+        252
+      ],
+      "hex": "#FCFCFC",
+      "lab": [
+        98.8037109375,
+        0.015625,
+        0.0
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "name_zh": "白色",
+      "rgb": [
+        233,
+        240,
+        242
+      ],
+      "hex": "#E9F0F2",
+      "lab": [
+        94.183349609375,
+        -1.9375,
+        -1.765625
+      ],
+      "calibration": {
+        "video_time_s": 5,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "靛藍",
+      "rgb": [
+        103,
+        100,
+        207
+      ],
+      "hex": "#6764CF",
+      "lab": [
+        47.491455078125,
+        30.03125,
+        -55.28125
+      ],
+      "calibration": {
+        "video_time_s": 23,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "淡紫",
+      "rgb": [
+        197,
+        192,
+        255
+      ],
+      "hex": "#C5C0FF",
+      "lab": [
+        79.98046875,
+        14.75,
+        -30.453125
+      ],
+      "calibration": {
+        "video_time_s": 24,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "黑灰",
+      "rgb": [
+        83,
+        72,
+        90
+      ],
+      "hex": "#53485A",
+      "lab": [
+        32.16552734375,
+        8.5,
+        -8.859375
+      ],
+      "calibration": {
+        "video_time_s": 17,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "金黃",
+      "rgb": [
+        255,
+        202,
+        66
+      ],
+      "hex": "#FFCA42",
+      "lab": [
+        83.843994140625,
+        6.25,
+        70.96875
+      ],
+      "calibration": {
+        "video_time_s": 50,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        255,
+        116,
+        120
+      ],
+      "hex": "#FF7478",
+      "lab": [
+        65.75927734375,
+        53.40625,
+        24.140625
+      ],
+      "calibration": {
+        "video_time_s": 46,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "亮橘",
+      "rgb": [
+        255,
+        168,
+        76
+      ],
+      "hex": "#FFA84C",
+      "lab": [
+        75.9033203125,
+        24.3125,
+        58.9375
+      ],
+      "calibration": {
+        "video_time_s": 89,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "深綠",
+      "rgb": [
+        84,
+        144,
+        95
+      ],
+      "hex": "#54905F",
+      "lab": [
+        54.681396484375,
+        -30.609375,
+        20.25
+      ],
+      "calibration": {
+        "video_time_s": 108,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "酒紅",
+      "rgb": [
+        189,
+        107,
+        111
+      ],
+      "hex": "#BD6B6F",
+      "lab": [
+        54.4189453125,
+        33.078125,
+        12.25
+      ],
+      "calibration": {
+        "video_time_s": 68,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "name_zh": "奶油黃",
+      "rgb": [
+        255,
+        242,
+        160
+      ],
+      "hex": "#FFF2A0",
+      "lab": [
+        94.7509765625,
+        -6.875,
+        41.078125
+      ],
+      "calibration": {
+        "video_time_s": 163,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 2,
+      "sourceStep": 1,
+      "wait": "原1第一張白25單張進第一格。",
+      "detail": "原1第一張白25單張進第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.25,
+      "sourceStep": 2,
+      "wait": "原1第二張白25單張進第二格；同色同數是另一張卡。",
+      "detail": "原1第二張白25單張進第二格；同色同數是另一張卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.625,
+      "sourceStep": 3,
+      "wait": "原1白32單張進第三格；初始32，不是後面靛藍32。",
+      "detail": "原1白32單張進第三格；初始32，不是後面靛藍32。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.125,
+      "sourceStep": 4,
+      "wait": "原2第一張白35單張進第四格。",
+      "detail": "原2第一張白35單張進第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 3.625,
+      "sourceStep": 5,
+      "wait": "原2白30單張進第五格，開局五格填滿。",
+      "detail": "原2白30單張進第五格，開局五格填滿。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 10.25,
+      "sourceStep": 6,
+      "wait": "第一格原1第一張白25退出後，原3第一張白35接第一格。",
+      "detail": "第一格原1第一張白25退出後，原3第一張白35接第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 10.875,
+      "sourceStep": 7,
+      "wait": "第二格原1第二張白25退出後，原3第二張白35接第二格。",
+      "detail": "第二格原1第二張白25退出後，原3第二張白35接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 13.25,
+      "sourceStep": 8,
+      "wait": "第三格原1白32退出後，原3第三張白35接第三格；三張35分三次點，沒有管線。",
+      "detail": "第三格原1白32退出後，原3第三張白35接第三格；三張35分三次點，沒有管線。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C7",
+          "hex": "#53485A",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.625,
+      "sourceStep": 9,
+      "wait": "第四格原2白35退出後，原1黑灰25接第四格。",
+      "detail": "第四格原2白35退出後，原1黑灰25接第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.125,
+      "sourceStep": 10,
+      "wait": "第五格原2白30退出後，原1白30接第五格，下一張金黃25先留前排。",
+      "detail": "第五格原2白30退出後，原1白30接第五格，下一張金黃25先留前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#6764CF",
+          "name": "靛藍",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 21.375,
+      "sourceStep": 11,
+      "wait": "第一格原3第一張白35退出後，原3靛藍34接第一格，初始34。",
+      "detail": "第一格原3第一張白35退出後，原3靛藍34接第一格，初始34。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C11",
+          "hex": "#C5C0FF",
+          "name": "淡紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 22.625,
+      "sourceStep": 12,
+      "wait": "第二格原3第二張白35退出後，原2淡紫25接第二格。",
+      "detail": "第二格原3第二張白35退出後，原2淡紫25接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.25,
+      "sourceStep": 13,
+      "wait": "第三格原3第三張白35退出後，原2白35接第三格。",
+      "detail": "第三格原3第三張白35退出後，原2白35接第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.625,
+      "sourceStep": 14,
+      "wait": "第五格原1白30退出後，原3第四張白35接第五格；前排補位不算額外點擊。",
+      "detail": "第五格原1白30退出後，原3第四張白35接第五格；前排補位不算額外點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C11",
+          "hex": "#C5C0FF",
+          "name": "淡紫",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 29.125,
+      "sourceStep": 15,
+      "wait": "第四格原1黑灰25退出後，原2淡紫20接第四格；與原2淡紫25為兩張。",
+      "detail": "第四格原1黑灰25退出後，原2淡紫20接第四格；與原2淡紫25為兩張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 36.125,
+      "sourceStep": 16,
+      "wait": "第二格原2淡紫25退出後，原2下一張白35接第二格。",
+      "detail": "第二格原2淡紫25退出後，原2下一張白35接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#53485A",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 36.5,
+      "sourceStep": 17,
+      "wait": "第三格原2舊白35退出後，原2黑灰25接第三格。",
+      "detail": "第三格原2舊白35退出後，原2黑灰25接第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 30
+        }
+      ],
+      "linked": false,
+      "videoTime": 37.125,
+      "sourceStep": 18,
+      "wait": "第四格淡紫20退出後，原2白30接第四格。",
+      "detail": "第四格淡紫20退出後，原2白30接第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 37.625,
+      "sourceStep": 19,
+      "wait": "第五格原3白35退出後，原2白35接第五格；與前步白30快速獨立單點。",
+      "detail": "第五格原3白35退出後，原2白35接第五格；與前步白30快速獨立單點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#FF7478",
+          "name": "珊瑚紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 44.25,
+      "sourceStep": 20,
+      "wait": "第三格黑灰25退出後，原2珊瑚紅20接第三格。",
+      "detail": "第三格黑灰25退出後，原2珊瑚紅20接第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#FFCA42",
+          "name": "金黃",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 47.875,
+      "sourceStep": 21,
+      "wait": "第二格白35退出後，原2金黃20接第二格；原1金黃25仍留前排。",
+      "detail": "第二格白35退出後，原2金黃20接第二格；原1金黃25仍留前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#53485A",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 48.5,
+      "sourceStep": 22,
+      "wait": "第四格原2白30退出後，原2下一張黑灰25接第四格。",
+      "detail": "第四格原2白30退出後，原2下一張黑灰25接第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C7",
+          "hex": "#53485A",
+          "name": "黑灰",
+          "count": 18
+        }
+      ],
+      "linked": false,
+      "videoTime": 49.75,
+      "sourceStep": 23,
+      "wait": "第五格原2白35退出後，原2黑灰18接第五格；初始18，不是25。",
+      "detail": "第五格原2白35退出後，原2黑灰18接第五格；初始18，不是25。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 54.5,
+      "sourceStep": 24,
+      "wait": "第三格珊瑚紅20退出後，原2下一張白35接第三格；先前翻面退場不是新白牌。",
+      "detail": "第三格珊瑚紅20退出後，原2下一張白35接第三格；先前翻面退場不是新白牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#FF7478",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.125,
+      "sourceStep": 25,
+      "wait": "第四格黑灰25退出後，原2最後珊瑚紅25接第四格，原2用盡；原1／3重新置中。",
+      "detail": "第四格黑灰25退出後，原2最後珊瑚紅25接第四格，原2用盡；原1／3重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#BD6B6F",
+          "name": "酒紅",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 66.5,
+      "sourceStep": 26,
+      "wait": "第三格原2最後白35退出後，原3酒紅24接第三格；與珊瑚紅是不同色族。",
+      "detail": "第三格原2最後白35退出後，原3酒紅24接第三格；與珊瑚紅是不同色族。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#6764CF",
+          "name": "靛藍",
+          "count": 32
+        }
+      ],
+      "linked": false,
+      "videoTime": 70.25,
+      "sourceStep": 27,
+      "wait": "第一格原3靛藍34退出後，原3靛藍32接第一格；34與32分兩張。",
+      "detail": "第一格原3靛藍34退出後，原3靛藍32接第一格；34與32分兩張。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 70.625,
+      "sourceStep": 28,
+      "wait": "第五格原2黑灰18退出後，原3下一張白35接第五格，下一張黑灰25先留前排。",
+      "detail": "第五格原2黑灰18退出後，原3下一張白35接第五格，下一張黑灰25先留前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C3",
+          "hex": "#FFCA42",
+          "name": "金黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 72.625,
+      "sourceStep": 29,
+      "wait": "第四格原2珊瑚紅25退出後，原1金黃25接第四格；與第二格舊金黃20不同卡。",
+      "detail": "第四格原2珊瑚紅25退出後，原1金黃25接第四格；與第二格舊金黃20不同卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C11",
+          "hex": "#C5C0FF",
+          "name": "淡紫",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 79.25,
+      "sourceStep": 30,
+      "wait": "第三格酒紅24退出後，原1淡紫25接第三格。",
+      "detail": "第三格酒紅24退出後，原1淡紫25接第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 82.625,
+      "sourceStep": 31,
+      "wait": "第五格原3白35退出後，原1白35接第五格。",
+      "detail": "第五格原3白35退出後，原1白35接第五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C5",
+          "hex": "#FFA84C",
+          "name": "亮橘",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 87.5,
+      "sourceStep": 32,
+      "wait": "第三格原1淡紫25退出後，原1亮橘35接第三格；金黃與亮橘分色。",
+      "detail": "第三格原1淡紫25退出後，原1亮橘35接第三格；金黃與亮橘分色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 95.125,
+      "sourceStep": 33,
+      "wait": "第五格原1白35退出後，原1白34接第五格；初始34且為白色。",
+      "detail": "第五格原1白35退出後，原1白34接第五格；初始34且為白色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#54905F",
+          "name": "深綠",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 106.875,
+      "sourceStep": 34,
+      "wait": "第五格白34退出後，原1深綠15接第五格；第四格仍可能有舊金黃25，不能誤認成綠牌。",
+      "detail": "第五格白34退出後，原1深綠15接第五格；第四格仍可能有舊金黃25，不能誤認成綠牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#FF7478",
+          "name": "珊瑚紅",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 117.625,
+      "sourceStep": 35,
+      "wait": "第五格原1深綠15退出後，原1珊瑚紅24接第五格。",
+      "detail": "第五格原1深綠15退出後，原1珊瑚紅24接第五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 123.125,
+      "sourceStep": 36,
+      "wait": "第四格原1金黃25終於退出後，原1下一張白35接第四格；珊瑚紅24可仍在第五格消數。",
+      "detail": "第四格原1金黃25終於退出後，原1下一張白35接第四格；珊瑚紅24可仍在第五格消數。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C7",
+          "hex": "#53485A",
+          "name": "黑灰",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 126.625,
+      "sourceStep": 37,
+      "wait": "第五格原1珊瑚紅24退出後，原3黑灰25接第五格；它早已露出但此時才實際出。",
+      "detail": "第五格原1珊瑚紅24退出後，原3黑灰25接第五格；它早已露出但此時才實際出。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C9",
+          "hex": "#FF7478",
+          "name": "珊瑚紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 128.25,
+      "sourceStep": 38,
+      "wait": "第二格原2金黃20終於退出後，原1珊瑚紅25接第二格。",
+      "detail": "第二格原2金黃20終於退出後，原1珊瑚紅25接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C6",
+          "hex": "#BD6B6F",
+          "name": "酒紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 136.375,
+      "sourceStep": 39,
+      "wait": "第一格原3靛藍32退出後，原1酒紅25接第一格；與原3酒紅24同族。",
+      "detail": "第一格原3靛藍32退出後，原1酒紅25接第一格；與原3酒紅24同族。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C11",
+          "hex": "#C5C0FF",
+          "name": "淡紫",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 137,
+      "sourceStep": 40,
+      "wait": "第四格原1白35退出後，原1最後淡紫22接第四格，原1用盡；只剩原3置中。",
+      "detail": "第四格原1白35退出後，原1最後淡紫22接第四格，原1用盡；只剩原3置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 41,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C10",
+          "hex": "#54905F",
+          "name": "深綠",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 145,
+      "sourceStep": 41,
+      "wait": "第一格原1酒紅25退出後，原3深綠15接第一格；這是另一張15，不是原1舊綠牌移位。",
+      "detail": "第一格原1酒紅25退出後，原3深綠15接第一格；這是另一張15，不是原1舊綠牌移位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 42,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#BD6B6F",
+          "name": "酒紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 145.5,
+      "sourceStep": 42,
+      "wait": "第二格原1珊瑚紅25退出後，原3酒紅25接第二格。",
+      "detail": "第二格原1珊瑚紅25退出後，原3酒紅25接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 43,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#E9F0F2",
+          "name": "白色",
+          "count": 35
+        }
+      ],
+      "linked": false,
+      "videoTime": 149.5,
+      "sourceStep": 43,
+      "wait": "第五格原3黑灰25完整退出後，原3白35接第五格；黑灰餘1仍算佔位。",
+      "detail": "第五格原3黑灰25完整退出後，原3白35接第五格；黑灰餘1仍算佔位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 44,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C12",
+          "hex": "#FFF2A0",
+          "name": "奶油黃",
+          "count": 34
+        }
+      ],
+      "linked": false,
+      "videoTime": 161.625,
+      "sourceStep": 44,
+      "wait": "第五格原3白35退出後，原3奶油黃34接第五格；與原1白34不同色族。",
+      "detail": "第五格原3白35退出後，原3奶油黃34接第五格；與原1白34不同色族。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 45,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C9",
+          "hex": "#FF7478",
+          "name": "珊瑚紅",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 176.625,
+      "sourceStep": 45,
+      "wait": "第四格淡紫22退出後，原3珊瑚紅22接第四格；數字同22但顏色不同。",
+      "detail": "第四格淡紫22退出後，原3珊瑚紅22接第四格；數字同22但顏色不同。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 46,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#FFCA42",
+          "name": "金黃",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 177.75,
+      "sourceStep": 46,
+      "wait": "第一格原3深綠15完整退出後，原3最後金黃25接第一格；第三格亮橘35等舊牌可仍有餘數。全牌出完自動加速可保留，等五格與圖案清空。",
+      "detail": "第一格原3深綠15完整退出後，原3最後金黃25接第一格；第三格亮橘35等舊牌可仍有餘數。全牌出完自動加速可保留，等五格與圖案清空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1205,
+    "palette": [
+      {
+        "id": "C16",
+        "name_zh": "空格",
+        "rgb": [
+          252,
+          252,
+          252
+        ],
+        "hex": "#FCFCFC",
+        "lab": [
+          98.8037109375,
+          0.015625,
+          0.0
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "name_zh": "白色",
+        "rgb": [
+          233,
+          240,
+          242
+        ],
+        "hex": "#E9F0F2",
+        "lab": [
+          94.183349609375,
+          -1.9375,
+          -1.765625
+        ],
+        "calibration": {
+          "video_time_s": 5,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "靛藍",
+        "rgb": [
+          103,
+          100,
+          207
+        ],
+        "hex": "#6764CF",
+        "lab": [
+          47.491455078125,
+          30.03125,
+          -55.28125
+        ],
+        "calibration": {
+          "video_time_s": 23,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "淡紫",
+        "rgb": [
+          197,
+          192,
+          255
+        ],
+        "hex": "#C5C0FF",
+        "lab": [
+          79.98046875,
+          14.75,
+          -30.453125
+        ],
+        "calibration": {
+          "video_time_s": 24,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "黑灰",
+        "rgb": [
+          83,
+          72,
+          90
+        ],
+        "hex": "#53485A",
+        "lab": [
+          32.16552734375,
+          8.5,
+          -8.859375
+        ],
+        "calibration": {
+          "video_time_s": 17,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "金黃",
+        "rgb": [
+          255,
+          202,
+          66
+        ],
+        "hex": "#FFCA42",
+        "lab": [
+          83.843994140625,
+          6.25,
+          70.96875
+        ],
+        "calibration": {
+          "video_time_s": 50,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          255,
+          116,
+          120
+        ],
+        "hex": "#FF7478",
+        "lab": [
+          65.75927734375,
+          53.40625,
+          24.140625
+        ],
+        "calibration": {
+          "video_time_s": 46,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "亮橘",
+        "rgb": [
+          255,
+          168,
+          76
+        ],
+        "hex": "#FFA84C",
+        "lab": [
+          75.9033203125,
+          24.3125,
+          58.9375
+        ],
+        "calibration": {
+          "video_time_s": 89,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "深綠",
+        "rgb": [
+          84,
+          144,
+          95
+        ],
+        "hex": "#54905F",
+        "lab": [
+          54.681396484375,
+          -30.609375,
+          20.25
+        ],
+        "calibration": {
+          "video_time_s": 108,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "酒紅",
+        "rgb": [
+          189,
+          107,
+          111
+        ],
+        "hex": "#BD6B6F",
+        "lab": [
+          54.4189453125,
+          33.078125,
+          12.25
+        ],
+        "calibration": {
+          "video_time_s": 68,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C12",
+        "name_zh": "奶油黃",
+        "rgb": [
+          255,
+          242,
+          160
+        ],
+        "hex": "#FFF2A0",
+        "lab": [
+          94.7509765625,
+          -6.875,
+          41.078125
+        ],
+        "calibration": {
+          "video_time_s": 163,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 2,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "原1第一張白25單張進第一格。",
+        "simple_wait": "原1第一張白25單張進第一格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 2,
+        "video_time_s": 2.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 25,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "原1第二張白25單張進第二格；同色同數是另一張卡。",
+        "simple_wait": "原1第二張白25單張進第二格；同色同數是另一張卡。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 2,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 3,
+        "video_time_s": 2.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 32,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "原1白32單張進第三格；初始32，不是後面靛藍32。",
+        "simple_wait": "原1白32單張進第三格；初始32，不是後面靛藍32。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 2.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 32
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 4,
+        "video_time_s": 3.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "原2第一張白35單張進第四格。",
+        "simple_wait": "原2第一張白35單張進第四格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 31
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 5,
+        "video_time_s": 3.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "原2白30單張進第五格，開局五格填滿。",
+        "simple_wait": "原2白30單張進第五格，開局五格填滿。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 3.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 19
+            },
+            {
+              "slot": 2,
+              "n": 21
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 38
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 6,
+        "video_time_s": 10.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "第一格原1第一張白25退出後，原3第一張白35接第一格。",
+        "simple_wait": "第一格原1第一張白25退出後，原3第一張白35接第一格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 10.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 7,
+        "video_time_s": 10.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "第二格原1第二張白25退出後，原3第二張白35接第二格。",
+        "simple_wait": "第二格原1第二張白25退出後，原3第二張白35接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 11.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 2,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 8,
+        "video_time_s": 13.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "第三格原1白32退出後，原3第三張白35接第三格；三張35分三次點，沒有管線。",
+        "simple_wait": "第三格原1白32退出後，原3第三張白35接第三格；三張35分三次點，沒有管線。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 13.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 27
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 9,
+        "video_time_s": 14.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#53485A",
+            "hex": "#53485A",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "第四格原2白35退出後，原1黑灰25接第四格。",
+        "simple_wait": "第四格原2白35退出後，原1黑灰25接第四格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 14.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 20
+            },
+            {
+              "slot": 2,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 30
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 10,
+        "video_time_s": 15.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "第五格原2白30退出後，原1白30接第五格，下一張金黃25先留前排。",
+        "simple_wait": "第五格原2白30退出後，原1白30接第五格，下一張金黃25先留前排。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 15.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 2,
+              "n": 20
+            },
+            {
+              "slot": 3,
+              "n": 29
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 30
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 11,
+        "video_time_s": 21.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 34,
+            "palette_hex": "#6764CF",
+            "hex": "#6764CF",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "第一格原3第一張白35退出後，原3靛藍34接第一格，初始34。",
+        "simple_wait": "第一格原3第一張白35退出後，原3靛藍34接第一格，初始34。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 21.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 33
+            },
+            {
+              "slot": 3,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 12,
+        "video_time_s": 22.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C11",
+            "initial_count": 25,
+            "palette_hex": "#C5C0FF",
+            "hex": "#C5C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "第二格原3第二張白35退出後，原2淡紫25接第二格。",
+        "simple_wait": "第二格原3第二張白35退出後，原2淡紫25接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 22.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 30
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 13,
+        "video_time_s": 24.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "第三格原3第三張白35退出後，原2白35接第三格。",
+        "simple_wait": "第三格原3第三張白35退出後，原2白35接第三格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 14,
+        "video_time_s": 24.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "第五格原1白30退出後，原3第四張白35接第五格；前排補位不算額外點擊。",
+        "simple_wait": "第五格原1白30退出後，原3第四張白35接第五格；前排補位不算額外點擊。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 24.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 34
+            },
+            {
+              "slot": 4,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 15,
+        "video_time_s": 29.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C11",
+            "initial_count": 20,
+            "palette_hex": "#C5C0FF",
+            "hex": "#C5C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "第四格原1黑灰25退出後，原2淡紫20接第四格；與原2淡紫25為兩張。",
+        "simple_wait": "第四格原1黑灰25退出後，原2淡紫20接第四格；與原2淡紫25為兩張。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 29.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 10
+            },
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 19
+            },
+            {
+              "slot": 4,
+              "n": 20
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 16,
+        "video_time_s": 36.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "第二格原2淡紫25退出後，原2下一張白35接第二格。",
+        "simple_wait": "第二格原2淡紫25退出後，原2下一張白35接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 36.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 17,
+        "video_time_s": 36.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#53485A",
+            "hex": "#53485A",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "第三格原2舊白35退出後，原2黑灰25接第三格。",
+        "simple_wait": "第三格原2舊白35退出後，原2黑灰25接第三格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 36.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 38
+            },
+            {
+              "slot": 3,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 18,
+        "video_time_s": 37.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 30,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "第四格淡紫20退出後，原2白30接第四格。",
+        "simple_wait": "第四格淡紫20退出後，原2白30接第四格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 37.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 31
+            },
+            {
+              "slot": 3,
+              "n": 23
+            },
+            {
+              "slot": 4,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 19,
+        "video_time_s": 37.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "第五格原3白35退出後，原2白35接第五格；與前步白30快速獨立單點。",
+        "simple_wait": "第五格原3白35退出後，原2白35接第五格；與前步白30快速獨立單點。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 37.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 30
+            },
+            {
+              "slot": 3,
+              "n": 21
+            },
+            {
+              "slot": 4,
+              "n": 28
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 20,
+        "video_time_s": 44.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 20,
+            "palette_hex": "#FF7478",
+            "hex": "#FF7478",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "第三格黑灰25退出後，原2珊瑚紅20接第三格。",
+        "simple_wait": "第三格黑灰25退出後，原2珊瑚紅20接第三格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 44.0,
+          "slots": [
+            {
+              "slot": 5,
+              "n": 12
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 21,
+        "video_time_s": 47.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#FFCA42",
+            "hex": "#FFCA42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "第二格白35退出後，原2金黃20接第二格；原1金黃25仍留前排。",
+        "simple_wait": "第二格白35退出後，原2金黃20接第二格；原1金黃25仍留前排。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 19
+            },
+            {
+              "slot": 3,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 22,
+        "video_time_s": 48.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#53485A",
+            "hex": "#53485A",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "第四格原2白30退出後，原2下一張黑灰25接第四格。",
+        "simple_wait": "第四格原2白30退出後，原2下一張黑灰25接第四格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 48.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 4,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 23,
+        "video_time_s": 49.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C7",
+            "initial_count": 18,
+            "palette_hex": "#53485A",
+            "hex": "#53485A",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "第五格原2白35退出後，原2黑灰18接第五格；初始18，不是25。",
+        "simple_wait": "第五格原2白35退出後，原2黑灰18接第五格；初始18，不是25。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 49.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 16
+            },
+            {
+              "slot": 4,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 24,
+        "video_time_s": 54.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "第三格珊瑚紅20退出後，原2下一張白35接第三格；先前翻面退場不是新白牌。",
+        "simple_wait": "第三格珊瑚紅20退出後，原2下一張白35接第三格；先前翻面退場不是新白牌。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 54.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 10
+            },
+            {
+              "slot": 3,
+              "n": 34
+            },
+            {
+              "slot": 5,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 25,
+        "video_time_s": 63.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#FF7478",
+            "hex": "#FF7478",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "第四格黑灰25退出後，原2最後珊瑚紅25接第四格，原2用盡；原1／3重新置中。",
+        "simple_wait": "第四格黑灰25退出後，原2最後珊瑚紅25接第四格，原2用盡；原1／3重新置中。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 63.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 26,
+        "video_time_s": 66.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 24,
+            "palette_hex": "#BD6B6F",
+            "hex": "#BD6B6F",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "第三格原2最後白35退出後，原3酒紅24接第三格；與珊瑚紅是不同色族。",
+        "simple_wait": "第三格原2最後白35退出後，原3酒紅24接第三格；與珊瑚紅是不同色族。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 66.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 27,
+        "video_time_s": 70.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 32,
+            "palette_hex": "#6764CF",
+            "hex": "#6764CF",
+            "color_name_zh": "靛藍"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "第一格原3靛藍34退出後，原3靛藍32接第一格；34與32分兩張。",
+        "simple_wait": "第一格原3靛藍34退出後，原3靛藍32接第一格；34與32分兩張。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 70.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 28,
+        "video_time_s": 70.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "第五格原2黑灰18退出後，原3下一張白35接第五格，下一張黑灰25先留前排。",
+        "simple_wait": "第五格原2黑灰18退出後，原3下一張白35接第五格，下一張黑灰25先留前排。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 70.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 10
+            },
+            {
+              "slot": 4,
+              "n": 2
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 29,
+        "video_time_s": 72.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFCA42",
+            "hex": "#FFCA42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "第四格原2珊瑚紅25退出後，原1金黃25接第四格；與第二格舊金黃20不同卡。",
+        "simple_wait": "第四格原2珊瑚紅25退出後，原1金黃25接第四格；與第二格舊金黃20不同卡。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 72.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 32
+            },
+            {
+              "slot": 4,
+              "n": 25
+            },
+            {
+              "slot": 5,
+              "n": 28
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 30,
+        "video_time_s": 79.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C11",
+            "initial_count": 25,
+            "palette_hex": "#C5C0FF",
+            "hex": "#C5C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "第三格酒紅24退出後，原1淡紫25接第三格。",
+        "simple_wait": "第三格酒紅24退出後，原1淡紫25接第三格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 79.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 29
+            },
+            {
+              "slot": 3,
+              "n": 25
+            },
+            {
+              "slot": 4,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 31,
+        "video_time_s": 82.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "第五格原3白35退出後，原1白35接第五格。",
+        "simple_wait": "第五格原3白35退出後，原1白35接第五格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 82.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 26
+            },
+            {
+              "slot": 3,
+              "n": 14
+            },
+            {
+              "slot": 4,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 32,
+        "video_time_s": 87.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C5",
+            "initial_count": 35,
+            "palette_hex": "#FFA84C",
+            "hex": "#FFA84C",
+            "color_name_zh": "亮橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "第三格原1淡紫25退出後，原1亮橘35接第三格；金黃與亮橘分色。",
+        "simple_wait": "第三格原1淡紫25退出後，原1亮橘35接第三格；金黃與亮橘分色。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 87.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 18
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 33,
+        "video_time_s": 95.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 34,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "第五格原1白35退出後，原1白34接第五格；初始34且為白色。",
+        "simple_wait": "第五格原1白35退出後，原1白34接第五格；初始34且為白色。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 95.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 18
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 4,
+              "n": 10
+            },
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 34,
+        "video_time_s": 106.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 15,
+            "palette_hex": "#54905F",
+            "hex": "#54905F",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "第五格白34退出後，原1深綠15接第五格；第四格仍可能有舊金黃25，不能誤認成綠牌。",
+        "simple_wait": "第五格白34退出後，原1深綠15接第五格；第四格仍可能有舊金黃25，不能誤認成綠牌。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 107.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 14
+            },
+            {
+              "slot": 3,
+              "n": 18
+            },
+            {
+              "slot": 5,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 35,
+        "video_time_s": 117.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 24,
+            "palette_hex": "#FF7478",
+            "hex": "#FF7478",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "第五格原1深綠15退出後，原1珊瑚紅24接第五格。",
+        "simple_wait": "第五格原1深綠15退出後，原1珊瑚紅24接第五格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 117.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 16
+            },
+            {
+              "slot": 5,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 36,
+        "video_time_s": 123.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "第四格原1金黃25終於退出後，原1下一張白35接第四格；珊瑚紅24可仍在第五格消數。",
+        "simple_wait": "第四格原1金黃25終於退出後，原1下一張白35接第四格；珊瑚紅24可仍在第五格消數。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 123.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 14
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 37,
+        "video_time_s": 126.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C7",
+            "initial_count": 25,
+            "palette_hex": "#53485A",
+            "hex": "#53485A",
+            "color_name_zh": "黑灰"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "第五格原1珊瑚紅24退出後，原3黑灰25接第五格；它早已露出但此時才實際出。",
+        "simple_wait": "第五格原1珊瑚紅24退出後，原3黑灰25接第五格；它早已露出但此時才實際出。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 126.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 26
+            },
+            {
+              "slot": 5,
+              "n": 25
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 38,
+        "video_time_s": 128.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C9",
+            "initial_count": 25,
+            "palette_hex": "#FF7478",
+            "hex": "#FF7478",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "第二格原2金黃20終於退出後，原1珊瑚紅25接第二格。",
+        "simple_wait": "第二格原2金黃20終於退出後，原1珊瑚紅25接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 128.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 12
+            },
+            {
+              "slot": 4,
+              "n": 21
+            },
+            {
+              "slot": 5,
+              "n": 20
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 39,
+        "video_time_s": 136.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#BD6B6F",
+            "hex": "#BD6B6F",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "第一格原3靛藍32退出後，原1酒紅25接第一格；與原3酒紅24同族。",
+        "simple_wait": "第一格原3靛藍32退出後，原1酒紅25接第一格；與原3酒紅24同族。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 136.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 5
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 40,
+        "video_time_s": 137,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C11",
+            "initial_count": 22,
+            "palette_hex": "#C5C0FF",
+            "hex": "#C5C0FF",
+            "color_name_zh": "淡紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "第四格原1白35退出後，原1最後淡紫22接第四格，原1用盡；只剩原3置中。",
+        "simple_wait": "第四格原1白35退出後，原1最後淡紫22接第四格，原1用盡；只剩原3置中。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 137.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 22
+            },
+            {
+              "slot": 3,
+              "n": 11
+            },
+            {
+              "slot": 4,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 41,
+        "video_time_s": 145,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C10",
+            "initial_count": 15,
+            "palette_hex": "#54905F",
+            "hex": "#54905F",
+            "color_name_zh": "深綠"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-41.jpg",
+        "wait_condition": "第一格原1酒紅25退出後，原3深綠15接第一格；這是另一張15，不是原1舊綠牌移位。",
+        "simple_wait": "第一格原1酒紅25退出後，原3深綠15接第一格；這是另一張15，不是原1舊綠牌移位。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 145.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 15
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 42,
+        "video_time_s": 145.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 25,
+            "palette_hex": "#BD6B6F",
+            "hex": "#BD6B6F",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-42.jpg",
+        "wait_condition": "第二格原1珊瑚紅25退出後，原3酒紅25接第二格。",
+        "simple_wait": "第二格原1珊瑚紅25退出後，原3酒紅25接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 145.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 13
+            },
+            {
+              "slot": 2,
+              "n": 25
+            },
+            {
+              "slot": 3,
+              "n": 7
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 43,
+        "video_time_s": 149.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 35,
+            "palette_hex": "#E9F0F2",
+            "hex": "#E9F0F2",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-43.jpg",
+        "wait_condition": "第五格原3黑灰25完整退出後，原3白35接第五格；黑灰餘1仍算佔位。",
+        "simple_wait": "第五格原3黑灰25完整退出後，原3白35接第五格；黑灰餘1仍算佔位。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 149.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 35
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 44,
+        "video_time_s": 161.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C12",
+            "initial_count": 34,
+            "palette_hex": "#FFF2A0",
+            "hex": "#FFF2A0",
+            "color_name_zh": "奶油黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-44.jpg",
+        "wait_condition": "第五格原3白35退出後，原3奶油黃34接第五格；與原1白34不同色族。",
+        "simple_wait": "第五格原3白35退出後，原3奶油黃34接第五格；與原1白34不同色族。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 161.5,
+          "slots": [
+            {
+              "slot": 5,
+              "n": 34
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 45,
+        "video_time_s": 176.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C9",
+            "initial_count": 22,
+            "palette_hex": "#FF7478",
+            "hex": "#FF7478",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-45.jpg",
+        "wait_condition": "第四格淡紫22退出後，原3珊瑚紅22接第四格；數字同22但顏色不同。",
+        "simple_wait": "第四格淡紫22退出後，原3珊瑚紅22接第四格；數字同22但顏色不同。",
+        "source_speed": 1,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 176.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 22
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed."
+      },
+      {
+        "step": 46,
+        "video_time_s": 177.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#FFCA42",
+            "hex": "#FFCA42",
+            "color_name_zh": "金黃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-46.jpg",
+        "wait_condition": "第一格原3深綠15完整退出後，原3最後金黃25接第一格；第三格亮橘35等舊牌可仍有餘數。全牌出完自動加速可保留，等五格與圖案清空。",
+        "simple_wait": "第一格原3深綠15完整退出後，原3最後金黃25接第一格；第三格亮橘35等舊牌可仍有餘數。全牌出完自動加速可保留，等五格與圖案清空。",
+        "source_speed": 2,
+        "verification": "Reviewed all5 sequential event sheets and8 accurate ffmpeg focused audits, especially same-white replacements: C1white25/25/32,C2white35/30,C3three white35,C1black25/C1white30, C2rapid white35/black25/white30/white35, C3front rise versus actual black25 entry126.6. Distinguish C1white34 from C3cream34 and C1green15 slot5 from old gold slot4; C3green15 later slot1.46 singles46 cards20 white cards1296 total.Clear186/logo assembling187.Not live tested.",
+        "five_slots_ocr_support": {
+          "t": 177.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 25
+            },
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent card; no linked pipe observed.",
+        "timing_note": "Arrival checkpoint177.75 follows all source cards leaving the tray; button gray177.5 and green177.75, consistent with allowed automatic acceleration after all cards are out. fps=1 samples miss this brief moving-button transition; use exact timestamp evidence."
+      }
+    ],
+    "click_count": 46,
+    "card_count": 46,
+    "linked_clicks": 0,
+    "initial_count_sum": 1296,
+    "source_url": "https://www.youtube.com/watch?v=YwNSa4PdPlk",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-12-02T02:49:33+08:00",
+    "verified_candidates": 12,
+    "source_version": "1.0.91",
+    "initial_columns": 3,
+    "board_description": "白格背景的紫色碗，紅色湯面及黃綠、棕色食材。三欄前排原1白25、原2白35、原3白35，沒有可見管線、鎖或木樁。",
+    "source_ending": "約182.25秒五格清空，184秒仍少量圖案退場；186秒圖案清空、少量螞蟻退場，187秒Colony Flow標誌組合中，未見Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對12支精確候選實際發布日期，採本次核對範圍中最新完整來源，台北時間2026-12-02 02:49:33發布。僅影片核對，未手機實測。",
+      "46次單張點擊46張牌，無管線連動。原1／2／3各16／15／15張，初始數字總和1296，其中20張白牌。空格與白牌必須分開，不能靠顏色事件數量計步。",
+      "開局原1白25、另一張白25、白32，接原2白35、白30，先填五格。等空位後原3連出三張獨立白35；原1黑灰25、白30接第四、第五格。原1白32不是靛藍32，也不能漏掉第二張白25。",
+      "原3靛藍34後，原2淡紫25、原2白35、原3第四張白35、原2淡紫20。白牌快速換入沒有明顯RGB變化，須看原欄初始數字與五格跳數。",
+      "原2約36～38秒連出白35、黑灰25、白30、白35四張，分四次點擊；接珊瑚紅20、金黃20、黑灰25、黑灰18、白35、珊瑚紅25。原2約63秒先用盡，原1／3重新置中。",
+      "原3酒紅24、靛藍32、白35後，黑灰25保留前排到約126秒。原3靛藍34與32為兩張，和原1開局白32不同色族。原3白35前排上移並不等於已點出。",
+      "原1金黃25約73秒才出；與原2較早金黃20同族，但不同原欄不同卡。原1淡紫25、白35、亮橘35、白34、深綠15依序出；白34與原3末段奶油黃34不同色族。",
+      "原1深綠15進第五格，清完後才珊瑚紅24接第五格；它不佔第四格。第四格原1金黃25可長停小餘數，到約123秒才退出，由原1白35接上。第二格原2金黃20也可長停，到約128秒才原1珊瑚紅25接上。",
+      "原1珊瑚紅24後出白35；原3黑灰25約127秒進第五格，再原1珊瑚紅25、酒紅25、淡紫22。原1約137秒用盡，只剩原3置中。",
+      "原3深綠15進第一格、酒紅25進第二格、白35與奶油黃34先後進第五格，最後珊瑚紅22進第四格、金黃25接第一格。原3深綠15可停餘1到約177秒，和原1早先已清掉的深綠15不同卡。",
+      "酒紅24／25與珊瑚紅20／24／25／22分色，金黃20／25與亮橘35分色，淡紫與靛藍分色。兩張深綠15經第一格與第五格交叉校準為同族；避免把第四格舊金黃25誤作深綠取樣。",
+      "多張牌會長停小餘數，尤其靛藍32、金黃20／25、亮橘35、深綠15。按照每步指定的實際空格推進，不要一律等全部清空；來源額外停留是否必要尚未實測。時間只作進場或穩定牌面參考。",
+      "原片576×1280正規化884×1964，五格卡面y1255、中心170／306／442／578／714左44像素避字，以ffmpeg準確取幀核對。177.5秒2x仍灰，全牌出完後177.75秒變綠，符合可保留的自動加速；沒有手動兩倍、金幣或道具操作。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 25
+        },
+        {
+          "step": 2,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 25
+        },
+        {
+          "step": 3,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 32
+        },
+        {
+          "step": 9,
+          "color_id": "C7",
+          "hex": "#53485A",
+          "initial_count": 25
+        },
+        {
+          "step": 10,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 30
+        },
+        {
+          "step": 29,
+          "color_id": "C3",
+          "hex": "#FFCA42",
+          "initial_count": 25
+        },
+        {
+          "step": 30,
+          "color_id": "C11",
+          "hex": "#C5C0FF",
+          "initial_count": 25
+        },
+        {
+          "step": 31,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 32,
+          "color_id": "C5",
+          "hex": "#FFA84C",
+          "initial_count": 35
+        },
+        {
+          "step": 33,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 34
+        },
+        {
+          "step": 34,
+          "color_id": "C10",
+          "hex": "#54905F",
+          "initial_count": 15
+        },
+        {
+          "step": 35,
+          "color_id": "C9",
+          "hex": "#FF7478",
+          "initial_count": 24
+        },
+        {
+          "step": 36,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 38,
+          "color_id": "C9",
+          "hex": "#FF7478",
+          "initial_count": 25
+        },
+        {
+          "step": 39,
+          "color_id": "C6",
+          "hex": "#BD6B6F",
+          "initial_count": 25
+        },
+        {
+          "step": 40,
+          "color_id": "C11",
+          "hex": "#C5C0FF",
+          "initial_count": 22
+        }
+      ],
+      "C2": [
+        {
+          "step": 4,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 5,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 30
+        },
+        {
+          "step": 12,
+          "color_id": "C11",
+          "hex": "#C5C0FF",
+          "initial_count": 25
+        },
+        {
+          "step": 13,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 15,
+          "color_id": "C11",
+          "hex": "#C5C0FF",
+          "initial_count": 20
+        },
+        {
+          "step": 16,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 17,
+          "color_id": "C7",
+          "hex": "#53485A",
+          "initial_count": 25
+        },
+        {
+          "step": 18,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 30
+        },
+        {
+          "step": 19,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 20,
+          "color_id": "C9",
+          "hex": "#FF7478",
+          "initial_count": 20
+        },
+        {
+          "step": 21,
+          "color_id": "C3",
+          "hex": "#FFCA42",
+          "initial_count": 20
+        },
+        {
+          "step": 22,
+          "color_id": "C7",
+          "hex": "#53485A",
+          "initial_count": 25
+        },
+        {
+          "step": 23,
+          "color_id": "C7",
+          "hex": "#53485A",
+          "initial_count": 18
+        },
+        {
+          "step": 24,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 25,
+          "color_id": "C9",
+          "hex": "#FF7478",
+          "initial_count": 25
+        }
+      ],
+      "C3": [
+        {
+          "step": 6,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 7,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 8,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 11,
+          "color_id": "C4",
+          "hex": "#6764CF",
+          "initial_count": 34
+        },
+        {
+          "step": 14,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 26,
+          "color_id": "C6",
+          "hex": "#BD6B6F",
+          "initial_count": 24
+        },
+        {
+          "step": 27,
+          "color_id": "C4",
+          "hex": "#6764CF",
+          "initial_count": 32
+        },
+        {
+          "step": 28,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 37,
+          "color_id": "C7",
+          "hex": "#53485A",
+          "initial_count": 25
+        },
+        {
+          "step": 41,
+          "color_id": "C10",
+          "hex": "#54905F",
+          "initial_count": 15
+        },
+        {
+          "step": 42,
+          "color_id": "C6",
+          "hex": "#BD6B6F",
+          "initial_count": 25
+        },
+        {
+          "step": 43,
+          "color_id": "C1",
+          "hex": "#E9F0F2",
+          "initial_count": 35
+        },
+        {
+          "step": 44,
+          "color_id": "C12",
+          "hex": "#FFF2A0",
+          "initial_count": 34
+        },
+        {
+          "step": 45,
+          "color_id": "C9",
+          "hex": "#FF7478",
+          "initial_count": 22
+        },
+        {
+          "step": 46,
+          "color_id": "C3",
+          "hex": "#FFCA42",
+          "initial_count": 25
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_integer_sample_range_s": [
+        0,
+        176
+      ],
+      "gray_accurate_checkpoint_s": 177.5,
+      "automatic_after_all_cards_green_observed_at_s": 177.75,
+      "integer_sample_note": "fps=1 alone missed the brief green transition before the control moves away; accurate timestamp frames verify it.",
+      "instructions": "選牌保持原速，全部出完自動加速可保留，不按秒差盲點。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        576,
+        1280
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "middle_face_roi_x_offset": -44,
+      "version_visible": true,
+      "initial_frame_time_s": 0,
+      "evidence_decoder": "ffmpeg sequential2fps checks and accurate timestamp extraction"
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C1",
+        "initial_count": 25
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C1",
+        "initial_count": 35
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C1",
+        "initial_count": 35
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": false,
+      "linked_clicks": 0,
+      "two_card_linked_clicks": 0,
+      "cross_column_linked_clicks": 0,
+      "locks_observed": [],
+      "wooden_obstacles": [],
+      "instructions": "20張白牌全部單張，不能用色變數量計步。原2先用盡、原1再用盡，每次重看置中位置。原1深綠15進第五格、原3深綠15後進第一格，兩張不同卡；原1白34與原3奶油黃34分色。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/audit-00.jpg",
+      "frames/audit-01.jpg",
+      "frames/audit-02.jpg",
+      "frames/audit-03.jpg",
+      "frames/audit-04.jpg",
+      "frames/audit-05.jpg",
+      "frames/audit-06.jpg",
+      "frames/audit-07.jpg",
+      "frames/critical-00.jpg",
+      "frames/critical-01.jpg",
+      "frames/critical-02.jpg",
+      "frames/critical-03.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1205.jpg"
+}
