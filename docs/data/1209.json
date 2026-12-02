@@ -1,0 +1,2313 @@
+{
+  "level": 1209,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=SWA4nqiApmg",
+  "channel": "ZBB gamers",
+  "published": "2026-12-02T02:29:55+08:00",
+  "version": "1.0.91",
+  "board": "淡桃格背景，中間紅粉色食物放在棕橘色碗／盤中；圖案有金色鑰匙及數字90障礙。四欄前排原1淡桃50、原2／3／4淡桃45，原1淡桃48後有金鎖，沒有可見管線。",
+  "initialColumns": 4,
+  "clicks": 24,
+  "cards": 24,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對6支精確候選實際發布日期，採本次核對範圍中最新完整來源，台北時間2026-12-02 02:29:55發布。僅影片核對，未手機實測。",
+    "24次單張點擊24張牌，每原欄各6張，初始數字總和758，其中14張淡桃牌。無管線連動，淡桃45同色同數仍是多張獨立牌。",
+    "開局原1淡桃50、48，原2淡桃45、原3淡桃45、原4淡桃45依序填五格。原1後方金鎖先保留。",
+    "第二格原1淡桃48退出後原3第二張淡桃45接第二格，第一格原1淡桃50退出後原4第二張淡桃45接第一格；接原3第三張淡桃45到第三格。不同原欄不能以同數字互換。",
+    "原2酒紅19接第四格，原2第二張淡桃45接第五格；下一張原2第三張淡桃45接第一格。酒紅19一度停在19，等後續路徑消除，不能先要求它全清。",
+    "原4赭橘9與第三張淡桃45快速兩次單點，分別接第二、第三格。赭橘9可長停餘1，與原3深紅7不同族。",
+    "原4粉紅4接第一格，最後淡桃55接第四格；原4先用盡，剩三欄重新置中。淡桃55初始55，不是45。",
+    "原1金鎖約50.5秒解除，橘棕26接第三格、淡桃45接第五格。橘棕26可長停餘1到約73秒；數字90障礙隨正常消圖處理，不使用道具。",
+    "原1淺粉3接第一格；清掉後原2珊瑚紅24接第一格，原2粉紅5接第二格。淺粉3與原1最後粉紅3為不同色族。",
+    "原3深紅7接第四格，之後原3第四張淡桃45也接第四格，最後紅棕10接第五格，原3用盡。紅棕10與原2酒紅19、原1橘棕26分色。",
+    "原1最後粉紅3在約70.375秒才接第二格，原1用盡；它早已露出但不是已出牌。原2粉紅5與原4粉紅4、原1粉紅3交叉取色同族，數字3／4／5及原欄要一起核對。",
+    "九種卡色另加空格：淡桃、酒紅、赭橘、深紅、粉紅、淺粉、珊瑚紅、橘棕、紅棕。各欄淡桃45、48、50、55交叉校準同族，空格不算淡桃。",
+    "原片1440×1080，本關手機區比前關窄，重新量測裁切x476、寬486、全高1080，再正規化884×1964；不能沿用x448寬544。五格卡面y1255、中心左44像素避字。以ffmpeg準確解碼核對。",
+    "70.375秒2x仍灰，70.5秒全部牌出完後自動變綠，可保留；沒有手動兩倍、金幣、道具或廣告操作。影片時間只作進場檢查點，實際以空格、餘數及原欄判斷，不照秒差盲點。"
+  ],
+  "palette": [
+    {
+      "id": "C2",
+      "name_zh": "空格",
+      "rgb": [
+        252,
+        251,
+        253
+      ],
+      "hex": "#FCFBFD",
+      "lab": [
+        98.577880859375,
+        0.6875,
+        -0.828125
+      ],
+      "calibration": {
+        "video_time_s": 0,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C0",
+      "name_zh": "淡桃",
+      "rgb": [
+        255,
+        218,
+        188
+      ],
+      "hex": "#FFDABC",
+      "lab": [
+        89.324951171875,
+        8.640625,
+        19.53125
+      ],
+      "calibration": {
+        "video_time_s": 5,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "酒紅",
+      "rgb": [
+        187,
+        108,
+        116
+      ],
+      "hex": "#BB6C74",
+      "lab": [
+        54.4921875,
+        32.375,
+        9.390625
+      ],
+      "calibration": {
+        "video_time_s": 21,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "赭橘",
+      "rgb": [
+        211,
+        123,
+        44
+      ],
+      "hex": "#D37B2C",
+      "lab": [
+        59.930419921875,
+        28.5625,
+        54.859375
+      ],
+      "calibration": {
+        "video_time_s": 35,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "深紅",
+      "rgb": [
+        232,
+        65,
+        95
+      ],
+      "hex": "#E8415F",
+      "lab": [
+        53.67431640625,
+        65.03125,
+        21.734375
+      ],
+      "calibration": {
+        "video_time_s": 64,
+        "slot": 4,
+        "roi": [
+          534,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C8",
+      "name_zh": "粉紅",
+      "rgb": [
+        255,
+        146,
+        153
+      ],
+      "hex": "#FF9299",
+      "lab": [
+        72.30224609375,
+        41.6875,
+        14.46875
+      ],
+      "calibration": {
+        "video_time_s": 62,
+        "slot": 2,
+        "roi": [
+          262,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "name_zh": "淺粉",
+      "rgb": [
+        255,
+        206,
+        229
+      ],
+      "hex": "#FFCEE5",
+      "lab": [
+        87.432861328125,
+        20.9375,
+        -4.6875
+      ],
+      "calibration": {
+        "video_time_s": 59,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C9",
+      "name_zh": "珊瑚紅",
+      "rgb": [
+        255,
+        119,
+        122
+      ],
+      "hex": "#FF777A",
+      "lab": [
+        66.326904296875,
+        52.171875,
+        23.78125
+      ],
+      "calibration": {
+        "video_time_s": 62,
+        "slot": 1,
+        "roi": [
+          126,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "name_zh": "橘棕",
+      "rgb": [
+        239,
+        152,
+        117
+      ],
+      "hex": "#EF9875",
+      "lab": [
+        70.86181640625,
+        28.84375,
+        32.109375
+      ],
+      "calibration": {
+        "video_time_s": 52,
+        "slot": 3,
+        "roi": [
+          398,
+          1255,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "name_zh": "紅棕",
+      "rgb": [
+        186,
+        104,
+        83
+      ],
+      "hex": "#BA6853",
+      "lab": [
+        52.79541015625,
+        30.78125,
+        26.1875
+      ],
+      "calibration": {
+        "video_time_s": 68.5,
+        "slot": 5,
+        "roi": [
+          670,
+          1255,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 50
+        }
+      ],
+      "linked": false,
+      "videoTime": 1.625,
+      "sourceStep": 1,
+      "wait": "原1淡桃50進第一格。",
+      "detail": "原1淡桃50進第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 48
+        }
+      ],
+      "linked": false,
+      "videoTime": 2,
+      "sourceStep": 2,
+      "wait": "原1淡桃48進第二格；後方金鎖先保留。",
+      "detail": "原1淡桃48進第二格；後方金鎖先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.25,
+      "sourceStep": 3,
+      "wait": "原2第一張淡桃45進第三格。",
+      "detail": "原2第一張淡桃45進第三格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.625,
+      "sourceStep": 4,
+      "wait": "原3第一張淡桃45進第四格。",
+      "detail": "原3第一張淡桃45進第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 2.875,
+      "sourceStep": 5,
+      "wait": "原4第一張淡桃45進第五格，開局填滿五格。",
+      "detail": "原4第一張淡桃45進第五格，開局填滿五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 16.75,
+      "sourceStep": 6,
+      "wait": "第二格原1淡桃48退出後，原3第二張淡桃45接第二格。",
+      "detail": "第二格原1淡桃48退出後，原3第二張淡桃45接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 17,
+      "sourceStep": 7,
+      "wait": "第一格原1淡桃50退出後，原4第二張淡桃45接第一格；與原3第二張45分兩次單點。",
+      "detail": "第一格原1淡桃50退出後，原4第二張淡桃45接第一格；與原3第二張45分兩次單點。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 17.5,
+      "sourceStep": 8,
+      "wait": "第三格原2開局淡桃45退出後，原3第三張淡桃45接第三格；後面深紅7先保留。",
+      "detail": "第三格原2開局淡桃45退出後，原3第三張淡桃45接第三格；後面深紅7先保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C6",
+          "hex": "#BB6C74",
+          "name": "酒紅",
+          "count": 19
+        }
+      ],
+      "linked": false,
+      "videoTime": 20.25,
+      "sourceStep": 9,
+      "wait": "第四格原3開局淡桃45退出後，原2酒紅19接第四格；可長停19，不必先等清。",
+      "detail": "第四格原3開局淡桃45退出後，原2酒紅19接第四格；可長停19，不必先等清。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 20.5,
+      "sourceStep": 10,
+      "wait": "第五格原4開局淡桃45退出後，原2第二張淡桃45接第五格。",
+      "detail": "第五格原4開局淡桃45退出後，原2第二張淡桃45接第五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 31.125,
+      "sourceStep": 11,
+      "wait": "第一格原4第二張淡桃45退出後，原2第三張淡桃45接第一格；與前步第五格45不同卡。",
+      "detail": "第一格原4第二張淡桃45退出後，原2第三張淡桃45接第一格；與前步第五格45不同卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#D37B2C",
+          "name": "赭橘",
+          "count": 9
+        }
+      ],
+      "linked": false,
+      "videoTime": 33.75,
+      "sourceStep": 12,
+      "wait": "第二格原3第二張淡桃45退出後，原4赭橘9接第二格。",
+      "detail": "第二格原3第二張淡桃45退出後，原4赭橘9接第二格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 33.875,
+      "sourceStep": 13,
+      "wait": "第三格原3第三張淡桃45退出後，原4第三張淡桃45接第三格；與赭橘9快速兩次獨立點擊。",
+      "detail": "第三格原3第三張淡桃45退出後，原4第三張淡桃45接第三格；與赭橘9快速兩次獨立點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C8",
+          "hex": "#FF9299",
+          "name": "粉紅",
+          "count": 4
+        }
+      ],
+      "linked": false,
+      "videoTime": 45.25,
+      "sourceStep": 14,
+      "wait": "第一格原2第三張淡桃45退出後，原4粉紅4接第一格。",
+      "detail": "第一格原2第三張淡桃45退出後，原4粉紅4接第一格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 55
+        }
+      ],
+      "linked": false,
+      "videoTime": 45.5,
+      "sourceStep": 15,
+      "wait": "第四格原2酒紅19完整退出後，原4最後淡桃55接第四格；原4用盡，剩三欄重新置中。",
+      "detail": "第四格原2酒紅19完整退出後，原4最後淡桃55接第四格；原4用盡，剩三欄重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C11",
+          "hex": "#EF9875",
+          "name": "橘棕",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 51.25,
+      "sourceStep": 16,
+      "wait": "確認原1金鎖解除、第三格原4第三張淡桃45退出後，原1橘棕26接第三格；它之後可長停餘1。",
+      "detail": "確認原1金鎖解除、第三格原4第三張淡桃45退出後，原1橘棕26接第三格；它之後可長停餘1。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 52.125,
+      "sourceStep": 17,
+      "wait": "第五格原2第二張淡桃45退出後，原1下一張淡桃45接第五格。",
+      "detail": "第五格原2第二張淡桃45退出後，原1下一張淡桃45接第五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C10",
+          "hex": "#FFCEE5",
+          "name": "淺粉",
+          "count": 3
+        }
+      ],
+      "linked": false,
+      "videoTime": 58.875,
+      "sourceStep": 18,
+      "wait": "第一格原4粉紅4退出後，原1淺粉3接第一格；後面另一張粉紅3仍留前排。",
+      "detail": "第一格原4粉紅4退出後，原1淺粉3接第一格；後面另一張粉紅3仍留前排。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C9",
+          "hex": "#FF777A",
+          "name": "珊瑚紅",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 61.125,
+      "sourceStep": 19,
+      "wait": "第一格原1淺粉3完整退出後，原2珊瑚紅24接第一格；與淺粉不同族。",
+      "detail": "第一格原1淺粉3完整退出後，原2珊瑚紅24接第一格；與淺粉不同族。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C8",
+          "hex": "#FF9299",
+          "name": "粉紅",
+          "count": 5
+        }
+      ],
+      "linked": false,
+      "videoTime": 61.75,
+      "sourceStep": 20,
+      "wait": "第二格原4赭橘9完整退出後，原2最後粉紅5接第二格；原2用盡，原1／3重新置中。",
+      "detail": "第二格原4赭橘9完整退出後，原2最後粉紅5接第二格；原2用盡，原1／3重新置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#E8415F",
+          "name": "深紅",
+          "count": 7
+        }
+      ],
+      "linked": false,
+      "videoTime": 63.625,
+      "sourceStep": 21,
+      "wait": "第四格原4淡桃55退出後，原3深紅7接第四格；它不是原2珊瑚紅24。",
+      "detail": "第四格原4淡桃55退出後，原3深紅7接第四格；它不是原2珊瑚紅24。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C0",
+          "hex": "#FFDABC",
+          "name": "淡桃",
+          "count": 45
+        }
+      ],
+      "linked": false,
+      "videoTime": 67.875,
+      "sourceStep": 22,
+      "wait": "第四格深紅7完整退出後，原3第四張淡桃45接第四格；和三張較早淡桃45不同卡。",
+      "detail": "第四格深紅7完整退出後，原3第四張淡桃45接第四格；和三張較早淡桃45不同卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C13",
+          "hex": "#BA6853",
+          "name": "紅棕",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 68.25,
+      "sourceStep": 23,
+      "wait": "第五格原1淡桃45退出後，原3最後紅棕10接第五格；原3用盡，只剩原1置中。",
+      "detail": "第五格原1淡桃45退出後，原3最後紅棕10接第五格；原3用盡，只剩原1置中。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C8",
+          "hex": "#FF9299",
+          "name": "粉紅",
+          "count": 3
+        }
+      ],
+      "linked": false,
+      "videoTime": 70.375,
+      "sourceStep": 24,
+      "wait": "第二格原2粉紅5完整退出後，原1最後粉紅3接第二格；與較早淺粉3不同族。全牌出完自動加速可保留，等五格及圖案清空。",
+      "detail": "第二格原2粉紅5完整退出後，原1最後粉紅3接第二格；與較早淺粉3不同族。全牌出完自動加速可保留，等五格及圖案清空。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1209,
+    "palette": [
+      {
+        "id": "C2",
+        "name_zh": "空格",
+        "rgb": [
+          252,
+          251,
+          253
+        ],
+        "hex": "#FCFBFD",
+        "lab": [
+          98.577880859375,
+          0.6875,
+          -0.828125
+        ],
+        "calibration": {
+          "video_time_s": 0,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C0",
+        "name_zh": "淡桃",
+        "rgb": [
+          255,
+          218,
+          188
+        ],
+        "hex": "#FFDABC",
+        "lab": [
+          89.324951171875,
+          8.640625,
+          19.53125
+        ],
+        "calibration": {
+          "video_time_s": 5,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "酒紅",
+        "rgb": [
+          187,
+          108,
+          116
+        ],
+        "hex": "#BB6C74",
+        "lab": [
+          54.4921875,
+          32.375,
+          9.390625
+        ],
+        "calibration": {
+          "video_time_s": 21,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "赭橘",
+        "rgb": [
+          211,
+          123,
+          44
+        ],
+        "hex": "#D37B2C",
+        "lab": [
+          59.930419921875,
+          28.5625,
+          54.859375
+        ],
+        "calibration": {
+          "video_time_s": 35,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "深紅",
+        "rgb": [
+          232,
+          65,
+          95
+        ],
+        "hex": "#E8415F",
+        "lab": [
+          53.67431640625,
+          65.03125,
+          21.734375
+        ],
+        "calibration": {
+          "video_time_s": 64,
+          "slot": 4,
+          "roi": [
+            534,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C8",
+        "name_zh": "粉紅",
+        "rgb": [
+          255,
+          146,
+          153
+        ],
+        "hex": "#FF9299",
+        "lab": [
+          72.30224609375,
+          41.6875,
+          14.46875
+        ],
+        "calibration": {
+          "video_time_s": 62,
+          "slot": 2,
+          "roi": [
+            262,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C10",
+        "name_zh": "淺粉",
+        "rgb": [
+          255,
+          206,
+          229
+        ],
+        "hex": "#FFCEE5",
+        "lab": [
+          87.432861328125,
+          20.9375,
+          -4.6875
+        ],
+        "calibration": {
+          "video_time_s": 59,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C9",
+        "name_zh": "珊瑚紅",
+        "rgb": [
+          255,
+          119,
+          122
+        ],
+        "hex": "#FF777A",
+        "lab": [
+          66.326904296875,
+          52.171875,
+          23.78125
+        ],
+        "calibration": {
+          "video_time_s": 62,
+          "slot": 1,
+          "roi": [
+            126,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C11",
+        "name_zh": "橘棕",
+        "rgb": [
+          239,
+          152,
+          117
+        ],
+        "hex": "#EF9875",
+        "lab": [
+          70.86181640625,
+          28.84375,
+          32.109375
+        ],
+        "calibration": {
+          "video_time_s": 52,
+          "slot": 3,
+          "roi": [
+            398,
+            1255,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C13",
+        "name_zh": "紅棕",
+        "rgb": [
+          186,
+          104,
+          83
+        ],
+        "hex": "#BA6853",
+        "lab": [
+          52.79541015625,
+          30.78125,
+          26.1875
+        ],
+        "calibration": {
+          "video_time_s": 68.5,
+          "slot": 5,
+          "roi": [
+            670,
+            1255,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 1.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 50,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "原1淡桃50進第一格。",
+        "simple_wait": "原1淡桃50進第一格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 1.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 50
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 2,
+        "video_time_s": 2,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 48,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "原1淡桃48進第二格；後方金鎖先保留。",
+        "simple_wait": "原1淡桃48進第二格；後方金鎖先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 49
+            },
+            {
+              "slot": 2,
+              "n": 48
+            },
+            {
+              "slot": 3,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 3,
+        "video_time_s": 2.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "原2第一張淡桃45進第三格。",
+        "simple_wait": "原2第一張淡桃45進第三格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 2.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 49
+            },
+            {
+              "slot": 2,
+              "n": 48
+            },
+            {
+              "slot": 3,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 4,
+        "video_time_s": 2.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "原3第一張淡桃45進第四格。",
+        "simple_wait": "原3第一張淡桃45進第四格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 2.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 47
+            },
+            {
+              "slot": 2,
+              "n": 46
+            },
+            {
+              "slot": 3,
+              "n": 44
+            },
+            {
+              "slot": 4,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 5,
+        "video_time_s": 2.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "原4第一張淡桃45進第五格，開局填滿五格。",
+        "simple_wait": "原4第一張淡桃45進第五格，開局填滿五格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 3.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 45
+            },
+            {
+              "slot": 2,
+              "n": 44
+            },
+            {
+              "slot": 3,
+              "n": 48
+            },
+            {
+              "slot": 4,
+              "n": 44
+            },
+            {
+              "slot": 5,
+              "n": 44
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 6,
+        "video_time_s": 16.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "第二格原1淡桃48退出後，原3第二張淡桃45接第二格。",
+        "simple_wait": "第二格原1淡桃48退出後，原3第二張淡桃45接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 16.5,
+          "slots": [],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 7,
+        "video_time_s": 17,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "第一格原1淡桃50退出後，原4第二張淡桃45接第一格；與原3第二張45分兩次單點。",
+        "simple_wait": "第一格原1淡桃50退出後，原4第二張淡桃45接第一格；與原3第二張45分兩次單點。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 17.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 45
+            },
+            {
+              "slot": 2,
+              "n": 44
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 8,
+        "video_time_s": 17.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "第三格原2開局淡桃45退出後，原3第三張淡桃45接第三格；後面深紅7先保留。",
+        "simple_wait": "第三格原2開局淡桃45退出後，原3第三張淡桃45接第三格；後面深紅7先保留。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 17.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 44
+            },
+            {
+              "slot": 2,
+              "n": 42
+            },
+            {
+              "slot": 3,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 9,
+        "video_time_s": 20.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C6",
+            "initial_count": 19,
+            "palette_hex": "#BB6C74",
+            "hex": "#BB6C74",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "第四格原3開局淡桃45退出後，原2酒紅19接第四格；可長停19，不必先等清。",
+        "simple_wait": "第四格原3開局淡桃45退出後，原2酒紅19接第四格；可長停19，不必先等清。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 20.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 34
+            },
+            {
+              "slot": 3,
+              "n": 37
+            },
+            {
+              "slot": 4,
+              "n": 19
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 10,
+        "video_time_s": 20.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "第五格原4開局淡桃45退出後，原2第二張淡桃45接第五格。",
+        "simple_wait": "第五格原4開局淡桃45退出後，原2第二張淡桃45接第五格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 20.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 34
+            },
+            {
+              "slot": 2,
+              "n": 32
+            },
+            {
+              "slot": 3,
+              "n": 35
+            },
+            {
+              "slot": 4,
+              "n": 19
+            },
+            {
+              "slot": 5,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 11,
+        "video_time_s": 31.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "第一格原4第二張淡桃45退出後，原2第三張淡桃45接第一格；與前步第五格45不同卡。",
+        "simple_wait": "第一格原4第二張淡桃45退出後，原2第三張淡桃45接第一格；與前步第五格45不同卡。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 31.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 45
+            },
+            {
+              "slot": 4,
+              "n": 14
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 12,
+        "video_time_s": 33.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 9,
+            "palette_hex": "#D37B2C",
+            "hex": "#D37B2C",
+            "color_name_zh": "赭橘"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "第二格原3第二張淡桃45退出後，原4赭橘9接第二格。",
+        "simple_wait": "第二格原3第二張淡桃45退出後，原4赭橘9接第二格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 33.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 37
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 4,
+              "n": 11
+            },
+            {
+              "slot": 5,
+              "n": 1
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 13,
+        "video_time_s": 33.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "第三格原3第三張淡桃45退出後，原4第三張淡桃45接第三格；與赭橘9快速兩次獨立點擊。",
+        "simple_wait": "第三格原3第三張淡桃45退出後，原4第三張淡桃45接第三格；與赭橘9快速兩次獨立點擊。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 34.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 35
+            },
+            {
+              "slot": 2,
+              "n": 9
+            },
+            {
+              "slot": 3,
+              "n": 44
+            },
+            {
+              "slot": 4,
+              "n": 11
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 14,
+        "video_time_s": 45.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C8",
+            "initial_count": 4,
+            "palette_hex": "#FF9299",
+            "hex": "#FF9299",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "第一格原2第三張淡桃45退出後，原4粉紅4接第一格。",
+        "simple_wait": "第一格原2第三張淡桃45退出後，原4粉紅4接第一格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 45.0,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 3
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 15,
+        "video_time_s": 45.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C0",
+            "initial_count": 55,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "第四格原2酒紅19完整退出後，原4最後淡桃55接第四格；原4用盡，剩三欄重新置中。",
+        "simple_wait": "第四格原2酒紅19完整退出後，原4最後淡桃55接第四格；原4用盡，剩三欄重新置中。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 45.5,
+          "slots": [
+            {
+              "slot": 2,
+              "n": 3
+            },
+            {
+              "slot": 4,
+              "n": 55
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 16,
+        "video_time_s": 51.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C11",
+            "initial_count": 26,
+            "palette_hex": "#EF9875",
+            "hex": "#EF9875",
+            "color_name_zh": "橘棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "確認原1金鎖解除、第三格原4第三張淡桃45退出後，原1橘棕26接第三格；它之後可長停餘1。",
+        "simple_wait": "確認原1金鎖解除、第三格原4第三張淡桃45退出後，原1橘棕26接第三格；它之後可長停餘1。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 51.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 36
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 17,
+        "video_time_s": 52.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "第五格原2第二張淡桃45退出後，原1下一張淡桃45接第五格。",
+        "simple_wait": "第五格原2第二張淡桃45退出後，原1下一張淡桃45接第五格。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 52.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 1
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 24
+            },
+            {
+              "slot": 4,
+              "n": 33
+            },
+            {
+              "slot": 5,
+              "n": 45
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 18,
+        "video_time_s": 58.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C10",
+            "initial_count": 3,
+            "palette_hex": "#FFCEE5",
+            "hex": "#FFCEE5",
+            "color_name_zh": "淺粉"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "第一格原4粉紅4退出後，原1淺粉3接第一格；後面另一張粉紅3仍留前排。",
+        "simple_wait": "第一格原4粉紅4退出後，原1淺粉3接第一格；後面另一張粉紅3仍留前排。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 59.0,
+          "slots": [
+            {
+              "slot": 3,
+              "n": 8
+            },
+            {
+              "slot": 4,
+              "n": 12
+            },
+            {
+              "slot": 5,
+              "n": 24
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 19,
+        "video_time_s": 61.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C9",
+            "initial_count": 24,
+            "palette_hex": "#FF777A",
+            "hex": "#FF777A",
+            "color_name_zh": "珊瑚紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "第一格原1淺粉3完整退出後，原2珊瑚紅24接第一格；與淺粉不同族。",
+        "simple_wait": "第一格原1淺粉3完整退出後，原2珊瑚紅24接第一格；與淺粉不同族。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 61.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 24
+            },
+            {
+              "slot": 5,
+              "n": 17
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 20,
+        "video_time_s": 61.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C8",
+            "initial_count": 5,
+            "palette_hex": "#FF9299",
+            "hex": "#FF9299",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "第二格原4赭橘9完整退出後，原2最後粉紅5接第二格；原2用盡，原1／3重新置中。",
+        "simple_wait": "第二格原4赭橘9完整退出後，原2最後粉紅5接第二格；原2用盡，原1／3重新置中。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 61.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 23
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 5,
+              "n": 15
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 21,
+        "video_time_s": 63.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 7,
+            "palette_hex": "#E8415F",
+            "hex": "#E8415F",
+            "color_name_zh": "深紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "第四格原4淡桃55退出後，原3深紅7接第四格；它不是原2珊瑚紅24。",
+        "simple_wait": "第四格原4淡桃55退出後，原3深紅7接第四格；它不是原2珊瑚紅24。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 63.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 16
+            },
+            {
+              "slot": 2,
+              "n": 5
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 7
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 22,
+        "video_time_s": 67.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C0",
+            "initial_count": 45,
+            "palette_hex": "#FFDABC",
+            "hex": "#FFDABC",
+            "color_name_zh": "淡桃"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "第四格深紅7完整退出後，原3第四張淡桃45接第四格；和三張較早淡桃45不同卡。",
+        "simple_wait": "第四格深紅7完整退出後，原3第四張淡桃45接第四格；和三張較早淡桃45不同卡。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 68.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 44
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 23,
+        "video_time_s": 68.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C13",
+            "initial_count": 10,
+            "palette_hex": "#BA6853",
+            "hex": "#BA6853",
+            "color_name_zh": "紅棕"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "第五格原1淡桃45退出後，原3最後紅棕10接第五格；原3用盡，只剩原1置中。",
+        "simple_wait": "第五格原1淡桃45退出後，原3最後紅棕10接第五格；原3用盡，只剩原1置中。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 68.0,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 7
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 44
+            },
+            {
+              "slot": 5,
+              "n": 10
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      },
+      {
+        "step": 24,
+        "video_time_s": 70.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C8",
+            "initial_count": 3,
+            "palette_hex": "#FF9299",
+            "hex": "#FF9299",
+            "color_name_zh": "粉紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "第二格原2粉紅5完整退出後，原1最後粉紅3接第二格；與較早淺粉3不同族。全牌出完自動加速可保留，等五格及圖案清空。",
+        "simple_wait": "第二格原2粉紅5完整退出後，原1最後粉紅3接第二格；與較早淺粉3不同族。全牌出完自動加速可保留，等五格及圖案清空。",
+        "source_speed": 1,
+        "verification": "Reviewed6 sequential event sheets and5 accurate ffmpeg focused audits.24 singles24 cards14 peach cards758 sum. Each original column6 cards. C3second45 before C4second45; C3third45 separately. C2wine19 then two peach45 separately. C4ochre9/peach45 rapid independent clicks; pink4/peach55. C1goldlock release50.5 then orange-brown26/peach45/lightpink3, last pink3 only70.375. Same-card front rise not click. No live test.",
+        "five_slots_ocr_support": {
+          "t": 70.5,
+          "slots": [
+            {
+              "slot": 1,
+              "n": 5
+            },
+            {
+              "slot": 2,
+              "n": 1
+            },
+            {
+              "slot": 3,
+              "n": 1
+            },
+            {
+              "slot": 4,
+              "n": 34
+            },
+            {
+              "slot": 5,
+              "n": 4
+            }
+          ],
+          "note": "Numeral support only; provisional OCR color labels are not authoritative."
+        },
+        "click_anchor_note": "Independent single card, no pipe. Approximate arrival/stable checkpoint, not known touch time."
+      }
+    ],
+    "click_count": 24,
+    "card_count": 24,
+    "linked_clicks": 0,
+    "initial_count_sum": 758,
+    "source_url": "https://www.youtube.com/watch?v=SWA4nqiApmg",
+    "source_channel": "ZBB gamers",
+    "published_at_taipei": "2026-12-02T02:29:55+08:00",
+    "verified_candidates": 6,
+    "source_version": "1.0.91",
+    "initial_columns": 4,
+    "board_description": "淡桃格背景，中間紅粉色食物放在棕橘色碗／盤中；圖案有金色鑰匙及數字90障礙。四欄前排原1淡桃50、原2／3／4淡桃45，原1淡桃48後有金鎖，沒有可見管線。",
+    "source_ending": "約76秒五格清空，圖案已清空而螞蟻退場，79秒剩少量螞蟻，80秒Colony標誌組合中，未見Victory對話框。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對6支精確候選實際發布日期，採本次核對範圍中最新完整來源，台北時間2026-12-02 02:29:55發布。僅影片核對，未手機實測。",
+      "24次單張點擊24張牌，每原欄各6張，初始數字總和758，其中14張淡桃牌。無管線連動，淡桃45同色同數仍是多張獨立牌。",
+      "開局原1淡桃50、48，原2淡桃45、原3淡桃45、原4淡桃45依序填五格。原1後方金鎖先保留。",
+      "第二格原1淡桃48退出後原3第二張淡桃45接第二格，第一格原1淡桃50退出後原4第二張淡桃45接第一格；接原3第三張淡桃45到第三格。不同原欄不能以同數字互換。",
+      "原2酒紅19接第四格，原2第二張淡桃45接第五格；下一張原2第三張淡桃45接第一格。酒紅19一度停在19，等後續路徑消除，不能先要求它全清。",
+      "原4赭橘9與第三張淡桃45快速兩次單點，分別接第二、第三格。赭橘9可長停餘1，與原3深紅7不同族。",
+      "原4粉紅4接第一格，最後淡桃55接第四格；原4先用盡，剩三欄重新置中。淡桃55初始55，不是45。",
+      "原1金鎖約50.5秒解除，橘棕26接第三格、淡桃45接第五格。橘棕26可長停餘1到約73秒；數字90障礙隨正常消圖處理，不使用道具。",
+      "原1淺粉3接第一格；清掉後原2珊瑚紅24接第一格，原2粉紅5接第二格。淺粉3與原1最後粉紅3為不同色族。",
+      "原3深紅7接第四格，之後原3第四張淡桃45也接第四格，最後紅棕10接第五格，原3用盡。紅棕10與原2酒紅19、原1橘棕26分色。",
+      "原1最後粉紅3在約70.375秒才接第二格，原1用盡；它早已露出但不是已出牌。原2粉紅5與原4粉紅4、原1粉紅3交叉取色同族，數字3／4／5及原欄要一起核對。",
+      "九種卡色另加空格：淡桃、酒紅、赭橘、深紅、粉紅、淺粉、珊瑚紅、橘棕、紅棕。各欄淡桃45、48、50、55交叉校準同族，空格不算淡桃。",
+      "原片1440×1080，本關手機區比前關窄，重新量測裁切x476、寬486、全高1080，再正規化884×1964；不能沿用x448寬544。五格卡面y1255、中心左44像素避字。以ffmpeg準確解碼核對。",
+      "70.375秒2x仍灰，70.5秒全部牌出完後自動變綠，可保留；沒有手動兩倍、金幣、道具或廣告操作。影片時間只作進場檢查點，實際以空格、餘數及原欄判斷，不照秒差盲點。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 50
+        },
+        {
+          "step": 2,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 48
+        },
+        {
+          "step": 16,
+          "color_id": "C11",
+          "hex": "#EF9875",
+          "initial_count": 26
+        },
+        {
+          "step": 17,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 18,
+          "color_id": "C10",
+          "hex": "#FFCEE5",
+          "initial_count": 3
+        },
+        {
+          "step": 24,
+          "color_id": "C8",
+          "hex": "#FF9299",
+          "initial_count": 3
+        }
+      ],
+      "C2": [
+        {
+          "step": 3,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 9,
+          "color_id": "C6",
+          "hex": "#BB6C74",
+          "initial_count": 19
+        },
+        {
+          "step": 10,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 11,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 19,
+          "color_id": "C9",
+          "hex": "#FF777A",
+          "initial_count": 24
+        },
+        {
+          "step": 20,
+          "color_id": "C8",
+          "hex": "#FF9299",
+          "initial_count": 5
+        }
+      ],
+      "C3": [
+        {
+          "step": 4,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 6,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 8,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 21,
+          "color_id": "C3",
+          "hex": "#E8415F",
+          "initial_count": 7
+        },
+        {
+          "step": 22,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 23,
+          "color_id": "C13",
+          "hex": "#BA6853",
+          "initial_count": 10
+        }
+      ],
+      "C4": [
+        {
+          "step": 5,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 7,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 12,
+          "color_id": "C7",
+          "hex": "#D37B2C",
+          "initial_count": 9
+        },
+        {
+          "step": 13,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 45
+        },
+        {
+          "step": 14,
+          "color_id": "C8",
+          "hex": "#FF9299",
+          "initial_count": 4
+        },
+        {
+          "step": 15,
+          "color_id": "C0",
+          "hex": "#FFDABC",
+          "initial_count": 55
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_accurate_checkpoint_s": 70.375,
+      "automatic_after_all_cards_green_observed_at_s": 70.5,
+      "instructions": "選牌原速，全牌出完自動兩倍可保留。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false
+    },
+    "source_geometry": {
+      "native_size": [
+        1440,
+        1080
+      ],
+      "crop": [
+        476,
+        0,
+        486,
+        1080
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "middle_face_roi_y": 1255,
+      "middle_face_roi_x_offset": -44,
+      "version_visible": true,
+      "initial_frame_time_s": 0,
+      "evidence_decoder": "ffmpeg sequential2fps and accurate timestamp extraction"
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C0",
+        "initial_count": 50
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C0",
+        "initial_count": 45
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C0",
+        "initial_count": 45
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C0",
+        "initial_count": 45
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": false,
+      "linked_clicks": 0,
+      "cross_column_linked_clicks": 0,
+      "locks_observed": [
+        {
+          "original_column": "C1",
+          "color": "gold",
+          "release_approx_s": 50.5
+        }
+      ],
+      "numbered_board_obstacles": [
+        {
+          "initial_count": 90,
+          "type": "not_identified",
+          "instructions": "隨正常消圖處理，不使用道具。"
+        }
+      ],
+      "exhaustion_order": [
+        "C4",
+        "C2",
+        "C3",
+        "C1"
+      ],
+      "instructions": "原1淺粉3和最後粉紅3分色；原4粉紅4、原2粉紅5、原1粉紅3同族。多張淡桃45全為獨立單點。每欄用盡後重新確認置中位置。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/final-speed-transition.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/audit-00.jpg",
+      "frames/audit-01.jpg",
+      "frames/audit-02.jpg",
+      "frames/audit-03.jpg",
+      "frames/audit-04.jpg"
+    ]
+  },
+  "liveActions": [],
+  "image": "images/1209.jpg"
+}
