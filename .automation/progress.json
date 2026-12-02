@@ -1,56 +1,69 @@
 {
   "target_level": 1300,
-  "last_researched_level": 1215,
-  "next_level": 1216,
+  "last_researched_level": 1220,
+  "next_level": 1221,
   "pending_levels": [
-    1211,
-    1212,
-    1213,
-    1214,
-    1215
+    1216,
+    1217,
+    1218,
+    1219,
+    1220
   ],
   "batch_size": 5,
   "cadence_minutes": 3,
   "mode": "research_only",
   "stop_on_captcha": true,
   "status": "researching",
-  "last_started_at": "2026-12-02T10:37:40.943880+00:00",
-  "last_merged_level": 1210,
+  "last_started_at": "2026-12-02T11:08:28.927433+00:00",
+  "last_merged_level": 1215,
   "automation_id": "colony-1300",
-  "last_completed_at": "2026-12-02T10:42:28.878310+00:00",
+  "last_completed_at": "2026-12-02T11:15:56.515327+00:00",
   "last_research_summary": {
-    "level": 1215,
-    "clicks": 30,
-    "cards": 30,
-    "linked_clicks": 0,
-    "initial_count_sum": 780,
-    "source": "https://www.youtube.com/watch?v=ROkauwlXSJc",
-    "verified_candidates": 8,
+    "level": 1220,
+    "clicks": 32,
+    "cards": 42,
+    "linked_clicks": 10,
+    "initial_count_sum": 1575,
+    "source": "https://www.youtube.com/watch?v=tPUgeSSTo3Q",
+    "verified_candidates": 17,
+    "selected_date_rank": 2,
     "live_tested": false,
     "validated": true,
     "source_complete_clear": true,
-    "source_victory_dialog_observed": false,
+    "source_victory_dialog_observed": true,
     "source_video_cleanup": {
-      "file": "ROkauwlXSJc.mp4",
-      "bytes_deleted": 16536304,
-      "deleted_at": "2026-12-02T10:42:28.878310+00:00",
-      "reason": "Completed manual analysis, import and validation; original video removed to save disk space."
+      "files": [
+        {
+          "file": "tPUgeSSTo3Q.mp4",
+          "bytes_deleted": 54896018,
+          "deleted_at": "2026-12-02T11:15:56.515327+00:00",
+          "reason": "Completed source analysis, formal guide import and validation; original removed to save disk space."
+        },
+        {
+          "file": "rejected-hUUsd_sqxzc/hUUsd_sqxzc.mp4",
+          "bytes_deleted": 32293068,
+          "deleted_at": "2026-12-02T11:15:56.515327+00:00",
+          "reason": "Completed source analysis, formal guide import and validation; original removed to save disk space."
+        }
+      ],
+      "bytes_deleted": 87189086,
+      "deleted_at": "2026-12-02T11:15:56.515327+00:00"
     }
   },
   "last_merge": {
     "levels": [
-      1206,
-      1207,
-      1208,
-      1209,
-      1210
+      1211,
+      1212,
+      1213,
+      1214,
+      1215
     ],
-    "pull_request": "https://github.com/bstzeng/colony/pull/23",
-    "commit": "f8b96eea182a4a9ebec019de0767f1409009d4cc",
-    "merged_at": "2026-12-02T10:05:48Z"
+    "pull_request": "https://github.com/bstzeng/colony/pull/24",
+    "commit": "bf406a70f71ed8bee59209474d3db33992d5d60f",
+    "merged_at": "2026-12-02T10:43:26Z"
   },
   "cadence_basis": "youtube_query_start",
-  "last_youtube_query_at": "2026-12-02T10:37:40.943880+00:00",
+  "last_youtube_query_at": "2026-12-02T11:08:28.927433+00:00",
   "resumed_at": "2026-12-02T08:35:53.867272+00:00",
   "automation_status": "ACTIVE"
 }
