@@ -1,0 +1,2724 @@
+{
+  "level": 1261,
+  "status": "video",
+  "source": "https://www.youtube.com/watch?v=-lXE8ZIwdLU",
+  "channel": "SHB Gamer 2.0",
+  "published": "2026-11-01T23:43:26+08:00",
+  "version": "1.0.83",
+  "board": "圖案白頭黃嘴棕紅身體老鷹，黑框、黃腳，尾部鑰匙。前排原1白22、原2黑24、原3黑15、原4黑29、原5白21。原4金鎖由圖案鑰匙自然開，不用道具或金幣；沒有問號牌。",
+  "initialColumns": 5,
+  "clicks": 40,
+  "cards": 48,
+  "attempts": null,
+  "elapsed": null,
+  "notes": [
+    "核對6支精確關卡候選實際發布日期，採範圍最新SHB Gamer 2.0 -lXE8ZIwdLU，台北2026-11-01 23:43:26，v1.0.83，134秒。完整影片核對，未手機實測，不宣稱窮盡全YouTube。",
+    "圖案白頭黃嘴棕紅身體老鷹，黑框、黃腳，尾部鑰匙。前排原1白22、原2黑24、原3黑15、原4黑29、原5白21。原4金鎖由圖案鑰匙自然開，不用道具或金幣；沒有問號牌。",
+    "40次點擊48張牌8組雙卡連動，合計984。原1及原2及原3各10張，原4及原5各9張；用盡順序原1，原3與原4同組，原2，原5。",
+    "連動8組：原1白26/22，原1黑10/24，原3酒紅10/原5酒紅35，原2酒紅15/原5酒紅20，原5白21/26，原3白12/26，原2白12/22，原3金黃40/原4棕紅12。四組同欄、四組跨欄。半零仍占格。",
+    "原1兩張白22獨立快點；原2白22及26、原1白31及17、原3連動白12/26後另一獨立白12都不能省略。原3獨立白21前排補位後須等到95秒才出；原5白31須等120秒，不能把85秒原3白12誤當白31。",
+    "原4黑20共三張：55秒第一張、80秒第二張、106秒最後一張；中間57秒出白26。54秒只是舊原3黑15退出，不能記成白26進場。34秒酒紅25從第三格整理第一格餘15，不是新酒紅15。",
+    "8色票含空格；白色與空格獨立，薰衣草紫1、金黃40、琥珀橙12、棕紅12不能混族。每色以ffmpeg精確解碼重新取色，同族多張白牌逐一比對。",
+    "人工核對11頁全程事件、7頁精確focus、6頁focus2、6頁focus3、7頁final-audit、3頁resolve、鑰匙與末步、色票及完整結尾。洗牌1磁鐵1及其他加號保持，未見道具、金幣、廣告或手動兩倍。",
+    "125.25秒兩倍灰，125.5秒全牌出完按鈕消失，未捕捉綠色過渡。129.75秒五格空但螞蟻仍在，132秒仍有螞蟻，133.5秒圖案五格螞蟻全清且Logo進場，沒有Victory視窗。時間是近似進場參考，不是固定延遲。",
+    "最後白12精確進場採125.375秒；125.125秒仍在下方前排，不能提前當已出牌。133.5秒圖案螞蟻五格全清且Logo進場，沒有Victory視窗。"
+  ],
+  "palette": [
+    {
+      "id": "C0",
+      "name_zh": "空格",
+      "rgb": [
+        253,
+        251,
+        249
+      ],
+      "hex": "#FDFBF9",
+      "lab": [
+        98.553466796875,
+        0.328125,
+        1.1875
+      ],
+      "calibration": {
+        "video_time_s": 1,
+        "slot": 5,
+        "roi": [
+          670,
+          1225,
+          8,
+          8
+        ]
+      },
+      "role": "EMPTY"
+    },
+    {
+      "id": "C1",
+      "name_zh": "白色",
+      "rgb": [
+        238,
+        240,
+        243
+      ],
+      "hex": "#EEF0F3",
+      "lab": [
+        94.573974609375,
+        -0.109375,
+        -1.671875
+      ],
+      "calibration": {
+        "video_time_s": 9,
+        "slot": 4,
+        "roi": [
+          534,
+          1225,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "name_zh": "黑色",
+      "rgb": [
+        86,
+        70,
+        88
+      ],
+      "hex": "#564658",
+      "lab": [
+        31.842041015625,
+        10.46875,
+        -8.0625
+      ],
+      "calibration": {
+        "video_time_s": 10,
+        "slot": 3,
+        "roi": [
+          398,
+          1225,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "name_zh": "酒紅",
+      "rgb": [
+        188,
+        106,
+        104
+      ],
+      "hex": "#BC6A68",
+      "lab": [
+        53.90625,
+        32.46875,
+        15.609375
+      ],
+      "calibration": {
+        "video_time_s": 27,
+        "slot": 3,
+        "roi": [
+          398,
+          1225,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C4",
+      "name_zh": "薰衣草紫",
+      "rgb": [
+        197,
+        192,
+        254
+      ],
+      "hex": "#C5C0FE",
+      "lab": [
+        79.94384765625,
+        14.515625,
+        -29.96875
+      ],
+      "calibration": {
+        "video_time_s": 67.5,
+        "slot": 3,
+        "roi": [
+          398,
+          1225,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "name_zh": "琥珀橙",
+      "rgb": [
+        218,
+        122,
+        44
+      ],
+      "hex": "#DA7A2C",
+      "lab": [
+        60.64453125,
+        31.96875,
+        55.875
+      ],
+      "calibration": {
+        "video_time_s": 114,
+        "slot": 1,
+        "roi": [
+          126,
+          1225,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C6",
+      "name_zh": "金黃",
+      "rgb": [
+        250,
+        203,
+        70
+      ],
+      "hex": "#FACB46",
+      "lab": [
+        83.58154296875,
+        3.59375,
+        69.03125
+      ],
+      "calibration": {
+        "video_time_s": 109,
+        "slot": 3,
+        "roi": [
+          398,
+          1225,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "C7",
+      "name_zh": "棕紅",
+      "rgb": [
+        192,
+        100,
+        76
+      ],
+      "hex": "#C0644C",
+      "lab": [
+        52.67333984375,
+        34.71875,
+        30.1875
+      ],
+      "calibration": {
+        "video_time_s": 109,
+        "slot": 4,
+        "roi": [
+          534,
+          1225,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 6.25,
+      "sourceStep": 1,
+      "wait": "五格全空，原1第一白22接第一格；原5白21保留，不能交換原欄。",
+      "detail": "五格全空，原1第一白22接第一格；原5白21保留，不能交換原欄。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 2,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 6.75,
+      "sourceStep": 2,
+      "wait": "第二格真空，原1下一白22接第二格；與第一張同色同數但獨立點擊，不是連動。",
+      "detail": "第二格真空，原1下一白22接第二格；與第一張同色同數但獨立點擊，不是連動。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 3,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 7.875,
+      "sourceStep": 3,
+      "wait": "第三格真空，原1黑24接第三格；原2黑24仍保留，不能交換。",
+      "detail": "第三格真空，原1黑24接第三格；原2黑24仍保留，不能交換。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 4,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 26
+        },
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 22
+        }
+      ],
+      "linked": true,
+      "videoTime": 8.125,
+      "sourceStep": 4,
+      "wait": "第四五格真空，原1白26／白22上下管線連動出，占第四五格；原1黑10／黑24下一組保留。",
+      "detail": "第四五格真空，原1白26／白22上下管線連動出，占第四五格；原1黑10／黑24下一組保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 5,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 14.5,
+      "sourceStep": 5,
+      "wait": "第一二格舊白22都完整退出後，原5白21接第一格；第三格黑24可餘7，白26／22仍占第四五格，白22半空不能當空位。",
+      "detail": "第一二格舊白22都完整退出後，原5白21接第一格；第三格黑24可餘7，白26／22仍占第四五格，白22半空不能當空位。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 6,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 24
+        }
+      ],
+      "linked": false,
+      "videoTime": 15.625,
+      "sourceStep": 6,
+      "wait": "第二格真空，原2黑24接第二格；原5白21第一格可餘17，舊黑24第三格可餘3，白26／22仍占第四五格。",
+      "detail": "第二格真空，原2黑24接第二格；原5白21第一格可餘17，舊黑24第三格可餘3，白26／22仍占第四五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 7,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 22
+        }
+      ],
+      "linked": false,
+      "videoTime": 16.375,
+      "sourceStep": 7,
+      "wait": "舊白26／22整組退出、第四格真空後，原2白22接第四格；舊黑24第三格正在退出，不能把補位當新牌。",
+      "detail": "舊白26／22整組退出、第四格真空後，原2白22接第四格；舊黑24第三格正在退出，不能把補位當新牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 8,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 16.875,
+      "sourceStep": 8,
+      "wait": "第三格舊黑24完整退出後，原2下一白26接第三格；原2白22仍在第四格，兩張沒有管線，分兩次點擊。",
+      "detail": "第三格舊黑24完整退出後，原2下一白26接第三格；原2白22仍在第四格，兩張沒有管線，分兩次點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 9,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 29
+        }
+      ],
+      "linked": false,
+      "videoTime": 23.75,
+      "sourceStep": 9,
+      "wait": "原5白21及第四格原2白22退出後，原4黑29接第一格；原2黑24整理第二格可餘1，原2白26第三格可餘4。",
+      "detail": "原5白21及第四格原2白22退出後，原4黑29接第一格；原2黑24整理第二格可餘1，原2白26第三格可餘4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 10,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 24.125,
+      "sourceStep": 10,
+      "wait": "原2黑24第二格完整退出後，原4白12接第二格；原4金鎖依圖案鑰匙自然開，不能花金幣或使用道具。",
+      "detail": "原2黑24第二格完整退出後，原4白12接第二格；原4金鎖依圖案鑰匙自然開，不能花金幣或使用道具。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 11,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 25
+        }
+      ],
+      "linked": false,
+      "videoTime": 25.375,
+      "sourceStep": 11,
+      "wait": "原2白26第三格完整退出、原4紅25已解鎖後，原4酒紅25接第三格；黑29第一格可餘26，白12第二格可餘10。",
+      "detail": "原2白26第三格完整退出、原4紅25已解鎖後，原4酒紅25接第三格；黑29第一格可餘26，白12第二格可餘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 12,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 10
+        },
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 24
+        }
+      ],
+      "linked": true,
+      "videoTime": 34.875,
+      "sourceStep": 12,
+      "wait": "黑29及白12完整退出，至少兩格真空後，原1黑10／黑24上下管線連動出，占第二三格；舊酒紅25整理第一格餘15，不是另出一張紅15。",
+      "detail": "黑29及白12完整退出，至少兩格真空後，原1黑10／黑24上下管線連動出，占第二三格；舊酒紅25整理第一格餘15，不是另出一張紅15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 13,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 31
+        }
+      ],
+      "linked": false,
+      "videoTime": 37.125,
+      "sourceStep": 13,
+      "wait": "第四格真空，原1白31接第四格；黑10／24仍占第二三格，酒紅25第一格可餘15。",
+      "detail": "第四格真空，原1白31接第四格；黑10／24仍占第二三格，酒紅25第一格可餘15。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 14,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 17
+        }
+      ],
+      "linked": false,
+      "videoTime": 37.375,
+      "sourceStep": 14,
+      "wait": "第五格真空，原1白17接第五格；與白31獨立牌快點，沒有管線。原1最後黑15繼續保留。",
+      "detail": "第五格真空，原1白17接第五格；與白31獨立牌快點，沒有管線。原1最後黑15繼續保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 15,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 43.25,
+      "sourceStep": 15,
+      "wait": "原1黑10／24整組完整退出、第二格真空後，原3第一黑15接第二格；酒紅25第一格可餘12，白31第四格可餘11。",
+      "detail": "原1黑10／24整組完整退出、第二格真空後，原3第一黑15接第二格；酒紅25第一格可餘12，白31第四格可餘11。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 16,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 10
+        },
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 35
+        }
+      ],
+      "linked": true,
+      "videoTime": 43.875,
+      "sourceStep": 16,
+      "wait": "第三五格真正空出後，原3酒紅10／原5酒紅35跨欄管線連動出，占第四五格；舊白31整理第三格，原3黑15第二格可餘13。",
+      "detail": "第三五格真正空出後，原3酒紅10／原5酒紅35跨欄管線連動出，占第四五格；舊白31整理第三格，原3黑15第二格可餘13。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 17,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 48.875,
+      "sourceStep": 17,
+      "wait": "舊白31第三格與原3第一黑15第二格都退出後，原2黑20接第二格；酒紅25第一格餘9，酒紅10／35仍占第四五格。",
+      "detail": "舊白31第三格與原3第一黑15第二格都退出後，原2黑20接第二格；酒紅25第一格餘9，酒紅10／35仍占第四五格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 18,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 49.375,
+      "sourceStep": 18,
+      "wait": "第三格真空，原3下一黑15接第三格；與先前原3黑15不同卡，原2黑20第二格仍可餘19。",
+      "detail": "第三格真空，原3下一黑15接第三格；與先前原3黑15不同卡，原2黑20第二格仍可餘19。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 19,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 55.375,
+      "sourceStep": 19,
+      "wait": "原2黑20第二格完整退出後，原4第一黑20接第二格；第一格酒紅25餘9，第三格黑15已退出，酒紅10／35仍占第四五格。原4白26只是前排補位，不能漏等直接當已出牌。",
+      "detail": "原2黑20第二格完整退出後，原4第一黑20接第二格；第一格酒紅25餘9，第三格黑15已退出，酒紅10／35仍占第四五格。原4白26只是前排補位，不能漏等直接當已出牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 20,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 57.375,
+      "sourceStep": 20,
+      "wait": "第三格真空，原4白26接第三格；第二格黑20可餘15，原4下一黑20仍保留，不是此步再出黑20。",
+      "detail": "第三格真空，原4白26接第三格；第二格黑20可餘15，原4下一黑20仍保留，不是此步再出黑20。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 21,
+      "column": 1,
+      "cards": [
+        {
+          "column": 1,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 15
+        }
+      ],
+      "linked": false,
+      "videoTime": 64.125,
+      "sourceStep": 21,
+      "wait": "舊酒紅25第一格及酒紅10／35整組都退出後，原1最後黑15接第一格，原1用盡；原4黑20第二格餘3、白26第三格可餘4。",
+      "detail": "舊酒紅25第一格及酒紅10／35整組都退出後，原1最後黑15接第一格，原1用盡；原4黑20第二格餘3、白26第三格可餘4。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 22,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 15
+        },
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 20
+        }
+      ],
+      "linked": true,
+      "videoTime": 64.375,
+      "sourceStep": 22,
+      "wait": "第四五格真空，原2酒紅15／原5酒紅20跨欄管線連動出，占第四五格；原1黑15第一格15，原4黑20第二格可餘3，原4白26第三格餘3。",
+      "detail": "第四五格真空，原2酒紅15／原5酒紅20跨欄管線連動出，占第四五格；原1黑15第一格15，原4黑20第二格可餘3，原4白26第三格餘3。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 23,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C4",
+          "hex": "#C5C0FE",
+          "name": "薰衣草紫",
+          "count": 1
+        }
+      ],
+      "linked": false,
+      "videoTime": 67.375,
+      "sourceStep": 23,
+      "wait": "第三格原4白26完整退出後，原3薰衣草紫1接第三格；原4黑20第二格餘1，酒紅15／20仍占第四五格。紫1與白卡、空格分色。",
+      "detail": "第三格原4白26完整退出後，原3薰衣草紫1接第三格；原4黑20第二格餘1，酒紅15／20仍占第四五格。紫1與白卡、空格分色。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 24,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 41
+        }
+      ],
+      "linked": false,
+      "videoTime": 70.625,
+      "sourceStep": 24,
+      "wait": "第二格舊黑20與第三格紫1都完整退出後，原5白41接第二格；原1黑15第一格可餘14，酒紅15／20仍占第四五格、左側可餘2。",
+      "detail": "第二格舊黑20與第三格紫1都完整退出後，原5白41接第二格；原1黑15第一格可餘14，酒紅15／20仍占第四五格、左側可餘2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 25,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 21
+        },
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 26
+        }
+      ],
+      "linked": true,
+      "videoTime": 74.125,
+      "sourceStep": 25,
+      "wait": "酒紅15／20整組真正退出後，原5白21／白26上下管線連動出，占第三四格；白41第二格可餘29，原1黑15第一格可餘10。",
+      "detail": "酒紅15／20整組真正退出後，原5白21／白26上下管線連動出，占第三四格；白41第二格可餘29，原1黑15第一格可餘10。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 26,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 80.875,
+      "sourceStep": 26,
+      "wait": "第五格真空，原4下一黑20接第五格；原1黑15第一格餘1正在退出，白41第二格餘10，白21／26仍占第三四格、白21可餘2。",
+      "detail": "第五格真空，原4下一黑20接第五格；原1黑15第一格餘1正在退出，白41第二格餘10，白21／26仍占第三四格、白21可餘2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 27,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 84.625,
+      "sourceStep": 27,
+      "wait": "原1黑15及白41完整退出後，原2黑10接第一格；第五格原4黑20可餘14，白21／26整組已退出，不把退出白牌當新點擊。",
+      "detail": "原1黑15及白41完整退出後，原2黑10接第一格；第五格原4黑20可餘14，白21／26整組已退出，不把退出白牌當新點擊。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 28,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 12
+        },
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 26
+        }
+      ],
+      "linked": true,
+      "videoTime": 84.875,
+      "sourceStep": 28,
+      "wait": "第二三格真空，原3白12／白26上下管線連動出，占第三四格；原2黑10第一格10、原4黑20由第五格整理第二格可餘13。",
+      "detail": "第二三格真空，原3白12／白26上下管線連動出，占第三四格；原2黑10第一格10、原4黑20由第五格整理第二格可餘13。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 29,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 85.75,
+      "sourceStep": 29,
+      "wait": "第五格真空，原3下一獨立白12接第五格；原3白12／26連動仍占第三四格，不能把同色白12省略；下一白21此時只前排補位，尚未出牌。",
+      "detail": "第五格真空，原3下一獨立白12接第五格；原3白12／26連動仍占第三四格，不能把同色白12省略；下一白21此時只前排補位，尚未出牌。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 30,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 12
+        },
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 22
+        }
+      ],
+      "linked": true,
+      "videoTime": 94.125,
+      "sourceStep": 30,
+      "wait": "原3獨立白12第五格完整退出後，原2白12／白22上下管線連動出，占第四五格；舊原3白12／26在第二三格、左半空仍占位，原2黑10整理第一格可餘7。",
+      "detail": "原3獨立白12第五格完整退出後，原2白12／白22上下管線連動出，占第四五格；舊原3白12／26在第二三格、左半空仍占位，原2黑10整理第一格可餘7。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 31,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 21
+        }
+      ],
+      "linked": false,
+      "videoTime": 95.625,
+      "sourceStep": 31,
+      "wait": "原3白12／26整組退出後，原3獨立白21接第二格；原2黑10第一格可餘7，原2白12／22仍占第四五格、白12可餘8。",
+      "detail": "原3白12／26整組退出後，原3獨立白21接第二格；原2黑10第一格可餘7，原2白12／22仍占第四五格、白12可餘8。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 32,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 10
+        }
+      ],
+      "linked": false,
+      "videoTime": 97.5,
+      "sourceStep": 32,
+      "wait": "第三格真空，原3黑10接第三格；原3白21第二格可餘15，原2白12／22仍占第四五格且左端可餘2。",
+      "detail": "第三格真空，原3黑10接第三格；原3白21第二格可餘15，原2白12／22仍占第四五格且左端可餘2。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 33,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 105.5,
+      "sourceStep": 33,
+      "wait": "原2黑10、原3白21、原3黑10及原2白12／22都完整退出後，原4酒紅20接第一格；原2白26、原3金黃40／原4棕紅12及原5白31都仍保留。",
+      "detail": "原2黑10、原3白21、原3黑10及原2白12／22都完整退出後，原4酒紅20接第一格；原2白26、原3金黃40／原4棕紅12及原5白31都仍保留。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 34,
+      "column": 4,
+      "cards": [
+        {
+          "column": 4,
+          "colorId": "C2",
+          "hex": "#564658",
+          "name": "黑色",
+          "count": 20
+        }
+      ],
+      "linked": false,
+      "videoTime": 106.375,
+      "sourceStep": 34,
+      "wait": "第二格真空，原4最後獨立黑20接第二格；原4酒紅20第一格可餘19，與先前兩張原4黑20不同卡。",
+      "detail": "第二格真空，原4最後獨立黑20接第二格；原4酒紅20第一格可餘19，與先前兩張原4黑20不同卡。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 35,
+      "column": 3,
+      "cards": [
+        {
+          "column": 3,
+          "colorId": "C6",
+          "hex": "#FACB46",
+          "name": "金黃",
+          "count": 40
+        },
+        {
+          "column": 4,
+          "colorId": "C7",
+          "hex": "#C0644C",
+          "name": "棕紅",
+          "count": 12
+        }
+      ],
+      "linked": true,
+      "videoTime": 108.25,
+      "sourceStep": 35,
+      "wait": "第三四格真空，原3最後金黃40／原4最後棕紅12跨欄管線連動出，占第三四格，原3及原4用盡；舊酒紅20第一格可餘10、黑20第二格可餘15。金黃、琥珀橙及棕紅分三族。",
+      "detail": "第三四格真空，原3最後金黃40／原4最後棕紅12跨欄管線連動出，占第三四格，原3及原4用盡；舊酒紅20第一格可餘10、黑20第二格可餘15。金黃、琥珀橙及棕紅分三族。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 36,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 26
+        }
+      ],
+      "linked": false,
+      "videoTime": 109.875,
+      "sourceStep": 36,
+      "wait": "第五格真空，原2白26接第五格；金黃40／棕紅12仍占第三四格，酒紅20第一格可餘7、黑20第二格可餘13。原2白26與原5尚未出的白31不能交換。",
+      "detail": "第五格真空，原2白26接第五格；金黃40／棕紅12仍占第三四格，酒紅20第一格可餘7、黑20第二格可餘13。原2白26與原5尚未出的白31不能交換。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 37,
+      "column": 2,
+      "cards": [
+        {
+          "column": 2,
+          "colorId": "C5",
+          "hex": "#DA7A2C",
+          "name": "琥珀橙",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 113.625,
+      "sourceStep": 37,
+      "wait": "第一格酒紅20完整退出後，原2最後琥珀橙12接第一格，原2用盡；黑20第二格可餘11，金黃／棕紅仍占第三四格、棕紅可餘2，白26第五格可餘16。",
+      "detail": "第一格酒紅20完整退出後，原2最後琥珀橙12接第一格，原2用盡；黑20第二格可餘11，金黃／棕紅仍占第三四格、棕紅可餘2，白26第五格可餘16。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 38,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 31
+        }
+      ],
+      "linked": false,
+      "videoTime": 120.5,
+      "sourceStep": 38,
+      "wait": "琥珀橙12第一格及白26第五格完整退出後，原5白31接第一格；舊黑20第二格可餘4，金黃40／半空棕紅12仍占第三四格、金黃可餘13。",
+      "detail": "琥珀橙12第一格及白26第五格完整退出後，原5白31接第一格；舊黑20第二格可餘4，金黃40／半空棕紅12仍占第三四格、金黃可餘13。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 39,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C3",
+          "hex": "#BC6A68",
+          "name": "酒紅",
+          "count": 29
+        }
+      ],
+      "linked": false,
+      "videoTime": 121.125,
+      "sourceStep": 39,
+      "wait": "第五格真空，原5酒紅29接第五格；白31第一格可餘29，黑20第二格可餘2，金黃40第三格可餘10、棕紅半空仍占第四格。",
+      "detail": "第五格真空，原5酒紅29接第五格；白31第一格可餘29，黑20第二格可餘2，金黃40第三格可餘10、棕紅半空仍占第四格。",
+      "liveWait": "",
+      "note": ""
+    },
+    {
+      "step": 40,
+      "column": 5,
+      "cards": [
+        {
+          "column": 5,
+          "colorId": "C1",
+          "hex": "#EEF0F3",
+          "name": "白色",
+          "count": 12
+        }
+      ],
+      "linked": false,
+      "videoTime": 125.375,
+      "sourceStep": 40,
+      "wait": "第二格黑20完整退出後，原5最後白12接第二格，原5用盡；白31第一格可餘16，酒紅29第五格可餘16，金黃40第三格餘4、半空棕紅仍占第四格。全牌出完自動兩倍可保留，等待圖塊、螞蟻及五格全清。",
+      "detail": "第二格黑20完整退出後，原5最後白12接第二格，原5用盡；白31第一格可餘16，酒紅29第五格可餘16，金黃40第三格餘4、半空棕紅仍占第四格。全牌出完自動兩倍可保留，等待圖塊、螞蟻及五格全清。",
+      "liveWait": "",
+      "note": ""
+    }
+  ],
+  "rawGuide": {
+    "level": 1261,
+    "palette": [
+      {
+        "id": "C0",
+        "name_zh": "空格",
+        "rgb": [
+          253,
+          251,
+          249
+        ],
+        "hex": "#FDFBF9",
+        "lab": [
+          98.553466796875,
+          0.328125,
+          1.1875
+        ],
+        "calibration": {
+          "video_time_s": 1,
+          "slot": 5,
+          "roi": [
+            670,
+            1225,
+            8,
+            8
+          ]
+        },
+        "role": "EMPTY"
+      },
+      {
+        "id": "C1",
+        "name_zh": "白色",
+        "rgb": [
+          238,
+          240,
+          243
+        ],
+        "hex": "#EEF0F3",
+        "lab": [
+          94.573974609375,
+          -0.109375,
+          -1.671875
+        ],
+        "calibration": {
+          "video_time_s": 9,
+          "slot": 4,
+          "roi": [
+            534,
+            1225,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "name_zh": "黑色",
+        "rgb": [
+          86,
+          70,
+          88
+        ],
+        "hex": "#564658",
+        "lab": [
+          31.842041015625,
+          10.46875,
+          -8.0625
+        ],
+        "calibration": {
+          "video_time_s": 10,
+          "slot": 3,
+          "roi": [
+            398,
+            1225,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "name_zh": "酒紅",
+        "rgb": [
+          188,
+          106,
+          104
+        ],
+        "hex": "#BC6A68",
+        "lab": [
+          53.90625,
+          32.46875,
+          15.609375
+        ],
+        "calibration": {
+          "video_time_s": 27,
+          "slot": 3,
+          "roi": [
+            398,
+            1225,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "name_zh": "薰衣草紫",
+        "rgb": [
+          197,
+          192,
+          254
+        ],
+        "hex": "#C5C0FE",
+        "lab": [
+          79.94384765625,
+          14.515625,
+          -29.96875
+        ],
+        "calibration": {
+          "video_time_s": 67.5,
+          "slot": 3,
+          "roi": [
+            398,
+            1225,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "name_zh": "琥珀橙",
+        "rgb": [
+          218,
+          122,
+          44
+        ],
+        "hex": "#DA7A2C",
+        "lab": [
+          60.64453125,
+          31.96875,
+          55.875
+        ],
+        "calibration": {
+          "video_time_s": 114,
+          "slot": 1,
+          "roi": [
+            126,
+            1225,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "name_zh": "金黃",
+        "rgb": [
+          250,
+          203,
+          70
+        ],
+        "hex": "#FACB46",
+        "lab": [
+          83.58154296875,
+          3.59375,
+          69.03125
+        ],
+        "calibration": {
+          "video_time_s": 109,
+          "slot": 3,
+          "roi": [
+            398,
+            1225,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "name_zh": "棕紅",
+        "rgb": [
+          192,
+          100,
+          76
+        ],
+        "hex": "#C0644C",
+        "lab": [
+          52.67333984375,
+          34.71875,
+          30.1875
+        ],
+        "calibration": {
+          "video_time_s": 109,
+          "slot": 4,
+          "roi": [
+            534,
+            1225,
+            8,
+            8
+          ]
+        }
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "video_time_s": 6.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 22,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-01.jpg",
+        "wait_condition": "五格全空，原1第一白22接第一格；原5白21保留，不能交換原欄。",
+        "simple_wait": "五格全空，原1第一白22接第一格；原5白21保留，不能交換原欄。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 2,
+        "video_time_s": 6.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 22,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-02.jpg",
+        "wait_condition": "第二格真空，原1下一白22接第二格；與第一張同色同數但獨立點擊，不是連動。",
+        "simple_wait": "第二格真空，原1下一白22接第二格；與第一張同色同數但獨立點擊，不是連動。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 3,
+        "video_time_s": 7.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 24,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-03.jpg",
+        "wait_condition": "第三格真空，原1黑24接第三格；原2黑24仍保留，不能交換。",
+        "simple_wait": "第三格真空，原1黑24接第三格；原2黑24仍保留，不能交換。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 4,
+        "video_time_s": 8.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 26,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 22,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-04.jpg",
+        "wait_condition": "第四五格真空，原1白26／白22上下管線連動出，占第四五格；原1黑10／黑24下一組保留。",
+        "simple_wait": "第四五格真空，原1白26／白22上下管線連動出，占第四五格；原1黑10／黑24下一組保留。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 5,
+        "video_time_s": 14.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 21,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-05.jpg",
+        "wait_condition": "第一二格舊白22都完整退出後，原5白21接第一格；第三格黑24可餘7，白26／22仍占第四五格，白22半空不能當空位。",
+        "simple_wait": "第一二格舊白22都完整退出後，原5白21接第一格；第三格黑24可餘7，白26／22仍占第四五格，白22半空不能當空位。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 6,
+        "video_time_s": 15.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 24,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-06.jpg",
+        "wait_condition": "第二格真空，原2黑24接第二格；原5白21第一格可餘17，舊黑24第三格可餘3，白26／22仍占第四五格。",
+        "simple_wait": "第二格真空，原2黑24接第二格；原5白21第一格可餘17，舊黑24第三格可餘3，白26／22仍占第四五格。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 7,
+        "video_time_s": 16.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 22,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-07.jpg",
+        "wait_condition": "舊白26／22整組退出、第四格真空後，原2白22接第四格；舊黑24第三格正在退出，不能把補位當新牌。",
+        "simple_wait": "舊白26／22整組退出、第四格真空後，原2白22接第四格；舊黑24第三格正在退出，不能把補位當新牌。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 8,
+        "video_time_s": 16.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 26,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-08.jpg",
+        "wait_condition": "第三格舊黑24完整退出後，原2下一白26接第三格；原2白22仍在第四格，兩張沒有管線，分兩次點擊。",
+        "simple_wait": "第三格舊黑24完整退出後，原2下一白26接第三格；原2白22仍在第四格，兩張沒有管線，分兩次點擊。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 9,
+        "video_time_s": 23.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 29,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-09.jpg",
+        "wait_condition": "原5白21及第四格原2白22退出後，原4黑29接第一格；原2黑24整理第二格可餘1，原2白26第三格可餘4。",
+        "simple_wait": "原5白21及第四格原2白22退出後，原4黑29接第一格；原2黑24整理第二格可餘1，原2白26第三格可餘4。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 10,
+        "video_time_s": 24.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 12,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-10.jpg",
+        "wait_condition": "原2黑24第二格完整退出後，原4白12接第二格；原4金鎖依圖案鑰匙自然開，不能花金幣或使用道具。",
+        "simple_wait": "原2黑24第二格完整退出後，原4白12接第二格；原4金鎖依圖案鑰匙自然開，不能花金幣或使用道具。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 11,
+        "video_time_s": 25.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 25,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-11.jpg",
+        "wait_condition": "原2白26第三格完整退出、原4紅25已解鎖後，原4酒紅25接第三格；黑29第一格可餘26，白12第二格可餘10。",
+        "simple_wait": "原2白26第三格完整退出、原4紅25已解鎖後，原4酒紅25接第三格；黑29第一格可餘26，白12第二格可餘10。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 12,
+        "video_time_s": 34.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          },
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 24,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-12.jpg",
+        "wait_condition": "黑29及白12完整退出，至少兩格真空後，原1黑10／黑24上下管線連動出，占第二三格；舊酒紅25整理第一格餘15，不是另出一張紅15。",
+        "simple_wait": "黑29及白12完整退出，至少兩格真空後，原1黑10／黑24上下管線連動出，占第二三格；舊酒紅25整理第一格餘15，不是另出一張紅15。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 13,
+        "video_time_s": 37.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 31,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-13.jpg",
+        "wait_condition": "第四格真空，原1白31接第四格；黑10／24仍占第二三格，酒紅25第一格可餘15。",
+        "simple_wait": "第四格真空，原1白31接第四格；黑10／24仍占第二三格，酒紅25第一格可餘15。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 14,
+        "video_time_s": 37.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C1",
+            "initial_count": 17,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-14.jpg",
+        "wait_condition": "第五格真空，原1白17接第五格；與白31獨立牌快點，沒有管線。原1最後黑15繼續保留。",
+        "simple_wait": "第五格真空，原1白17接第五格；與白31獨立牌快點，沒有管線。原1最後黑15繼續保留。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 15,
+        "video_time_s": 43.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-15.jpg",
+        "wait_condition": "原1黑10／24整組完整退出、第二格真空後，原3第一黑15接第二格；酒紅25第一格可餘12，白31第四格可餘11。",
+        "simple_wait": "原1黑10／24整組完整退出、第二格真空後，原3第一黑15接第二格；酒紅25第一格可餘12，白31第四格可餘11。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 16,
+        "video_time_s": 43.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C3",
+            "initial_count": 10,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 35,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-16.jpg",
+        "wait_condition": "第三五格真正空出後，原3酒紅10／原5酒紅35跨欄管線連動出，占第四五格；舊白31整理第三格，原3黑15第二格可餘13。",
+        "simple_wait": "第三五格真正空出後，原3酒紅10／原5酒紅35跨欄管線連動出，占第四五格；舊白31整理第三格，原3黑15第二格可餘13。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 17,
+        "video_time_s": 48.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-17.jpg",
+        "wait_condition": "舊白31第三格與原3第一黑15第二格都退出後，原2黑20接第二格；酒紅25第一格餘9，酒紅10／35仍占第四五格。",
+        "simple_wait": "舊白31第三格與原3第一黑15第二格都退出後，原2黑20接第二格；酒紅25第一格餘9，酒紅10／35仍占第四五格。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 18,
+        "video_time_s": 49.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-18.jpg",
+        "wait_condition": "第三格真空，原3下一黑15接第三格；與先前原3黑15不同卡，原2黑20第二格仍可餘19。",
+        "simple_wait": "第三格真空，原3下一黑15接第三格；與先前原3黑15不同卡，原2黑20第二格仍可餘19。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 19,
+        "video_time_s": 55.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-19.jpg",
+        "wait_condition": "原2黑20第二格完整退出後，原4第一黑20接第二格；第一格酒紅25餘9，第三格黑15已退出，酒紅10／35仍占第四五格。原4白26只是前排補位，不能漏等直接當已出牌。",
+        "simple_wait": "原2黑20第二格完整退出後，原4第一黑20接第二格；第一格酒紅25餘9，第三格黑15已退出，酒紅10／35仍占第四五格。原4白26只是前排補位，不能漏等直接當已出牌。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 20,
+        "video_time_s": 57.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C1",
+            "initial_count": 26,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-20.jpg",
+        "wait_condition": "第三格真空，原4白26接第三格；第二格黑20可餘15，原4下一黑20仍保留，不是此步再出黑20。",
+        "simple_wait": "第三格真空，原4白26接第三格；第二格黑20可餘15，原4下一黑20仍保留，不是此步再出黑20。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 21,
+        "video_time_s": 64.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C1",
+        "cards": [
+          {
+            "original_column": "C1",
+            "color_id": "C2",
+            "initial_count": 15,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-21.jpg",
+        "wait_condition": "舊酒紅25第一格及酒紅10／35整組都退出後，原1最後黑15接第一格，原1用盡；原4黑20第二格餘3、白26第三格可餘4。",
+        "simple_wait": "舊酒紅25第一格及酒紅10／35整組都退出後，原1最後黑15接第一格，原1用盡；原4黑20第二格餘3、白26第三格可餘4。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 22,
+        "video_time_s": 64.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C3",
+            "initial_count": 15,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-22.jpg",
+        "wait_condition": "第四五格真空，原2酒紅15／原5酒紅20跨欄管線連動出，占第四五格；原1黑15第一格15，原4黑20第二格可餘3，原4白26第三格餘3。",
+        "simple_wait": "第四五格真空，原2酒紅15／原5酒紅20跨欄管線連動出，占第四五格；原1黑15第一格15，原4黑20第二格可餘3，原4白26第三格餘3。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 23,
+        "video_time_s": 67.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C4",
+            "initial_count": 1,
+            "palette_hex": "#C5C0FE",
+            "hex": "#C5C0FE",
+            "color_name_zh": "薰衣草紫"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-23.jpg",
+        "wait_condition": "第三格原4白26完整退出後，原3薰衣草紫1接第三格；原4黑20第二格餘1，酒紅15／20仍占第四五格。紫1與白卡、空格分色。",
+        "simple_wait": "第三格原4白26完整退出後，原3薰衣草紫1接第三格；原4黑20第二格餘1，酒紅15／20仍占第四五格。紫1與白卡、空格分色。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 24,
+        "video_time_s": 70.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 41,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-24.jpg",
+        "wait_condition": "第二格舊黑20與第三格紫1都完整退出後，原5白41接第二格；原1黑15第一格可餘14，酒紅15／20仍占第四五格、左側可餘2。",
+        "simple_wait": "第二格舊黑20與第三格紫1都完整退出後，原5白41接第二格；原1黑15第一格可餘14，酒紅15／20仍占第四五格、左側可餘2。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 25,
+        "video_time_s": 74.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 21,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          },
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 26,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-25.jpg",
+        "wait_condition": "酒紅15／20整組真正退出後，原5白21／白26上下管線連動出，占第三四格；白41第二格可餘29，原1黑15第一格可餘10。",
+        "simple_wait": "酒紅15／20整組真正退出後，原5白21／白26上下管線連動出，占第三四格；白41第二格可餘29，原1黑15第一格可餘10。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 26,
+        "video_time_s": 80.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-26.jpg",
+        "wait_condition": "第五格真空，原4下一黑20接第五格；原1黑15第一格餘1正在退出，白41第二格餘10，白21／26仍占第三四格、白21可餘2。",
+        "simple_wait": "第五格真空，原4下一黑20接第五格；原1黑15第一格餘1正在退出，白41第二格餘10，白21／26仍占第三四格、白21可餘2。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 27,
+        "video_time_s": 84.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-27.jpg",
+        "wait_condition": "原1黑15及白41完整退出後，原2黑10接第一格；第五格原4黑20可餘14，白21／26整組已退出，不把退出白牌當新點擊。",
+        "simple_wait": "原1黑15及白41完整退出後，原2黑10接第一格；第五格原4黑20可餘14，白21／26整組已退出，不把退出白牌當新點擊。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 28,
+        "video_time_s": 84.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 12,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          },
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 26,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-28.jpg",
+        "wait_condition": "第二三格真空，原3白12／白26上下管線連動出，占第三四格；原2黑10第一格10、原4黑20由第五格整理第二格可餘13。",
+        "simple_wait": "第二三格真空，原3白12／白26上下管線連動出，占第三四格；原2黑10第一格10、原4黑20由第五格整理第二格可餘13。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 29,
+        "video_time_s": 85.75,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 12,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-29.jpg",
+        "wait_condition": "第五格真空，原3下一獨立白12接第五格；原3白12／26連動仍占第三四格，不能把同色白12省略；下一白21此時只前排補位，尚未出牌。",
+        "simple_wait": "第五格真空，原3下一獨立白12接第五格；原3白12／26連動仍占第三四格，不能把同色白12省略；下一白21此時只前排補位，尚未出牌。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 30,
+        "video_time_s": 94.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 12,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          },
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 22,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-30.jpg",
+        "wait_condition": "原3獨立白12第五格完整退出後，原2白12／白22上下管線連動出，占第四五格；舊原3白12／26在第二三格、左半空仍占位，原2黑10整理第一格可餘7。",
+        "simple_wait": "原3獨立白12第五格完整退出後，原2白12／白22上下管線連動出，占第四五格；舊原3白12／26在第二三格、左半空仍占位，原2黑10整理第一格可餘7。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 31,
+        "video_time_s": 95.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C1",
+            "initial_count": 21,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-31.jpg",
+        "wait_condition": "原3白12／26整組退出後，原3獨立白21接第二格；原2黑10第一格可餘7，原2白12／22仍占第四五格、白12可餘8。",
+        "simple_wait": "原3白12／26整組退出後，原3獨立白21接第二格；原2黑10第一格可餘7，原2白12／22仍占第四五格、白12可餘8。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 32,
+        "video_time_s": 97.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C2",
+            "initial_count": 10,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-32.jpg",
+        "wait_condition": "第三格真空，原3黑10接第三格；原3白21第二格可餘15，原2白12／22仍占第四五格且左端可餘2。",
+        "simple_wait": "第三格真空，原3黑10接第三格；原3白21第二格可餘15，原2白12／22仍占第四五格且左端可餘2。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 33,
+        "video_time_s": 105.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C3",
+            "initial_count": 20,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-33.jpg",
+        "wait_condition": "原2黑10、原3白21、原3黑10及原2白12／22都完整退出後，原4酒紅20接第一格；原2白26、原3金黃40／原4棕紅12及原5白31都仍保留。",
+        "simple_wait": "原2黑10、原3白21、原3黑10及原2白12／22都完整退出後，原4酒紅20接第一格；原2白26、原3金黃40／原4棕紅12及原5白31都仍保留。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 34,
+        "video_time_s": 106.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C4",
+        "cards": [
+          {
+            "original_column": "C4",
+            "color_id": "C2",
+            "initial_count": 20,
+            "palette_hex": "#564658",
+            "hex": "#564658",
+            "color_name_zh": "黑色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-34.jpg",
+        "wait_condition": "第二格真空，原4最後獨立黑20接第二格；原4酒紅20第一格可餘19，與先前兩張原4黑20不同卡。",
+        "simple_wait": "第二格真空，原4最後獨立黑20接第二格；原4酒紅20第一格可餘19，與先前兩張原4黑20不同卡。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 35,
+        "video_time_s": 108.25,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C3",
+        "cards": [
+          {
+            "original_column": "C3",
+            "color_id": "C6",
+            "initial_count": 40,
+            "palette_hex": "#FACB46",
+            "hex": "#FACB46",
+            "color_name_zh": "金黃"
+          },
+          {
+            "original_column": "C4",
+            "color_id": "C7",
+            "initial_count": 12,
+            "palette_hex": "#C0644C",
+            "hex": "#C0644C",
+            "color_name_zh": "棕紅"
+          }
+        ],
+        "linked": true,
+        "evidence_frame": "frames/step-35.jpg",
+        "wait_condition": "第三四格真空，原3最後金黃40／原4最後棕紅12跨欄管線連動出，占第三四格，原3及原4用盡；舊酒紅20第一格可餘10、黑20第二格可餘15。金黃、琥珀橙及棕紅分三族。",
+        "simple_wait": "第三四格真空，原3最後金黃40／原4最後棕紅12跨欄管線連動出，占第三四格，原3及原4用盡；舊酒紅20第一格可餘10、黑20第二格可餘15。金黃、琥珀橙及棕紅分三族。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 36,
+        "video_time_s": 109.875,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C1",
+            "initial_count": 26,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-36.jpg",
+        "wait_condition": "第五格真空，原2白26接第五格；金黃40／棕紅12仍占第三四格，酒紅20第一格可餘7、黑20第二格可餘13。原2白26與原5尚未出的白31不能交換。",
+        "simple_wait": "第五格真空，原2白26接第五格；金黃40／棕紅12仍占第三四格，酒紅20第一格可餘7、黑20第二格可餘13。原2白26與原5尚未出的白31不能交換。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 37,
+        "video_time_s": 113.625,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C2",
+        "cards": [
+          {
+            "original_column": "C2",
+            "color_id": "C5",
+            "initial_count": 12,
+            "palette_hex": "#DA7A2C",
+            "hex": "#DA7A2C",
+            "color_name_zh": "琥珀橙"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-37.jpg",
+        "wait_condition": "第一格酒紅20完整退出後，原2最後琥珀橙12接第一格，原2用盡；黑20第二格可餘11，金黃／棕紅仍占第三四格、棕紅可餘2，白26第五格可餘16。",
+        "simple_wait": "第一格酒紅20完整退出後，原2最後琥珀橙12接第一格，原2用盡；黑20第二格可餘11，金黃／棕紅仍占第三四格、棕紅可餘2，白26第五格可餘16。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 38,
+        "video_time_s": 120.5,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 31,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-38.jpg",
+        "wait_condition": "琥珀橙12第一格及白26第五格完整退出後，原5白31接第一格；舊黑20第二格可餘4，金黃40／半空棕紅12仍占第三四格、金黃可餘13。",
+        "simple_wait": "琥珀橙12第一格及白26第五格完整退出後，原5白31接第一格；舊黑20第二格可餘4，金黃40／半空棕紅12仍占第三四格、金黃可餘13。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 39,
+        "video_time_s": 121.125,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C3",
+            "initial_count": 29,
+            "palette_hex": "#BC6A68",
+            "hex": "#BC6A68",
+            "color_name_zh": "酒紅"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-39.jpg",
+        "wait_condition": "第五格真空，原5酒紅29接第五格；白31第一格可餘29，黑20第二格可餘2，金黃40第三格可餘10、棕紅半空仍占第四格。",
+        "simple_wait": "第五格真空，原5酒紅29接第五格；白31第一格可餘29，黑20第二格可餘2，金黃40第三格可餘10、棕紅半空仍占第四格。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      },
+      {
+        "step": 40,
+        "video_time_s": 125.375,
+        "time_kind": "approximate_arrival_or_stable_checkpoint",
+        "original_column": "C5",
+        "cards": [
+          {
+            "original_column": "C5",
+            "color_id": "C1",
+            "initial_count": 12,
+            "palette_hex": "#EEF0F3",
+            "hex": "#EEF0F3",
+            "color_name_zh": "白色"
+          }
+        ],
+        "linked": false,
+        "evidence_frame": "frames/step-40.jpg",
+        "wait_condition": "第二格黑20完整退出後，原5最後白12接第二格，原5用盡；白31第一格可餘16，酒紅29第五格可餘16，金黃40第三格餘4、半空棕紅仍占第四格。全牌出完自動兩倍可保留，等待圖塊、螞蟻及五格全清。",
+        "simple_wait": "第二格黑20完整退出後，原5最後白12接第二格，原5用盡；白31第一格可餘16，酒紅29第五格可餘16，金黃40第三格餘4、半空棕紅仍占第四格。全牌出完自動兩倍可保留，等待圖塊、螞蟻及五格全清。",
+        "source_speed": 1,
+        "verification": "Manual review of11full event sheets,7focus+6focus2+6focus3+7final-audit+3resolve+1amber+2keys-last precise sheets,8calibrated palette entries and24same-family comparisons,controls and complete clear133.5. Not live tested."
+      }
+    ],
+    "click_count": 40,
+    "card_count": 48,
+    "linked_clicks": 8,
+    "initial_count_sum": 984,
+    "source_url": "https://www.youtube.com/watch?v=-lXE8ZIwdLU",
+    "source_channel": "SHB Gamer 2.0",
+    "published_at_taipei": "2026-11-01T23:43:26+08:00",
+    "verified_candidates": 6,
+    "source_version": "1.0.83",
+    "initial_columns": 5,
+    "board_description": "圖案白頭黃嘴棕紅身體老鷹，黑框、黃腳，尾部鑰匙。前排原1白22、原2黑24、原3黑15、原4黑29、原5白21。原4金鎖由圖案鑰匙自然開，不用道具或金幣；沒有問號牌。",
+    "source_ending": "125.25秒兩倍灰，125.5秒全牌出完按鈕消失，未捕捉綠色過渡。129.75秒五格空但螞蟻仍在，132秒仍有螞蟻，133.5秒圖案五格螞蟻全清且Logo進場，沒有Victory視窗。時間是近似進場參考，不是固定延遲。",
+    "research_status": "video_reviewed_not_live_tested",
+    "live_board_match": "not_observed_research_only",
+    "notes": [
+      "核對6支精確關卡候選實際發布日期，採範圍最新SHB Gamer 2.0 -lXE8ZIwdLU，台北2026-11-01 23:43:26，v1.0.83，134秒。完整影片核對，未手機實測，不宣稱窮盡全YouTube。",
+      "圖案白頭黃嘴棕紅身體老鷹，黑框、黃腳，尾部鑰匙。前排原1白22、原2黑24、原3黑15、原4黑29、原5白21。原4金鎖由圖案鑰匙自然開，不用道具或金幣；沒有問號牌。",
+      "40次點擊48張牌8組雙卡連動，合計984。原1及原2及原3各10張，原4及原5各9張；用盡順序原1，原3與原4同組，原2，原5。",
+      "連動8組：原1白26/22，原1黑10/24，原3酒紅10/原5酒紅35，原2酒紅15/原5酒紅20，原5白21/26，原3白12/26，原2白12/22，原3金黃40/原4棕紅12。四組同欄、四組跨欄。半零仍占格。",
+      "原1兩張白22獨立快點；原2白22及26、原1白31及17、原3連動白12/26後另一獨立白12都不能省略。原3獨立白21前排補位後須等到95秒才出；原5白31須等120秒，不能把85秒原3白12誤當白31。",
+      "原4黑20共三張：55秒第一張、80秒第二張、106秒最後一張；中間57秒出白26。54秒只是舊原3黑15退出，不能記成白26進場。34秒酒紅25從第三格整理第一格餘15，不是新酒紅15。",
+      "8色票含空格；白色與空格獨立，薰衣草紫1、金黃40、琥珀橙12、棕紅12不能混族。每色以ffmpeg精確解碼重新取色，同族多張白牌逐一比對。",
+      "人工核對11頁全程事件、7頁精確focus、6頁focus2、6頁focus3、7頁final-audit、3頁resolve、鑰匙與末步、色票及完整結尾。洗牌1磁鐵1及其他加號保持，未見道具、金幣、廣告或手動兩倍。",
+      "125.25秒兩倍灰，125.5秒全牌出完按鈕消失，未捕捉綠色過渡。129.75秒五格空但螞蟻仍在，132秒仍有螞蟻，133.5秒圖案五格螞蟻全清且Logo進場，沒有Victory視窗。時間是近似進場參考，不是固定延遲。",
+      "最後白12精確進場採125.375秒；125.125秒仍在下方前排，不能提前當已出牌。133.5秒圖案螞蟻五格全清且Logo進場，沒有Victory視窗。"
+    ],
+    "original_column_sequences": {
+      "C1": [
+        {
+          "step": 1,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 22
+        },
+        {
+          "step": 2,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 22
+        },
+        {
+          "step": 3,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 24
+        },
+        {
+          "step": 4,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 26
+        },
+        {
+          "step": 4,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 22
+        },
+        {
+          "step": 12,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 10
+        },
+        {
+          "step": 12,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 24
+        },
+        {
+          "step": 13,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 31
+        },
+        {
+          "step": 14,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 17
+        },
+        {
+          "step": 21,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 15
+        }
+      ],
+      "C2": [
+        {
+          "step": 6,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 24
+        },
+        {
+          "step": 7,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 22
+        },
+        {
+          "step": 8,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 26
+        },
+        {
+          "step": 17,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 20
+        },
+        {
+          "step": 22,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 15
+        },
+        {
+          "step": 27,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 10
+        },
+        {
+          "step": 30,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 12
+        },
+        {
+          "step": 30,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 22
+        },
+        {
+          "step": 36,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 26
+        },
+        {
+          "step": 37,
+          "color_id": "C5",
+          "hex": "#DA7A2C",
+          "initial_count": 12
+        }
+      ],
+      "C3": [
+        {
+          "step": 15,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 15
+        },
+        {
+          "step": 16,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 10
+        },
+        {
+          "step": 18,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 15
+        },
+        {
+          "step": 23,
+          "color_id": "C4",
+          "hex": "#C5C0FE",
+          "initial_count": 1
+        },
+        {
+          "step": 28,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 12
+        },
+        {
+          "step": 28,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 26
+        },
+        {
+          "step": 29,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 12
+        },
+        {
+          "step": 31,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 21
+        },
+        {
+          "step": 32,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 10
+        },
+        {
+          "step": 35,
+          "color_id": "C6",
+          "hex": "#FACB46",
+          "initial_count": 40
+        }
+      ],
+      "C4": [
+        {
+          "step": 9,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 29
+        },
+        {
+          "step": 10,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 12
+        },
+        {
+          "step": 11,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 25
+        },
+        {
+          "step": 19,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 20
+        },
+        {
+          "step": 20,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 26
+        },
+        {
+          "step": 26,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 20
+        },
+        {
+          "step": 33,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 20
+        },
+        {
+          "step": 34,
+          "color_id": "C2",
+          "hex": "#564658",
+          "initial_count": 20
+        },
+        {
+          "step": 35,
+          "color_id": "C7",
+          "hex": "#C0644C",
+          "initial_count": 12
+        }
+      ],
+      "C5": [
+        {
+          "step": 5,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 21
+        },
+        {
+          "step": 16,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 35
+        },
+        {
+          "step": 22,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 20
+        },
+        {
+          "step": 24,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 41
+        },
+        {
+          "step": 25,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 21
+        },
+        {
+          "step": 25,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 26
+        },
+        {
+          "step": 38,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 31
+        },
+        {
+          "step": 39,
+          "color_id": "C3",
+          "hex": "#BC6A68",
+          "initial_count": 29
+        },
+        {
+          "step": 40,
+          "color_id": "C1",
+          "hex": "#EEF0F3",
+          "initial_count": 12
+        }
+      ]
+    },
+    "source_speed": {
+      "manual_2x_observed": false,
+      "gray_accurate_checkpoint_s": 125.25,
+      "automatic_green_transition_captured": false,
+      "button_disappeared_after_all_cards_s": 125.5,
+      "instructions": "125.25秒灰，125.5秒全部牌出完按鈕消失，未捕捉綠色過渡。全牌出完自動兩倍可保留，按實際空格及餘數等待。"
+    },
+    "research_state": {
+      "attempts_started": 0,
+      "attempts_failed": 0,
+      "coins_spent": 0,
+      "boosters_used": 0,
+      "live_tested": false,
+      "complete_video_review": true,
+      "source_complete_clear": true,
+      "source_victory_dialog_observed": false,
+      "source_clear_logo_observed": true
+    },
+    "source_geometry": {
+      "native_size": [
+        1440,
+        1080
+      ],
+      "crop": [
+        476,
+        0,
+        488,
+        1080
+      ],
+      "normalized_size": [
+        884,
+        1964
+      ],
+      "slot_centers_x": [
+        170,
+        306,
+        442,
+        578,
+        714
+      ],
+      "middle_face_roi_y": 1225,
+      "middle_face_roi_x_offset": -44,
+      "middle_face_roi_size": [
+        8,
+        8
+      ],
+      "initial_frame_time_s": 0,
+      "evidence_decoder": "ffmpeg exact timestamp extraction and sequential2fps"
+    },
+    "initial_front_row": [
+      {
+        "original_column": "C1",
+        "color_id": "C1",
+        "initial_count": 22
+      },
+      {
+        "original_column": "C2",
+        "color_id": "C2",
+        "initial_count": 24
+      },
+      {
+        "original_column": "C3",
+        "color_id": "C2",
+        "initial_count": 15
+      },
+      {
+        "original_column": "C4",
+        "color_id": "C2",
+        "initial_count": 29
+      },
+      {
+        "original_column": "C5",
+        "color_id": "C1",
+        "initial_count": 21
+      }
+    ],
+    "board_mechanics": {
+      "question_cards_observed": false,
+      "locks_observed": [
+        {
+          "original_column": "C4",
+          "count": 2,
+          "type": "gold padlock",
+          "resolution": "natural board keys; not a paid action",
+          "cleared_visible_by_s": 25
+        }
+      ],
+      "linked_clicks": 8,
+      "cross_column_linked_clicks": 4,
+      "natural_obstacles": [],
+      "exhaustion_order": [
+        "C1",
+        "C3 and C4 together",
+        "C2",
+        "C5"
+      ],
+      "instructions": "原1白22/22獨立，白26/22連動。原4黑20共3張，57秒出白26。原3連動白12/26後85秒另出獨立白12，95秒才出白21。原5白31到120秒才出。半零連動仍占格，原欄用盡會置中。"
+    },
+    "critical_evidence": [
+      "frames/palette-audit.jpg",
+      "frames/speed-ending.jpg",
+      "frames/amber-00.jpg",
+      "frames/events-00.jpg",
+      "frames/events-01.jpg",
+      "frames/events-02.jpg",
+      "frames/events-03.jpg",
+      "frames/events-04.jpg",
+      "frames/events-05.jpg",
+      "frames/events-06.jpg",
+      "frames/events-07.jpg",
+      "frames/events-08.jpg",
+      "frames/events-09.jpg",
+      "frames/events-10.jpg",
+      "frames/focus-00.jpg",
+      "frames/focus-01.jpg",
+      "frames/focus-02.jpg",
+      "frames/focus-03.jpg",
+      "frames/focus-04.jpg",
+      "frames/focus-05.jpg",
+      "frames/focus-06.jpg",
+      "frames/focus2-00.jpg",
+      "frames/focus2-01.jpg",
+      "frames/focus2-02.jpg",
+      "frames/focus2-03.jpg",
+      "frames/focus2-04.jpg",
+      "frames/focus2-05.jpg",
+      "frames/focus3-00.jpg",
+      "frames/focus3-01.jpg",
+      "frames/focus3-02.jpg",
+      "frames/focus3-03.jpg",
+      "frames/focus3-04.jpg",
+      "frames/focus3-05.jpg",
+      "frames/final-audit-00.jpg",
+      "frames/final-audit-01.jpg",
+      "frames/final-audit-02.jpg",
+      "frames/final-audit-03.jpg",
+      "frames/final-audit-04.jpg",
+      "frames/final-audit-05.jpg",
+      "frames/final-audit-06.jpg",
+      "frames/resolve-00.jpg",
+      "frames/resolve-01.jpg",
+      "frames/resolve-02.jpg",
+      "frames/keys-last-00.jpg",
+      "frames/keys-last-01.jpg"
+    ],
+    "source_video_cleanup": {
+      "files": [
+        {
+          "file": "-lXE8ZIwdLU.mp4",
+          "bytes_deleted": 15447806,
+          "deleted_at": "2026-12-02T16:24:48.946666+00:00",
+          "reason": "Completed manual analysis, guide import and validation; original removed to save disk space."
+        }
+      ],
+      "bytes_deleted": 15447806,
+      "deleted_at": "2026-12-02T16:24:48.946666+00:00"
+    }
+  },
+  "liveActions": [],
+  "image": "images/1261.jpg"
+}
