@@ -22,7 +22,7 @@ def name(h):
  return '桃色' if s<.4 else '橘色' if v>.8 else '磚紅'
 
 catalog=[]
-for n in range(994,1201):
+for n in range(994,1301):
  local=workspace/f'colony{n}';p=local/'walkthrough.json'
  if not p.exists():p=repo/f'level-{n}'/'walkthrough.json'
  if not p.exists():continue
@@ -48,5 +48,5 @@ for n in range(994,1201):
   (repo/'docs/images').mkdir(exist_ok=True);shutil.copy2(image,repo/f'docs/images/{n}.jpg');item['image']=f'images/{n}.jpg'
  (out/f'{n}.json').write_text(json.dumps(item,ensure_ascii=False,indent=2)+'\n')
  catalog.append({k:item.get(k) for k in ['level','status','clicks','cards','elapsed','image']})
-(out/'index.json').write_text(json.dumps({'updated':datetime.datetime.now(datetime.timezone.utc).isoformat(),'target':1200,'levels':catalog},ensure_ascii=False,indent=2)+'\n')
+(out/'index.json').write_text(json.dumps({'updated':datetime.datetime.now(datetime.timezone.utc).isoformat(),'target':1300,'levels':catalog},ensure_ascii=False,indent=2)+'\n')
 print(f'Imported {len(catalog)} guides, {catalog[0]["level"]}–{catalog[-1]["level"]}')
